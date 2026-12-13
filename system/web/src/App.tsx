@@ -10,6 +10,7 @@ import { PostingAtlas } from "./ui/PostingAtlas";
 import { Scene } from "./world/Scene";
 import { loadHeightfield, type Heightfield } from "./lib/heightfield";
 import { buildTimeline, loadLesson } from "./score/load";
+import { Narration } from "./player/narration";
 import { Clock } from "./player/clock";
 import { Dialogue } from "./ui/Dialogue";
 import { CiteCard } from "./ui/CiteCard";
@@ -25,7 +26,7 @@ export default function App() {
   const [hf, setHf] = useState<Heightfield | null>(null);
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [started, setStarted] = useState(false);
+  const [voice, setVoice] = useState<Narration | null>(null);
 
   useEffect(() => {
     let alive = true;
@@ -44,10 +45,10 @@ export default function App() {
   if (error) return <div className="boot boot--error">载入失败：{error}</div>;
   if (!hf || !lesson) return <div className="boot">正在铺开绢面…</div>;
 
-  return started ? (
-    <Player hf={hf} lesson={lesson} />
+  return voice ? (
+    <Player hf={hf} lesson={lesson} voice={voice} />
   ) : (
-    <Cover lesson={lesson} onStart={() => setStarted(true)} />
+    <Cover lesson={lesson} onStart={() => setVoice(new Narration())} />
   );
 }
 
@@ -70,7 +71,7 @@ function Cover({ lesson, onStart }: { lesson: Lesson; onStart: () => void }) {
   );
 }
 
-function Player({ hf, lesson }: { hf: Heightfield; lesson: Lesson }) {
+function Player({ hf, lesson, voice }: { hf: Heightfield; lesson: Lesson; voice: Narration }) {
   const timeline = useMemo(() => buildTimeline(lesson), [lesson]);
   const clock = useMemo(() => new Clock(timeline), [timeline]);
   const gi = useSyncExternalStore(clock.subscribe, clock.getSnapshot);
@@ -81,33 +82,24 @@ function Player({ hf, lesson }: { hf: Heightfield; lesson: Lesson }) {
   const [view,choose] = useState<{gi:number;story:boolean}|null>(null);
   const [muted,mute]=useState(false);
   const [failed,fail]=useState(false);
-  const audio=useRef<HTMLAudioElement>(null);
   const ai=beat.actIndex, bi=beat.beatIndex;
   const story=ai!==4&&(view?.gi===gi?view.story:bi===0||(ai===5&&bi===3)||(ai===1&&bi===2));
   const [poem,line,title]=cues[ai];
   const verse=poems[Number(poem)];
-  const [retry, setRetry] = useState(0);
+  const revision = useSyncExternalStore(clock.subscribe, clock.getRevision);
+  useLayoutEffect(() => { voice.muted = muted; }, [voice, muted]);
   useLayoutEffect(() => {
-    const clip = audio.current!;
-    let live = true;
-    clock.followNarration(gi, failed ? null : clip);
-    if (playing && !failed && !clip.ended) {
-      clip.play().catch(() => {
-        if (live) fail(true);
-      });
-    }
-    return () => {
-      live = false;
-      clip.pause();
-    };
-  }, [clock, gi, playing, failed, retry]);
+    voice.select(beat, timeline.beats[gi + 1]);
+    clock.followNarration(gi, voice);
+    if (playing) void voice.play(beat, () => fail(true));
+    return () => voice.pause();
+  }, [clock, gi, beat, timeline, voice, playing, revision]);
 
   const replay = () => {
-    if (audio.current?.error) audio.current.load();
+    voice.unlock();
     clock.goTo(gi);
     fail(false);
     mute(false);
-    setRetry(n => n + 1);
     clock.play();
     setPlaying(true);
   };
@@ -158,6 +150,7 @@ function Player({ hf, lesson }: { hf: Heightfield; lesson: Lesson }) {
   const next = () => clock.next();
   const prev = () => clock.prev();
   const toggle = () => {
+    voice.unlock();
     clock.toggle();
     setPlaying(clock.playing);
   };
@@ -185,7 +178,6 @@ function Player({ hf, lesson }: { hf: Heightfield; lesson: Lesson }) {
 
   return (
     <div className="stage">
-      <audio ref={audio} muted={muted} src={"./audio/"+ai+"-"+bi+".m4a?v=2"} preload="auto"/>
       {story?<div className="panorama" key={ai}>
         <Canvas camera={{fov:45,near:.1,far:220}} dpr={[1,1.5]}><Scroll act={ai} clock={clock} origin={timeline.actStarts[ai]}/></Canvas>
       </div>:<Scene hf={hf} lesson={lesson} beat={beat} labels={labels} viewpoint={viewpoint} clock={clock}/>}

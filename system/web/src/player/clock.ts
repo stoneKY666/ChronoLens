@@ -1,3 +1,4 @@
+import type { Narration } from "./narration";
 import type { Timeline } from "../score/load";
 import type { BeatRef } from "../score/types";
 
@@ -13,10 +14,12 @@ export class Clock {
   playing = false;
   gi = 0; // global beat index, the only thing React subscribes to
 
-  private narration: HTMLAudioElement | null = null;
+  private narration: Narration | null = null;
   private audioBeat = -1;
+  private revision = 0;
+  getRevision = () => this.revision;
 
-  followNarration(gi: number, audio: HTMLAudioElement | null) {
+  followNarration(gi: number, audio: Narration | null) {
     this.audioBeat = gi;
     this.narration = audio;
   }
@@ -99,10 +102,9 @@ export class Clock {
     this.t = Math.max(0, Math.min(t, this.timeline.total));
     const gi = this.timeline.at(this.t);
     if (gi === this.gi && this.narration) {
-      this.narration.currentTime = this.t - this.beat().t0;
-      if (this.playing && this.narration.paused) {
-        this.narration.play().catch(() => this.notify());
-      }
+      this.narration.rewind();
+      this.revision++;
+      this.notify();
     }
     this.setGi(gi);
   }
