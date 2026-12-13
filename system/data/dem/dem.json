@@ -1,0 +1,19 @@
+{
+  "encoding": "terrarium",
+  "formula": "h = (r*256 + g + b/256) - 32768",
+  "source": "Terrarium tiles (SRTM/ETOPO derived, public domain)",
+  "z": 5,
+  "bbox": {
+    "west": 100.0,
+    "east": 125.0,
+    "south": 18.0,
+    "north": 45.0
+  },
+  "size": [
+    768,
+    989
+  ],
+  "min_m": -6710.4521484375,
+  "max_m": 5761.408203125,
+  "note": "Stylised relief basemap. No political or historical boundaries are drawn."
+}

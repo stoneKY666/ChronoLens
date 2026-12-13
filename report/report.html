@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="UTF-8"><title>一卷山河 · 项目报告</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;color:#183739;font:10.5pt/1.64 "PingFang SC",sans-serif}
+section{width:210mm;height:297mm;background:#fbfaf5;padding:14mm 16mm;position:relative;break-after:page}
+section:last-child{break-after:auto}header,footer{display:flex;justify-content:space-between;color:#467371;font-size:9pt}
+header{padding-bottom:3mm;border-bottom:1px solid #869f97}footer{position:absolute;bottom:10mm;left:16mm;right:16mm;border-top:1px solid #acbbb4;padding-top:2mm}
+h1,h2,h3{font-family:"Songti SC",serif;color:#12393a;line-height:1.25;margin:6mm 0 4mm}h1{font-size:32pt}h2{font-size:23pt}h3{font-size:15pt;color:#983f25}
+p{margin:2mm 0 3mm}figure{margin:4mm 0}img{display:block;width:100%}figcaption,small{font:9pt/1.55 "PingFang SC",sans-serif;color:#4c615e;display:block;margin-top:1.5mm}
+.two,.tri{display:grid;grid-template-columns:1fr 1fr;gap:6mm}.tri{grid-template-columns:repeat(3,1fr);border-top:1px solid #96aca3;padding-top:4mm;margin-top:6mm}
+b{font-size:20pt;color:#a3452b;display:block}table{width:100%;border-collapse:collapse;font-size:9.5pt;margin:4mm 0}td,th{padding:2.2mm;border-bottom:1px solid #bdc8bd;text-align:left;vertical-align:top}th{background:#193d3f;color:white;font-weight:500}td:first-child{white-space:nowrap;color:#8d3e23}
+.lead{font:13pt/1.62 "Songti SC",serif}aside{background:#e4ece7;padding:4mm;margin-top:5mm}code{font-size:9pt}
+</style><body>
+<section><header><span>G09　｜　数据可视化应用及实现</span><span>课堂问题</span></header><h1>一卷山河</h1><p class="lead">读岳飞的诗词，也读地图上的空白</p>
+<figure><img src="assets/tower.png"><figcaption>第三幕，鄂州。写意江楼引出“想当年”，地理位置另由地图呈现。</figcaption></figure>
+<div class="two"><div><h3>一堂课从哪里开始</h3><p>面向高中生的历史课堂。教师先放一段江楼场景，让学生找出诗中的声音，再问“朱仙镇距汴京四十五里”是谁说的。学生可在讲堂暂停、追问和查阅原文。</p></div><div><h3>哪里最容易读错</h3><p>1140 年的郾城一幕有明确叙事，任官柱图同年却是零。柱图统计的是起任记录。分辨事件发生与资料收录的差别，是学生要完成的核心任务。</p></div></div>
+<div class="tri"><span><b>6 幕</b>约 5 分钟自动讲解</span><span><b>3 篇</b>诗词全文与朗读</span><span><b>30 条</b>CBDB 任官记录</span></div><footer><span>一卷山河　·　岳飞诗与行迹</span><span>01 / 06</span></footer></section>
+<section><header><span>G09　｜　数据可视化应用及实现</span><span>系统与叙事</span></header><h2>把讲稿、镜头和配音对齐</h2>
+<p>课程面向高中生，主题和听众由课程文件给定。网页读取预编剧本，按句更新场景、人物和引用。史官用地名和字词重合度检索 29 条主张，回答可回到首次引用该主张的句子。当前未接入任意主题的自动编课。</p>
+<div class="two"><figure><img src="assets/sails.png"><figcaption>第二幕，帆船横渡，提示南迁。</figcaption></figure><figure><img src="assets/night.png"><figcaption>第六幕，月光呼应《小重山》。</figcaption></figure></div>
+<h3>三条资料路径</h3><table>
+<tr><th>输入</th><th>处理</th><th>课堂输出</th></tr>
+<tr><td>《宋史》三卷</td><td>卷 23、24、365 截取引文，关联主张编号</td><td>逐句出处、史官跳转</td></tr>
+<tr><td>CBDB 8175</td><td>提取任官编号、起年、官职与坐标</td><td>年份、地图、可回查明细</td></tr>
+<tr><td>三篇诗词</td><td>编选分行，按五类词表标注字面命中</td><td>意象矩阵、原文、朗读</td></tr></table>
+<h3>播放与分支</h3>
+<p>React 负责对话和筛选，Three.js 绘制分层山脊、江楼、舟帆和倒影。课堂时钟把全局秒数映射到幕与句。29 段普通话合成音逐句校验时长，暂停后保留播放位置。诗词朗读单独播放，避免两路声音重叠。</p>
+<p>第五幕等观众选择朝廷或军中，再改变镜头、人物和连线。碑高属美术设计。画面并未测量政治影响力。关闭配音后仍可从文字跟读，或逐句回退。</p>
+<aside>史料与表达分开核对。C19 的“四十五里”取自《宋史》卷 365，示意路线只帮助定位。现代地形和河流不用于测算宋代实际行程。</aside><footer><span>一卷山河　·　岳飞诗与行迹</span><span>02 / 06</span></footer></section>
+<section><header><span>G09　｜　数据可视化应用及实现</span><span>视觉编码与联动</span></header><h2>三十条记录，七条同时有时间和位置</h2>
+<figure><img src="assets/third.png"><figcaption>第三幕按 1134 至 1140 年筛选。四条记录中鄂州、襄阳府可定位。点鄂州后高亮 1135 年，保留编号 392367。</figcaption></figure>
+<table><tr><th>视图</th><th>字段与通道</th><th>为何这样编码</th></tr>
+<tr><td>任官柱图</td><td>横轴等距年份，长度为起任条数</td><td>零基线便于比总量，实色与斜纹同时区分坐标状态。</td></tr>
+<tr><td>地点与明细</td><td>经纬度定位，表格保留原值和编号</td><td>同址合并避免遮挡，明细保障记录可逐条查验。</td></tr>
+<tr><td>讲堂地图</td><td>高程映射起伏，讲稿焦点映射亮标与地名</td><td>分辨空间方向，路线生长提示先后。</td></tr>
+<tr><td>临安关系场</td><td>姓名碑、关系线与视角过滤</td><td>比较同一叙述中两组人物，保留相同讲稿。</td></tr></table>
+<h3>两种分母，两个问题</h3><p>30 个编号中，10 个起年为零，5 个为空，1 个为 5。按资料包所载 1103 至 1141 年筛选，余 14 条。可同时按年及地点分析的记录占全体 7/30，即 23.3%，占有效起年记录 7/14，即 50%。这两个数都不表示已还原的实际行程比例。</p>
+<small>同址按经纬度各保留两位小数合并。各幕独立使用闭区间，年份可重叠。缺失起年单列，柱图中保留零计数年份。</small><footer><span>一卷山河　·　岳飞诗与行迹</span><span>03 / 06</span></footer></section>
+<section><header><span>G09　｜　数据可视化应用及实现</span><span>诗词研读</span></header><h2>从虫鸣到断弦，谁听见了？</h2>
+<figure><img src="assets/read.png"><figcaption>选中“声响 × 小重山”，矩阵、词表和原文同时响应。金色底纹指出命中字词，读者可以检查规则遗漏。</figcaption></figure>
+<p class="lead">“昨夜寒蛩不住鸣”写能听见的声音，“弦断有谁听”追问有没有听者。统计找到的是三个入口，解释要回到词句。</p>
+<h3>怎么比较一首诗与两首词</h3>
+<p>行对应山水、归途、夜色、声响和楼城，列对应三篇作品。每格显示命中行数与全文分行数，横条按统一的 0 至 100% 比例绘制。点列头读全文，选单元格查看命中行，点回看进入主题关联的场景。</p>
+<table><tr><th>声响词表</th><th>池州翠微亭</th><th>小重山</th><th>满江红 · 登黄鹤楼</th></tr>
+<tr><td>鸣、马蹄、琴、弦、听、笙歌</td><td>1 / 4</td><td>3 / 8</td><td>1 / 10</td></tr></table>
+<p>同一行的“弦”和“听”只贡献一次，马蹄可同时命中归途与声响。分行、词义和同义词均会影响结果。三篇为课堂选本，不能推出岳飞全部作品的倾向，也不能把词中的愿景当作写作地点或行程证据。</p>
+<small>文本采用岳飞名下通行版本，诗参照《全宋诗》，词参照《全宋词》。分行与词典保存在 verse.json，未做版本校勘。</small><footer><span>一卷山河　·　岳飞诗与行迹</span><span>04 / 06</span></footer></section>
+<section><header><span>G09　｜　数据可视化应用及实现</span><span>评测与失败分析</span></header><h2>总分 82.1，问答命中仅 15 / 36</h2>
+<p>使用 Python 离线规则基线，240 个独立题号按题等权，一次预测共用时约 0.06 秒，模型调用费用为零。计时不含判分、页面渲染及语音生成。部分题目复用了同一事实，样本之间并不独立。</p>
+<table><tr><th>指标</th><th>题数</th><th>构造与计分</th><th>得分</th></tr>
+<tr><td>事实判定</td><td>100</td><td>课程事实与扰动各半，正确判断得半分，正例或纠正命中再得半分。</td><td>100</td></tr>
+<tr><td>引用追溯</td><td>72</td><td>50 条正例核引文前 24 字，按证据给 0、半分或 1 分。22 条负例要求拒引。</td><td>69.4</td></tr>
+<tr><td>课程编排</td><td>32</td><td>八组需求各四个变体。按结构、证据、图型、闭环检查存量课程，满分 8 分后归一。</td><td>100</td></tr>
+<tr><td>中途问答</td><td>36</td><td>数值 8、关系 8、比较 20。命中指定主张编号得 1 分，网页检索另测。</td><td>41.7</td></tr></table>
+<div style="display:flex;justify-content:space-between;gap:6mm;padding:4mm 0"><div style="flex:1">M1　100 分<div style="background:#dce5e0;height:3mm"><div style="background:#246a61;height:100%;width:100%"></div></div></div><div style="flex:1">M2　69.4 分<div style="background:#dce5e0;height:3mm"><div style="background:#246a61;height:100%;width:69.4%"></div></div></div><div style="flex:1">M3　100 分<div style="background:#dce5e0;height:3mm"><div style="background:#246a61;height:100%;width:100%"></div></div></div><div style="flex:1">M4　41.7 分<div style="background:#dce5e0;height:3mm"><div style="background:#a3452b;height:100%;width:41.7%"></div></div></div></div><h3>为什么两个满分仍要谨慎</h3>
+<p>事实题与核验器共用事实库，编排题复用存量课程结构。两项共占 132 题，容易抬高总分。需引入外部史料和教师盲评，再判断系统能否迁移到别的人物。</p>
+<h3>两个错误能说明什么</h3>
+<p>M2-051 把汤阴改为临安，系统仍找到了引文。全部 22 条负例均误引。应增加地名一致性和拒答检查，仅检查文字存在无法证明引文支持断言。</p>
+<p>M4-001 询问出生年份，预测为 C15，指定答案 C1 只写了籍贯与字号。此例同时暴露检索和标准答案问题。应先补核出生年份的依据，再按问题实际需求重标。</p>
+<aside>已修正 M2 的两个重复题号并复算。核对表已列出 140 题，尚未完成双人核查。运行 <code>python3 system/run.py</code> 更新评分、明细与看板数据。</aside><footer><span>一卷山河　·　岳飞诗与行迹</span><span>05 / 06</span></footer></section>
+<section><header><span>G09　｜　数据可视化应用及实现</span><span>用户研究与交付</span></header><h2>课程改版与待验证的问题</h2>
+<div class="two"><figure><img src="assets/act4.png"><figcaption>原版以三维底图和叙述为主。</figcaption></figure><figure><img src="assets/city.png"><figcaption>新版可追到一条具体任官记录。</figcaption></figure></div>
+<p>此次迭代依据课程要求与浏览器走查，增加诗词对读、起年筛选、语音和跳转。桌面与移动视口已检查画布及交互。自动检查不能代表学生的学习效果。</p>
+<h3>对照测试方案</h3>
+<p>计划邀请至少 8 位非本组参与者，交替安排系统版与纯文字材料的先后次序。每人分别做四项任务，记录正误和秒数，结束后填 SUS。测试用等难题替换重复问题，降低记忆效应。</p>
+<table><tr><th>任务</th><th>核对要点</th></tr>
+<tr><td>查证距离</td><td>说出四十五里，并在卷 365 找到原文。</td></tr>
+<tr><td>解释缺失</td><td>1130 年三条中一条有坐标，地点为泰州。</td></tr>
+<tr><td>对读声音</td><td>按课堂词表找出《小重山》的三行声响，说明分母是八行。</td></tr>
+<tr><td>换位观察</td><td>切换军中后指出新增的岳云与张宪。</td></tr></table>
+<p>有效被试目前为 0。两版正确率、用时中位数和 SUS 均待测。实测后按人配对比较，记录卡点，补一轮改动与复测证据。</p>
+<h3>署名与许可</h3>
+<p>G09 组。成员姓名、学号与各自贡献待在分工表确认。AI 辅助实现网页、动画、文案与排版，普通话由 macOS Tingting 合成。史料校勘和教学评价须由人完成。</p>
+<small>数据取自 CBDB 人物包、维基文库《宋史》、Terrarium 高程和 Natural Earth 水系。CBDB 衍生数据沿用 CC BY-NC-SA 4.0，项目用于非商业教学。</small><footer><span>一卷山河　·　岳飞诗与行迹</span><span>06 / 06</span></footer></section>
+</body></html>

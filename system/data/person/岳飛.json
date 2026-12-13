@@ -1,0 +1,1788 @@
+{
+  "person": {
+    "person_id": 8175,
+    "name_chn": "岳飛",
+    "name": "Yue Fei",
+    "birth": 1103,
+    "death": 1141,
+    "dynasty": 15
+  },
+  "postings": [
+    {
+      "posting_id": 13769,
+      "office_id": 243,
+      "office": "萬夀觀使",
+      "dynasty": 15,
+      "first": 0,
+      "last": 0,
+      "places": []
+    },
+    {
+      "posting_id": 18861,
+      "office_id": 492,
+      "office": "磨勘諸路提點刑獄司",
+      "dynasty": 15,
+      "first": 0,
+      "last": 0,
+      "places": []
+    },
+    {
+      "posting_id": 18948,
+      "office_id": 496,
+      "office": "內藏庫",
+      "dynasty": 15,
+      "first": 0,
+      "last": 0,
+      "places": []
+    },
+    {
+      "posting_id": 22460,
+      "office_id": 636,
+      "office": "右承議郎",
+      "dynasty": 15,
+      "first": 0,
+      "last": 0,
+      "places": []
+    },
+    {
+      "posting_id": 23102,
+      "office_id": 675,
+      "office": "樞密副使",
+      "dynasty": 15,
+      "first": 0,
+      "last": 0,
+      "places": []
+    },
+    {
+      "posting_id": 25431,
+      "office_id": 733,
+      "office": "太師",
+      "dynasty": 15,
+      "first": 0,
+      "last": 0,
+      "places": []
+    },
+    {
+      "posting_id": 25532,
+      "office_id": 734,
+      "office": "太尉",
+      "dynasty": 15,
+      "first": 0,
+      "last": 0,
+      "places": []
+    },
+    {
+      "posting_id": 55778,
+      "office_id": 1120,
+      "office": "承宣使",
+      "dynasty": 15,
+      "first": 0,
+      "last": 0,
+      "places": []
+    },
+    {
+      "posting_id": 73574,
+      "office_id": 3140,
+      "office": "安撫制置使",
+      "dynasty": 15,
+      "first": 0,
+      "last": 0,
+      "places": [
+        {
+          "addr_id": 11295,
+          "name": "襄陽府路",
+          "lon": 112.15869904,
+          "lat": 32.026519775
+        }
+      ]
+    },
+    {
+      "posting_id": 105606,
+      "office_id": 5943,
+      "office": "宣撫處置使",
+      "dynasty": 15,
+      "first": 0,
+      "last": 0,
+      "places": [
+        {
+          "addr_id": 13014,
+          "name": "荊湖路",
+          "lon": null,
+          "lat": null
+        }
+      ]
+    },
+    {
+      "posting_id": 392368,
+      "office_id": 3125,
+      "office": "招討使",
+      "dynasty": 15,
+      "first": 5,
+      "last": null,
+      "places": [
+        {
+          "addr_id": 13123,
+          "name": "鄂州",
+          "lon": 114.30666351,
+          "lat": 30.573669434
+        }
+      ]
+    },
+    {
+      "posting_id": 392359,
+      "office_id": 2033,
+      "office": "統制",
+      "dynasty": 15,
+      "first": 1129,
+      "last": null,
+      "places": [
+        {
+          "addr_id": 100658,
+          "name": "開封",
+          "lon": 114.34333,
+          "lat": 34.785477
+        }
+      ]
+    },
+    {
+      "posting_id": 392360,
+      "office_id": 2033,
+      "office": "統制",
+      "dynasty": 15,
+      "first": 1129,
+      "last": null,
+      "places": [
+        {
+          "addr_id": 12828,
+          "name": "建康府",
+          "lon": 118.76899,
+          "lat": 32.052563
+        }
+      ]
+    },
+    {
+      "posting_id": 44675,
+      "office_id": 950,
+      "office": "知某州軍州事",
+      "dynasty": 15,
+      "first": 1130,
+      "last": 1130,
+      "places": [
+        {
+          "addr_id": 12501,
+          "name": "泰州",
+          "lon": 119.91124,
+          "lat": 32.495872
+        }
+      ]
+    },
+    {
+      "posting_id": 56667,
+      "office_id": 1231,
+      "office": "武功大夫",
+      "dynasty": 15,
+      "first": 1130,
+      "last": 0,
+      "places": []
+    },
+    {
+      "posting_id": 78579,
+      "office_id": 3962,
+      "office": "某州團練使",
+      "dynasty": 15,
+      "first": 1130,
+      "last": 0,
+      "places": []
+    },
+    {
+      "posting_id": 392363,
+      "office_id": 134,
+      "office": "安撫使",
+      "dynasty": 15,
+      "first": 1132,
+      "last": null,
+      "places": []
+    },
+    {
+      "posting_id": 44419,
+      "office_id": 950,
+      "office": "知某州軍州事",
+      "dynasty": 15,
+      "first": 1132,
+      "last": 1132,
+      "places": [
+        {
+          "addr_id": 13016,
+          "name": "潭州",
+          "lon": 112.978134,
+          "lat": 28.198198
+        }
+      ]
+    },
+    {
+      "posting_id": 392362,
+      "office_id": 2031,
+      "office": "都統制",
+      "dynasty": 15,
+      "first": 1132,
+      "last": null,
+      "places": []
+    },
+    {
+      "posting_id": 392364,
+      "office_id": 5937,
+      "office": "制置使",
+      "dynasty": 15,
+      "first": 1133,
+      "last": null,
+      "places": [
+        {
+          "addr_id": 101191,
+          "name": "江州",
+          "lon": 115.98567963,
+          "lat": 29.722364426
+        }
+      ]
+    },
+    {
+      "posting_id": 392366,
+      "office_id": 5937,
+      "office": "制置使",
+      "dynasty": 15,
+      "first": 1134,
+      "last": null,
+      "places": []
+    },
+    {
+      "posting_id": 392367,
+      "office_id": 5937,
+      "office": "制置使",
+      "dynasty": 15,
+      "first": 1135,
+      "last": null,
+      "places": [
+        {
+          "addr_id": 13123,
+          "name": "鄂州",
+          "lon": 114.30666351,
+          "lat": 30.573669434
+        }
+      ]
+    },
+    {
+      "posting_id": 77382,
+      "office_id": 3492,
+      "office": "宣撫副使",
+      "dynasty": 15,
+      "first": 1136,
+      "last": 0,
+      "places": [
+        {
+          "addr_id": 11298,
+          "name": "襄陽府",
+          "lon": 112.158699,
+          "lat": 32.026524
+        }
+      ]
+    },
+    {
+      "posting_id": 392370,
+      "office_id": 4515,
+      "office": "宣撫使",
+      "dynasty": 15,
+      "first": 1137,
+      "last": null,
+      "places": []
+    },
+    {
+      "posting_id": 2368,
+      "office_id": 107,
+      "office": "同知樞密院事",
+      "dynasty": 15,
+      "first": 1141,
+      "last": 1141,
+      "places": [
+        {
+          "addr_id": 10989,
+          "name": "宋朝",
+          "lon": null,
+          "lat": null
+        }
+      ]
+    },
+    {
+      "posting_id": 392365,
+      "office_id": 2031,
+      "office": "都統制",
+      "dynasty": 15,
+      "first": null,
+      "last": null,
+      "places": [
+        {
+          "addr_id": 15926,
+          "name": "江州",
+          "lon": 115.985679,
+          "lat": 29.722364
+        }
+      ]
+    },
+    {
+      "posting_id": 386884,
+      "office_id": 3125,
+      "office": "招討使",
+      "dynasty": 15,
+      "first": null,
+      "last": null,
+      "places": []
+    },
+    {
+      "posting_id": 392369,
+      "office_id": 3125,
+      "office": "招討使",
+      "dynasty": 15,
+      "first": null,
+      "last": null,
+      "places": [
+        {
+          "addr_id": 11298,
+          "name": "襄陽府",
+          "lon": 112.158699,
+          "lat": 32.026524
+        }
+      ]
+    },
+    {
+      "posting_id": 404434,
+      "office_id": 4515,
+      "office": "宣撫使",
+      "dynasty": 15,
+      "first": null,
+      "last": null,
+      "places": [
+        {
+          "addr_id": 11298,
+          "name": "襄陽府",
+          "lon": 112.158699,
+          "lat": 32.026524
+        }
+      ]
+    },
+    {
+      "posting_id": 404419,
+      "office_id": 5937,
+      "office": "制置使",
+      "dynasty": 15,
+      "first": null,
+      "last": null,
+      "places": [
+        {
+          "addr_id": 11298,
+          "name": "襄陽府",
+          "lon": 112.158699,
+          "lat": 32.026524
+        }
+      ]
+    }
+  ],
+  "addresses": [
+    {
+      "addr_id": 3193,
+      "name": "汜水",
+      "type": 12,
+      "first": 1127,
+      "last": null,
+      "lon": 113.213858,
+      "lat": 34.848579
+    },
+    {
+      "addr_id": 3327,
+      "name": "新鄉",
+      "type": 12,
+      "first": 1127,
+      "last": null,
+      "lon": 113.86824799,
+      "lat": 35.309940338
+    },
+    {
+      "addr_id": 11298,
+      "name": "襄陽府",
+      "type": 12,
+      "first": 1134,
+      "last": null,
+      "lon": 112.158699,
+      "lat": 32.026524
+    },
+    {
+      "addr_id": 11724,
+      "name": "相州",
+      "type": 1,
+      "first": 0,
+      "last": 0,
+      "lon": 114.34549,
+      "lat": 36.098343
+    },
+    {
+      "addr_id": 11726,
+      "name": "蕩陰",
+      "type": 3,
+      "first": 0,
+      "last": 0,
+      "lon": 114.35269165,
+      "lat": 35.925518036
+    },
+    {
+      "addr_id": 12501,
+      "name": "泰州",
+      "type": 12,
+      "first": 1130,
+      "last": 1130,
+      "lon": 119.91124,
+      "lat": 32.495872
+    },
+    {
+      "addr_id": 12671,
+      "name": "臨安府",
+      "type": 10,
+      "first": 1142,
+      "last": null,
+      "lon": 120.168625,
+      "lat": 30.294125
+    },
+    {
+      "addr_id": 12671,
+      "name": "臨安府",
+      "type": 12,
+      "first": 1133,
+      "last": null,
+      "lon": 120.168625,
+      "lat": 30.294125
+    },
+    {
+      "addr_id": 12726,
+      "name": "宜興",
+      "type": 12,
+      "first": 1130,
+      "last": 1130,
+      "lon": 119.814385,
+      "lat": 31.363638
+    },
+    {
+      "addr_id": 12828,
+      "name": "建康府",
+      "type": 12,
+      "first": 1129,
+      "last": 1129,
+      "lon": 118.76899,
+      "lat": 32.052563
+    },
+    {
+      "addr_id": 12868,
+      "name": "池州",
+      "type": 12,
+      "first": 1135,
+      "last": null,
+      "lon": 117.48183441,
+      "lat": 30.654661179
+    },
+    {
+      "addr_id": 12869,
+      "name": "貴池",
+      "type": 2,
+      "first": 0,
+      "last": 0,
+      "lon": 117.481834,
+      "lat": 30.654661
+    },
+    {
+      "addr_id": 12941,
+      "name": "吉州",
+      "type": 12,
+      "first": 1133,
+      "last": null,
+      "lon": 114.97127533,
+      "lat": 27.103239059
+    },
+    {
+      "addr_id": 13016,
+      "name": "潭州",
+      "type": 12,
+      "first": 1135,
+      "last": null,
+      "lon": 112.978134,
+      "lat": 28.198198
+    },
+    {
+      "addr_id": 13123,
+      "name": "鄂州",
+      "type": 12,
+      "first": 1134,
+      "last": null,
+      "lon": 114.30666351,
+      "lat": 30.573669434
+    },
+    {
+      "addr_id": 13162,
+      "name": "鼎州",
+      "type": 12,
+      "first": 1135,
+      "last": null,
+      "lon": 111.6913,
+      "lat": 29.034807
+    },
+    {
+      "addr_id": 100658,
+      "name": "開封",
+      "type": 12,
+      "first": 1128,
+      "last": null,
+      "lon": 114.34333,
+      "lat": 34.785477
+    },
+    {
+      "addr_id": 101028,
+      "name": "江陰軍",
+      "type": 12,
+      "first": 1130,
+      "last": 1131,
+      "lon": 120.26609,
+      "lat": 31.90877
+    },
+    {
+      "addr_id": 101098,
+      "name": "徽州",
+      "type": 12,
+      "first": 1131,
+      "last": null,
+      "lon": 118.433945,
+      "lat": 29.86577
+    },
+    {
+      "addr_id": 101099,
+      "name": "洪州",
+      "type": 11,
+      "first": 1131,
+      "last": null,
+      "lon": 115.89772034,
+      "lat": 28.67489624
+    },
+    {
+      "addr_id": 101191,
+      "name": "江州",
+      "type": 12,
+      "first": 1131,
+      "last": null,
+      "lon": 115.98567963,
+      "lat": 29.722364426
+    }
+  ],
+  "kin": [
+    {
+      "person_id": 119981,
+      "name": "岳和",
+      "relation": "父",
+      "kin_code": 75
+    },
+    {
+      "person_id": 119438,
+      "name": "姚氏(岳飛母)",
+      "relation": "母",
+      "kin_code": 111
+    },
+    {
+      "person_id": 119980,
+      "name": "岳飜",
+      "relation": "弟",
+      "kin_code": 126
+    },
+    {
+      "person_id": 46079,
+      "name": "李氏(岳飛妻)",
+      "relation": "妻子",
+      "kin_code": 135
+    },
+    {
+      "person_id": 46081,
+      "name": "岳銀瓶",
+      "relation": "女兒",
+      "kin_code": 176
+    },
+    {
+      "person_id": 22853,
+      "name": "岳雲",
+      "relation": "長子; 第一子",
+      "kin_code": 182
+    },
+    {
+      "person_id": 22854,
+      "name": "岳雷",
+      "relation": "次子",
+      "kin_code": 183
+    },
+    {
+      "person_id": 4143,
+      "name": "岳霖",
+      "relation": "三子",
+      "kin_code": 184
+    },
+    {
+      "person_id": 22855,
+      "name": "岳震",
+      "relation": "四子",
+      "kin_code": 185
+    },
+    {
+      "person_id": 22856,
+      "name": "岳霆",
+      "relation": "五子",
+      "kin_code": 191
+    },
+    {
+      "person_id": 4142,
+      "name": "岳甫",
+      "relation": "孫",
+      "kin_code": 243
+    },
+    {
+      "person_id": 10759,
+      "name": "岳珂",
+      "relation": "孫",
+      "kin_code": 243
+    },
+    {
+      "person_id": 104156,
+      "name": "岳浚",
+      "relation": "六世孫;昆孫",
+      "kin_code": 272
+    },
+    {
+      "person_id": 104164,
+      "name": "岳士迪",
+      "relation": "六世孫;昆孫",
+      "kin_code": 272
+    },
+    {
+      "person_id": 683458,
+      "name": "岳仲明",
+      "relation": "七世孫;仍孫",
+      "kin_code": 277
+    },
+    {
+      "person_id": 104152,
+      "name": "岳弘",
+      "relation": "九世孫",
+      "kin_code": 281
+    },
+    {
+      "person_id": 104155,
+      "name": "岳珍",
+      "relation": "直系後裔",
+      "kin_code": 303
+    }
+  ],
+  "assoc": [
+    {
+      "person_id": 1373,
+      "name": "万俟卨",
+      "relation": "被Y彈劾",
+      "assoc_code": 12,
+      "first": -1,
+      "last": null,
+      "note": "既至 授樞密副使 檜復諷万俟卨等劾飛 遣使捕飛父子 坐繫兩月",
+      "text_title": "既至 授樞密副使 檜復諷万俟卨等劾飛 遣使捕飛父子 坐繫兩月",
+      "pages": "7876"
+    },
+    {
+      "person_id": 47142,
+      "name": "張宗本",
+      "relation": "推薦",
+      "assoc_code": 13,
+      "first": -1,
+      "last": null,
+      "note": "青州人 所子 以岳飛薦補官",
+      "text_title": "青州人 所子 以岳飛薦補官",
+      "pages": "13166"
+    },
+    {
+      "person_id": 8044,
+      "name": "范宗尹",
+      "relation": "被Y推薦",
+      "assoc_code": 14,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 512520,
+      "name": "劉浩",
+      "relation": "被Y推薦",
+      "assoc_code": 14,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 8065,
+      "name": "黃潛善",
+      "relation": "反對/攻訐",
+      "assoc_code": 15,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 8142,
+      "name": "汪伯彥",
+      "relation": "反對/攻訐",
+      "assoc_code": 15,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 211,
+      "name": "張浚",
+      "relation": "被Y欣賞/器重",
+      "assoc_code": 17,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 1878,
+      "name": "王庶",
+      "relation": "被Y欣賞/器重",
+      "assoc_code": 17,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 8024,
+      "name": "趙鼎",
+      "relation": "被Y欣賞/器重",
+      "assoc_code": 17,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 51664,
+      "name": "滕塛",
+      "relation": "被Y欣賞/器重",
+      "assoc_code": 17,
+      "first": -1,
+      "last": null,
+      "note": "焚香泣拜 過西湖 拜岳飛墓 賦詩以攄憤鬱 時稱其學會朱陸而得其同",
+      "text_title": "焚香泣拜 過西湖 拜岳飛墓 賦詩以攄憤鬱 時稱其學會朱陸而得其同",
+      "pages": "21088"
+    },
+    {
+      "person_id": 512519,
+      "name": "周同",
+      "relation": "為Y之學生",
+      "assoc_code": 22,
+      "first": -1,
+      "last": null,
+      "note": "學射於周同",
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 793,
+      "name": "許暘",
+      "relation": "得到Y的支持",
+      "assoc_code": 26,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 8050,
+      "name": "韓世忠",
+      "relation": "得到Y的支持",
+      "assoc_code": 26,
+      "first": -1,
+      "last": null,
+      "note": "事關廟社 必流涕極言 岳飛冤獄 世中獨詰檜曰：莫須有三字 何以服天下也",
+      "text_title": "事關廟社 必流涕極言 岳飛冤獄 世中獨詰檜曰：莫須有三字 何以服天下也",
+      "pages": "22765"
+    },
+    {
+      "person_id": 25203,
+      "name": "趙粹中",
+      "relation": "得到Y的支持",
+      "assoc_code": 26,
+      "first": -1,
+      "last": null,
+      "note": "後除吏部侍郎 嘗上乞罷王安石父子從祀疏 及雪岳飛冤狀 又集司馬光、范鎮等奏議 正太祖東嚮之位",
+      "text_title": "後除吏部侍郎 嘗上乞罷王安石父子從祀疏 及雪岳飛冤狀 又集司馬光、范鎮等奏議 正太祖東嚮之位",
+      "pages": "19775"
+    },
+    {
+      "person_id": 39165,
+      "name": "史祺孫",
+      "relation": "得到Y的支持",
+      "assoc_code": 26,
+      "first": -1,
+      "last": null,
+      "note": "政和間登第 以刑部郎出典贛州、興國軍二郡 秦檜謀誅岳飛 命祺孫搜索其家交遊書劄 祺孫悉焚其書",
+      "text_title": "政和間登第 以刑部郎出典贛州、興國軍二郡 秦檜謀誅岳飛 命祺孫搜索其家交遊書劄 祺孫悉焚其書",
+      "pages": "2708"
+    },
+    {
+      "person_id": 42152,
+      "name": "何彥猷",
+      "relation": "得到Y的支持",
+      "assoc_code": 26,
+      "first": -1,
+      "last": null,
+      "note": "寓居德清 紹興中為大理丞 時秦檜誣岳飛下獄 彥猷言飛無罪 万俟卨劾其撓法罷黜",
+      "text_title": "寓居德清 紹興中為大理丞 時秦檜誣岳飛下獄 彥猷言飛無罪 万俟卨劾其撓法罷黜",
+      "pages": "7001"
+    },
+    {
+      "person_id": 51918,
+      "name": "劉允升",
+      "relation": "得到Y的支持",
+      "assoc_code": 26,
+      "first": -1,
+      "last": null,
+      "note": "以字行 建州布衣 聞岳飛被逮 詣闕訟飛冤 檜怒",
+      "text_title": "以字行 建州布衣 聞岳飛被逮 詣闕訟飛冤 檜怒",
+      "pages": "21550"
+    },
+    {
+      "person_id": 52382,
+      "name": "謝英",
+      "relation": "得到Y的支持",
+      "assoc_code": 26,
+      "first": -1,
+      "last": null,
+      "note": "讀書於石柱山 博學好古 聞岳飛被害 乃隱居道林 教授子弟",
+      "text_title": "讀書於石柱山 博學好古 聞岳飛被害 乃隱居道林 教授子弟",
+      "pages": "22482"
+    },
+    {
+      "person_id": 10759,
+      "name": "岳珂",
+      "relation": "書序由Y所作",
+      "assoc_code": 33,
+      "first": -1,
+      "last": null,
+      "note": "籲天辯誣通序 / 岳武穆集",
+      "text_title": "籲天辯誣通序 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 28459,
+      "name": "陳基",
+      "relation": "書序由Y所作",
+      "assoc_code": 33,
+      "first": -1,
+      "last": null,
+      "note": "元陳基重刻金佗粹編序略 / 岳武穆集",
+      "text_title": "元陳基重刻金佗粹編序略 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 68547,
+      "name": "徐階",
+      "relation": "書序由Y所作",
+      "assoc_code": 33,
+      "first": -1,
+      "last": null,
+      "note": "徐階，岳集敘略 / 岳武穆集",
+      "text_title": "徐階，岳集敘略 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 3897,
+      "name": "宗澤",
+      "relation": "為Y之部將",
+      "assoc_code": 64,
+      "first": -1,
+      "last": null,
+      "note": "孫吳兵法 宣和中以敢戰士應募 隸留守宗澤 紹興初 張俊請飛同討李成",
+      "text_title": "孫吳兵法 宣和中以敢戰士應募 隸留守宗澤 紹興初 張俊請飛同討李成",
+      "pages": "7876"
+    },
+    {
+      "person_id": 8137,
+      "name": "杜充",
+      "relation": "為Y之部將",
+      "assoc_code": 64,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 11811,
+      "name": "劉韐",
+      "relation": "為Y之部將",
+      "assoc_code": 64,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 39692,
+      "name": "王彥",
+      "relation": "為Y之部將",
+      "assoc_code": 64,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 46670,
+      "name": "張所",
+      "relation": "為Y之部將",
+      "assoc_code": 64,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 826,
+      "name": "胡松年",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": -1,
+      "last": null,
+      "note": "使金還 拜吏部尚書兼侍講 岳飛收復襄漢 令松年籌度守禦事 松年條戰艦四制",
+      "text_title": "使金還 拜吏部尚書兼侍講 岳飛收復襄漢 令松年籌度守禦事 松年條戰艦四制",
+      "pages": "8808"
+    },
+    {
+      "person_id": 13743,
+      "name": "張憲",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": -1,
+      "last": null,
+      "note": "(？～1142) 蜀之閬州人 岳飛愛將 與金人戰於潁昌、陳州 皆大捷",
+      "text_title": "(？～1142) 蜀之閬州人 岳飛愛將 與金人戰於潁昌、陳州 皆大捷",
+      "pages": "12779"
+    },
+    {
+      "person_id": 15919,
+      "name": "羅上行",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": -1,
+      "last": null,
+      "note": "紱子 登建炎二年進士 岳飛奉命討洞庭巨寇楊么 檄上行督餉諸郡 全州通判范寅倨傲不與",
+      "text_title": "紱子 登建炎二年進士 岳飛奉命討洞庭巨寇楊么 檄上行督餉諸郡 全州通判范寅倨傲不與",
+      "pages": "23365"
+    },
+    {
+      "person_id": 19737,
+      "name": "李道",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": -1,
+      "last": null,
+      "note": "澤卒 依襄陽鎮撫使桑仲 後屬岳飛選鋒軍 收復襄陽等郡 又平武興蠻",
+      "text_title": "澤卒 依襄陽鎮撫使桑仲 後屬岳飛選鋒軍 收復襄陽等郡 又平武興蠻",
+      "pages": "4845"
+    },
+    {
+      "person_id": 41027,
+      "name": "李橫",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 43290,
+      "name": "胡閎休",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": -1,
+      "last": null,
+      "note": "閎休欲結義士劫之 為何所止 後從岳飛討賊湖湘 以誅鍾子儀功進成忠郎 飛死",
+      "text_title": "閎休欲結義士劫之 為何所止 後從岳飛討賊湖湘 以誅鍾子儀功進成忠郎 飛死",
+      "pages": "8850"
+    },
+    {
+      "person_id": 46235,
+      "name": "徐慶",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": -1,
+      "last": null,
+      "note": "岳飛部將",
+      "text_title": "岳飛部將",
+      "pages": "11024"
+    },
+    {
+      "person_id": 49533,
+      "name": "楊再興",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 49683,
+      "name": "董先",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": -1,
+      "last": null,
+      "note": "岳飛部將 初為成州刺史",
+      "text_title": "岳飛部將 初為成州刺史",
+      "pages": "17616"
+    },
+    {
+      "person_id": 18826,
+      "name": "胡裒",
+      "relation": "幕僚為Y",
+      "assoc_code": 67,
+      "first": -1,
+      "last": null,
+      "note": "據胡序墓誌銘：胡少賓墓誌銘(止齋文集47/2下；南宋文範67/24)。",
+      "text_title": "據胡序墓誌銘：胡少賓墓誌銘(止齋文集47/2下；南宋文範67/24)。",
+      "pages": null
+    },
+    {
+      "person_id": 47312,
+      "name": "張節夫",
+      "relation": "幕僚為Y",
+      "assoc_code": 67,
+      "first": -1,
+      "last": null,
+      "note": "河朔人 豪邁尚氣節 岳飛幕客 為撰謝講和赦表 檜讀之切齒",
+      "text_title": "河朔人 豪邁尚氣節 岳飛幕客 為撰謝講和赦表 檜讀之切齒",
+      "pages": "13419"
+    },
+    {
+      "person_id": 52884,
+      "name": "嚴致堯",
+      "relation": "稱道Y之節行",
+      "assoc_code": 69,
+      "first": -1,
+      "last": null,
+      "note": "慨然有四方之志 輕財重義偉如也 受知中興名將岳飛 於軍中事多所策畫 及岳飛罷兵柄",
+      "text_title": "慨然有四方之志 輕財重義偉如也 受知中興名將岳飛 於軍中事多所策畫 及岳飛罷兵柄",
+      "pages": "23490"
+    },
+    {
+      "person_id": 50215,
+      "name": "趙九齡",
+      "relation": "相識",
+      "assoc_code": 95,
+      "first": -1,
+      "last": null,
+      "note": "綱罷 九齡亦歸 又嘗識岳飛于行伍 趙鼎欲用之 有譖者沮而止",
+      "text_title": "綱罷 九齡亦歸 又嘗識岳飛于行伍 趙鼎欲用之 有譖者沮而止",
+      "pages": "18487"
+    },
+    {
+      "person_id": 45878,
+      "name": "王大節",
+      "relation": "門客為Y",
+      "assoc_code": 131,
+      "first": -1,
+      "last": null,
+      "note": "四川人 岳飛待以為客 飛遣之投劉麟以為間 既得敵情欲合兵犯淮",
+      "text_title": "四川人 岳飛待以為客 飛遣之投劉麟以為間 既得敵情欲合兵犯淮",
+      "pages": "1383"
+    },
+    {
+      "person_id": 30151,
+      "name": "朱棣",
+      "relation": "傳記作者為Y",
+      "assoc_code": 132,
+      "first": -1,
+      "last": null,
+      "note": "御制孝順事實 / 岳武穆集",
+      "text_title": "御制孝順事實 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 8008,
+      "name": "秦檜",
+      "relation": "反對/不支持Y的政策",
+      "assoc_code": 136,
+      "first": -1,
+      "last": null,
+      "note": "遂進兵朱仙鎮 欲指日渡河 時秦檜力主和議 欲盡棄淮北地以與金 一日降十二金牌召飛還",
+      "text_title": "遂進兵朱仙鎮 欲指日渡河 時秦檜力主和議 欲盡棄淮北地以與金 一日降十二金牌召飛還",
+      "pages": "7876"
+    },
+    {
+      "person_id": 9010,
+      "name": "趙構",
+      "relation": "反對/不支持Y的政策",
+      "assoc_code": 136,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 1296,
+      "name": "呂祉",
+      "relation": "其政策被Y反對/不支持",
+      "assoc_code": 137,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 46351,
+      "name": "徐應鑣",
+      "relation": "祭文由Y所作",
+      "assoc_code": 146,
+      "first": -1,
+      "last": null,
+      "note": "三學生皆從入燕 應鑣誓不降 作文祭岳飛祠 長子琦 亦賦詩自誓畢",
+      "text_title": "三學生皆從入燕 應鑣誓不降 作文祭岳飛祠 長子琦 亦賦詩自誓畢",
+      "pages": "11222"
+    },
+    {
+      "person_id": 34508,
+      "name": "徐有貞",
+      "relation": "廟碑記由Y所作",
+      "assoc_code": 161,
+      "first": -1,
+      "last": null,
+      "note": "徐有貞，湯陰鄂王廟碑 / 岳武穆集",
+      "text_title": "徐有貞，湯陰鄂王廟碑 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 68092,
+      "name": "楊廷和",
+      "relation": "廟碑記由Y所作",
+      "assoc_code": 161,
+      "first": -1,
+      "last": null,
+      "note": "楊廷和，武昌重修忠烈廟碑 / 岳武穆集",
+      "text_title": "楊廷和，武昌重修忠烈廟碑 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 9010,
+      "name": "趙構",
+      "relation": "根據Y的命令被處決",
+      "assoc_code": 180,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 3134,
+      "name": "張俊",
+      "relation": "遭Y攻訐 [併入16]",
+      "assoc_code": 184,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 10759,
+      "name": "岳珂",
+      "relation": "諡議由Y所作",
+      "assoc_code": 187,
+      "first": -1,
+      "last": null,
+      "note": "武穆諡議 / 岳武穆集",
+      "text_title": "武穆諡議 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 1045,
+      "name": "李若虛",
+      "relation": "同僚",
+      "assoc_code": 197,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 3134,
+      "name": "張俊",
+      "relation": "同僚",
+      "assoc_code": 197,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 7046,
+      "name": "劉光世",
+      "relation": "同僚",
+      "assoc_code": 197,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 8077,
+      "name": "李回",
+      "relation": "同僚",
+      "assoc_code": 197,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 38818,
+      "name": "戚方",
+      "relation": "抵禦或討平叛軍Y",
+      "assoc_code": 206,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 40805,
+      "name": "李成",
+      "relation": "抵禦或討平叛軍Y",
+      "assoc_code": 206,
+      "first": -1,
+      "last": null,
+      "note": "隸留守宗澤 紹興初 張俊請飛同討李成 飛請為先鋒 大破成軍",
+      "text_title": "隸留守宗澤 紹興初 張俊請飛同討李成 飛請為先鋒 大破成軍",
+      "pages": "7876"
+    },
+    {
+      "person_id": 8008,
+      "name": "秦檜",
+      "relation": "被Y（或追隨者）殺害",
+      "assoc_code": 210,
+      "first": -1,
+      "last": null,
+      "note": "力持和議 阻止恢復 殺岳飛 竄張浚、趙鼎 一時忠臣良將",
+      "text_title": "力持和議 阻止恢復 殺岳飛 竄張浚、趙鼎 一時忠臣良將",
+      "pages": "10280"
+    },
+    {
+      "person_id": 38818,
+      "name": "戚方",
+      "relation": "戰勝",
+      "assoc_code": 343,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 49533,
+      "name": "楊再興",
+      "relation": "戰勝",
+      "assoc_code": 343,
+      "first": -1,
+      "last": null,
+      "note": "為賊曹成將 紹興二年岳飛破成 赦再興 勉以忠義",
+      "text_title": "為賊曹成將 紹興二年岳飛破成 赦再興 勉以忠義",
+      "pages": "17358"
+    },
+    {
+      "person_id": 46625,
+      "name": "張用",
+      "relation": "接受Y之納降",
+      "assoc_code": 382,
+      "first": -1,
+      "last": null,
+      "note": "馬友為李宏所殺 韓世忠降宏併其軍 用降於岳飛",
+      "text_title": "馬友為李宏所殺 韓世忠降宏併其軍 用降於岳飛",
+      "pages": "12288"
+    },
+    {
+      "person_id": 42461,
+      "name": "邵緝",
+      "relation": "被致書由Y",
+      "assoc_code": 430,
+      "first": -1,
+      "last": null,
+      "note": "(Assoc count=1)",
+      "text_title": "薦岳飛書",
+      "pages": "190.283"
+    },
+    {
+      "person_id": 3897,
+      "name": "宗澤",
+      "relation": "上司為Y",
+      "assoc_code": 481,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": "18205"
+    },
+    {
+      "person_id": 19737,
+      "name": "李道",
+      "relation": "下屬為Y",
+      "assoc_code": 482,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 43290,
+      "name": "胡閎休",
+      "relation": "下屬為Y",
+      "assoc_code": 482,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 8054,
+      "name": "何鑄",
+      "relation": "其冤因Y得明",
+      "assoc_code": 486,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 9011,
+      "name": "趙眘",
+      "relation": "其冤因Y得明",
+      "assoc_code": 486,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": "卷三十三"
+    },
+    {
+      "person_id": 1373,
+      "name": "万俟卨",
+      "relation": "被Y得罪",
+      "assoc_code": 516,
+      "first": -1,
+      "last": null,
+      "note": "紹興初 提點湖北刑獄 岳飛宣撫荊湖 過卨 不以禮",
+      "text_title": "紹興初 提點湖北刑獄 岳飛宣撫荊湖 過卨 不以禮",
+      "pages": "124"
+    },
+    {
+      "person_id": 68547,
+      "name": "徐階",
+      "relation": "祠記由Y所作",
+      "assoc_code": 561,
+      "first": -1,
+      "last": null,
+      "note": "徐階，刻盡忠報國碑記 / 岳武穆集",
+      "text_title": "徐階，刻盡忠報國碑記 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 48405,
+      "name": "游中孚",
+      "relation": "軍事支持Y",
+      "assoc_code": 582,
+      "first": -1,
+      "last": null,
+      "note": "光守宣城 會李成眾攻城 議遣官求援于岳飛 眾皆憚往 中孚慨然請行",
+      "text_title": "光守宣城 會李成眾攻城 議遣官求援于岳飛 眾皆憚往 中孚慨然請行",
+      "pages": "15320"
+    },
+    {
+      "person_id": 49592,
+      "name": "楊惟忠",
+      "relation": "受Y之軍事支持",
+      "assoc_code": 583,
+      "first": -1,
+      "last": null,
+      "note": "後改屯軍吉州 設計殺賊楊勍 併其兵隸岳飛 累遷檢校少保建武軍節度使 紹興二年卒",
+      "text_title": "後改屯軍吉州 設計殺賊楊勍 併其兵隸岳飛 累遷檢校少保建武軍節度使 紹興二年卒",
+      "pages": "17466"
+    },
+    {
+      "person_id": 24699,
+      "name": "劉豫",
+      "relation": "軍事對抗Y",
+      "assoc_code": 584,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 37751,
+      "name": "完顏宗弼",
+      "relation": "軍事對抗Y",
+      "assoc_code": 584,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 49332,
+      "name": "楊么",
+      "relation": "軍事對抗Y",
+      "assoc_code": 584,
+      "first": -1,
+      "last": null,
+      "note": "曰：欲犯我者 除是飛來 高宗命岳飛招捕之 其黨黃佐、楊欽等率數萬眾來降 么負固不服",
+      "text_title": "曰：欲犯我者 除是飛來 高宗命岳飛招捕之 其黨黃佐、楊欽等率數萬眾來降 么負固不服",
+      "pages": "17004"
+    },
+    {
+      "person_id": 512518,
+      "name": "鐘相",
+      "relation": "軍事對抗Y",
+      "assoc_code": 584,
+      "first": -1,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 29854,
+      "name": "陶宗儀",
+      "relation": "墓誌銘由Y所作",
+      "assoc_code": 43,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "陶宗儀，敘岳武穆王墓略 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 7196,
+      "name": "周南",
+      "relation": "書跋由Y所作",
+      "assoc_code": 45,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "跋鞏洛行記後 / 山房集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 10755,
+      "name": "程珌",
+      "relation": "書跋由Y所作",
+      "assoc_code": 45,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "書岳王家所藏高宗御札錄後 / 洺水集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 10801,
+      "name": "虞集",
+      "relation": "書跋由Y所作",
+      "assoc_code": 45,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "元虞集，題岳武穆墨蹟 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 20765,
+      "name": "歐陽守道",
+      "relation": "書跋由Y所作",
+      "assoc_code": 45,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "書崇岳集後 / 巽齋文集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 21180,
+      "name": "方岳",
+      "relation": "書跋由Y所作",
+      "assoc_code": 45,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "跋岳武穆帖 / 秋崖小稿",
+      "pages": "7876"
+    },
+    {
+      "person_id": 38640,
+      "name": "牛皋",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 15459,
+      "name": "陳造",
+      "relation": "傳記作者為Y",
+      "assoc_code": 132,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "記岳侯事 / 江湖長翁集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 46081,
+      "name": "岳銀瓶",
+      "relation": "為Y作傳",
+      "assoc_code": 133,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "銀瓶傳 / 岳武穆集",
+      "pages": "7879"
+    },
+    {
+      "person_id": 21180,
+      "name": "方岳",
+      "relation": "祭文由Y所作",
+      "assoc_code": 146,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "祭岳武穆文 / 秋崖小稿",
+      "pages": "7876"
+    },
+    {
+      "person_id": 34649,
+      "name": "崔銑",
+      "relation": "世系碑記由Y所作",
+      "assoc_code": 152,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "崔銑，岳鄂王廟記略 / 岳武穆集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 1373,
+      "name": "万俟卨",
+      "relation": "被Y鞫治",
+      "assoc_code": 156,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 27965,
+      "name": "鄭元祐",
+      "relation": "廟碑記由Y所作",
+      "assoc_code": 161,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "重建岳鄂王忠烈廟碑 / 僑吳集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 10840,
+      "name": "曹彥約",
+      "relation": "畫贊(畫像記)由Y所作",
+      "assoc_code": 427,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "中興四將贊 / 昌谷集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 8079,
+      "name": "李光",
+      "relation": "某事由Y所乞",
+      "assoc_code": 552,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "乞令漕臣應副岳飛錢糧等狀 / 莊簡集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 27965,
+      "name": "鄭元祐",
+      "relation": "某事由Y所乞",
+      "assoc_code": 552,
+      "first": 0,
+      "last": null,
+      "note": null,
+      "text_title": "重建岳鄂王祠寺疏 / 僑吳集",
+      "pages": "7876"
+    },
+    {
+      "person_id": 3897,
+      "name": "宗澤",
+      "relation": "恩主是Y",
+      "assoc_code": 5,
+      "first": 1141,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 28448,
+      "name": "貢祖文",
+      "relation": "友",
+      "assoc_code": 9,
+      "first": 1141,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 15894,
+      "name": "郭彌約",
+      "relation": "推薦",
+      "assoc_code": 13,
+      "first": 1141,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 3175,
+      "name": "張遹",
+      "relation": "辟",
+      "assoc_code": 24,
+      "first": 1141,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 25412,
+      "name": "趙士褭",
+      "relation": "得到Y的支持",
+      "assoc_code": 26,
+      "first": 1141,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 11581,
+      "name": "孟安",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": 1141,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    },
+    {
+      "person_id": 25493,
+      "name": "趙不尤",
+      "relation": "部將為Y",
+      "assoc_code": 65,
+      "first": 1141,
+      "last": null,
+      "note": null,
+      "text_title": "[n/a]",
+      "pages": null
+    }
+  ],
+  "sources": [
+    {
+      "text_id": 9602,
+      "title": "人名權威資料（中央研究院歷史語言研究所）",
+      "pages": "018205"
+    },
+    {
+      "text_id": 66734,
+      "title": "中國哲學書電子化計劃 (ctext)",
+      "pages": "310547"
+    },
+    {
+      "text_id": 7596,
+      "title": "宋人傳記資料索引(電子版)",
+      "pages": "7876"
+    },
+    {
+      "text_id": 68942,
+      "title": "維基數據 (Wikidata)",
+      "pages": "Q334398"
+    },
+    {
+      "text_id": 4736,
+      "title": "襄陽府志",
+      "pages": "section_id=5190264"
+    },
+    {
+      "text_id": 68943,
+      "title": "英文維基百科 (Wikipedia)",
+      "pages": "Yue Fei"
+    },
+    {
+      "text_id": 60795,
+      "title": "中文維基百科 (Wikipedia)",
+      "pages": "岳飞"
+    }
+  ]
+}

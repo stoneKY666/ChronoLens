@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/score.schema.json",
+  "title": "LessonScore",
+  "type": "object",
+  "required": ["meta", "places", "acts", "claims"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["person", "audience", "minutes", "schema_version"],
+      "properties": {
+        "person": { "type": "string" },
+        "person_id": { "type": ["integer", "null"] },
+        "audience": { "type": "string" },
+        "minutes": { "type": "number" },
+        "theme": { "type": "string" },
+        "schema_version": { "const": "1.0.0" },
+        "model": { "type": "string" },
+        "generated": { "type": "string" },
+        "license": { "type": "string" }
+      }
+    },
+    "places": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "lon", "lat"],
+        "properties": {
+          "name": { "type": "string" },
+          "modern": { "type": "string" },
+          "lon": { "type": "number" },
+          "lat": { "type": "number" },
+          "addr_id": { "type": ["integer", "null"] }
+        }
+      }
+    },
+    "persons": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "person_id": { "type": ["integer", "null"] },
+          "role": { "enum": ["protagonist", "ally", "rival", "sovereign", "kin", "other"] }
+        }
+      }
+    },
+    "acts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "years", "scene", "beats"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "subtitle": { "type": "string" },
+          "years": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+          "scene": { "enum": ["plain", "river", "relief", "court", "memorial"] },
+          "branch": {
+            "type": "object",
+            "required": ["id", "options"],
+            "properties": {
+              "id": { "type": "string" },
+              "prompt": { "type": "string" },
+              "options": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "type": "object",
+                  "required": ["id", "label"],
+                  "properties": {
+                    "id": { "type": "string" },
+                    "label": { "type": "string" },
+                    "camera": { "$ref": "#/$defs/camera" },
+                    "emphasis": { "type": "array", "items": { "type": "string" } }
+                  }
+                }
+              }
+            }
+          },
+          "beats": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/beat" } }
+        }
+      }
+    },
+    "claims": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/claim" }
+    }
+  },
+  "$defs": {
+    "camera": {
+      "type": "object",
+      "description": "Geographic camera cue. alt is in metres above the terrain datum.",
+      "properties": {
+        "lon": { "type": "number" },
+        "lat": { "type": "number" },
+        "alt": { "type": "number" },
+        "lookLon": { "type": "number" },
+        "lookLat": { "type": "number" },
+        "duration": { "type": "number" }
+      }
+    },
+    "beat": {
+      "type": "object",
+      "required": ["t", "speaker", "say", "cite"],
+      "properties": {
+        "t": { "type": "number" },
+        "speaker": { "type": "string" },
+        "say": { "type": "string" },
+        "cite": { "type": "array", "items": { "type": "string" } },
+        "camera": { "$ref": "#/$defs/camera" },
+        "focus": {
+          "type": "object",
+          "properties": {
+            "places": { "type": "array", "items": { "type": "string" } },
+            "persons": { "type": "array", "items": { "type": "string" } },
+            "routes": { "type": "array", "items": { "type": "string" } },
+            "events": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "fx": { "enum": ["ink", "gold", "cut", "none"] },
+        "reveal": { "type": "number", "description": "0..1 progress of the route/draw-on animation at this beat" }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "required": ["id", "text", "cites"],
+      "properties": {
+        "id": { "type": "string" },
+        "text": { "type": "string" },
+        "cites": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": ["kind", "source", "table", "pk"],
+                "properties": {
+                  "kind": { "const": "structured" },
+                  "source": { "const": "CBDB" },
+                  "table": { "type": "string" },
+                  "pk": { "type": "object", "additionalProperties": { "type": ["integer", "string"] } },
+                  "fields": { "type": "object", "additionalProperties": true }
+                }
+              },
+              {
+                "type": "object",
+                "required": ["kind", "source", "quote"],
+                "properties": {
+                  "kind": { "const": "textual" },
+                  "source": { "type": "string" },
+                  "juan": { "type": "string" },
+                  "quote": { "type": "string" },
+                  "anchor": { "type": "string" }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

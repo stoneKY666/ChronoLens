@@ -1,0 +1,85 @@
+.atlas {
+  position:fixed; inset:0; z-index:22; padding: 0 4%; overflow:auto;
+  background:#101819; color:#efe9d9; font:16px/1.5 "PingFang SC",sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+.atlas header,.atlas footer,.atlas nav,.atlas h3,.atlas-key {display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.atlas header {padding:16px 0;border-bottom:1px solid #384241}
+.atlas h2 {font:600 26px "Songti SC",serif;margin:0 auto 0 14px}
+.atlas h3 {margin:0 0 14px;font-weight:500;font-size:20px;justify-content:space-between}
+.atlas small,.atlas footer,.atlas-key,.atlas header span {color:#bdc7bf;font-size:15px}
+.atlas button,.topbar .topbar__btn {background:transparent;border:1px solid #50615b;padding:7px 14px;color:#e4dfcf;font:inherit;cursor:pointer;display:flex;align-items:center;gap:8px;letter-spacing:0}
+.atlas nav {gap:6px;padding:18px 0 22px}
+.atlas nav button:last-child {margin-left:auto}
+.atlas button:hover,.atlas button[aria-pressed=true] {color:#ffdb91;border-color:#dbb56e;background:#363328}
+.atlas-grid {display:grid;grid-template-columns:41% 1fr;gap:4%}
+@media(min-width:1001px) {
+ .atlas header{padding:12px 0}.atlas nav{padding:14px 0}
+ .atlas footer{margin-top:10px;padding:9px 0}
+ .atlas-geo{max-width:calc((100vh - 268px)*1.11);min-width:370px}
+}
+.atlas-map {align-self:start}
+.atlas-geo {position:relative;aspect-ratio:10/9;background:center/100% 100% url('/data/posting-map.png');margin-bottom:10px}
+.atlas-geo button {position:absolute;transform:translate(-12px,-50%);padding:3px 6px;gap:5px;background:#081214df;white-space:nowrap;font-size:16px}
+.atlas-geo i {border-radius:50%;width:11px;height:11px;background:#80d6cc}
+.atlas-geo button[aria-pressed=true] i {background:#ffcb70}
+.atlas-geo .faded {opacity:.5}
+.atlas-geo p {position:absolute;top:40%;width:100%;background:#0e191dd9;padding:10px;text-align:center}
+.atlas-panel {display:flex;flex-direction:column;min-width:0}
+.atlas-years {display:flex;align-items:stretch;min-height:157px;background:linear-gradient(to top,transparent 31px,#425655 31px 32px,transparent 32px)}
+.atlas-years button {flex:1;flex-direction:column;justify-content:flex-end;gap:4px;padding:4px 0;font-size:14px;border-color:transparent}
+.atlas-years i {width:54%;background:repeating-linear-gradient(-45deg,#f2c881 0 3px,#936929 3px 6px);display:flex;align-items:flex-end}
+.atlas-years em {background:#77c7bc;width:100%}
+.atlas-key {margin:8px 0 22px;gap:20px}
+.atlas-key span:before {content:"";display:inline-block;width:12px;height:12px;background:#77c7bc;margin-right:6px}
+.atlas-key span+span:before {background:repeating-linear-gradient(-45deg,#f2c881 0 3px,#936929 3px 6px)}
+.atlas h3 button {font-size:15px;padding:3px 10px}
+.atlas .atlas-cols {width:100%;display:grid;grid-template-columns:19% 31% 29% 21%;gap:0;text-align:left;padding:9px 6px;border:0;border-bottom:1px solid #364445}
+.atlas .atlas-cols span:last-child {text-align:right}
+.atlas div.atlas-cols {color:#abbfb7;font-size:15px;background:#1f2e2e}
+.atlas-list {height:0;flex:1 1 145px;overflow:auto}
+.atlas footer {border-top:1px solid #364445;padding:14px 0;margin-top:18px;justify-content:space-between}
+@media(max-width:1000px){
+  .atlas-grid{grid-template-columns:1fr;gap:25px}
+  .atlas-geo{max-width:560px;margin:auto}
+  .atlas-list{flex-basis:260px}
+  .atlas-years{overflow:auto}
+  .atlas-years button{min-width:40px}
+  .atlas nav button:last-child{margin:0}
+  .atlas header span{display:none}
+  .atlas header,.atlas nav{gap:5px}
+  .atlas h2{font-size:19px;margin:0 auto}
+  .atlas button{font-size:14px;padding:6px}
+  .atlas-geo button{font-size:13px;padding:2px}
+  .atlas-geo button{font-size:12px;gap:2px}.atlas-geo i{width:8px;height:8px}
+}
+.topbar{z-index:6;background:#0c1517df;font-size:15px;letter-spacing:0}
+.topbar .topbar__btn{margin:0;font-size:15px}
+.topbar__title,.topbar__year,.topbar__act,.cover__meta,.cover__hint,.dialogue__act,.cite-chip,.ask__toggle{font-size:15px;color:#e2cfaa;letter-spacing:0}
+.rail{top:calc(50% - 75px);gap:4px;background:#0c1517cf;padding:10px}
+.rail .rail__item {opacity:1;color:#c5c8be;letter-spacing:0;padding:5px}
+.rail__item.is-current {color:#ffda87;border-right:3px solid}
+.rail__sub,.rail__num{font-size:12px;color:inherit;letter-spacing:0}
+.rail__title,.place-label{font-size:17px;letter-spacing:0}
+.place-label,.acttitle{padding:5px 10px;background:#0c1517d9}
+.acttitle p,.acttitle__years{color:#efe2c2;letter-spacing:0;font-size:15px}
+.ask__panel,.citecard{width:min(425px,92vw)}
+.ask__panel header p,.ask__hint button,.ask__q,.ask__a,.ask__actions button,.ask__entry blockquote,.citecard blockquote,.citecard__claim,.citecard__src,.citecard__note,.dash__head p,.dash__hint,.dash__score small,.dash__fails li,.dash__fails code,.dash__foot,.dash__caveat{font-size:15px;color:#dbd6c4;letter-spacing:0}
+.dash__card h3{font-size:19px;letter-spacing:0}
+@media(max-height:830px){.rail{top:calc(50% - 98px)}.rail__sub{display:none}.rail{gap:7px}}
+@media(max-width:800px){
+ .topbar{padding:0 12px;gap:8px;height:55px}
+ .topbar__title,.topbar__year,.dialogue__speaker,.rail__num,.rail__sub,.dialogue__act{display:none}
+ .rail{right:5px;padding:4px;gap:4px}
+ .topbar__act{margin:0 auto 0 0}
+ .topbar .topbar__btn{font-size:13px;padding:6px}
+ .dialogue__say{left:16px;right:16px;top:0;font-size:17px;margin:12px 0;letter-spacing:0;line-height:1.55}
+ .dialogue__controls{right:14px;bottom:15px}
+ .dialogue__cites{left:16px}
+ .acttitle{left:10px}
+ .ask{right:12px;bottom:185px}
+ .citecard{right:4vw}
+ .dash{padding:16px}.dash__grid{grid-template-columns:1fr}
+ .cover__title{font-size:45px;letter-spacing:0}
+ .branch__options{flex-wrap:wrap}
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="UTF-8"><title>一卷山河 · 期末展览</title>
+<style>
+@page{size:841mm 1189mm;margin:0}
+*{box-sizing:border-box}
+body{position:relative;width:841mm;height:1189mm;margin:0;background:#f8f7f0;color:#102e30;font:30pt/1.58 "PingFang SC",sans-serif}
+header{background:#112f31;color:#f3ead4;padding:27mm 40mm 20mm}nav,footer{display:flex;justify-content:space-between;align-items:center;font-size:25pt}
+h1,h2,h3{font-family:"Songti SC",serif;line-height:1.25;margin:0}
+h1{font-size:130pt;margin:14mm 0 8mm}h1 span{font-size:54pt;color:#edca8d;margin-left:20mm}
+.hero{width:100%;height:326mm;object-fit:cover;object-position:50% 29%;display:block}
+main{padding:25mm 40mm}h2{font-size:60pt;margin-bottom:14mm}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24mm}.grid img{width:100%;display:block}
+h3{font-size:41pt;color:#983d22;margin:11mm 0 7mm}
+p{margin:0}article{padding-top:6mm;border-top:1mm solid #c0c8be}
+section{margin-top:20mm;border-top:1mm solid #96a69f;padding-top:16mm;display:grid;grid-template-columns:40% 60%}
+section h2{margin-bottom:7mm}b{font:600 64pt "Songti SC",serif;color:#a04425}
+.row{display:grid;grid-template-columns:32% 48% 20%;align-items:center;margin:3mm 0}.row span{text-align:right}.bar{background:#dae2dc;height:10mm}.bar i{display:block;height:100%;background:#206762}.row:last-child i{background:#a04425}
+footer{position:absolute;bottom:0;width:841mm;background:#112f31;color:#ffecc7;padding:12mm 40mm;font-size:22pt}
+.scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:10mm;margin-top:18mm;font-size:23pt}.scenes img{display:block;width:100%;height:101mm;object-fit:cover;object-position:50% 24%;margin-bottom:3mm}</style><body>
+<header><nav><span>G09　·　数据可视化应用及实现</span><span>历史叙事　／　交互分析</span></nav><h1>一卷山河<span>岳飞，诗与行迹</span></h1>
+<p>六幕山河，三篇诗词。沿着一段普通话讲述，辨认诗中的声音，也追问史料里的空白。</p></header>
+<img class="hero" src="../report/assets/tower.png">
+<main><h2>一行诗，一条记录，各自能告诉我们什么？</h2>
+<div class="grid"><article><img src="../report/assets/read.png"><h3>听见虫鸣，也听见断弦</h3>
+<p>《小重山》八行中有三行命中声响词表。从“鸣”到“琴”，再到“弦断有谁听”，点选矩阵即可查阅原句。横条按全文行数归一，同一行只计一次。</p></article>
+<article><img src="../report/assets/third.png"><h3>地图上少了哪些记录？</h3><p>30 条任官记录中，14 条起年落在生卒年内，只有 7 条同时有坐标。筛选鄂州，地点、年份和编号一同高亮。1140 年起任数为零，郾城的故事仍在史书里。</p></article></div>
+<section><div><h2>离线评测　<b>82.1</b></h2><p>240 题按题平均，满分 100。<br>问答仅命中 15 题。两项满分<br>受同源自检影响，仍需独立验证。</p></div><div>
+<div class="row">事实判定 · 100 题<div class="bar"><i style="width:100%"></i></div><span>100</span></div><div class="row">引用追溯 · 72 题<div class="bar"><i style="width:69.4%"></i></div><span>69.4</span></div><div class="row">课程编排 · 32 题<div class="bar"><i style="width:100%"></i></div><span>100</span></div><div class="row">中途问答 · 36 题<div class="bar"><i style="width:41.7%"></i></div><span>41.7</span></div>
+</div></section><div class="scenes"><div><img src="../report/assets/sails.png">南渡　·　用船帆提示迁移</div><div><img src="../report/assets/wall.png">郾城　·　回看零记录的年份</div><div><img src="../report/assets/night.png">身后　·　月色与《小重山》</div></div></main>
+<footer><span>CBDB 8175　·　《宋史》卷 23、24、365　·　《全宋诗》《全宋词》</span><span>现代地形与水系仅供定位</span></footer></body></html>

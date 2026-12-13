@@ -1,0 +1,23 @@
+:root {
+  --silk: #ede6d6;
+  --ink: #0b1418;
+  --cinnabar: #a33a2a;
+  --gold: #d8b25a;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--silk);
+}
+
+body {
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  -webkit-font-smoothing: antialiased;
+}

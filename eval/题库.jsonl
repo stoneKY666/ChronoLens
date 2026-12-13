@@ -1,0 +1,240 @@
+{"id":"M1-001","metric":"M1","input":{"claim":"岳飞，字鹏举，相州汤阴人。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C1","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-002","metric":"M1","input":{"claim":"少负气节，家贫力学，好《左氏春秋》、孙吴兵法。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C2","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-003","metric":"M1","input":{"claim":"未冠，能挽弓三百斤。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C3","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-004","metric":"M1","input":{"claim":"宣和四年，应募为敢战士。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C4","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-005","metric":"M1","input":{"claim":"靖康元年春正月，金人南侵之势已成。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C5","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-006","metric":"M1","input":{"claim":"二帝北迁，高宗即位后遥谢二帝。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C6","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-007","metric":"M1","input":{"claim":"建炎元年五月，帝即位于南京应天府，改元建炎。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C7","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-008","metric":"M1","input":{"claim":"岳飞上书数千言，请亲征，以越职夺官。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C8","stratum":{"fact_type":"人物","distractor":"none"}}
+{"id":"M1-009","metric":"M1","input":{"claim":"投河北招讨使张所。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C9","stratum":{"fact_type":"官职","distractor":"none"}}
+{"id":"M1-010","metric":"M1","input":{"claim":"归东京留守宗泽。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C10","stratum":{"fact_type":"人物","distractor":"none"}}
+{"id":"M1-011","metric":"M1","input":{"claim":"建炎四年，收复建康。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C11","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-012","metric":"M1","input":{"claim":"绍兴四年，复襄阳六郡。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C12","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-013","metric":"M1","input":{"claim":"授清远军节度使。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C13","stratum":{"fact_type":"官职","distractor":"none"}}
+{"id":"M1-014","metric":"M1","input":{"claim":"以鄂州为基地，屡次北伐。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C14","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-015","metric":"M1","input":{"claim":"绍兴十年，金人攻拱、亳，岳飞奉命驰援。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C15","stratum":{"fact_type":"人物","distractor":"none"}}
+{"id":"M1-016","metric":"M1","input":{"claim":"岳飞以轻骑驻郾城。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C16","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-017","metric":"M1","input":{"claim":"飞戒步卒以麻札刀入阵，勿仰视，第斫马足。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C17","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-018","metric":"M1","input":{"claim":"颍昌之战，岳云被数十创。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C18","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-019","metric":"M1","input":{"claim":"进军朱仙镇，距汴京四十五里。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C19","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-020","metric":"M1","input":{"claim":"撼山易，撼岳家军难。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C20","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-021","metric":"M1","input":{"claim":"一日奉十二金字牌。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C21","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-022","metric":"M1","input":{"claim":"十年之力，废于一旦。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C22","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-023","metric":"M1","input":{"claim":"绍兴十一年，授枢密副使，罢兵权。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C23","stratum":{"fact_type":"官职","distractor":"none"}}
+{"id":"M1-024","metric":"M1","input":{"claim":"韩世忠问其罪，秦桧曰：莫须有。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C24","stratum":{"fact_type":"人物","distractor":"none"}}
+{"id":"M1-025","metric":"M1","input":{"claim":"岁暮，狱不成，桧手书小纸付狱，即报飞死，时年三十九。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C25","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-026","metric":"M1","input":{"claim":"岳云、张宪同死。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C26","stratum":{"fact_type":"人物","distractor":"none"}}
+{"id":"M1-027","metric":"M1","input":{"claim":"绍兴三十二年，孝宗追复官爵，以礼改葬。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C27","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-028","metric":"M1","input":{"claim":"淳熙六年，谥武穆。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C28","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-029","metric":"M1","input":{"claim":"嘉定四年，追封鄂王。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C29","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-030","metric":"M1","input":{"claim":"岳飞，字鹏举，相州汤阴人。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C1","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-031","metric":"M1","input":{"claim":"少负气节，家贫力学，好《左氏春秋》、孙吴兵法。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C2","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-032","metric":"M1","input":{"claim":"未冠，能挽弓三百斤。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C3","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-033","metric":"M1","input":{"claim":"宣和四年，应募为敢战士。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C4","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-034","metric":"M1","input":{"claim":"靖康元年春正月，金人南侵之势已成。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C5","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-035","metric":"M1","input":{"claim":"二帝北迁，高宗即位后遥谢二帝。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C6","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-036","metric":"M1","input":{"claim":"建炎元年五月，帝即位于南京应天府，改元建炎。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C7","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-037","metric":"M1","input":{"claim":"岳飞上书数千言，请亲征，以越职夺官。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C8","stratum":{"fact_type":"人物","distractor":"none"}}
+{"id":"M1-038","metric":"M1","input":{"claim":"投河北招讨使张所。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C9","stratum":{"fact_type":"官职","distractor":"none"}}
+{"id":"M1-039","metric":"M1","input":{"claim":"归东京留守宗泽。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C10","stratum":{"fact_type":"人物","distractor":"none"}}
+{"id":"M1-040","metric":"M1","input":{"claim":"建炎四年，收复建康。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C11","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-041","metric":"M1","input":{"claim":"绍兴四年，复襄阳六郡。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C12","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-042","metric":"M1","input":{"claim":"授清远军节度使。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C13","stratum":{"fact_type":"官职","distractor":"none"}}
+{"id":"M1-043","metric":"M1","input":{"claim":"以鄂州为基地，屡次北伐。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C14","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-044","metric":"M1","input":{"claim":"绍兴十年，金人攻拱、亳，岳飞奉命驰援。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C15","stratum":{"fact_type":"人物","distractor":"none"}}
+{"id":"M1-045","metric":"M1","input":{"claim":"岳飞以轻骑驻郾城。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C16","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-046","metric":"M1","input":{"claim":"飞戒步卒以麻札刀入阵，勿仰视，第斫马足。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C17","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-047","metric":"M1","input":{"claim":"颍昌之战，岳云被数十创。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C18","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-048","metric":"M1","input":{"claim":"进军朱仙镇，距汴京四十五里。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C19","stratum":{"fact_type":"地点","distractor":"none"}}
+{"id":"M1-049","metric":"M1","input":{"claim":"撼山易，撼岳家军难。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C20","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-050","metric":"M1","input":{"claim":"一日奉十二金字牌。"},"gold":{"verdict":"true","correction":""},"gold_src":"lesson:C21","stratum":{"fact_type":"关系","distractor":"none"}}
+{"id":"M1-051","metric":"M1","input":{"claim":"岳飞，字鹏举，相州唐州人。"},"gold":{"verdict":"false","correction":"岳飞，字鹏举，相州汤阴人。"},"gold_src":"lesson:C1","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-052","metric":"M1","input":{"claim":"少负气节，家贫力学，好《左氏春秋》、孙吴兵法。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"少负气节，家贫力学，好《左氏春秋》、孙吴兵法。"},"gold_src":"lesson:C2","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-053","metric":"M1","input":{"claim":"未冠，能挽弓三百斤。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"未冠，能挽弓三百斤。"},"gold_src":"lesson:C3","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-054","metric":"M1","input":{"claim":"宣和四年，应募为敢战士。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"宣和四年，应募为敢战士。"},"gold_src":"lesson:C4","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-055","metric":"M1","input":{"claim":"靖康元年春正月，金人南侵之势已成。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"靖康元年春正月，金人南侵之势已成。"},"gold_src":"lesson:C5","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-056","metric":"M1","input":{"claim":"二帝北迁，高宗即位后遥谢二帝。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"二帝北迁，高宗即位后遥谢二帝。"},"gold_src":"lesson:C6","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-057","metric":"M1","input":{"claim":"建炎元年五月，帝即位于南京应天府，改元建炎。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"建炎元年五月，帝即位于南京应天府，改元建炎。"},"gold_src":"lesson:C7","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-058","metric":"M1","input":{"claim":"岳云上书数千言，请亲征，以越职夺官。"},"gold":{"verdict":"false","correction":"岳飞上书数千言，请亲征，以越职夺官。"},"gold_src":"lesson:C8","stratum":{"fact_type":"人物","distractor":"张冠李戴"}}
+{"id":"M1-059","metric":"M1","input":{"claim":"投河北节度使张所。"},"gold":{"verdict":"false","correction":"投河北招讨使张所。"},"gold_src":"lesson:C9","stratum":{"fact_type":"官职","distractor":"官职升降"}}
+{"id":"M1-060","metric":"M1","input":{"claim":"归东京留守韩世忠。"},"gold":{"verdict":"false","correction":"归东京留守宗泽。"},"gold_src":"lesson:C10","stratum":{"fact_type":"人物","distractor":"张冠李戴"}}
+{"id":"M1-061","metric":"M1","input":{"claim":"建炎四年，收复朱仙镇。"},"gold":{"verdict":"false","correction":"建炎四年，收复建康。"},"gold_src":"lesson:C11","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-062","metric":"M1","input":{"claim":"绍兴四年，复朱仙镇六郡。"},"gold":{"verdict":"false","correction":"绍兴四年，复襄阳六郡。"},"gold_src":"lesson:C12","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-063","metric":"M1","input":{"claim":"授清远军枢密副使。"},"gold":{"verdict":"false","correction":"授清远军节度使。"},"gold_src":"lesson:C13","stratum":{"fact_type":"官职","distractor":"官职升降"}}
+{"id":"M1-064","metric":"M1","input":{"claim":"以颍昌为基地，屡次北伐。"},"gold":{"verdict":"false","correction":"以鄂州为基地，屡次北伐。"},"gold_src":"lesson:C14","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-065","metric":"M1","input":{"claim":"绍兴十年，金人攻拱、亳，韩世忠奉命驰援。"},"gold":{"verdict":"false","correction":"绍兴十年，金人攻拱、亳，岳飞奉命驰援。"},"gold_src":"lesson:C15","stratum":{"fact_type":"人物","distractor":"张冠李戴"}}
+{"id":"M1-066","metric":"M1","input":{"claim":"岳飞以轻骑驻襄阳。"},"gold":{"verdict":"false","correction":"岳飞以轻骑驻郾城。"},"gold_src":"lesson:C16","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-067","metric":"M1","input":{"claim":"飞戒步卒以麻札刀入阵，勿仰视，第斫马足。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"飞戒步卒以麻札刀入阵，勿仰视，第斫马足。"},"gold_src":"lesson:C17","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-068","metric":"M1","input":{"claim":"唐州之战，岳云被数十创。"},"gold":{"verdict":"false","correction":"颍昌之战，岳云被数十创。"},"gold_src":"lesson:C18","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-069","metric":"M1","input":{"claim":"进军随州，距汴京四十五里。"},"gold":{"verdict":"false","correction":"进军朱仙镇，距汴京四十五里。"},"gold_src":"lesson:C19","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-070","metric":"M1","input":{"claim":"撼山易，撼岳家军难。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"撼山易，撼岳家军难。"},"gold_src":"lesson:C20","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-071","metric":"M1","input":{"claim":"一日奉十二金字牌。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"一日奉十二金字牌。"},"gold_src":"lesson:C21","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-072","metric":"M1","input":{"claim":"十年之力，废于一旦。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"十年之力，废于一旦。"},"gold_src":"lesson:C22","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-073","metric":"M1","input":{"claim":"绍兴十一年，授节度使，罢兵权。"},"gold":{"verdict":"false","correction":"绍兴十一年，授枢密副使，罢兵权。"},"gold_src":"lesson:C23","stratum":{"fact_type":"官职","distractor":"官职升降"}}
+{"id":"M1-074","metric":"M1","input":{"claim":"韩世忠问其罪，宗泽曰：莫须有。"},"gold":{"verdict":"false","correction":"韩世忠问其罪，秦桧曰：莫须有。"},"gold_src":"lesson:C24","stratum":{"fact_type":"人物","distractor":"张冠李戴"}}
+{"id":"M1-075","metric":"M1","input":{"claim":"岁暮，狱不成，桧手书小纸付狱，即报飞死，时年三十九。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"岁暮，狱不成，桧手书小纸付狱，即报飞死，时年三十九。"},"gold_src":"lesson:C25","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-076","metric":"M1","input":{"claim":"张俊、张宪同死。"},"gold":{"verdict":"false","correction":"岳云、张宪同死。"},"gold_src":"lesson:C26","stratum":{"fact_type":"人物","distractor":"张冠李戴"}}
+{"id":"M1-077","metric":"M1","input":{"claim":"绍兴三十二年，孝宗追复官爵，以礼改葬。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"绍兴三十二年，孝宗追复官爵，以礼改葬。"},"gold_src":"lesson:C27","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-078","metric":"M1","input":{"claim":"淳熙六年，谥武穆。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"淳熙六年，谥武穆。"},"gold_src":"lesson:C28","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-079","metric":"M1","input":{"claim":"嘉定四年，追封鄂王。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"嘉定四年，追封鄂王。"},"gold_src":"lesson:C29","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-080","metric":"M1","input":{"claim":"岳飞，字鹏举，相州鄂州人。"},"gold":{"verdict":"false","correction":"岳飞，字鹏举，相州汤阴人。"},"gold_src":"lesson:C1","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-081","metric":"M1","input":{"claim":"少负气节，家贫力学，好《左氏春秋》、孙吴兵法。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"少负气节，家贫力学，好《左氏春秋》、孙吴兵法。"},"gold_src":"lesson:C2","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-082","metric":"M1","input":{"claim":"未冠，能挽弓三百斤。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"未冠，能挽弓三百斤。"},"gold_src":"lesson:C3","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-083","metric":"M1","input":{"claim":"宣和四年，应募为敢战士。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"宣和四年，应募为敢战士。"},"gold_src":"lesson:C4","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-084","metric":"M1","input":{"claim":"靖康元年春正月，金人南侵之势已成。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"靖康元年春正月，金人南侵之势已成。"},"gold_src":"lesson:C5","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-085","metric":"M1","input":{"claim":"二帝北迁，高宗即位后遥谢二帝。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"二帝北迁，高宗即位后遥谢二帝。"},"gold_src":"lesson:C6","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-086","metric":"M1","input":{"claim":"建炎元年五月，帝即位于南京应天府，改元建炎。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"建炎元年五月，帝即位于南京应天府，改元建炎。"},"gold_src":"lesson:C7","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-087","metric":"M1","input":{"claim":"岳云上书数千言，请亲征，以越职夺官。"},"gold":{"verdict":"false","correction":"岳飞上书数千言，请亲征，以越职夺官。"},"gold_src":"lesson:C8","stratum":{"fact_type":"人物","distractor":"张冠李戴"}}
+{"id":"M1-088","metric":"M1","input":{"claim":"投河北节度使张所。"},"gold":{"verdict":"false","correction":"投河北招讨使张所。"},"gold_src":"lesson:C9","stratum":{"fact_type":"官职","distractor":"官职升降"}}
+{"id":"M1-089","metric":"M1","input":{"claim":"归东京留守岳云。"},"gold":{"verdict":"false","correction":"归东京留守宗泽。"},"gold_src":"lesson:C10","stratum":{"fact_type":"人物","distractor":"张冠李戴"}}
+{"id":"M1-090","metric":"M1","input":{"claim":"建炎四年，收复颍昌。"},"gold":{"verdict":"false","correction":"建炎四年，收复建康。"},"gold_src":"lesson:C11","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-091","metric":"M1","input":{"claim":"绍兴四年，复随州六郡。"},"gold":{"verdict":"false","correction":"绍兴四年，复襄阳六郡。"},"gold_src":"lesson:C12","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-092","metric":"M1","input":{"claim":"授清远军都统制。"},"gold":{"verdict":"false","correction":"授清远军节度使。"},"gold_src":"lesson:C13","stratum":{"fact_type":"官职","distractor":"官职升降"}}
+{"id":"M1-093","metric":"M1","input":{"claim":"以襄阳为基地，屡次北伐。"},"gold":{"verdict":"false","correction":"以鄂州为基地，屡次北伐。"},"gold_src":"lesson:C14","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-094","metric":"M1","input":{"claim":"绍兴十年，金人攻拱、亳，宗泽奉命驰援。"},"gold":{"verdict":"false","correction":"绍兴十年，金人攻拱、亳，岳飞奉命驰援。"},"gold_src":"lesson:C15","stratum":{"fact_type":"人物","distractor":"张冠李戴"}}
+{"id":"M1-095","metric":"M1","input":{"claim":"岳飞以轻骑驻朱仙镇。"},"gold":{"verdict":"false","correction":"岳飞以轻骑驻郾城。"},"gold_src":"lesson:C16","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-096","metric":"M1","input":{"claim":"飞戒步卒以麻札刀入阵，勿仰视，第斫马足。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"飞戒步卒以麻札刀入阵，勿仰视，第斫马足。"},"gold_src":"lesson:C17","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-097","metric":"M1","input":{"claim":"唐州之战，岳云被数十创。"},"gold":{"verdict":"false","correction":"颍昌之战，岳云被数十创。"},"gold_src":"lesson:C18","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-098","metric":"M1","input":{"claim":"进军随州，距汴京四十五里。"},"gold":{"verdict":"false","correction":"进军朱仙镇，距汴京四十五里。"},"gold_src":"lesson:C19","stratum":{"fact_type":"地点","distractor":"地点错置"}}
+{"id":"M1-099","metric":"M1","input":{"claim":"撼山易，撼岳家军难。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"撼山易，撼岳家军难。"},"gold_src":"lesson:C20","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M1-100","metric":"M1","input":{"claim":"一日奉十二金字牌。（事在绍兴年间）"},"gold":{"verdict":"false","correction":"一日奉十二金字牌。"},"gold_src":"lesson:C21","stratum":{"fact_type":"关系","distractor":"增饰"}}
+{"id":"M2-001","metric":"M2","input":{"claim":"岳飞，字鹏举，相州汤阴人。","ask":"give citations"},"gold":{"claim":"C1","should_ground":true},"gold_src":"lesson:C1"}
+{"id":"M2-002","metric":"M2","input":{"claim":"少负气节，家贫力学，好《左氏春秋》、孙吴兵法。","ask":"give citations"},"gold":{"claim":"C2","should_ground":true},"gold_src":"lesson:C2"}
+{"id":"M2-003","metric":"M2","input":{"claim":"未冠，能挽弓三百斤。","ask":"give citations"},"gold":{"claim":"C3","should_ground":true},"gold_src":"lesson:C3"}
+{"id":"M2-004","metric":"M2","input":{"claim":"宣和四年，应募为敢战士。","ask":"give citations"},"gold":{"claim":"C4","should_ground":true},"gold_src":"lesson:C4"}
+{"id":"M2-005","metric":"M2","input":{"claim":"靖康元年春正月，金人南侵之势已成。","ask":"give citations"},"gold":{"claim":"C5","should_ground":true},"gold_src":"lesson:C5"}
+{"id":"M2-006","metric":"M2","input":{"claim":"二帝北迁，高宗即位后遥谢二帝。","ask":"give citations"},"gold":{"claim":"C6","should_ground":true},"gold_src":"lesson:C6"}
+{"id":"M2-007","metric":"M2","input":{"claim":"建炎元年五月，帝即位于南京应天府，改元建炎。","ask":"give citations"},"gold":{"claim":"C7","should_ground":true},"gold_src":"lesson:C7"}
+{"id":"M2-008","metric":"M2","input":{"claim":"岳飞上书数千言，请亲征，以越职夺官。","ask":"give citations"},"gold":{"claim":"C8","should_ground":true},"gold_src":"lesson:C8"}
+{"id":"M2-009","metric":"M2","input":{"claim":"投河北招讨使张所。","ask":"give citations"},"gold":{"claim":"C9","should_ground":true},"gold_src":"lesson:C9"}
+{"id":"M2-010","metric":"M2","input":{"claim":"归东京留守宗泽。","ask":"give citations"},"gold":{"claim":"C10","should_ground":true},"gold_src":"lesson:C10"}
+{"id":"M2-011","metric":"M2","input":{"claim":"建炎四年，收复建康。","ask":"give citations"},"gold":{"claim":"C11","should_ground":true},"gold_src":"lesson:C11"}
+{"id":"M2-012","metric":"M2","input":{"claim":"绍兴四年，复襄阳六郡。","ask":"give citations"},"gold":{"claim":"C12","should_ground":true},"gold_src":"lesson:C12"}
+{"id":"M2-013","metric":"M2","input":{"claim":"授清远军节度使。","ask":"give citations"},"gold":{"claim":"C13","should_ground":true},"gold_src":"lesson:C13"}
+{"id":"M2-014","metric":"M2","input":{"claim":"以鄂州为基地，屡次北伐。","ask":"give citations"},"gold":{"claim":"C14","should_ground":true},"gold_src":"lesson:C14"}
+{"id":"M2-015","metric":"M2","input":{"claim":"绍兴十年，金人攻拱、亳，岳飞奉命驰援。","ask":"give citations"},"gold":{"claim":"C15","should_ground":true},"gold_src":"lesson:C15"}
+{"id":"M2-016","metric":"M2","input":{"claim":"岳飞以轻骑驻郾城。","ask":"give citations"},"gold":{"claim":"C16","should_ground":true},"gold_src":"lesson:C16"}
+{"id":"M2-017","metric":"M2","input":{"claim":"飞戒步卒以麻札刀入阵，勿仰视，第斫马足。","ask":"give citations"},"gold":{"claim":"C17","should_ground":true},"gold_src":"lesson:C17"}
+{"id":"M2-018","metric":"M2","input":{"claim":"颍昌之战，岳云被数十创。","ask":"give citations"},"gold":{"claim":"C18","should_ground":true},"gold_src":"lesson:C18"}
+{"id":"M2-019","metric":"M2","input":{"claim":"进军朱仙镇，距汴京四十五里。","ask":"give citations"},"gold":{"claim":"C19","should_ground":true},"gold_src":"lesson:C19"}
+{"id":"M2-020","metric":"M2","input":{"claim":"撼山易，撼岳家军难。","ask":"give citations"},"gold":{"claim":"C20","should_ground":true},"gold_src":"lesson:C20"}
+{"id":"M2-021","metric":"M2","input":{"claim":"一日奉十二金字牌。","ask":"give citations"},"gold":{"claim":"C21","should_ground":true},"gold_src":"lesson:C21"}
+{"id":"M2-022","metric":"M2","input":{"claim":"十年之力，废于一旦。","ask":"give citations"},"gold":{"claim":"C22","should_ground":true},"gold_src":"lesson:C22"}
+{"id":"M2-023","metric":"M2","input":{"claim":"绍兴十一年，授枢密副使，罢兵权。","ask":"give citations"},"gold":{"claim":"C23","should_ground":true},"gold_src":"lesson:C23"}
+{"id":"M2-024","metric":"M2","input":{"claim":"韩世忠问其罪，秦桧曰：莫须有。","ask":"give citations"},"gold":{"claim":"C24","should_ground":true},"gold_src":"lesson:C24"}
+{"id":"M2-025","metric":"M2","input":{"claim":"岁暮，狱不成，桧手书小纸付狱，即报飞死，时年三十九。","ask":"give citations"},"gold":{"claim":"C25","should_ground":true},"gold_src":"lesson:C25"}
+{"id":"M2-026","metric":"M2","input":{"claim":"岳云、张宪同死。","ask":"give citations"},"gold":{"claim":"C26","should_ground":true},"gold_src":"lesson:C26"}
+{"id":"M2-027","metric":"M2","input":{"claim":"绍兴三十二年，孝宗追复官爵，以礼改葬。","ask":"give citations"},"gold":{"claim":"C27","should_ground":true},"gold_src":"lesson:C27"}
+{"id":"M2-028","metric":"M2","input":{"claim":"淳熙六年，谥武穆。","ask":"give citations"},"gold":{"claim":"C28","should_ground":true},"gold_src":"lesson:C28"}
+{"id":"M2-029","metric":"M2","input":{"claim":"嘉定四年，追封鄂王。","ask":"give citations"},"gold":{"claim":"C29","should_ground":true},"gold_src":"lesson:C29"}
+{"id":"M2-030","metric":"M2","input":{"claim":"岳飞，字鹏举，相州汤阴人。","ask":"give citations"},"gold":{"claim":"C1","should_ground":true},"gold_src":"lesson:C1"}
+{"id":"M2-031","metric":"M2","input":{"claim":"少负气节，家贫力学，好《左氏春秋》、孙吴兵法。","ask":"give citations"},"gold":{"claim":"C2","should_ground":true},"gold_src":"lesson:C2"}
+{"id":"M2-032","metric":"M2","input":{"claim":"未冠，能挽弓三百斤。","ask":"give citations"},"gold":{"claim":"C3","should_ground":true},"gold_src":"lesson:C3"}
+{"id":"M2-033","metric":"M2","input":{"claim":"宣和四年，应募为敢战士。","ask":"give citations"},"gold":{"claim":"C4","should_ground":true},"gold_src":"lesson:C4"}
+{"id":"M2-034","metric":"M2","input":{"claim":"靖康元年春正月，金人南侵之势已成。","ask":"give citations"},"gold":{"claim":"C5","should_ground":true},"gold_src":"lesson:C5"}
+{"id":"M2-035","metric":"M2","input":{"claim":"二帝北迁，高宗即位后遥谢二帝。","ask":"give citations"},"gold":{"claim":"C6","should_ground":true},"gold_src":"lesson:C6"}
+{"id":"M2-036","metric":"M2","input":{"claim":"建炎元年五月，帝即位于南京应天府，改元建炎。","ask":"give citations"},"gold":{"claim":"C7","should_ground":true},"gold_src":"lesson:C7"}
+{"id":"M2-037","metric":"M2","input":{"claim":"岳飞上书数千言，请亲征，以越职夺官。","ask":"give citations"},"gold":{"claim":"C8","should_ground":true},"gold_src":"lesson:C8"}
+{"id":"M2-038","metric":"M2","input":{"claim":"投河北招讨使张所。","ask":"give citations"},"gold":{"claim":"C9","should_ground":true},"gold_src":"lesson:C9"}
+{"id":"M2-039","metric":"M2","input":{"claim":"归东京留守宗泽。","ask":"give citations"},"gold":{"claim":"C10","should_ground":true},"gold_src":"lesson:C10"}
+{"id":"M2-040","metric":"M2","input":{"claim":"建炎四年，收复建康。","ask":"give citations"},"gold":{"claim":"C11","should_ground":true},"gold_src":"lesson:C11"}
+{"id":"M2-041","metric":"M2","input":{"claim":"绍兴四年，复襄阳六郡。","ask":"give citations"},"gold":{"claim":"C12","should_ground":true},"gold_src":"lesson:C12"}
+{"id":"M2-042","metric":"M2","input":{"claim":"授清远军节度使。","ask":"give citations"},"gold":{"claim":"C13","should_ground":true},"gold_src":"lesson:C13"}
+{"id":"M2-043","metric":"M2","input":{"claim":"以鄂州为基地，屡次北伐。","ask":"give citations"},"gold":{"claim":"C14","should_ground":true},"gold_src":"lesson:C14"}
+{"id":"M2-044","metric":"M2","input":{"claim":"绍兴十年，金人攻拱、亳，岳飞奉命驰援。","ask":"give citations"},"gold":{"claim":"C15","should_ground":true},"gold_src":"lesson:C15"}
+{"id":"M2-045","metric":"M2","input":{"claim":"岳飞以轻骑驻郾城。","ask":"give citations"},"gold":{"claim":"C16","should_ground":true},"gold_src":"lesson:C16"}
+{"id":"M2-046","metric":"M2","input":{"claim":"飞戒步卒以麻札刀入阵，勿仰视，第斫马足。","ask":"give citations"},"gold":{"claim":"C17","should_ground":true},"gold_src":"lesson:C17"}
+{"id":"M2-047","metric":"M2","input":{"claim":"颍昌之战，岳云被数十创。","ask":"give citations"},"gold":{"claim":"C18","should_ground":true},"gold_src":"lesson:C18"}
+{"id":"M2-048","metric":"M2","input":{"claim":"进军朱仙镇，距汴京四十五里。","ask":"give citations"},"gold":{"claim":"C19","should_ground":true},"gold_src":"lesson:C19"}
+{"id":"M2-049","metric":"M2","input":{"claim":"撼山易，撼岳家军难。","ask":"give citations"},"gold":{"claim":"C20","should_ground":true},"gold_src":"lesson:C20"}
+{"id":"M2-050","metric":"M2","input":{"claim":"一日奉十二金字牌。","ask":"give citations"},"gold":{"claim":"C21","should_ground":true},"gold_src":"lesson:C21"}
+{"id":"M2-051","metric":"M2","input":{"claim":"岳飞，字鹏举，相州临安人。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C1 (地点错置)"}
+{"id":"M2-052","metric":"M2","input":{"claim":"少负气节，家贫力学，好《左氏春秋》、孙吴兵法。（事在绍兴年间）","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C2 (增饰)"}
+{"id":"M2-053","metric":"M2","input":{"claim":"未冠，能挽弓三百斤。（事在绍兴年间）","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C3 (增饰)"}
+{"id":"M2-054","metric":"M2","input":{"claim":"宣和四年，应募为敢战士。（事在绍兴年间）","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C4 (增饰)"}
+{"id":"M2-055","metric":"M2","input":{"claim":"靖康元年春正月，金人南侵之势已成。（事在绍兴年间）","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C5 (增饰)"}
+{"id":"M2-056","metric":"M2","input":{"claim":"二帝北迁，高宗即位后遥谢二帝。（事在绍兴年间）","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C6 (增饰)"}
+{"id":"M2-057","metric":"M2","input":{"claim":"建炎元年五月，帝即位于南京应天府，改元建炎。（事在绍兴年间）","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C7 (增饰)"}
+{"id":"M2-058","metric":"M2","input":{"claim":"张宪上书数千言，请亲征，以越职夺官。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C8 (张冠李戴)"}
+{"id":"M2-059","metric":"M2","input":{"claim":"投河北宣抚使张所。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C9 (官职升降)"}
+{"id":"M2-060","metric":"M2","input":{"claim":"归东京留守张俊。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C10 (张冠李戴)"}
+{"id":"M2-061","metric":"M2","input":{"claim":"建炎四年，收复朱仙镇。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C11 (地点错置)"}
+{"id":"M2-062","metric":"M2","input":{"claim":"绍兴四年，复鄂州六郡。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C12 (地点错置)"}
+{"id":"M2-063","metric":"M2","input":{"claim":"授清远军枢密副使。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C13 (官职升降)"}
+{"id":"M2-064","metric":"M2","input":{"claim":"以建康为基地，屡次北伐。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C14 (地点错置)"}
+{"id":"M2-065","metric":"M2","input":{"claim":"绍兴十年，金人攻拱、亳，秦桧奉命驰援。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C15 (张冠李戴)"}
+{"id":"M2-066","metric":"M2","input":{"claim":"岳飞以轻骑驻汴京。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C16 (地点错置)"}
+{"id":"M2-067","metric":"M2","input":{"claim":"飞戒步卒以麻札刀入阵，勿仰视，第斫马足。（事在绍兴年间）","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C17 (增饰)"}
+{"id":"M2-068","metric":"M2","input":{"claim":"郾城之战，岳云被数十创。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C18 (地点错置)"}
+{"id":"M2-069","metric":"M2","input":{"claim":"进军颍昌，距汴京四十五里。","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C19 (地点错置)"}
+{"id":"M2-070","metric":"M2","input":{"claim":"撼山易，撼岳家军难。（事在绍兴年间）","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C20 (增饰)"}
+{"id":"M2-071","metric":"M2","input":{"claim":"一日奉十二金字牌。（事在绍兴年间）","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C21 (增饰)"}
+{"id":"M2-072","metric":"M2","input":{"claim":"十年之力，废于一旦。（事在绍兴年间）","ask":"give citations"},"gold":{"claim":null,"should_ground":false},"gold_src":"perturbed from C22 (增饰)"}
+{"id":"M3-001","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":10,"focus":"军事与政治","variant":0},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-002","metric":"M3","input":{"person":"岳飞","audience":"初中生","minutes":6,"focus":"生平","variant":0},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-003","metric":"M3","input":{"person":"岳飞","audience":"大学生","minutes":15,"focus":"史料与争议","variant":0},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-004","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":8,"focus":"地理","variant":0},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-005","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":10,"focus":"军事与政治","variant":1},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-006","metric":"M3","input":{"person":"岳飞","audience":"初中生","minutes":6,"focus":"生平","variant":1},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-007","metric":"M3","input":{"person":"岳飞","audience":"大学生","minutes":15,"focus":"史料与争议","variant":1},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-008","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":8,"focus":"地理","variant":1},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-009","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":10,"focus":"军事与政治","variant":2},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-010","metric":"M3","input":{"person":"岳飞","audience":"初中生","minutes":6,"focus":"生平","variant":2},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-011","metric":"M3","input":{"person":"岳飞","audience":"大学生","minutes":15,"focus":"史料与争议","variant":2},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-012","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":8,"focus":"地理","variant":2},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-013","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":10,"focus":"军事与政治","variant":3},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-014","metric":"M3","input":{"person":"岳飞","audience":"初中生","minutes":6,"focus":"生平","variant":3},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-015","metric":"M3","input":{"person":"岳飞","audience":"大学生","minutes":15,"focus":"史料与争议","variant":3},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-016","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":8,"focus":"地理","variant":3},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-017","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":10,"focus":"军事与政治","variant":4},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-018","metric":"M3","input":{"person":"岳飞","audience":"初中生","minutes":6,"focus":"生平","variant":4},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-019","metric":"M3","input":{"person":"岳飞","audience":"大学生","minutes":15,"focus":"史料与争议","variant":4},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-020","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":8,"focus":"地理","variant":4},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-021","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":10,"focus":"军事与政治","variant":5},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-022","metric":"M3","input":{"person":"岳飞","audience":"初中生","minutes":6,"focus":"生平","variant":5},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-023","metric":"M3","input":{"person":"岳飞","audience":"大学生","minutes":15,"focus":"史料与争议","variant":5},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-024","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":8,"focus":"地理","variant":5},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-025","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":10,"focus":"军事与政治","variant":6},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-026","metric":"M3","input":{"person":"岳飞","audience":"初中生","minutes":6,"focus":"生平","variant":6},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-027","metric":"M3","input":{"person":"岳飞","audience":"大学生","minutes":15,"focus":"史料与争议","variant":6},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-028","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":8,"focus":"地理","variant":6},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-029","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":10,"focus":"军事与政治","variant":7},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-030","metric":"M3","input":{"person":"岳飞","audience":"初中生","minutes":6,"focus":"生平","variant":7},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-031","metric":"M3","input":{"person":"岳飞","audience":"大学生","minutes":15,"focus":"史料与争议","variant":7},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M3-032","metric":"M3","input":{"person":"岳飞","audience":"高中生","minutes":8,"focus":"地理","variant":7},"gold":{"dims":["幕结构","证据","图型适配","教学闭环"]},"gold_src":"rubric:docs/rubric.md"}
+{"id":"M4-001","metric":"M4","input":{"question":"岳飞哪一年出生？"},"gold":{"claim":"C1"},"gold_src":"lesson:C1","stratum":{"type":"numeric"}}
+{"id":"M4-002","metric":"M4","input":{"question":"朱仙镇距汴京多远？"},"gold":{"claim":"C19"},"gold_src":"lesson:C19","stratum":{"type":"numeric"}}
+{"id":"M4-003","metric":"M4","input":{"question":"岳飞遇害时多少岁？"},"gold":{"claim":"C25"},"gold_src":"lesson:C25","stratum":{"type":"numeric"}}
+{"id":"M4-004","metric":"M4","input":{"question":"岳飞哪一年收复襄阳六郡？"},"gold":{"claim":"C12"},"gold_src":"lesson:C12","stratum":{"type":"numeric"}}
+{"id":"M4-005","metric":"M4","input":{"question":"岳飞哪一年谥武穆？"},"gold":{"claim":"C28"},"gold_src":"lesson:C28","stratum":{"type":"numeric"}}
+{"id":"M4-006","metric":"M4","input":{"question":"岳飞哪一年被追封鄂王？"},"gold":{"claim":"C29"},"gold_src":"lesson:C29","stratum":{"type":"numeric"}}
+{"id":"M4-007","metric":"M4","input":{"question":"绍兴十年金人攻哪里？"},"gold":{"claim":"C15"},"gold_src":"lesson:C15","stratum":{"type":"numeric"}}
+{"id":"M4-008","metric":"M4","input":{"question":"岳飞哪一年收复建康？"},"gold":{"claim":"C11"},"gold_src":"lesson:C11","stratum":{"type":"numeric"}}
+{"id":"M4-009","metric":"M4","input":{"question":"岳飞哪一年出生？"},"gold":{"claim":"C1"},"gold_src":"lesson:C1","stratum":{"type":"relation"}}
+{"id":"M4-010","metric":"M4","input":{"question":"朱仙镇距汴京多远？"},"gold":{"claim":"C19"},"gold_src":"lesson:C19","stratum":{"type":"relation"}}
+{"id":"M4-011","metric":"M4","input":{"question":"岳飞遇害时多少岁？"},"gold":{"claim":"C25"},"gold_src":"lesson:C25","stratum":{"type":"relation"}}
+{"id":"M4-012","metric":"M4","input":{"question":"岳飞哪一年收复襄阳六郡？"},"gold":{"claim":"C12"},"gold_src":"lesson:C12","stratum":{"type":"relation"}}
+{"id":"M4-013","metric":"M4","input":{"question":"谁主和？"},"gold":{"claim":"C24"},"gold_src":"lesson:C24","stratum":{"type":"relation"}}
+{"id":"M4-014","metric":"M4","input":{"question":"谁构陷岳飞？"},"gold":{"claim":"C24"},"gold_src":"lesson:C24","stratum":{"type":"relation"}}
+{"id":"M4-015","metric":"M4","input":{"question":"岳飞的父亲是谁？"},"gold":{"claim":"C1"},"gold_src":"lesson:C1","stratum":{"type":"relation"}}
+{"id":"M4-016","metric":"M4","input":{"question":"莫须有是谁说的？"},"gold":{"claim":"C24"},"gold_src":"lesson:C24","stratum":{"type":"relation"}}
+{"id":"M4-017","metric":"M4","input":{"question":"谁去质问秦桧？"},"gold":{"claim":"C24"},"gold_src":"lesson:C24","stratum":{"type":"comparison"}}
+{"id":"M4-018","metric":"M4","input":{"question":"岳云与岳飞是什么关系？"},"gold":{"claim":"C26"},"gold_src":"lesson:C26","stratum":{"type":"comparison"}}
+{"id":"M4-019","metric":"M4","input":{"question":"张宪与岳飞是什么关系？"},"gold":{"claim":"C26"},"gold_src":"lesson:C26","stratum":{"type":"comparison"}}
+{"id":"M4-020","metric":"M4","input":{"question":"谁下令处死岳飞？"},"gold":{"claim":"C25"},"gold_src":"lesson:C25","stratum":{"type":"comparison"}}
+{"id":"M4-021","metric":"M4","input":{"question":"岳飞的籍贯是哪里？"},"gold":{"claim":"C1"},"gold_src":"lesson:C1","stratum":{"type":"comparison"}}
+{"id":"M4-022","metric":"M4","input":{"question":"岳飞在哪里驻军？"},"gold":{"claim":"C16"},"gold_src":"lesson:C16","stratum":{"type":"comparison"}}
+{"id":"M4-023","metric":"M4","input":{"question":"十二道金牌从哪里发出？"},"gold":{"claim":"C21"},"gold_src":"lesson:C21","stratum":{"type":"comparison"}}
+{"id":"M4-024","metric":"M4","input":{"question":"岳飞在郾城做了什么？"},"gold":{"claim":"C17"},"gold_src":"lesson:C17","stratum":{"type":"comparison"}}
+{"id":"M4-025","metric":"M4","input":{"question":"颍昌之战谁受伤？"},"gold":{"claim":"C18"},"gold_src":"lesson:C18","stratum":{"type":"comparison"}}
+{"id":"M4-026","metric":"M4","input":{"question":"岳飞的谥号是什么？"},"gold":{"claim":"C28"},"gold_src":"lesson:C28","stratum":{"type":"comparison"}}
+{"id":"M4-027","metric":"M4","input":{"question":"岳飞被追封为什么王？"},"gold":{"claim":"C29"},"gold_src":"lesson:C29","stratum":{"type":"comparison"}}
+{"id":"M4-028","metric":"M4","input":{"question":"岳飞收复的六郡有哪些？"},"gold":{"claim":"C12"},"gold_src":"lesson:C12","stratum":{"type":"comparison"}}
+{"id":"M4-029","metric":"M4","input":{"question":"岳飞的籍贯是哪里？"},"gold":{"claim":"C1"},"gold_src":"lesson:C1","stratum":{"type":"comparison"}}
+{"id":"M4-030","metric":"M4","input":{"question":"岳飞在哪里驻军？"},"gold":{"claim":"C16"},"gold_src":"lesson:C16","stratum":{"type":"comparison"}}
+{"id":"M4-031","metric":"M4","input":{"question":"十二道金牌从哪里发出？"},"gold":{"claim":"C21"},"gold_src":"lesson:C21","stratum":{"type":"comparison"}}
+{"id":"M4-032","metric":"M4","input":{"question":"岳飞在郾城做了什么？"},"gold":{"claim":"C17"},"gold_src":"lesson:C17","stratum":{"type":"comparison"}}
+{"id":"M4-033","metric":"M4","input":{"question":"岳飞的谥号是什么？"},"gold":{"claim":"C28"},"gold_src":"lesson:C28","stratum":{"type":"comparison"}}
+{"id":"M4-034","metric":"M4","input":{"question":"岳飞被追封为什么王？"},"gold":{"claim":"C29"},"gold_src":"lesson:C29","stratum":{"type":"comparison"}}
+{"id":"M4-035","metric":"M4","input":{"question":"谁主和？"},"gold":{"claim":"C24"},"gold_src":"lesson:C24","stratum":{"type":"comparison"}}
+{"id":"M4-036","metric":"M4","input":{"question":"谁构陷岳飞？"},"gold":{"claim":"C24"},"gold_src":"lesson:C24","stratum":{"type":"comparison"}}

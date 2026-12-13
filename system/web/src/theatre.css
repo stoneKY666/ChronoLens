@@ -1,0 +1,70 @@
+.panorama{position:fixed;inset:0;animation:openScene .75s ease-out both}
+@keyframes openScene{from{opacity:.45}to{opacity:1}}
+.stage .panorama{bottom:120px}
+.stage *,.cover *{letter-spacing:0}
+.cover .book{position:absolute;left:12%;top:19%;text-align:left;isolation:isolate;color:#fff5cf;text-shadow:0 2px 12px #092225}
+.book .cover__title{font:600 76px/1.18 "Songti SC",serif;writing-mode:vertical-rl;color:#fff8dd;margin:0}
+.book .cover__seal{top:6px;left:96px;background:#af3722;color:white;border:1px solid #ffdbc3;opacity:1}
+.book p.cover__sub,.book p.cover__meta{font:18px/1.5 "Songti SC",serif;color:#fff8e6;text-shadow:0 1px 4px #000}
+.book .cover__start{display:flex;align-items:center;gap:16px;border:1px solid #ffdc99;background:#112c2dea;color:#ffe0ae;padding:13px 32px;font-size:21px;margin-top:24px}
+.book .cover__start:hover{background:#9b301d}
+.inscription{position:fixed;left:7%;top:23%;z-index:5;color:#fff5de;text-shadow:0 2px 6px #081719}
+.inscription h2{font:600 52px/1.3 "Songti SC",serif;margin:12px 0 28px}
+.inscription button{display:block;background:#0b1a1bbf;border:0;border-left:3px solid #edb258;color:#fff1c8;font:22px/1.6 "Songti SC",serif;padding:12px 20px;text-align:left;cursor:pointer}
+.inscription small{display:flex;align-items:center;gap:12px;font-size:15px;color:#f4d8a3}
+.topbar .topbar__btn{gap:6px;padding:8px 11px}
+.topbar .topbar__btn svg{flex-shrink:0}
+.verse{position:fixed;inset:0;z-index:26;overflow:auto;background:#101c1d;color:#f5eedc;font:16px/1.6 "PingFang SC",sans-serif;padding:0 6%}
+.verse header,.verse button,.dictionary{display:flex;align-items:center;gap:10px}
+.verse header{border-bottom:1px solid #52605a;gap:26px}
+.verse h2,.verse h3{font:600 28px/1.4 "Songti SC",serif;margin:20px 0}
+.verse button{font:inherit;cursor:pointer;color:#f0d6a4;border:1px solid #796d53;padding:7px 14px;background:transparent}
+.verse button:hover,.verse button[aria-pressed=true]{background:#353833;border-color:#eabc68;color:#ffe3a9}
+.verse small{font-size:15px;color:#bed0cd;display:block}
+.reading{display:grid;grid-template-columns:41% 55%;gap:4%;padding:20px 0}
+.reading article{border-right:1px solid #445756;padding-right:18px}
+.poem{font:20px/1.7 "Songti SC",serif;margin:22px 0}
+.poem p{margin:6px 0}
+.poem p.miss{color:#a0afab}
+.poem mark{background:#f7cd79;color:#122225}
+.matrix{display:grid;grid-template-columns:1fr repeat(3,1.25fr);align-items:center;gap:6px}
+.matrix-row{display:contents}
+.matrix button{position:relative;justify-content:center;min-height:46px;padding:4px 2px;border-color:#3d5151}
+.matrix i{position:absolute;bottom:0;height:6px;background:#78c8b6;left:0}
+.matrix b{font:17px/1.5 system-ui;color:#e5f3ec;font-variant-numeric:tabular-nums}
+.dictionary{justify-content:space-between;margin:14px 0;color:#9edbcd}
+.reading aside>button{margin:20px 0}
+@media(max-width:1050px){
+ .stage .topbar{padding:0 10px;gap:6px}
+ .topbar__title,.topbar__year{display:none}
+ .topbar .topbar__btn{padding:6px;gap:3px;font-size:14px}
+ .topbar__act{margin:0 auto 0 0}
+}
+@media(max-width:780px){
+ .reading{display:flex;flex-direction:column}
+ .reading article{border:0}
+ .poem{font-size:17px}
+ .matrix,.matrix small{font-size:13px}
+ .verse h2,.verse h3{font-size:21px}
+ .verse header{gap:12px}
+ .verse header span{display:none}
+ .stage .topbar{flex-wrap:wrap;height:auto;padding:6px;justify-content:center}
+ .stage .topbar__act{display:none}
+ .stage .topbar__btn{font-size:13px;min-height:32px;padding:4px}
+ .topbar__btn svg{width:15px}
+ .inscription{left:5%;top:23%;max-width:70%}
+ .inscription h2{font-size:32px}
+ .inscription button{font-size:17px;padding:8px}
+ .book .cover__title{font-size:58px}
+ .stage .rail{right:6px}
+ .stage .branch__inner{width:92%}
+ .stage .branch__options{display:flex}
+ .stage .branch__options button{width:100%}
+}
+@media(max-height:650px){.cover .book{top:7%}.book .cover__title{writing-mode:horizontal-tb;font-size:46px}.book .cover__seal{display:none}}
+@media(prefers-reduced-motion:reduce){.stage *,.cover *{animation:none!important;transition:none!important}}
+.book .cover__title {text-shadow:0 2px 4px #071b1c,0 0 20px #071b1c}
+.cover .book:before,.inscription:before{content:"";position:absolute;inset:-48px -6px;z-index:-1;background:#07171869;filter:blur(28px)}
+.inscription{isolation:isolate}
+@media(max-width:780px){.cover .book:before{background:#091d20a8}.book .cover__title{font-size:54px}}
+@media (max-height:740px){.cover .book{top:14%}.book .cover__title{font-size:54px}}
