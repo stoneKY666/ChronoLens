@@ -23,7 +23,7 @@ export function Poetry({act,close,jump}:{act:number;close:()=>void;jump:(act:num
     <h3>{poem.title}</h3><small>{poem.source}</small>
     <div className="poem">{poem.lines.map((line,i)=><p key={i} className={topic===null?"":match(line)?"hit":"miss"}>
       {words.length?line.split(new RegExp("("+words.join("|")+")")).map((w,j)=>words.includes(w)?<mark key={j}>{w}</mark>:w):line}</p>)}</div>
-    <audio key={index} ref={audio} src={"./audio/poem-"+index+".m4a"} onPlay={()=>setSpeaking(true)} onPause={()=>setSpeaking(false)} onEnded={()=>setSpeaking(false)}/>
+    <audio key={index} ref={audio} src={"./audio/poem-"+index+".m4a?v=2"} onPlay={()=>setSpeaking(true)} onPause={()=>setSpeaking(false)} onEnded={()=>setSpeaking(false)}/>
     <button onClick={()=>{const a=audio.current!;if(a.paused)a.play().catch(()=>fail(true));else a.pause()}}>
       {speaking?<Pause size={17}/>:<Play size={17}/>}{speaking?"暂停朗读":"朗读全篇"}</button>
     {error&&<span>语音加载失败</span>}

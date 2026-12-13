@@ -13,6 +13,14 @@ export class Clock {
   playing = false;
   gi = 0; // global beat index, the only thing React subscribes to
 
+  private narration: HTMLAudioElement | null = null;
+  private audioBeat = -1;
+
+  followNarration(gi: number, audio: HTMLAudioElement | null) {
+    this.audioBeat = gi;
+    this.narration = audio;
+  }
+
   private raf = 0;
   private last = 0;
   private listeners = new Set<() => void>();
@@ -38,7 +46,18 @@ export class Clock {
   private tick = (now: number) => {
     const dt = Math.min((now - this.last) / 1000, 0.1);
     this.last = now;
-    this.t += dt;
+    // Hold the next beat until React has attached its clip. Buffering must
+    // never advance the lesson ahead of what the listener actually heard.
+    const beat = this.beat();
+    const next = this.timeline.beats[this.gi + 1]?.t0 ?? this.timeline.total;
+    if (this.audioBeat === this.gi) {
+      const audio = this.narration;
+      if (audio && !audio.ended && !audio.error) {
+        this.t = Math.min(beat.t0 + audio.currentTime, next - 0.001);
+      } else {
+        this.t = Math.min(this.t + dt, next);
+      }
+    }
     if (this.t >= this.timeline.total) {
       this.t = this.timeline.total;
       this.playing = false;
@@ -52,6 +71,7 @@ export class Clock {
 
   private setGi(gi: number) {
     if (gi !== this.gi) {
+      this.audioBeat = -1;
       this.gi = gi;
       this.notify();
     }
@@ -78,10 +98,13 @@ export class Clock {
   seek(t: number) {
     this.t = Math.max(0, Math.min(t, this.timeline.total));
     const gi = this.timeline.at(this.t);
-    if (gi !== this.gi) {
-      this.gi = gi;
-      this.notify();
+    if (gi === this.gi && this.narration) {
+      this.narration.currentTime = this.t - this.beat().t0;
+      if (this.playing && this.narration.paused) {
+        this.narration.play().catch(() => this.notify());
+      }
     }
+    this.setGi(gi);
   }
 
   /** jump to a beat, keeping play state */

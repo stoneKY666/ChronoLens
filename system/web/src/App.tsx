@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import "./App.css";
 import { Canvas } from "@react-three/fiber";
 import { Scroll } from "./world/Scroll";
@@ -86,18 +86,31 @@ function Player({ hf, lesson }: { hf: Heightfield; lesson: Lesson }) {
   const story=ai!==4&&(view?.gi===gi?view.story:bi===0||(ai===5&&bi===3)||(ai===1&&bi===2));
   const [poem,line,title]=cues[ai];
   const verse=poems[Number(poem)];
-  useEffect(()=>{
-    const a=audio.current!;
-    let live=true;
-    function sync(){
-      const t=clock.t-beat.t0;
-      if(!clock.playing||!playing||muted||t>=a.duration){a.pause();return}
-      if(Math.abs(a.currentTime-t)>.34)a.currentTime=t;
-      if(a.paused&&!failed)a.play().catch(e=>{if(live&&e.name!=="AbortError")fail(true)});
+  const [retry, setRetry] = useState(0);
+  useLayoutEffect(() => {
+    const clip = audio.current!;
+    let live = true;
+    clock.followNarration(gi, failed ? null : clip);
+    if (playing && !failed && !clip.ended) {
+      clip.play().catch(() => {
+        if (live) fail(true);
+      });
     }
-    sync();const id=setInterval(sync,250);
-    return ()=>{live=false;clearInterval(id);a.pause()};
-  },[clock,beat,muted,playing,failed]);
+    return () => {
+      live = false;
+      clip.pause();
+    };
+  }, [clock, gi, playing, failed, retry]);
+
+  const replay = () => {
+    if (audio.current?.error) audio.current.load();
+    clock.goTo(gi);
+    fail(false);
+    mute(false);
+    setRetry(n => n + 1);
+    clock.play();
+    setPlaying(true);
+  };
   const [cite, setCite] = useState<string | null>(null);
   const [labels, setLabels] = useState<HTMLDivElement | null>(null);
   const [atlas, setAtlas] = useState(false);
@@ -172,7 +185,7 @@ function Player({ hf, lesson }: { hf: Heightfield; lesson: Lesson }) {
 
   return (
     <div className="stage">
-      <audio ref={audio} src={"./audio/"+ai+"-"+bi+".m4a"} preload="auto"/>
+      <audio ref={audio} muted={muted} src={"./audio/"+ai+"-"+bi+".m4a?v=2"} preload="auto"/>
       {story?<div className="panorama" key={ai}>
         <Canvas camera={{fov:45,near:.1,far:220}} dpr={[1,1.5]}><Scroll act={ai} clock={clock} origin={timeline.actStarts[ai]}/></Canvas>
       </div>:<Scene hf={hf} lesson={lesson} beat={beat} labels={labels} viewpoint={viewpoint} clock={clock}/>}
@@ -191,9 +204,9 @@ function Player({ hf, lesson }: { hf: Heightfield; lesson: Lesson }) {
           {String(beat.actIndex + 1).padStart(2, "0")} · {beat.act.title}
         </span>
         <span className="topbar__year">{[...new Set(beat.act.years)].join(" 至 ")}</span>
-        <button title={muted||failed?"开启配音":"静音"} className="topbar__btn" onClick={()=>{mute(!muted&&!failed);fail(false)}}>
+        <button title={muted||failed?"开启配音":"静音"} className="topbar__btn" onClick={()=>failed ? replay() : mute(!muted)}>
           {muted||failed?<VolumeX size={18}/>:<Volume2 size={18}/>}{failed?"重试":""}</button>
-        <button title="重听本句" className="topbar__btn" onClick={()=>{clock.goTo(gi);mute(false);fail(false);clock.play();setPlaying(true);audio.current!.currentTime=0}}><RotateCcw size={17}/></button>
+        <button title="重听本句" className="topbar__btn" onClick={replay}><RotateCcw size={17}/></button>
         {ai!==4&&<button className="topbar__btn" onClick={()=>choose({gi,story:!story})} title={story?"地理地图":"写意场景"}>{story?<Map size={17}/>:<Mountain size={17}/>}{story?"地图":"写意"}</button>}
         <button className="topbar__btn" onClick={()=>{pause();read(true)}}><ScrollText size={17}/>诗词</button>
         {viewpoint && beat.act.id === "A5" && (

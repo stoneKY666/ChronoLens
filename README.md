@@ -29,7 +29,7 @@ python3 -m http.server 5188 --directory system/web/dist --bind 127.0.0.1
 ## 复现与边界
 
 - `python3 system/run.py` 执行 240 题，更新评测结果及网页源数据。重新构建后静态包才反映最新得分。预测文件和汇总可本地再生成。
-- `python3 system/tools/narrate.py` 可在有 Tingting、FFmpeg 和 ffprobe 的 macOS 上重新生成 29 段讲稿与 3 段诗词音轨。
+- 网页配音使用云希（29 段讲稿）与晓晓（3 篇诗词）。本地播放无需语音服务。重新生成时需安装 `edge-tts==7.4.2`、FFmpeg、ffprobe，再运行 `python3 system/tools/narrate.py`。此操作会把已公开的讲稿和诗词发往微软语音服务。三分钟视频仍使用原版配音。
 - 报告和海报是可编辑 HTML，打印时启用背景图形和 CSS 页面尺寸。视频自带解说及中文字幕。
 - 课程为固定剧本，问答为离线规则检索。网页与评测的检索实现不同。独立双人核验、真实用户测试、分工署名仍待完成。
 - 数据来自 CBDB 人物 8175、维基文库《宋史》、Terrarium、Natural Earth。诗词按岳飞名下通行本选录，未做异文校勘。CBDB 衍生数据沿用 CC BY-NC-SA 4.0，用于非商业教学。原始数据库未上传。
