@@ -1,0 +1,5 @@
+{
+ "proto":          "python3 systems/proto.py",
+ "proto-norevise": "python3 systems/proto.py --no-revise",
+ "nodb":           "python3 systems/nodb.py"
+}
