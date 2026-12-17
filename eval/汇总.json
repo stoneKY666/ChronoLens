@@ -1,0 +1,37 @@
+{
+ "items": 272,
+ "judge_model": "deepseek-flash",
+ "prompt_ver": "v2",
+ "metrics": {
+  "M1": {
+   "n": 53,
+   "mean": 0.867,
+   "full_marks": 39
+  },
+  "M2": {
+   "n": 53,
+   "mean": 0.513,
+   "full_marks": 13
+  },
+  "M3": {
+   "n": 53,
+   "mean": 0.95,
+   "full_marks": 49
+  },
+  "M4": {
+   "n": 77,
+   "mean": 0.714,
+   "full_marks": 55
+  },
+  "M5": {
+   "n": 36,
+   "mean": 0.958,
+   "full_marks": 33
+  }
+ },
+ "overall": 0.801,
+ "cost_cny_measured": 0.46,
+ "tokens_fresh": 453382,
+ "judge_errors": 0,
+ "seconds": 236
+}

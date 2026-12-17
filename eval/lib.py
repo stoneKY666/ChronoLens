@@ -1,0 +1,148 @@
+"""Shared pieces for eval/: paths, the lesson under test, a cached DeepSeek client, and the claim judge.
+
+Credentials: DEEPSEEK_API_KEY and DEEPSEEK_BASE_URL from the environment or from a .env at the repo root
+(copy benchmark/.env.example). Nothing here hardcodes an endpoint or a key.
+"""
+import hashlib, json, os, pathlib, random, re, threading, time, collections, urllib.request, urllib.error
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+EVAL = ROOT / 'eval'
+LESSON_PATH = ROOT / 'chronolens-kokoro/assets/course/lesson.json'
+CHRONOLENS = ROOT / 'chronolens-kokoro/scripts/chronolens.py'
+CACHE = EVAL / 'cache'
+PROMPT_VER = 'v2'
+
+for p in (ROOT / '.env', ROOT / 'benchmark/.env'):
+    if p.exists():
+        for line in p.read_text().splitlines():
+            if '=' in line and not line.lstrip().startswith('#'):
+                k, v = line.split('=', 1); os.environ.setdefault(k.strip(), v.strip())
+MODEL = os.environ.get('EVAL_MODEL') or 'deepseek-flash'
+USAGE = collections.Counter()
+_lock = threading.Lock()
+
+
+def lesson():
+    return json.loads(LESSON_PATH.read_text())
+
+
+def segments(L=None):
+    L = L or lesson()
+    return [dict(s, act=a['id'], act_title=a['title']) for a in L['acts'] for s in a['narrationSegments']]
+
+
+def base_url():
+    b = os.environ.get('DEEPSEEK_BASE_URL', '').rstrip('/')
+    if not b or not os.environ.get('DEEPSEEK_API_KEY'):
+        raise RuntimeError('Set DEEPSEEK_API_KEY and DEEPSEEK_BASE_URL (see benchmark/.env.example).')
+    return b
+
+
+def chat(messages, model=None, json_mode=True, max_tokens=12000, temperature=0.0, retries=4):
+    """Returns (output, meta). meta = {cache_hit, tokens_in, tokens_out, latency_s}. Cached on disk by request."""
+    model = model or MODEL
+    key = hashlib.sha256(json.dumps([model, messages, json_mode, temperature], ensure_ascii=False).encode()).hexdigest()[:24]
+    cf = CACHE / f'{key}.json'
+    if cf.exists():
+        d = json.loads(cf.read_text())
+        return d['out'], {'cache_hit': True, 'tokens_in': d.get('tin', 0), 'tokens_out': d.get('tout', 0), 'latency_s': 0.0}
+    body = {'model': model, 'messages': messages, 'max_tokens': max_tokens, 'temperature': temperature}
+    if json_mode: body['response_format'] = {'type': 'json_object'}
+    for attempt in range(retries):
+        t0 = time.time()
+        try:
+            req = urllib.request.Request(base_url() + '/chat/completions', data=json.dumps(body).encode(),
+                                         headers={'Authorization': 'Bearer ' + os.environ['DEEPSEEK_API_KEY'], 'Content-Type': 'application/json'})
+            with urllib.request.urlopen(req, timeout=300) as r: d = json.load(r)
+            u = d.get('usage', {}); txt = d['choices'][0]['message']['content'].strip()
+            if json_mode:
+                if txt.startswith('```'): txt = txt.strip('`').split('\n', 1)[1].rsplit('```', 1)[0]
+                out = json.loads(txt)
+            else:
+                out = txt
+            tin, tout = u.get('prompt_tokens', 0), u.get('completion_tokens', 0)
+            with _lock: USAGE['calls'] += 1; USAGE['tokens_in'] += tin; USAGE['tokens_out'] += tout
+            CACHE.mkdir(exist_ok=True); cf.write_text(json.dumps({'model': model, 'out': out, 'tin': tin, 'tout': tout}, ensure_ascii=False))
+            return out, {'cache_hit': False, 'tokens_in': tin, 'tokens_out': tout, 'latency_s': round(time.time() - t0, 2)}
+        except Exception as e:
+            if isinstance(e, urllib.error.HTTPError):
+                e = RuntimeError(f'HTTP {e.code}: {e.read()[:300].decode(errors="replace")}')
+            if attempt == retries - 1: raise e
+            if isinstance(e, json.JSONDecodeError): body['max_tokens'] = int(body['max_tokens'] * 1.6)
+            time.sleep(3 * (attempt + 1))
+
+
+def add_meta(acc, m):
+    for k in ('tokens_in', 'tokens_out', 'latency_s'): acc[k] = round(acc.get(k, 0) + m[k], 2)
+    acc['cache_hit'] = acc.get('cache_hit', True) and m['cache_hit']
+    return acc
+
+
+# ------------------------------------------------------------------ claim judge
+SYS = '你是独立、严格的中国历史审稿人。你只依据给定材料和可靠的史学常识判断，不迎合作者。输出 JSON。'
+LABELS = ('supported', 'background', 'unsupported', 'contradicted', 'non_claim')
+RULES = """标签定义：
+- supported：给定材料直接支持。必须在 evidence 中摘引材料原文。
+- background：材料之外、你确信正确的公认史实。
+- unsupported：材料推不出、夸大其词、暗含推不出的因果，或你无法确认的具体史实。
+- contradicted：与给定材料或公认史实矛盾。
+- non_claim：提问、过渡语、对学生的引导或对画面的指引，不构成史实断言。"""
+
+
+def split_claims(text):
+    out, m = chat([{'role': 'system', 'content': SYS}, {'role': 'user', 'content':
+        f"把下面这段历史课旁白拆成原子断言（每条只含一个可核查的事实或判断；提问、过渡语、看图指引也单独列出）。保持原文措辞，不要改写或补充。\n旁白：{text}\n返回 JSON：{{\"claims\": [断言文本]}}"}])
+    return [c for c in out.get('claims', []) if isinstance(c, str) and c.strip()], m
+
+
+def _label(text, evidence, claims, seed, allow_background):
+    idx = list(range(len(claims))); random.Random(seed).shuffle(idx)
+    rules = RULES if allow_background else RULES.replace('- background：材料之外、你确信正确的公认史实。\n', '')
+    out, m = chat([{'role': 'system', 'content': SYS}, {'role': 'user', 'content':
+        f"旁白：{text}\n给定材料：\n{evidence}\n\n{rules}\n请逐条判定（k 为编号）：{json.dumps([{'k': i, 'text': claims[i]} for i in idx], ensure_ascii=False)}\n"
+        f"返回 JSON：{{\"labels\": [{{\"k\": 编号, \"label\": 标签, \"evidence\": 摘引的材料原文(仅 supported 需要), \"why\": 一句理由}}]}}"}])
+    got = {}
+    for x in out.get('labels', []):
+        try: got[int(x['k'])] = x
+        except (KeyError, ValueError, TypeError): pass
+    return got, m
+
+
+def judge_claims(text, evidence, allow_background=True):
+    """Split, label twice in shuffled order, third vote on disagreement. 'supported' must quote the material."""
+    meta = {}
+    claims, m = split_claims(text); add_meta(meta, m)
+    if not claims: return [], meta
+    a, m1 = _label(text, evidence, claims, 1, allow_background); b, m2 = _label(text, evidence, claims, 2, allow_background)
+    add_meta(meta, m1); add_meta(meta, m2)
+    res = []
+    for i, c in enumerate(claims):
+        la, lb = a.get(i, {}).get('label'), b.get(i, {}).get('label')
+        if (la in LABELS) != (lb in LABELS): la = lb = la if la in LABELS else lb
+        votes = [la, lb]
+        if la != lb:
+            cc, m3 = _label(text, evidence, claims, 3 + i, allow_background); add_meta(meta, m3)
+            votes.append(cc.get(i, {}).get('label'))
+            v = collections.Counter(x for x in votes if x in LABELS).most_common(1)
+            lab = v[0][0] if v and v[0][1] >= 2 else 'unsupported'
+        else:
+            lab = la if la in LABELS else 'unsupported'
+        src = a.get(i, {}) if a.get(i, {}).get('label') == lab else b.get(i, {})
+        ev = src.get('evidence') if isinstance(src.get('evidence'), str) else ''
+        if lab == 'supported' and not (ev or '').strip(): lab = 'unsupported'
+        res.append({'text': c, 'label': lab, 'votes': votes, 'evidence': ev, 'why': src.get('why', '')})
+    return res, meta
+
+
+# ------------------------------------------------------------------ ChronoLens Q&A, ported line by line from app.js qa()
+def qa_route(L, text):
+    """Returns ('preset', index) | ('node'|'location'|'event', id) | ('none', None), exactly as the web page decides."""
+    for i, q in enumerate(L['questions']):
+        if re.search(q['pattern'], text): return 'preset', i
+    if text:
+        pools = [('node', L['socialNetwork']['nodes']), ('location', L['locations']), ('event', L['timelineEvents'])]
+        for kind, items in pools:
+            for n in items:
+                if n['name'] in text or (n.get('year') and str(n['year']) in text):
+                    return kind, n['id']
+    return 'none', None
