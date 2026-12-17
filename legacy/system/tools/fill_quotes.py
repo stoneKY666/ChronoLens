@@ -6,7 +6,7 @@ downloaded 宋史 text, grows it to the surrounding sentence, and writes the
 result back.  Anything the anchor cannot be found for is reported — that is the
 first fact-check gate in the pipeline.
 
-Usage: python3 system/tools/fill_quotes.py [--lesson system/data/lessons/yuefei.json]
+Usage: python3 legacy/system/tools/fill_quotes.py [--lesson legacy/system/data/lessons/yuefei.json]
 """
 from __future__ import annotations
 
@@ -46,9 +46,9 @@ def sentence_around(text: str, idx: int, span: int, limit: int = 110) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--lesson", default="system/data/lessons/yuefei.json")
-    ap.add_argument("--texts", default="system/data/text")
-    ap.add_argument("--report", default="system/data/text/quote_check.json")
+    ap.add_argument("--lesson", default="legacy/system/data/lessons/yuefei.json")
+    ap.add_argument("--texts", default="legacy/system/data/text")
+    ap.add_argument("--report", default="legacy/system/data/text/quote_check.json")
     args = ap.parse_args()
 
     texts = load_texts(Path(args.texts))

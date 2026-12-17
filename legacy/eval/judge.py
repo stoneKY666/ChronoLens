@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Score a run. Never imports the system under test.
 
-Input : eval/题库.jsonl + the prediction file written by system/run.py
+Input : eval/题库.jsonl + the prediction file written by legacy/system/run.py
 Output: eval/结果.csv, eval/汇总.json
 
-Usage: python3 eval/judge.py --pred eval/预测.jsonl
+Usage: python3 legacy/eval/judge.py --pred eval/预测.jsonl
 """
 from __future__ import annotations
 

@@ -7,7 +7,7 @@ Everything is derived from system/data/lessons/yuefei.json, which is itself
 checked against CBDB and 宋史, so the gold answers do not depend on the system
 under test.
 
-Usage: python3 eval/build.py
+Usage: python3 legacy/eval/build.py
 """
 from __future__ import annotations
 

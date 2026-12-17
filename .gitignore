@@ -3,16 +3,21 @@ dist/
 .DS_Store
 *.log
 
-# 数据（用 tools/ 里的脚本重新生成，不进版本库）
-system/data/cbdb.sqlite3
-system/data/cache/
-system/data/dem/tiles/
-system/data/*.zip
-system/web/public/data/dem/tiles/
+# 数据（用 legacy/system/tools/ 里的脚本重新生成，不进版本库）
+legacy/system/data/cbdb.sqlite3
+legacy/system/data/cache/
+legacy/system/data/dem/tiles/
+legacy/system/data/*.zip
+legacy/system/web/public/data/dem/tiles/
 
-# 评测产物（可由 run.py 复算）
-eval/预测.jsonl
-eval/汇总.json
+# 评测产物（可由 legacy/system/run.py 复算）
+legacy/eval/预测.jsonl
+legacy/eval/汇总.json
+
+# ChronoLens skill 构建生成物
+chronolens-kokoro/assets/course/lesson.js
+chronolens-kokoro/assets/course/surface.js
+
 __pycache__/
 *.pyc
 .env*

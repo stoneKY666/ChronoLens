@@ -1,35 +1,30 @@
-# 一卷山河 · Shanhe Scroll
+# 史镜 · ChronoLens AI
 
-一堂面向高中生的岳飞交互课。六幕讲堂、三篇诗词、30 条任官记录，配有可离线播放的普通话合成旁白。
+仓库结构：`demo/` 与 `chronolens-kokoro/` 为 ChronoLens 本体；`benchmark/` 为独立的 AI 讲历史评测框架；`legacy/` 归档上一版六幕《一卷山河》。
 
-![鄂州江楼](report/assets/tower.png)
+以岳飞北伐与风波亭之变为主题的五幕交互课。课长 10 分钟，含 53 段中文男声讲稿。与 `legacy/` 中的六幕版《一卷山河》独立运行。
 
-[三分钟样片](demo.mp4) · [解说词](docs/三分钟解说词.md) · [六页报告](report/report.pdf) · [A0 海报](poster/poster.pdf) · [设计复核](docs/visual-encoding.md)
+[下载离线 Demo](https://github.com/stoneKY666/DataViz26-PJ-G09/releases/download/chronolens-v1.0.0/ChronoLens.html) · [下载完整 Skill](https://github.com/stoneKY666/DataViz26-PJ-G09/releases/download/chronolens-v1.0.0/chronolens-kokoro.zip) · [试听第三幕](demo/sample.mp3) · [查看发布说明](https://github.com/stoneKY666/DataViz26-PJ-G09/releases/tag/chronolens-v1.0.0)
 
-## 本地运行
+![史镜三栏工作台与三维沙盘](demo/preview.png)
 
-使用 Node.js 22.12 以上版本和 Python 3.10 以上版本。从仓库根目录运行：
+## 打开课件
 
-```sh
-npm --prefix system/web ci
-npm --prefix system/web run build -- --base ./
-python3 -m http.server 5188 --directory system/web/dist --bind 127.0.0.1
-```
+下载 [demo/ChronoLens.html](demo/ChronoLens.html)，使用桌面 Chrome 或 Edge 打开。Three.js、OrbitControls、地形、画像和配音都在单文件内。默认停在第三幕，单击第一幕后按空格从头播放。
 
-打开 [本地讲堂](http://127.0.0.1:5188/)。开发模式可运行 `npm --prefix system/web run dev`。音频和地形均已随仓库提供，运行课堂无需外部 API 或原始数据库。
+- 通过左键旋转、右键平移、滚轮缩放探索沙盘。切换到 2D 俯视可查看城池相对位置。禁用 WebGL 时使用平面舆图。
+- 刷选 1134 至 1140 年，观察北伐路线和人物变化。单击城池或人物可查阅关联事件，双击时间轴清除筛选。
+- 试问“为什么得胜后还要班师”。课堂问答使用离线预设与关键词匹配。
 
-## 一次课堂探索
+## 使用 Kokoro 男声 Skill
 
-1. 点起卷。A 暂停或继续，空格逐句推进，左箭头回退，1 至 6 跳幕。顶栏可静音、重听本句、切换写意场景与地图。
-2. 在鄂州打开诗词，选《小重山》的声响单元格，对照 3/8 的命中行与原文，播放全文。词表与作品分行见 `system/web/src/verse.json`。
-3. 问史官“朱仙镇离汴京多远？”，点“带我去看”，核对《宋史》卷 365。地图线条只示意方向。
-4. 打开任官图谱，选第三幕与鄂州。核对 1135 年的制置使记录 392367。第四幕起任数为零，不能据此断言当年没有历史事件。
-5. 在临安切换朝廷和军中，比较出场人物。顶栏评测展示离线脚本分数。
+解压版本附件中的 `chronolens-kokoro.zip`，将整个 `chronolens-kokoro` 文件夹放入 Codex 的 skills 目录。完整附件包含中文模型和 53 段语音缓存。仓库中保留[技能脚本与模板](chronolens-kokoro/)，模型和缓存仅随发布附件提供。
 
-## 复现与边界
+- [安装与免费模型接入指南](chronolens-kokoro/references/usage.md)
+- [示例改稿](chronolens-kokoro/assets/example.json) · [课程数据](chronolens-kokoro/assets/course/lesson.json) · [JSON Schema](chronolens-kokoro/assets/course/lesson.schema.json)
 
-- `python3 system/run.py` 执行 240 题，更新评测结果及网页源数据。重新构建后静态包才反映最新得分。预测文件和汇总可本地再生成。
-- 网页配音使用云希（29 段讲稿）与晓晓（3 篇诗词）。本地播放无需语音服务。重新生成时需安装 `edge-tts==7.4.2`、FFmpeg、ffprobe，再运行 `python3 system/tools/narrate.py`。此操作会把已公开的讲稿和诗词发往微软语音服务。三分钟视频仍使用原版配音。
-- 报告和海报是可编辑 HTML，打印时启用背景图形和 CSS 页面尺寸。视频自带解说及中文字幕。
-- 课程为固定剧本，问答为离线规则检索。网页与评测的检索实现不同。独立双人核验、真实用户测试、分工署名仍待完成。
-- 数据来自 CBDB 人物 8175、维基文库《宋史》、Terrarium、Natural Earth。诗词按岳飞名下通行本选录，未做异文校勘。CBDB 衍生数据沿用 CC BY-NC-SA 4.0，用于非商业教学。原始数据库未上传。
+安装依赖后，可以在 Codex 中输入“$chronolens-kokoro 把岳飞第三幕第一段改成提问式开场，保留十分钟时长，生成离线 HTML”。也可以只用 Python 生成旁白，打包课件需要 Node.js。接入本地语言模型时需另行运行兼容服务。
+
+## 资料说明
+
+本课按 CBDB 字段组织教学示例，负数主键仅供演示。地形高度、进军方向、战局指数与关系权重均作教学简化。史实叙述参考[《宋史》卷三百六十五](https://zh.wikisource.org/zh-hans/宋史/卷365)。底图使用 [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)、[Natural Earth](https://www.naturalearthdata.com/) 与历史河道示意。人物为 AI 插画，音频采用 Kokoro 中文 v1.1 男声 62。依赖许可见模板和完整附件。
