@@ -9,7 +9,7 @@ Output
   data/dem/china_height.png   RGB, terrarium encoding: h = (r*256 + g + b/256) - 32768
   data/dem/dem.json           bbox, size, encoding, source note
 
-Usage: python3 system/tools/build_dem.py [--z 5] [--out data/dem]
+Usage: python3 legacy/system/tools/build_dem.py [--z 5] [--out data/dem]
 """
 from __future__ import annotations
 
@@ -91,7 +91,7 @@ def encode(height: np.ndarray) -> np.ndarray:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--z", type=int, default=5)
-    ap.add_argument("--out", default="system/data/dem")
+    ap.add_argument("--out", default="legacy/system/data/dem")
     ap.add_argument("--width", type=int, default=768)
     ap.add_argument("--name", default="china_height")
     ap.add_argument("--bbox", default="", help="west,east,south,north")

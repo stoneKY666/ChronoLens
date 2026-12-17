@@ -4,7 +4,7 @@
 Every row keeps the CBDB primary key so the UI can show "this fact comes from
 table X, row Y" instead of a vague citation.
 
-Usage: python3 system/tools/build_person.py --name 岳飛 --out system/data/person
+Usage: python3 legacy/system/tools/build_person.py --name 岳飛 --out legacy/system/data/person
 """
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-DB = "system/data/cbdb.sqlite3"
+DB = "legacy/system/data/cbdb.sqlite3"
 
 
 def connect(path: str) -> sqlite3.Connection:
@@ -174,7 +174,7 @@ def main() -> None:
     ap.add_argument("--name", default="岳飛")
     ap.add_argument("--person-id", type=int)
     ap.add_argument("--db", default=DB)
-    ap.add_argument("--out", default="system/data/person")
+    ap.add_argument("--out", default="legacy/system/data/person")
     args = ap.parse_args()
 
     con = connect(args.db)

@@ -4,7 +4,7 @@
 Source: Natural Earth 10m rivers + lake centre lines (public domain).
 Output: data/geo/rivers.json  {"bbox": {...}, "lines": [[[lon,lat],...], ...]}
 
-Usage: python3 system/tools/build_geo.py --shp /tmp/nerivers/ne_10m_rivers_lake_centerlines.shp
+Usage: python3 legacy/system/tools/build_geo.py --shp /tmp/nerivers/ne_10m_rivers_lake_centerlines.shp
 """
 from __future__ import annotations
 
@@ -48,7 +48,7 @@ def simplify(points, step_km=4.0):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shp", required=True)
-    ap.add_argument("--out", default="system/data/geo/rivers.json")
+    ap.add_argument("--out", default="legacy/system/data/geo/rivers.json")
     args = ap.parse_args()
 
     r = shapefile.Reader(args.shp)

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """One command runs the whole evaluation set.
 
-    python system/run.py              # 全量：240 题，离线规则模型
-    python system/run.py --limit 20   # 冒烟
-    python system/run.py --live       # 接 live 模型（需要 LLM_BASE_URL / LLM_API_KEY）
+    python legacy/system/run.py              # 全量：240 题，离线规则模型
+    python legacy/system/run.py --limit 20   # 冒烟
+    python legacy/system/run.py --live       # 接 live 模型（需要 LLM_BASE_URL / LLM_API_KEY）
 
-Predictions are written to eval/预测.jsonl, then eval/judge.py scores them into
-eval/结果.csv. Exit code is non-zero if the judge fails, so CI/self-check can
+Predictions are written to legacy/eval/预测.jsonl, then legacy/eval/judge.py scores them into
+legacy/eval/结果.csv. Exit code is non-zero if the judge fails, so CI/self-check can
 gate on it.
 """
 from __future__ import annotations
@@ -50,14 +50,14 @@ def predict(item: dict, live: bool = False) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--questions", default=str(ROOT / "eval/题库.jsonl"))
-    ap.add_argument("--pred", default=str(ROOT / "eval/预测.jsonl"))
+    ap.add_argument("--pred", default=str(ROOT / "legacy/eval/预测.jsonl"))
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--live", action="store_true")
     args = ap.parse_args()
 
     qpath = Path(args.questions)
     if not qpath.exists():
-        print("题库不存在，先运行 python eval/build.py", file=sys.stderr)
+        print("题库不存在，先运行 python legacy/eval/build.py", file=sys.stderr)
         sys.exit(2)
 
     items = [json.loads(l) for l in qpath.read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -72,7 +72,7 @@ def main() -> None:
 
     import subprocess
 
-    rc = subprocess.call([sys.executable, str(ROOT / "eval/judge.py"), "--questions", str(qpath), "--pred", args.pred])
+    rc = subprocess.call([sys.executable, str(ROOT / "legacy/eval/judge.py"), "--questions", str(qpath), "--pred", args.pred])
     sys.exit(rc)
 
 

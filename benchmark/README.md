@@ -17,8 +17,12 @@ Design doc: https://claude.ai/artifact/QoFwWe8myuFowZheFMGdjW
 | `calibrate.py` | Sample 100 judged claims for teammates to label; Cohen's kappa judge vs people, people vs people, and judge vs a second model |
 | `llm.py` | DeepSeek client with an on-disk cache (`cache/`), so rescoring is free and repeatable |
 
-Needs: Python 3 standard library only, the CBDB snapshot at `../raw/cbdb/cbdb_work.sqlite3`
-(built by `../agent/prepare_db.py`), and `DEEPSEEK_API_KEY` in `../.env` (never commit it).
+Needs: Python 3 standard library only, `DEEPSEEK_API_KEY` in `benchmark/.env` (copy `.env.example`; never commit it).
+
+External dependencies are **not included in this repository**:
+
+- `../raw/cbdb/cbdb_work.sqlite3` — the CBDB snapshot used for gold facts and SQL replay. `systems/proto.py` defaults to this path (`--db` overrides it).
+- `../agent/agent.py` (with `../agent/prepare_db.py`) — the prototype agent adapter. `systems/proto.py` imports it and builds a lesson via `agent.build(request, db, out_dir)`; `--no-revise` keeps the first narration for the ablation. Without these files only the `nodb` baseline and the task/score/report tooling run.
 
 ## Interface a system must meet
 

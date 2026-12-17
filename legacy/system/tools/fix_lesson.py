@@ -8,7 +8,7 @@ Found while checking anchors against 宋史:
 """
 import json
 
-p = "system/data/lessons/yuefei.json"
+p = "legacy/system/data/lessons/yuefei.json"
 d = json.load(open(p, encoding="utf-8"))
 
 fix = {

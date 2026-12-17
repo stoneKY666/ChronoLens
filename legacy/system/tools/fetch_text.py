@@ -2,9 +2,9 @@
 """Download the source texts we cite, strip wiki markup, keep the plain text.
 
 Source: Chinese Wikisource (public-domain classical texts).
-Output: system/data/text/songshi_<juan>.txt
+Output: legacy/system/data/text/songshi_<juan>.txt
 
-Usage: python3 system/tools/fetch_text.py
+Usage: python3 legacy/system/tools/fetch_text.py
 """
 from __future__ import annotations
 
@@ -46,7 +46,7 @@ def clean(raw: str) -> str:
 
 
 def main() -> None:
-    out = Path("system/data/text")
+    out = Path("legacy/system/data/text")
     out.mkdir(parents=True, exist_ok=True)
     for juan, title in PAGES.items():
         try:
