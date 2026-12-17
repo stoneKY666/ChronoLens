@@ -1,0 +1,6 @@
+* -text
+*.html -diff
+*.min.js -diff
+*.png binary
+*.mp3 binary
+*.webp binary

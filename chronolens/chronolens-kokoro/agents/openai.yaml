@@ -1,0 +1,4 @@
+interface:
+  display_name: "史镜 · Kokoro 男声讲堂"
+  short_description: "用本地中文男声朗读文稿，接入免费模型改写史镜课程并同步三维沙盘"
+  default_prompt: "使用 $chronolens-kokoro 把这份讲稿做成中文男声旁白，并在有史镜课件时同步字幕和镜头。"

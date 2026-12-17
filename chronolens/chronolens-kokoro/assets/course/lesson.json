@@ -1,0 +1,2780 @@
+{
+  "meta": {
+    "title": "岳飞的北伐之路与风波亭之变",
+    "prompt": "给高中生讲 10 分钟岳飞的北伐之路与风波亭之变（1103–1142）",
+    "audience": "高中生",
+    "subject": "南宋",
+    "version": "1.0",
+    "durationMs": 600000,
+    "years": [
+      1103,
+      1142
+    ],
+    "bounds": [
+      106.8,
+      28.8,
+      123.2,
+      37.1
+    ],
+    "terrain": "terrain.webp",
+    "portraitSheet": "portraits.png",
+    "initialSegment": "seg_3_1",
+    "source": "《宋史》卷三百六十五·岳飞传",
+    "sourceUrl": "https://zh.wikisource.org/zh-hans/宋史/卷365",
+    "disclaimer": "按 CBDB 字段组织的教学样例，关联键均为本地编号。任官、事件与关系据史料整理，坐标取今地近似值。指数、权重及活跃区间为课程标注。",
+    "BIOG_MAIN": {
+      "c_personid": -1,
+      "c_name_chn": "岳飞",
+      "c_birthyear": 1103,
+      "c_deathyear": 1142,
+      "c_name": "Yue Fei"
+    },
+    "ALTNAME_DATA": {
+      "c_personid": -1,
+      "c_alt_name_chn": "鹏举"
+    },
+    "BIOG_ADDR_DATA": {
+      "c_personid": -1,
+      "c_addr_id": -1
+    },
+    "nativePlace": "相州汤阴",
+    "poems": [
+      {
+        "line": "三十功名尘与土，八千里路云和月。",
+        "title": "《满江红》· 传岳飞作"
+      },
+      {
+        "line": "欲将心事付瑶琴。知音少，弦断有谁听？",
+        "title": "《小重山》· 岳飞"
+      }
+    ],
+    "audio": "narration.mp3",
+    "scaleStops": [
+      [
+        1103,
+        0
+      ],
+      [
+        1122,
+        0.161
+      ],
+      [
+        1127,
+        0.26
+      ],
+      [
+        1134,
+        0.535
+      ],
+      [
+        1138,
+        0.73
+      ],
+      [
+        1140,
+        0.82
+      ],
+      [
+        1141,
+        0.94
+      ],
+      [
+        1142,
+        1
+      ]
+    ],
+    "mapLabels": [
+      [
+        "金",
+        0.62,
+        0.2,
+        0,
+        "#805a2f"
+      ],
+      [
+        "南 宋",
+        0.239,
+        0.815,
+        0,
+        "#366957"
+      ],
+      [
+        "黄 河",
+        0.3,
+        0.21,
+        0,
+        "#855f1b"
+      ],
+      [
+        "淮 河",
+        0.63,
+        0.555,
+        -10,
+        "#386b7a"
+      ],
+      [
+        "长 江",
+        0.65,
+        0.87,
+        -20,
+        "#386b7a"
+      ],
+      [
+        "东 海",
+        0.94,
+        0.51,
+        12,
+        "#59838a"
+      ]
+    ],
+    "regions": [
+      "金",
+      "南 宋"
+    ],
+    "compactTicks": [
+      1103,
+      1122,
+      1127,
+      1134,
+      1140,
+      1142
+    ],
+    "ticks": [
+      1103,
+      1112,
+      1122,
+      1127,
+      1130,
+      1134,
+      1136,
+      1138,
+      1140,
+      1142
+    ]
+  },
+  "visualEncodingGuide": {
+    "colors": {
+      "blue": "#0072B2",
+      "orange": "#D55E00",
+      "green": "#009E73",
+      "gray": "#7F8C8D"
+    },
+    "map": [
+      [
+        "ADDR_CODES.x_coord / y_coord",
+        "经纬度决定地点位置"
+      ],
+      [
+        "POSTING_DATA.c_posting_id",
+        "连接任官、地点与课程事件"
+      ],
+      [
+        "routes.type / year",
+        "蓝色实线向前，橙色虚线班师。灰色点线为早年足迹"
+      ],
+      [
+        "时间与地理",
+        "地貌采用现代高程。黄河南流、和议分界及行军方向为示意，路线跨越不同年份，非逐日行程。"
+      ]
+    ],
+    "timeline": [
+      [
+        "timelineEvents.year / order",
+        "横轴按年分段，放大 1127 年后及 1140 年内的事件"
+      ],
+      [
+        "MACRO_HISTORY.start / end",
+        "背景带按时间排列，密集事件以短标签显示"
+      ],
+      [
+        "index ∈ [−5, +5]",
+        "纵轴为教学合成的战功与官阶指数，阶梯表示状态延续"
+      ],
+      [
+        "color / shape",
+        "蓝圆为捷报，橙菱为变故，绿方为军纪，灰圆为早年。拖选年份，双击清除。"
+      ]
+    ],
+    "network": [
+      [
+        "BIOG_MAIN.c_personid",
+        "头像对应人物，图像为 AI 示意"
+      ],
+      [
+        "ASSOC_DATA / KIN_DATA",
+        "实线为师友、亲属与同袍，虚线为朝廷关系"
+      ],
+      [
+        "weight / activeYears",
+        "头像大小表示叙事权重，按活跃年份筛选。虚线不表示所有君臣都是政敌。"
+      ]
+    ],
+    "inspector": [
+      [
+        "recordId",
+        "本地演示记录的关联键"
+      ],
+      [
+        "eventIds / personIds",
+        "点击地点、人物或事件查看史料依据与关联年份"
+      ],
+      [
+        "资料层级",
+        "《宋史》、后世文学与课堂解读分开标记。"
+      ]
+    ],
+    "acts": [
+      [
+        "narrationSegments.durationMs",
+        "逐句定位课程进度"
+      ],
+      [
+        "cameraAction / highlightEventIds",
+        "聚焦地图与生平事件"
+      ],
+      [
+        "highlightPersonIds / citation",
+        "点亮人物并提供可查的教学记录"
+      ]
+    ]
+  },
+  "macroHistory": [
+    {
+      "id": "macro_0",
+      "start": 1126,
+      "end": 1127,
+      "name": "靖康之变",
+      "description": "金军攻破汴京，徽、钦二帝北迁。赵构即位，南宋建立。",
+      "color": "orange",
+      "abbr": "靖康之变",
+      "compact": "靖康"
+    },
+    {
+      "id": "macro_1",
+      "start": 1129,
+      "end": 1129,
+      "name": "苗刘兵变",
+      "description": "苗傅、刘正彦在杭州发动兵变，高宗一度退位。",
+      "color": "orange",
+      "abbr": "苗刘兵变",
+      "compact": "兵变"
+    },
+    {
+      "id": "macro_2",
+      "start": 1131,
+      "end": 1131,
+      "name": "秦桧拜相",
+      "description": "秦桧首次出任宰相，和战之议在朝中反复。",
+      "color": "gray",
+      "abbr": "秦桧拜相",
+      "compact": "拜相"
+    },
+    {
+      "id": "macro_3",
+      "start": 1134,
+      "end": 1136,
+      "name": "襄汉北伐",
+      "description": "岳飞经营襄汉，以鄂州为后方，多次向北推进。",
+      "color": "blue",
+      "abbr": "襄汉北伐",
+      "compact": "襄汉"
+    },
+    {
+      "id": "macro_4",
+      "start": 1138,
+      "end": 1140,
+      "name": "绍兴和议谈判",
+      "description": "宋金一度议和，金军于绍兴十年再度南下，宋军多路反击。",
+      "color": "orange",
+      "abbr": "和议谈判",
+      "compact": "议和"
+    },
+    {
+      "id": "macro_5",
+      "start": 1140,
+      "end": 1140,
+      "name": "全面北伐",
+      "description": "绍兴十年，岳家军进军中原，郾城、颍昌相继告捷。",
+      "color": "blue",
+      "abbr": "北伐",
+      "compact": "北伐"
+    },
+    {
+      "id": "macro_6",
+      "start": 1140,
+      "end": 1140,
+      "name": "金牌召回",
+      "description": "《宋史》叙述岳飞接到十二道金字牌后班师。",
+      "color": "orange",
+      "abbr": "召回",
+      "compact": "召回"
+    },
+    {
+      "id": "macro_7",
+      "start": 1141,
+      "end": 1142,
+      "name": "和议定局",
+      "description": "绍兴十一年宋金议定和约，东段大体以淮水为界，次年履行。",
+      "color": "orange",
+      "abbr": "和议",
+      "compact": "定局"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_tangyin",
+      "name": "汤阴",
+      "modern": "河南安阳",
+      "labelOffset": [
+        12,
+        -5
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -1,
+        "c_name_chn": "汤阴",
+        "x_coord": 114.36,
+        "y_coord": 35.92
+      },
+      "neutral": true,
+      "pulse": false
+    },
+    {
+      "id": "loc_kaifeng",
+      "name": "汴京",
+      "modern": "河南开封",
+      "labelOffset": [
+        -12,
+        -12
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -2,
+        "c_name_chn": "汴京",
+        "x_coord": 114.31,
+        "y_coord": 34.8
+      },
+      "neutral": true,
+      "pulse": false
+    },
+    {
+      "id": "loc_jiankang",
+      "name": "建康",
+      "modern": "江苏南京",
+      "labelOffset": [
+        11,
+        -9
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -3,
+        "c_name_chn": "建康",
+        "x_coord": 118.79,
+        "y_coord": 32.06
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_ezhou",
+      "name": "鄂州",
+      "modern": "湖北武汉",
+      "labelOffset": [
+        -13,
+        21
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -4,
+        "c_name_chn": "鄂州",
+        "x_coord": 114.3,
+        "y_coord": 30.55
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_xiangyang",
+      "name": "襄阳",
+      "modern": "湖北襄阳",
+      "labelOffset": [
+        -11,
+        19
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -5,
+        "c_name_chn": "襄阳",
+        "x_coord": 112.14,
+        "y_coord": 32.04
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_shangzhou",
+      "name": "商州",
+      "modern": "陕西商洛",
+      "labelOffset": [
+        -12,
+        -5
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -6,
+        "c_name_chn": "商州",
+        "x_coord": 109.94,
+        "y_coord": 33.87
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_caizhou",
+      "name": "蔡州",
+      "modern": "河南汝南",
+      "labelOffset": [
+        11,
+        10
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -7,
+        "c_name_chn": "蔡州",
+        "x_coord": 114.36,
+        "y_coord": 33
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_yancheng",
+      "name": "郾城",
+      "modern": "河南漯河",
+      "labelOffset": [
+        -15,
+        -9
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -8,
+        "c_name_chn": "郾城",
+        "x_coord": 114,
+        "y_coord": 33.59
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_zhuxian",
+      "name": "朱仙镇",
+      "modern": "河南开封",
+      "labelOffset": [
+        14,
+        11
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -9,
+        "c_name_chn": "朱仙镇",
+        "x_coord": 114.27,
+        "y_coord": 34.55
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_linan",
+      "name": "临安",
+      "modern": "浙江杭州",
+      "labelOffset": [
+        13,
+        6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -10,
+        "c_name_chn": "临安",
+        "x_coord": 120.16,
+        "y_coord": 30.26
+      },
+      "neutral": false,
+      "pulse": true
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "evt_1103_birth",
+      "year": 1103,
+      "order": 0,
+      "name": "汤阴出生",
+      "locationId": "loc_tangyin",
+      "index": 0,
+      "color": "gray",
+      "office": "布衣",
+      "description": "岳飞字鹏举，生于相州汤阴，少年喜读兵书。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -101
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_firstyear": 1103,
+          "c_office_id": null
+        },
+        "officeLabel": "布衣"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1122_army",
+      "year": 1122,
+      "order": 1,
+      "name": "应募从军",
+      "locationId": "loc_tangyin",
+      "index": 1,
+      "color": "gray",
+      "office": "应募军士",
+      "description": "岳飞青年时应募。地图以故里标示从军阶段，招募地为真定。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -102
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_firstyear": 1122,
+          "c_office_id": null
+        },
+        "officeLabel": "应募军士"
+      },
+      "xOffset": 0,
+      "annotation": [
+        "从军",
+        0,
+        -14
+      ]
+    },
+    {
+      "id": "evt_1127_mentor",
+      "year": 1127,
+      "order": 2,
+      "name": "宗泽赏识",
+      "locationId": "loc_kaifeng",
+      "index": 2,
+      "color": "blue",
+      "office": "统制",
+      "description": "宗泽留守东京，赞赏岳飞的才略，并传授阵图。",
+      "personIds": [
+        "person_zongze",
+        "person_zhaogou"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -103
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_firstyear": 1127,
+          "c_office_id": null
+        },
+        "officeLabel": "统制"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1129_retreat",
+      "year": 1129,
+      "order": 3,
+      "name": "江防失守",
+      "locationId": "loc_jiankang",
+      "index": -1,
+      "color": "orange",
+      "office": "统制",
+      "description": "杜充所部溃散，建康失守。岳飞收拢散兵，继续抗金。",
+      "personIds": [
+        "person_hanshizhong"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -104
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_firstyear": 1129,
+          "c_office_id": null
+        },
+        "officeLabel": "统制"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1130_jiankang",
+      "year": 1130,
+      "order": 4,
+      "name": "收复建康",
+      "locationId": "loc_jiankang",
+      "index": 2,
+      "color": "blue",
+      "office": "通泰镇抚使（战后）",
+      "description": "金军北返，岳飞在牛头山等地作战，收复建康。",
+      "personIds": [
+        "person_hanshizhong",
+        "person_zhangxian"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -105
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_firstyear": 1130,
+          "c_office_id": null
+        },
+        "officeLabel": "通泰镇抚使（战后）"
+      },
+      "xOffset": 0,
+      "annotation": [
+        "收复建康",
+        -8,
+        -14
+      ]
+    },
+    {
+      "id": "evt_1134_base",
+      "year": 1134,
+      "order": 5,
+      "name": "出师鄂州",
+      "locationId": "loc_ezhou",
+      "index": 2,
+      "color": "blue",
+      "office": "荆南等州制置使",
+      "description": "由鄂州渡江，向襄汉推进。鄂州治所在今天的武汉武昌一带。",
+      "personIds": [
+        "person_yueyun",
+        "person_zhangxian",
+        "person_niugao"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -106
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_addr_id": -4
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_firstyear": 1134,
+          "c_office_id": null
+        },
+        "officeLabel": "荆南等州制置使"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1134_xiangyang",
+      "year": 1134,
+      "order": 6,
+      "name": "收复襄汉六郡",
+      "locationId": "loc_xiangyang",
+      "index": 3,
+      "color": "blue",
+      "office": "清远军节度使（战后）",
+      "description": "第一次北伐收复襄阳、唐、邓、随、郢和信阳军，打通通往中原的门户。",
+      "personIds": [
+        "person_zhangxian",
+        "person_yueyun",
+        "person_niugao",
+        "person_zhaogou"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -107
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_addr_id": -5
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_firstyear": 1134,
+          "c_office_id": null
+        },
+        "officeLabel": "清远军节度使（战后）"
+      },
+      "xOffset": 0.03,
+      "annotation": [
+        "襄汉六郡",
+        -5,
+        -15
+      ]
+    },
+    {
+      "id": "evt_1135_discipline",
+      "year": 1135,
+      "order": 7,
+      "name": "岳家军军纪",
+      "locationId": "loc_ezhou",
+      "index": 3,
+      "color": "green",
+      "office": "清远军节度使",
+      "description": "《宋史》载岳家军以严明军纪著称。此处借驻军阶段讲述，不指定军号形成之年。",
+      "personIds": [
+        "person_yueyun",
+        "person_zhangxian",
+        "person_niugao"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -108
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_addr_id": -4
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_firstyear": 1135,
+          "c_office_id": null
+        },
+        "officeLabel": "清远军节度使"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1136_shangzhou",
+      "year": 1136,
+      "order": 8,
+      "name": "进取商虢",
+      "locationId": "loc_shangzhou",
+      "index": 4,
+      "color": "blue",
+      "office": "京西南路等路宣抚副使",
+      "description": "第二次北伐，岳飞派部将进取商、虢等地。后勤不继，难以久守。",
+      "personIds": [
+        "person_zhangxian",
+        "person_niugao"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -109
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_addr_id": -6
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_firstyear": 1136,
+          "c_office_id": null
+        },
+        "officeLabel": "京西南路等路宣抚副使"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1136_caizhou",
+      "year": 1136,
+      "order": 9,
+      "name": "冬季再出师",
+      "locationId": "loc_caizhou",
+      "index": 3,
+      "color": "blue",
+      "office": "宣抚副使",
+      "description": "第三次北伐，宋军在蔡州等地展开反击，牵制伪齐军。",
+      "personIds": [
+        "person_niugao",
+        "person_zhangxian"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -110
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_addr_id": -7
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_firstyear": 1136,
+          "c_office_id": null
+        },
+        "officeLabel": "宣抚副使"
+      },
+      "xOffset": 0.035
+    },
+    {
+      "id": "evt_1138_peace",
+      "year": 1138,
+      "order": 10,
+      "name": "和议再起",
+      "locationId": "loc_linan",
+      "index": 2,
+      "color": "orange",
+      "office": "湖北京西宣抚使",
+      "description": "秦桧再次拜相，宋金议和。岳飞对和约能否长久抱有疑虑。",
+      "personIds": [
+        "person_qinhui",
+        "person_zhaogou"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -111
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_addr_id": -10
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_firstyear": 1138,
+          "c_office_id": null
+        },
+        "officeLabel": "湖北京西宣抚使"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1140_yancheng",
+      "year": 1140,
+      "order": 11,
+      "name": "郾城大捷",
+      "locationId": "loc_yancheng",
+      "index": 5,
+      "color": "blue",
+      "office": "少保、河南北诸路招讨使",
+      "description": "绍兴十年七月，岳飞在郾城击退完颜宗弼所率金军。岳云随后驰援颍昌。",
+      "personIds": [
+        "person_yueyun",
+        "person_zhangxian",
+        "person_niugao",
+        "person_hanshizhong"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -112
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_addr_id": -8
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_firstyear": 1140,
+          "c_office_id": null
+        },
+        "officeLabel": "少保、河南北诸路招讨使"
+      },
+      "xOffset": 0,
+      "annotation": [
+        "郾城大捷",
+        0,
+        -15
+      ]
+    },
+    {
+      "id": "evt_1140_zhuxian",
+      "year": 1140,
+      "order": 12,
+      "name": "进抵朱仙镇",
+      "locationId": "loc_zhuxian",
+      "index": 5,
+      "color": "blue",
+      "office": "河南北诸路招讨使",
+      "description": "《宋史》叙及进军朱仙镇，距汴京四十五里。进军规模与战斗细节有争议。",
+      "personIds": [
+        "person_yueyun",
+        "person_zhangxian",
+        "person_niugao"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -113
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_addr_id": -9
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_firstyear": 1140,
+          "c_office_id": null
+        },
+        "officeLabel": "河南北诸路招讨使"
+      },
+      "xOffset": 0.031
+    },
+    {
+      "id": "evt_1140_gold_plaques",
+      "year": 1140,
+      "order": 13,
+      "name": "十二道金牌",
+      "locationId": "loc_zhuxian",
+      "index": -1,
+      "color": "orange",
+      "office": "河南北诸路招讨使",
+      "description": "据《宋史》，岳飞一日奉十二金字牌。多路友军已撤，前线面临孤军深入的风险。",
+      "personIds": [
+        "person_zhaogou",
+        "person_qinhui"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -114
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_addr_id": -9
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_firstyear": 1140,
+          "c_office_id": null
+        },
+        "officeLabel": "河南北诸路招讨使"
+      },
+      "xOffset": 0.066,
+      "annotation": [
+        "奉诏班师",
+        -41,
+        17
+      ]
+    },
+    {
+      "id": "evt_1141_dismiss",
+      "year": 1141,
+      "order": 14,
+      "name": "解除兵权",
+      "locationId": "loc_linan",
+      "index": -3,
+      "color": "orange",
+      "office": "枢密副使，后罢",
+      "description": "岳飞、韩世忠等入枢府，脱离一线军队。岳飞随后被罢职、收押。",
+      "personIds": [
+        "person_zhaogou",
+        "person_qinhui",
+        "person_hanshizhong",
+        "person_moqixie",
+        "person_zhangxian",
+        "person_yueyun"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -115
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_addr_id": -10
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_firstyear": 1141,
+          "c_office_id": null
+        },
+        "officeLabel": "枢密副使，后罢"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1142_death",
+      "year": 1142,
+      "order": 15,
+      "name": "风波亭之变",
+      "locationId": "loc_linan",
+      "index": -5,
+      "color": "orange",
+      "office": "下狱后遇害",
+      "description": "绍兴十一年十二月二十九日（公元 1142 年 1 月 27 日），岳飞在临安狱中遇害。风波亭是后世通行的叙事称谓。",
+      "personIds": [
+        "person_zhaogou",
+        "person_qinhui",
+        "person_hanshizhong",
+        "person_moqixie",
+        "person_yueyun",
+        "person_zhangxian"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -116
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_addr_id": -10
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_firstyear": 1142,
+          "c_office_id": null
+        },
+        "officeLabel": "下狱后遇害"
+      },
+      "xOffset": 0,
+      "annotation": [
+        "临安遇害",
+        -42,
+        4
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "from": "loc_tangyin",
+      "to": "loc_kaifeng",
+      "eventId": "evt_1127_mentor",
+      "type": "early",
+      "bend": 0.1
+    },
+    {
+      "id": "r1",
+      "from": "loc_kaifeng",
+      "to": "loc_jiankang",
+      "eventId": "evt_1129_retreat",
+      "type": "early",
+      "bend": 0.32
+    },
+    {
+      "id": "r2",
+      "from": "loc_jiankang",
+      "to": "loc_ezhou",
+      "eventId": "evt_1134_base",
+      "type": "transfer",
+      "bend": -0.32
+    },
+    {
+      "id": "r3",
+      "from": "loc_ezhou",
+      "to": "loc_xiangyang",
+      "eventId": "evt_1134_xiangyang",
+      "type": "advance",
+      "bend": 0.27
+    },
+    {
+      "id": "r4",
+      "from": "loc_xiangyang",
+      "to": "loc_shangzhou",
+      "eventId": "evt_1136_shangzhou",
+      "type": "advance",
+      "bend": -0.14
+    },
+    {
+      "id": "r5",
+      "from": "loc_xiangyang",
+      "to": "loc_caizhou",
+      "eventId": "evt_1136_caizhou",
+      "type": "advance",
+      "bend": 0.22
+    },
+    {
+      "id": "r6",
+      "from": "loc_xiangyang",
+      "to": "loc_yancheng",
+      "eventId": "evt_1140_yancheng",
+      "type": "advance",
+      "bend": -0.24
+    },
+    {
+      "id": "r7",
+      "from": "loc_yancheng",
+      "to": "loc_zhuxian",
+      "eventId": "evt_1140_zhuxian",
+      "type": "advance",
+      "bend": 0.06
+    },
+    {
+      "id": "r8",
+      "from": "loc_zhuxian",
+      "to": "loc_linan",
+      "eventId": "evt_1140_gold_plaques",
+      "type": "return",
+      "bend": -0.35
+    }
+  ],
+  "socialNetwork": {
+    "nodes": [
+      {
+        "id": "person_yuefei",
+        "c_personid": -1,
+        "name": "岳飞",
+        "role": "南宋抗金名将",
+        "weight": 10,
+        "color": "ink",
+        "activeYears": [
+          1103,
+          1142
+        ],
+        "sprite": 0,
+        "description": "岳飞率岳家军收复襄汉六郡，绍兴十年进军中原。奉诏班师后，蒙冤遇害于临安。",
+        "slot": 0
+      },
+      {
+        "id": "person_zongze",
+        "c_personid": -2,
+        "name": "宗泽",
+        "role": "恩师伯乐",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1127,
+          1128
+        ],
+        "sprite": 1,
+        "description": "宗泽在东京留守任上赏识岳飞。两人谈论阵图，岳飞主张临阵应变，宗泽赞同他的见解。",
+        "slot": 1
+      },
+      {
+        "id": "person_yueyun",
+        "c_personid": -3,
+        "name": "岳云",
+        "role": "父子",
+        "weight": 7,
+        "color": "blue",
+        "activeYears": [
+          1119,
+          1142
+        ],
+        "sprite": 2,
+        "description": "岳云少年从军，随张宪作战。襄汉之役屡立战功，后驰援颍昌，最终与父亲同遭冤狱。",
+        "slot": 8
+      },
+      {
+        "id": "person_zhangxian",
+        "c_personid": -4,
+        "name": "张宪",
+        "role": "岳家军部将",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1130,
+          1142
+        ],
+        "sprite": 3,
+        "description": "张宪是岳飞倚重的部将，参与襄汉与中原作战。所谓谋还兵权的指控牵连岳飞父子。",
+        "slot": 6
+      },
+      {
+        "id": "person_niugao",
+        "c_personid": -5,
+        "name": "牛皋",
+        "role": "岳家军部将",
+        "weight": 4,
+        "color": "blue",
+        "activeYears": [
+          1134,
+          1141
+        ],
+        "sprite": 4,
+        "description": "牛皋归入岳飞麾下，参与襄汉战事。绍兴十年，他与其他将领分进合击，响应中原攻势。",
+        "slot": 5
+      },
+      {
+        "id": "person_hanshizhong",
+        "c_personid": -6,
+        "name": "韩世忠",
+        "role": "抗金同袍",
+        "weight": 6,
+        "color": "blue",
+        "activeYears": [
+          1129,
+          1142
+        ],
+        "sprite": 5,
+        "description": "岳飞曾驰书示警，帮助韩世忠自明。岳飞案将定时，韩世忠当面质问秦桧：“莫须有”三字，何以服天下？",
+        "slot": 7
+      },
+      {
+        "id": "person_zhaogou",
+        "c_personid": -7,
+        "name": "赵构",
+        "role": "宋高宗 · 君臣",
+        "weight": 8,
+        "color": "orange",
+        "activeYears": [
+          1127,
+          1142
+        ],
+        "sprite": 6,
+        "description": "高宗赵构曾褒奖岳飞，也在绍兴十年下令班师。朝廷希望结束长期战争，次年收回诸将兵权。",
+        "slot": 2
+      },
+      {
+        "id": "person_qinhui",
+        "c_personid": -8,
+        "name": "秦桧",
+        "role": "主和宰相",
+        "weight": 7,
+        "color": "orange",
+        "activeYears": [
+          1138,
+          1142
+        ],
+        "sprite": 7,
+        "description": "秦桧主导和议，与坚持恢复中原的岳飞政见相左。韩世忠追问案情时，他以“莫须有”作答。",
+        "slot": 3
+      },
+      {
+        "id": "person_moqixie",
+        "c_personid": -9,
+        "name": "万俟卨",
+        "role": "弹劾与审讯",
+        "weight": 4,
+        "color": "orange",
+        "activeYears": [
+          1141,
+          1142
+        ],
+        "sprite": 8,
+        "description": "万俟卨（读作 mò qí xiè）参与弹劾岳飞，继何铸之后审理此案。传记记述他罗织罪名的过程。",
+        "slot": 4
+      }
+    ],
+    "edges": [
+      {
+        "source": "person_yuefei",
+        "target": "person_zongze",
+        "type": "恩师伯乐",
+        "activeYears": [
+          1127,
+          1128
+        ],
+        "eventIds": [
+          "evt_1127_mentor"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -2,
+            "c_assoc_code": null,
+            "c_assoc_year": 1127
+          }
+        }
+      },
+      {
+        "source": "person_yuefei",
+        "target": "person_yueyun",
+        "type": "父子",
+        "activeYears": [
+          1119,
+          1142
+        ],
+        "eventIds": [
+          "evt_1134_base",
+          "evt_1134_xiangyang",
+          "evt_1135_discipline",
+          "evt_1140_yancheng",
+          "evt_1140_zhuxian",
+          "evt_1141_dismiss",
+          "evt_1142_death"
+        ],
+        "record": {
+          "KIN_DATA": {
+            "c_personid": -1,
+            "c_kin_id": -3,
+            "c_kin_code": null
+          }
+        }
+      },
+      {
+        "source": "person_yuefei",
+        "target": "person_zhangxian",
+        "type": "岳家军部将",
+        "activeYears": [
+          1130,
+          1142
+        ],
+        "eventIds": [
+          "evt_1130_jiankang",
+          "evt_1134_base",
+          "evt_1134_xiangyang",
+          "evt_1135_discipline",
+          "evt_1136_shangzhou",
+          "evt_1136_caizhou",
+          "evt_1140_yancheng",
+          "evt_1140_zhuxian",
+          "evt_1141_dismiss",
+          "evt_1142_death"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -4,
+            "c_assoc_code": null,
+            "c_assoc_year": 1130
+          }
+        }
+      },
+      {
+        "source": "person_yuefei",
+        "target": "person_niugao",
+        "type": "岳家军部将",
+        "activeYears": [
+          1134,
+          1141
+        ],
+        "eventIds": [
+          "evt_1134_base",
+          "evt_1134_xiangyang",
+          "evt_1135_discipline",
+          "evt_1136_shangzhou",
+          "evt_1136_caizhou",
+          "evt_1140_yancheng",
+          "evt_1140_zhuxian"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -5,
+            "c_assoc_code": null,
+            "c_assoc_year": 1134
+          }
+        }
+      },
+      {
+        "source": "person_yuefei",
+        "target": "person_hanshizhong",
+        "type": "抗金同袍",
+        "activeYears": [
+          1129,
+          1142
+        ],
+        "eventIds": [
+          "evt_1129_retreat",
+          "evt_1130_jiankang",
+          "evt_1140_yancheng",
+          "evt_1141_dismiss",
+          "evt_1142_death"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -6,
+            "c_assoc_code": null,
+            "c_assoc_year": 1129
+          }
+        }
+      },
+      {
+        "source": "person_yuefei",
+        "target": "person_zhaogou",
+        "type": "宋高宗 · 君臣",
+        "activeYears": [
+          1127,
+          1142
+        ],
+        "eventIds": [
+          "evt_1127_mentor",
+          "evt_1134_xiangyang",
+          "evt_1138_peace",
+          "evt_1140_gold_plaques",
+          "evt_1141_dismiss",
+          "evt_1142_death"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -7,
+            "c_assoc_code": null,
+            "c_assoc_year": 1127
+          }
+        }
+      },
+      {
+        "source": "person_yuefei",
+        "target": "person_qinhui",
+        "type": "主和宰相",
+        "activeYears": [
+          1138,
+          1142
+        ],
+        "eventIds": [
+          "evt_1138_peace",
+          "evt_1140_gold_plaques",
+          "evt_1141_dismiss",
+          "evt_1142_death"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -8,
+            "c_assoc_code": null,
+            "c_assoc_year": 1138
+          }
+        }
+      },
+      {
+        "source": "person_yuefei",
+        "target": "person_moqixie",
+        "type": "弹劾与审讯",
+        "activeYears": [
+          1141,
+          1142
+        ],
+        "eventIds": [
+          "evt_1141_dismiss",
+          "evt_1142_death"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -9,
+            "c_assoc_code": null,
+            "c_assoc_year": 1141
+          }
+        }
+      }
+    ]
+  },
+  "acts": [
+    {
+      "id": "act_1",
+      "title": "精忠报国与《满江红》",
+      "category": "导入",
+      "fullTitle": "精忠报国与《满江红》",
+      "narrationSegments": [
+        {
+          "id": "seg_1_1",
+          "text": "三十功名尘与土，八千里路云和月。读到这两句词，你眼前出现的是怎样一位将军？",
+          "durationMs": 10694,
+          "cameraAction": {
+            "focusLocationId": "loc_tangyin",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1103_birth"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei"
+          ],
+          "citation": {
+            "source": "文学导入 · 《满江红·怒发冲冠》",
+            "recordId": "DEMO BIOG -1",
+            "rawFact": "传统署名岳飞，作者存疑。此处以词作引题，人物身份参见《宋史·岳飞传》。"
+          }
+        },
+        {
+          "id": "seg_1_2",
+          "text": "我们常借《满江红》认识岳飞。词的作者尚有争议，今天先把它当作后人记忆中的一幅画像。",
+          "durationMs": 10121,
+          "cameraAction": {
+            "focusLocationId": "loc_tangyin",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1103_birth"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei"
+          ],
+          "citation": {
+            "source": "文学导入 · 《满江红·怒发冲冠》",
+            "recordId": "DEMO BIOG -1",
+            "rawFact": "传统署名岳飞，作者存疑。此处以词作引题，人物身份参见《宋史·岳飞传》。"
+          }
+        },
+        {
+          "id": "seg_1_3",
+          "text": "看地图，蓝色箭头从长江流域伸向北方，最远处已经接近北宋旧都汴京。",
+          "durationMs": 8308,
+          "cameraAction": {
+            "focusLocationId": "loc_yancheng",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1140_yancheng"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun",
+            "person_zhangxian",
+            "person_niugao",
+            "person_hanshizhong"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_yancheng",
+            "rawFact": "绍兴十年七月，岳飞在郾城击退完颜宗弼所率金军。岳云随后驰援颍昌。"
+          }
+        },
+        {
+          "id": "seg_1_4",
+          "text": "可是橙色的虚线又折向南方。打了胜仗的军队，为什么突然要走回头路？",
+          "durationMs": 9077,
+          "cameraAction": {
+            "focusLocationId": "loc_zhuxian",
+            "zoom": 1
+          },
+          "highlightEventIds": [
+            "evt_1140_gold_plaques"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_gold_plaques",
+            "rawFact": "据《宋史》，岳飞一日奉十二金字牌。多路友军已撤，前线面临孤军深入的风险。"
+          }
+        },
+        {
+          "id": "seg_1_5",
+          "text": "把时钟拨回公元一一〇三年。岳飞字鹏举，出生在相州汤阴，也就是今天河南省的北部。",
+          "durationMs": 10832,
+          "cameraAction": {
+            "focusLocationId": "loc_tangyin",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1103_birth"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei"
+          ],
+          "citation": {
+            "source": "BIOG_MAIN · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO BIOG -1",
+            "rawFact": "岳飞字鹏举，生于相州汤阴，少年喜读兵书。"
+          }
+        },
+        {
+          "id": "seg_1_6",
+          "text": "青年岳飞应募从军。那时他还不知道，过不了几年，自己的故乡就要陷入战乱。",
+          "durationMs": 9689,
+          "cameraAction": {
+            "focusLocationId": "loc_tangyin",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1122_army"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1122_army",
+            "rawFact": "岳飞青年时应募。地图以故里标示从军阶段，招募地为真定。"
+          }
+        },
+        {
+          "id": "seg_1_7",
+          "text": "一一二七年，金军攻破汴京，徽钦二帝被掳北去。赵构在应天府即位，南宋由此开始。",
+          "durationMs": 10904,
+          "cameraAction": {
+            "focusLocationId": "loc_kaifeng",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1127_mentor"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zongze",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1127_mentor",
+            "rawFact": "宗泽留守东京，赞赏岳飞的才略，并传授阵图。"
+          }
+        },
+        {
+          "id": "seg_1_8",
+          "text": "从此，回到北方有了两层含义。对朝廷，那是恢复失地，对许多离乡的人，那也是回家。",
+          "durationMs": 10204,
+          "cameraAction": {
+            "focusLocationId": "loc_kaifeng",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1127_mentor"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zongze",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1127_mentor",
+            "rawFact": "宗泽留守东京，赞赏岳飞的才略，并传授阵图。"
+          }
+        },
+        {
+          "id": "seg_1_9",
+          "text": "人们常说精忠报国，《宋史》记下的背上刺字却是尽忠报国。一个字的差别，提醒我们要辨认故事的出处。",
+          "durationMs": 13067,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1142_death"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui",
+            "person_hanshizhong",
+            "person_moqixie",
+            "person_yueyun",
+            "person_zhangxian"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1142_death",
+            "rawFact": "《宋史·岳飞传》叙何铸审讯，记背上刺字为“尽忠报国”。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "title": "四次北伐与中原战线",
+      "category": "足迹",
+      "fullTitle": "四次北伐：从收复建康到直抵朱仙镇",
+      "narrationSegments": [
+        {
+          "id": "seg_2_1",
+          "text": "先看汴京。留守东京的宗泽很赏识岳飞，还把阵图传给他。岳飞则认为，临阵时必须根据实际情形作判断。",
+          "durationMs": 12943,
+          "cameraAction": {
+            "focusLocationId": "loc_kaifeng",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1127_mentor"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zongze",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1127_mentor",
+            "rawFact": "宗泽留守东京，赞赏岳飞的才略，并传授阵图。"
+          }
+        },
+        {
+          "id": "seg_2_2",
+          "text": "金军继续南下，江防失守。今天的南京，当时叫建康，是长江下游的一处要地。",
+          "durationMs": 10296,
+          "cameraAction": {
+            "focusLocationId": "loc_jiankang",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1129_retreat"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_hanshizhong"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1129_retreat",
+            "rawFact": "杜充所部溃散，建康失守。岳飞收拢散兵，继续抗金。"
+          }
+        },
+        {
+          "id": "seg_2_3",
+          "text": "一一三〇年，趁金军北返，岳飞在建康附近组织反击，收复了这座城。这是四次北伐之前的重要一战。",
+          "durationMs": 12645,
+          "cameraAction": {
+            "focusLocationId": "loc_jiankang",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1130_jiankang"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_hanshizhong",
+            "person_zhangxian"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1130_jiankang",
+            "rawFact": "金军北返，岳飞在牛头山等地作战，收复建康。"
+          }
+        },
+        {
+          "id": "seg_2_4",
+          "text": "接下来沿长江向西，找到鄂州。宋代鄂州的治所在今天武汉的武昌一带，这里成了岳家军的重要后方。",
+          "durationMs": 11759,
+          "cameraAction": {
+            "focusLocationId": "loc_ezhou",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1134_base"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun",
+            "person_zhangxian",
+            "person_niugao"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1134_base",
+            "rawFact": "由鄂州渡江，向襄汉推进。鄂州治所在今天的武汉武昌一带。"
+          }
+        },
+        {
+          "id": "seg_2_5",
+          "text": "从鄂州循汉水向西北，就能到达襄阳。试着用手指在地图上走一遍，看看这条通道连接了哪两片平原。",
+          "durationMs": 12130,
+          "cameraAction": {
+            "focusLocationId": "loc_xiangyang",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1134_xiangyang"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhangxian",
+            "person_yueyun",
+            "person_niugao",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1134_xiangyang",
+            "rawFact": "第一次北伐收复襄阳、唐、邓、随、郢和信阳军，打通通往中原的门户。"
+          }
+        },
+        {
+          "id": "seg_2_6",
+          "text": "绍兴四年，也就是一一三四年，第一次北伐收复了襄阳、唐州、邓州、随州、郢州和信阳军，合称襄汉六郡。",
+          "durationMs": 12397,
+          "cameraAction": {
+            "focusLocationId": "loc_xiangyang",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1134_xiangyang"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhangxian",
+            "person_yueyun",
+            "person_niugao",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1134_xiangyang",
+            "rawFact": "第一次北伐收复襄阳、唐、邓、随、郢和信阳军，打通通往中原的门户。"
+          }
+        },
+        {
+          "id": "seg_2_7",
+          "text": "襄阳向南可以接应长江，向北穿过南阳盆地就能进入中原。守住这里，下一次进军才有可靠的落脚点。",
+          "durationMs": 11501,
+          "cameraAction": {
+            "focusLocationId": "loc_xiangyang",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1134_xiangyang"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhangxian",
+            "person_yueyun",
+            "person_niugao",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1134_xiangyang",
+            "rawFact": "第一次北伐收复襄阳、唐、邓、随、郢和信阳军，打通通往中原的门户。"
+          }
+        },
+        {
+          "id": "seg_2_8",
+          "text": "一支军队要在当地站稳脚跟，还要处理好与百姓的关系。岳家军有一句军号，冻死不拆屋，饿死不掳掠。",
+          "durationMs": 12294,
+          "cameraAction": {
+            "focusLocationId": "loc_ezhou",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1135_discipline"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun",
+            "person_zhangxian",
+            "person_niugao"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1135_discipline",
+            "rawFact": "《宋史》载岳家军以严明军纪著称。此处借驻军阶段讲述，不指定军号形成之年。"
+          }
+        },
+        {
+          "id": "seg_2_9",
+          "text": "一一三六年夏秋，第二次北伐展开。请看西北方向，岳飞派部将向商州、虢州等地推进。",
+          "durationMs": 11048,
+          "cameraAction": {
+            "focusLocationId": "loc_shangzhou",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1136_shangzhou"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhangxian",
+            "person_niugao"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1136_shangzhou",
+            "rawFact": "第二次北伐，岳飞派部将进取商、虢等地。后勤不继，难以久守。"
+          }
+        },
+        {
+          "id": "seg_2_10",
+          "text": "山地让粮食运输变得困难。前锋走得越远，补给要走的路也越长，收复城池之后还要考虑能否守住。",
+          "durationMs": 11852,
+          "cameraAction": {
+            "focusLocationId": "loc_shangzhou",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1136_shangzhou"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhangxian",
+            "person_niugao"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1136_shangzhou",
+            "rawFact": "第二次北伐，岳飞派部将进取商、虢等地。后勤不继，难以久守。"
+          }
+        },
+        {
+          "id": "seg_2_11",
+          "text": "同年冬天，岳家军再次出动，在蔡州一带反击。这是通常所说的第三次北伐，方向与上一次并不相同。",
+          "durationMs": 12130,
+          "cameraAction": {
+            "focusLocationId": "loc_caizhou",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1136_caizhou"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_niugao",
+            "person_zhangxian"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1136_caizhou",
+            "rawFact": "第三次北伐，宋军在蔡州等地展开反击，牵制伪齐军。"
+          }
+        },
+        {
+          "id": "seg_2_12",
+          "text": "之后，宋金双方一度议和。地图上的几支箭头，实际跨越了好几年，千万别把它们看成一次连续行军。",
+          "durationMs": 11543,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1138_peace"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_qinhui",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1138_peace",
+            "rawFact": "秦桧再次拜相，宋金议和。岳飞对和约能否长久抱有疑虑。"
+          }
+        },
+        {
+          "id": "seg_2_13",
+          "text": "到了一一四〇年，金军再次南下，宋军分路反击。第四次北伐由此展开，地图的焦点转向了郾城。",
+          "durationMs": 12716,
+          "cameraAction": {
+            "focusLocationId": "loc_yancheng",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1140_yancheng"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun",
+            "person_zhangxian",
+            "person_niugao",
+            "person_hanshizhong"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_yancheng",
+            "rawFact": "绍兴十年七月，岳飞在郾城击退完颜宗弼所率金军。岳云随后驰援颍昌。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "title": "郾城大捷与十二道金牌",
+      "category": "转折",
+      "fullTitle": "绍兴十年：郾城大捷与十二道金牌",
+      "narrationSegments": [
+        {
+          "id": "seg_3_1",
+          "text": "绍兴十年七月，岳飞率军在郾城大破金军，北伐迎来了最关键的时刻。",
+          "durationMs": 8720,
+          "cameraAction": {
+            "focusLocationId": "loc_yancheng",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1140_yancheng"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun",
+            "person_zhangxian",
+            "person_niugao",
+            "person_hanshizhong"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_yancheng",
+            "rawFact": "绍兴十年七月，岳飞在郾城击退完颜宗弼所率金军。岳云随后驰援颍昌。"
+          }
+        },
+        {
+          "id": "seg_3_2",
+          "text": "据《宋史》记载，岳家军进抵朱仙镇，距离北宋故都汴京仅四十五里。",
+          "durationMs": 8144,
+          "cameraAction": {
+            "focusLocationId": "loc_zhuxian",
+            "zoom": 1.35
+          },
+          "highlightEventIds": [
+            "evt_1140_zhuxian"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun",
+            "person_zhangxian",
+            "person_niugao"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_zhuxian",
+            "rawFact": "《宋史》叙及进军朱仙镇，距汴京四十五里。进军规模与战斗细节有争议。"
+          }
+        },
+        {
+          "id": "seg_3_3",
+          "text": "就在此时，岳飞一日之内接连收到十二道金字牌，朝廷催他立即班师。",
+          "durationMs": 7629,
+          "cameraAction": {
+            "focusLocationId": "loc_zhuxian",
+            "zoom": 1
+          },
+          "highlightEventIds": [
+            "evt_1140_gold_plaques"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_gold_plaques",
+            "rawFact": "据《宋史》，岳飞一日奉十二金字牌。多路友军已撤，前线面临孤军深入的风险。"
+          }
+        },
+        {
+          "id": "seg_3_4",
+          "text": "我们先回到郾城。金军统帅完颜宗弼，也就是金兀术，率军来攻，岳飞亲自在前线指挥。",
+          "durationMs": 10543,
+          "cameraAction": {
+            "focusLocationId": "loc_yancheng",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1140_yancheng"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun",
+            "person_zhangxian",
+            "person_niugao",
+            "person_hanshizhong"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_yancheng",
+            "rawFact": "绍兴十年七月，岳飞在郾城击退完颜宗弼所率金军。岳云随后驰援颍昌。"
+          }
+        },
+        {
+          "id": "seg_3_5",
+          "text": "郾城之后，颍昌的战斗同样激烈。岳云赶去支援，和守城的王贵等人一道击退了金军。",
+          "durationMs": 9946,
+          "cameraAction": {
+            "focusLocationId": "loc_yancheng",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1140_yancheng"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun",
+            "person_zhangxian",
+            "person_niugao",
+            "person_hanshizhong"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_yancheng",
+            "rawFact": "绍兴十年七月，岳飞在郾城击退完颜宗弼所率金军。岳云随后驰援颍昌。"
+          }
+        },
+        {
+          "id": "seg_3_6",
+          "text": "朱仙镇的故事流传很广。关于进军的规模和交战细节，研究者仍有不同意见，我们在图上标出的是传记的叙述。",
+          "durationMs": 12964,
+          "cameraAction": {
+            "focusLocationId": "loc_zhuxian",
+            "zoom": 1.35
+          },
+          "highlightEventIds": [
+            "evt_1140_zhuxian"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun",
+            "person_zhangxian",
+            "person_niugao"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_zhuxian",
+            "rawFact": "《宋史》叙及进军朱仙镇，距汴京四十五里。进军规模与战斗细节有争议。"
+          }
+        },
+        {
+          "id": "seg_3_7",
+          "text": "金字牌是传递紧急公文的凭信。想象一下，远在临安的朝廷，正借着驿站把命令一程一程地送到前线。",
+          "durationMs": 11357,
+          "cameraAction": {
+            "focusLocationId": "loc_zhuxian",
+            "zoom": 1
+          },
+          "highlightEventIds": [
+            "evt_1140_gold_plaques"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_gold_plaques",
+            "rawFact": "据《宋史》，岳飞一日奉十二金字牌。多路友军已撤，前线面临孤军深入的风险。"
+          }
+        },
+        {
+          "id": "seg_3_8",
+          "text": "为什么要撤？请把目光移到时间轴的上方。早在这次大战以前，宋金之间已经进行过和议谈判。",
+          "durationMs": 11306,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1138_peace"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_qinhui",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1138_peace",
+            "rawFact": "秦桧再次拜相，宋金议和。岳飞对和约能否长久抱有疑虑。"
+          }
+        },
+        {
+          "id": "seg_3_9",
+          "text": "宋高宗赵构和宰相秦桧倾向于通过议和稳定局势。朝廷要考虑长久作战的负担，也在意对军队的控制。",
+          "durationMs": 11615,
+          "cameraAction": {
+            "focusLocationId": "loc_zhuxian",
+            "zoom": 1
+          },
+          "highlightEventIds": [
+            "evt_1140_gold_plaques"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_gold_plaques",
+            "rawFact": "据《宋史》，岳飞一日奉十二金字牌。多路友军已撤，前线面临孤军深入的风险。"
+          }
+        },
+        {
+          "id": "seg_3_10",
+          "text": "再从前线看，各路宋军陆续撤退，岳家军若单独留在北方，就可能失去侧翼的接应和后方的补给。",
+          "durationMs": 11862,
+          "cameraAction": {
+            "focusLocationId": "loc_zhuxian",
+            "zoom": 1
+          },
+          "highlightEventIds": [
+            "evt_1140_gold_plaques"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_gold_plaques",
+            "rawFact": "据《宋史》，岳飞一日奉十二金字牌。多路友军已撤，前线面临孤军深入的风险。"
+          }
+        },
+        {
+          "id": "seg_3_11",
+          "text": "《宋史》记载，沿途百姓拦住岳飞诉说忧虑，他们已经迎接过宋军，担心金军回来之后遭到报复。",
+          "durationMs": 11470,
+          "cameraAction": {
+            "focusLocationId": "loc_zhuxian",
+            "zoom": 1
+          },
+          "highlightEventIds": [
+            "evt_1140_gold_plaques"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_gold_plaques",
+            "rawFact": "据《宋史》，岳飞一日奉十二金字牌。多路友军已撤，前线面临孤军深入的风险。"
+          }
+        },
+        {
+          "id": "seg_3_12",
+          "text": "请看曲线从峰顶陡然跌落。它记录的是战功与个人处境的变化，这次下跌，恰恰发生在打赢了仗之后。",
+          "durationMs": 12273,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1141_dismiss"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui",
+            "person_hanshizhong",
+            "person_moqixie",
+            "person_zhangxian",
+            "person_yueyun"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1141_dismiss",
+            "rawFact": "岳飞、韩世忠等入枢府，脱离一线军队。岳飞随后被罢职、收押。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "title": "抗金阵营与主和漩涡",
+      "category": "人物",
+      "fullTitle": "抗金阵营与主和漩涡",
+      "narrationSegments": [
+        {
+          "id": "seg_4_1",
+          "text": "现在把目光移向右侧的关系图。先找绿色连线上的宗泽。如果没有这位前辈的赏识，青年岳飞可能很难崭露头角。",
+          "durationMs": 13273,
+          "cameraAction": {
+            "focusLocationId": "loc_kaifeng",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1127_mentor"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zongze"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1127_mentor",
+            "rawFact": "宗泽在东京留守任上赏识岳飞。两人谈论阵图，岳飞主张临阵应变，宗泽赞同他的见解。"
+          }
+        },
+        {
+          "id": "seg_4_2",
+          "text": "再找岳云。父子之间还有上下级关系。岳云在襄汉战事中立下功劳，岳飞却不愿为儿子主动请赏。",
+          "durationMs": 12027,
+          "cameraAction": {
+            "focusLocationId": "loc_xiangyang",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1134_xiangyang"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1134_xiangyang",
+            "rawFact": "岳云少年从军，随张宪作战。襄汉之役屡立战功，后驰援颍昌，最终与父亲同遭冤狱。"
+          }
+        },
+        {
+          "id": "seg_4_3",
+          "text": "这在军中意味着什么？如果普通士卒要冒着生命危险才能升一级，主将的儿子凭什么可以例外？",
+          "durationMs": 11178,
+          "cameraAction": {
+            "focusLocationId": "loc_xiangyang",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1134_xiangyang"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1134_xiangyang",
+            "rawFact": "岳云少年从军，随张宪作战。襄汉之役屡立战功，后驰援颍昌，最终与父亲同遭冤狱。"
+          }
+        },
+        {
+          "id": "seg_4_4",
+          "text": "张宪是岳飞信任的部将，岳云少年时便跟随他作战。后来，这份联系竟成为冤案中被人利用的线索。",
+          "durationMs": 10955,
+          "cameraAction": {
+            "focusLocationId": "loc_yancheng",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1140_yancheng"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhangxian",
+            "person_yueyun"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_yancheng",
+            "rawFact": "张宪是岳飞倚重的部将，参与襄汉与中原作战。所谓谋还兵权的指控牵连岳飞父子。"
+          }
+        },
+        {
+          "id": "seg_4_5",
+          "text": "牛皋也在岳家军中担任要职。分兵出击时，许多地方的战果都来自这些部将的独立行动。",
+          "durationMs": 10234,
+          "cameraAction": {
+            "focusLocationId": "loc_caizhou",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1136_caizhou"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_niugao"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1136_caizhou",
+            "rawFact": "牛皋归入岳飞麾下，参与襄汉战事。绍兴十年，他与其他将领分进合击，响应中原攻势。"
+          }
+        },
+        {
+          "id": "seg_4_6",
+          "text": "韩世忠的身份又不一样。他自己统领一支军队，与岳飞同为抗金将领。两人之间也曾经有过隔阂。",
+          "durationMs": 11367,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1141_dismiss"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_hanshizhong"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1141_dismiss",
+            "rawFact": "岳飞曾驰书示警，帮助韩世忠自明。岳飞案将定时，韩世忠当面质问秦桧：“莫须有”三字，何以服天下？"
+          }
+        },
+        {
+          "id": "seg_4_7",
+          "text": "但当有人试图牵连韩世忠时，岳飞派人送信提醒他。后来，韩世忠也为狱中的岳飞挺身而出。",
+          "durationMs": 10451,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1141_dismiss"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_hanshizhong"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1141_dismiss",
+            "rawFact": "岳飞曾驰书示警，帮助韩世忠自明。岳飞案将定时，韩世忠当面质问秦桧：“莫须有”三字，何以服天下？"
+          }
+        },
+        {
+          "id": "seg_4_8",
+          "text": "沿橙色虚线找到赵构。他既曾经表彰岳飞，也有权命令他撤军。君臣两人的目标并非一直相同。",
+          "durationMs": 11254,
+          "cameraAction": {
+            "focusLocationId": "loc_zhuxian",
+            "zoom": 1
+          },
+          "highlightEventIds": [
+            "evt_1140_gold_plaques"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_gold_plaques",
+            "rawFact": "高宗赵构曾褒奖岳飞，也在绍兴十年下令班师。朝廷希望结束长期战争，次年收回诸将兵权。"
+          }
+        },
+        {
+          "id": "seg_4_9",
+          "text": "再看主持议和的秦桧。他与岳飞对于如何应对金朝有着尖锐分歧，而他又掌握着影响朝政的权力。",
+          "durationMs": 11007,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1138_peace"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_qinhui",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1138_peace",
+            "rawFact": "秦桧主导和议，与坚持恢复中原的岳飞政见相左。韩世忠追问案情时，他以“莫须有”作答。"
+          }
+        },
+        {
+          "id": "seg_4_10",
+          "text": "绍兴十一年，几位大将被调入中央，离开直接统领的部队。岳飞一度担任枢密副使，随后又被罢职。",
+          "durationMs": 12058,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1141_dismiss"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_hanshizhong",
+            "person_zhaogou"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1141_dismiss",
+            "rawFact": "岳飞曾驰书示警，帮助韩世忠自明。岳飞案将定时，韩世忠当面质问秦桧：“莫须有”三字，何以服天下？"
+          }
+        },
+        {
+          "id": "seg_4_11",
+          "text": "张宪被指控谋划让岳飞重新掌兵，岳飞父子随之被捕。万俟卨接手审讯，案件走向了最后的关头。",
+          "durationMs": 12768,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1141_dismiss"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_moqixie",
+            "person_zhangxian",
+            "person_yueyun"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1141_dismiss",
+            "rawFact": "万俟卨（读作 mò qí xiè）参与弹劾岳飞，继何铸之后审理此案。传记记述他罗织罪名的过程。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_5",
+      "title": "莫须有与历史回响",
+      "category": "回扣",
+      "fullTitle": "莫须有与历史回响",
+      "narrationSegments": [
+        {
+          "id": "seg_5_1",
+          "text": "韩世忠找到秦桧，追问究竟有什么证据。秦桧回答中的三个字，一直流传到今天，那就是莫须有。",
+          "durationMs": 11666,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1141_dismiss"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_hanshizhong",
+            "person_qinhui"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1141_dismiss",
+            "rawFact": "岳飞曾驰书示警，帮助韩世忠自明。岳飞案将定时，韩世忠当面质问秦桧：“莫须有”三字，何以服天下？"
+          }
+        },
+        {
+          "id": "seg_5_2",
+          "text": "韩世忠当即反问，莫须有三字，何以服天下？如果一项指控拿不出证据，又怎么能让天下人信服？",
+          "durationMs": 12455,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1141_dismiss"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_hanshizhong",
+            "person_qinhui"
+          ],
+          "citation": {
+            "source": "ASSOC_DATA / KIN_DATA · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1141_dismiss",
+            "rawFact": "岳飞曾驰书示警，帮助韩世忠自明。岳飞案将定时，韩世忠当面质问秦桧：“莫须有”三字，何以服天下？"
+          }
+        },
+        {
+          "id": "seg_5_3",
+          "text": "绍兴十一年十二月二十九日，换算成公历是次年一月二十七日。岳飞在临安狱中遇害，岳云和张宪也遭杀害。",
+          "durationMs": 12325,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1142_death"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui",
+            "person_hanshizhong",
+            "person_moqixie",
+            "person_yueyun",
+            "person_zhangxian"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1142_death",
+            "rawFact": "绍兴十一年十二月二十九日（公元 1142 年 1 月 27 日），岳飞在临安狱中遇害。风波亭是后世通行的叙事称谓。"
+          }
+        },
+        {
+          "id": "seg_5_4",
+          "text": "后人用风波亭讲述这场冤案。《宋史》记下了狱中的结局，却没有给出我们在戏台上看到的亭中场景。",
+          "durationMs": 11244,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1142_death"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui",
+            "person_hanshizhong",
+            "person_moqixie",
+            "person_yueyun",
+            "person_zhangxian"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1142_death",
+            "rawFact": "绍兴十一年十二月二十九日（公元 1142 年 1 月 27 日），岳飞在临安狱中遇害。风波亭是后世通行的叙事称谓。"
+          }
+        },
+        {
+          "id": "seg_5_5",
+          "text": "再往后，宋孝宗恢复了岳飞的官职，按礼改葬。人们建庙纪念他，也把自己的愿望写进了关于他的故事。",
+          "durationMs": 11718,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1142_death"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui",
+            "person_hanshizhong",
+            "person_moqixie",
+            "person_yueyun",
+            "person_zhangxian"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1142_death",
+            "rawFact": "《宋史·岳飞传》载，孝宗恢复岳飞官职，以礼改葬。"
+          }
+        },
+        {
+          "id": "seg_5_6",
+          "text": "现在请你回看三幅图。地图上最接近汴京的位置，时间轴上的最高点，和关系网中掌握决策权的人，分别在哪里？",
+          "durationMs": 14289,
+          "cameraAction": {
+            "focusLocationId": "loc_yancheng",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1140_yancheng"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_yueyun",
+            "person_zhangxian",
+            "person_niugao",
+            "person_hanshizhong"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_yancheng",
+            "rawFact": "绍兴十年七月，岳飞在郾城击退完颜宗弼所率金军。岳云随后驰援颍昌。"
+          }
+        },
+        {
+          "id": "seg_5_7",
+          "text": "试着用一条军事原因和一条政治原因，解释为何郾城获胜之后，岳家军依然奉命撤回。",
+          "durationMs": 10152,
+          "cameraAction": {
+            "focusLocationId": "loc_zhuxian",
+            "zoom": 1
+          },
+          "highlightEventIds": [
+            "evt_1140_gold_plaques"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1140_gold_plaques",
+            "rawFact": "据《宋史》，岳飞一日奉十二金字牌。多路友军已撤，前线面临孤军深入的风险。"
+          }
+        },
+        {
+          "id": "seg_5_8",
+          "text": "回到开头那句，八千里路云和月。如果让你给今天的地图写一句图注，你会怎样概括这条未能走完的北伐之路？",
+          "durationMs": 13600,
+          "cameraAction": {
+            "focusLocationId": "loc_linan",
+            "zoom": 1.2
+          },
+          "highlightEventIds": [
+            "evt_1142_death"
+          ],
+          "highlightPersonIds": [
+            "person_yuefei",
+            "person_zhaogou",
+            "person_qinhui",
+            "person_hanshizhong",
+            "person_moqixie",
+            "person_yueyun",
+            "person_zhangxian"
+          ],
+          "citation": {
+            "source": "POSTING_DATA / ADDR_CODES · 《宋史》卷三百六十五·岳飞传",
+            "recordId": "DEMO evt_1142_death",
+            "rawFact": "绍兴十一年十二月二十九日（公元 1142 年 1 月 27 日），岳飞在临安狱中遇害。风波亭是后世通行的叙事称谓。"
+          }
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "为何连发十二道金牌？",
+      "pattern": "金牌|撤|召|赵构|高宗|班师|和议|秦桧|为什么|为何",
+      "answer": "郾城获胜后，朝廷仍把议和放在优先位置。高宗赵构下令班师，秦桧推动议和。其他各路宋军已经陆续后撤，岳家军也有孤军深入的风险。\n对照 1138 年以来的和议背景和 1140 年的战局，便能看出前线与朝廷对下一步的判断为何不同。",
+      "eventId": "evt_1140_gold_plaques",
+      "macroIds": [
+        "macro_4",
+        "macro_6",
+        "macro_7"
+      ],
+      "personIds": [
+        "person_zhaogou",
+        "person_qinhui"
+      ]
+    },
+    {
+      "question": "“莫须有”出自哪里？",
+      "pattern": "莫须有|韩世忠|风波亭|冤|遇害|死",
+      "answer": "《宋史·岳飞传》记载，韩世忠追问案情，秦桧答以“莫须有”，韩世忠反问：“莫须有”三字，何以服天下？传记叙及狱中遇害，风波亭则是后世广为流传的叙事。",
+      "eventId": "evt_1142_death",
+      "macroIds": [
+        "macro_7"
+      ],
+      "personIds": [
+        "person_hanshizhong",
+        "person_qinhui",
+        "person_moqixie"
+      ]
+    },
+    {
+      "question": "四次北伐去了哪里？",
+      "pattern": "北伐|路线|襄阳|商州|建康",
+      "answer": "1130 年收复建康是前奏。1134 年收复襄汉六郡，1136 年两次出兵，先向商虢、后在蔡州等地作战。1140 年的第四次北伐到达郾城一带。",
+      "eventId": "evt_1134_xiangyang",
+      "macroIds": [
+        "macro_3",
+        "macro_5"
+      ],
+      "personIds": [
+        "person_yueyun",
+        "person_zhangxian",
+        "person_niugao"
+      ]
+    },
+    {
+      "question": "《满江红》是岳飞写的吗？",
+      "pattern": "词|满江红|精忠|尽忠",
+      "answer": "《满江红·怒发冲冠》传统上署名岳飞，作者问题存在争论。可以用它理解后世的英雄记忆，具体战事仍应查阅史料。",
+      "eventId": "evt_1103_birth",
+      "macroIds": [],
+      "personIds": []
+    }
+  ]
+}

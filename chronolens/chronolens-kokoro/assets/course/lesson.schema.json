@@ -1,0 +1,909 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChronoLens AI · Lesson 1.0",
+  "type": "object",
+  "properties": {
+    "meta": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "prompt": {
+          "type": "string"
+        },
+        "audience": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "durationMs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "years": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "bounds": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "terrain": {
+          "type": "string"
+        },
+        "portraitSheet": {
+          "type": "string"
+        },
+        "initialSegment": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "sourceUrl": {
+          "type": "string"
+        },
+        "disclaimer": {
+          "type": "string"
+        },
+        "BIOG_MAIN": {
+          "type": "object",
+          "properties": {
+            "c_personid": {
+              "type": "integer"
+            },
+            "c_name_chn": {
+              "type": "string"
+            },
+            "c_birthyear": {
+              "type": "integer"
+            },
+            "c_deathyear": {
+              "type": "integer"
+            },
+            "c_name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "c_personid",
+            "c_name_chn",
+            "c_birthyear",
+            "c_deathyear",
+            "c_name"
+          ]
+        },
+        "ALTNAME_DATA": {
+          "type": "object",
+          "properties": {
+            "c_personid": {
+              "type": "integer"
+            },
+            "c_alt_name_chn": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "c_personid",
+            "c_alt_name_chn"
+          ]
+        },
+        "BIOG_ADDR_DATA": {
+          "type": "object",
+          "properties": {
+            "c_personid": {
+              "type": "integer"
+            },
+            "c_addr_id": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "c_personid",
+            "c_addr_id"
+          ]
+        },
+        "nativePlace": {
+          "type": "string"
+        },
+        "poems": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "line": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "line",
+              "title"
+            ]
+          }
+        },
+        "audio": {
+          "type": "string"
+        },
+        "scaleStops": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "mapLabels": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {}
+          }
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "compactTicks": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "ticks": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      },
+      "required": [
+        "title",
+        "prompt",
+        "audience",
+        "subject",
+        "version",
+        "durationMs",
+        "years",
+        "bounds",
+        "terrain",
+        "portraitSheet",
+        "initialSegment",
+        "source",
+        "sourceUrl",
+        "disclaimer",
+        "BIOG_MAIN",
+        "ALTNAME_DATA",
+        "BIOG_ADDR_DATA",
+        "nativePlace",
+        "poems",
+        "audio",
+        "scaleStops",
+        "mapLabels",
+        "regions",
+        "compactTicks",
+        "ticks"
+      ]
+    },
+    "visualEncodingGuide": {
+      "type": "object",
+      "properties": {
+        "colors": {
+          "type": "object",
+          "properties": {
+            "blue": {
+              "type": "string"
+            },
+            "orange": {
+              "type": "string"
+            },
+            "green": {
+              "type": "string"
+            },
+            "gray": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "blue",
+            "orange",
+            "green",
+            "gray"
+          ]
+        },
+        "map": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "timeline": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "network": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "inspector": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "acts": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "colors",
+        "map",
+        "timeline",
+        "network",
+        "inspector",
+        "acts"
+      ]
+    },
+    "macroHistory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_]+$"
+          },
+          "start": {
+            "type": "integer"
+          },
+          "end": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string",
+            "enum": [
+              "gray",
+              "green",
+              "blue",
+              "orange",
+              "ink"
+            ]
+          },
+          "abbr": {
+            "type": "string"
+          },
+          "compact": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "start",
+          "end",
+          "name",
+          "description",
+          "color",
+          "abbr",
+          "compact"
+        ]
+      }
+    },
+    "locations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_]+$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "modern": {
+            "type": "string"
+          },
+          "labelOffset": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "ADDR_CODES": {
+            "type": "object",
+            "properties": {
+              "c_addr_id": {
+                "type": "integer"
+              },
+              "c_name_chn": {
+                "type": "string"
+              },
+              "x_coord": {
+                "type": "number"
+              },
+              "y_coord": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "c_addr_id",
+              "c_name_chn",
+              "x_coord",
+              "y_coord"
+            ]
+          },
+          "neutral": {
+            "type": "boolean"
+          },
+          "pulse": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "modern",
+          "labelOffset",
+          "ADDR_CODES",
+          "neutral",
+          "pulse"
+        ]
+      }
+    },
+    "timelineEvents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_]+$"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "order": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "locationId": {
+            "type": "string"
+          },
+          "index": {
+            "type": "integer",
+            "minimum": -5,
+            "maximum": 5
+          },
+          "color": {
+            "type": "string",
+            "enum": [
+              "gray",
+              "green",
+              "blue",
+              "orange",
+              "ink"
+            ]
+          },
+          "office": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "personIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "record": {
+            "type": "object",
+            "properties": {
+              "POSTING_DATA": {
+                "type": "object",
+                "properties": {
+                  "c_personid": {
+                    "type": "integer"
+                  },
+                  "c_posting_id": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "c_personid",
+                  "c_posting_id"
+                ]
+              },
+              "POSTED_TO_ADDR_DATA": {
+                "type": "object",
+                "properties": {
+                  "c_posting_id": {
+                    "type": "integer"
+                  },
+                  "c_personid": {
+                    "type": "integer"
+                  },
+                  "c_addr_id": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "c_posting_id",
+                  "c_personid",
+                  "c_addr_id"
+                ]
+              },
+              "POSTED_TO_OFFICE_DATA": {
+                "type": "object",
+                "properties": {
+                  "c_posting_id": {
+                    "type": "integer"
+                  },
+                  "c_personid": {
+                    "type": "integer"
+                  },
+                  "c_firstyear": {
+                    "type": "integer"
+                  },
+                  "c_office_id": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "c_posting_id",
+                  "c_personid",
+                  "c_firstyear",
+                  "c_office_id"
+                ]
+              },
+              "officeLabel": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "POSTING_DATA",
+              "POSTED_TO_ADDR_DATA",
+              "POSTED_TO_OFFICE_DATA",
+              "officeLabel"
+            ]
+          },
+          "xOffset": {
+            "type": "number"
+          },
+          "annotation": {
+            "type": "array",
+            "items": {}
+          }
+        },
+        "required": [
+          "id",
+          "year",
+          "order",
+          "name",
+          "locationId",
+          "index",
+          "color",
+          "office",
+          "description",
+          "personIds",
+          "record",
+          "xOffset"
+        ]
+      }
+    },
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_]+$"
+          },
+          "from": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "eventId": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "bend": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "id",
+          "from",
+          "to",
+          "eventId",
+          "type",
+          "bend"
+        ]
+      }
+    },
+    "socialNetwork": {
+      "type": "object",
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_]+$"
+              },
+              "c_personid": {
+                "type": "integer"
+              },
+              "name": {
+                "type": "string"
+              },
+              "role": {
+                "type": "string"
+              },
+              "weight": {
+                "type": "integer"
+              },
+              "color": {
+                "type": "string",
+                "enum": [
+                  "gray",
+                  "green",
+                  "blue",
+                  "orange",
+                  "ink"
+                ]
+              },
+              "activeYears": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "sprite": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 8
+              },
+              "description": {
+                "type": "string"
+              },
+              "slot": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "id",
+              "c_personid",
+              "name",
+              "role",
+              "weight",
+              "color",
+              "activeYears",
+              "sprite",
+              "description",
+              "slot"
+            ]
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "target": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              },
+              "activeYears": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "eventIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "record": {
+                "type": "object",
+                "properties": {
+                  "ASSOC_DATA": {
+                    "type": "object",
+                    "properties": {
+                      "c_personid": {
+                        "type": "integer"
+                      },
+                      "c_assoc_id": {
+                        "type": "integer"
+                      },
+                      "c_assoc_code": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "c_assoc_year": {
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "c_personid",
+                      "c_assoc_id",
+                      "c_assoc_code",
+                      "c_assoc_year"
+                    ]
+                  },
+                  "KIN_DATA": {
+                    "type": "object",
+                    "properties": {
+                      "c_personid": {
+                        "type": "integer"
+                      },
+                      "c_kin_id": {
+                        "type": "integer"
+                      },
+                      "c_kin_code": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "c_personid",
+                      "c_kin_id",
+                      "c_kin_code"
+                    ]
+                  }
+                },
+                "required": []
+              }
+            },
+            "required": [
+              "source",
+              "target",
+              "type",
+              "activeYears",
+              "eventIds",
+              "record"
+            ]
+          }
+        }
+      },
+      "required": [
+        "nodes",
+        "edges"
+      ]
+    },
+    "acts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_]+$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "fullTitle": {
+            "type": "string"
+          },
+          "narrationSegments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_]+$"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "durationMs": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "cameraAction": {
+                  "type": "object",
+                  "properties": {
+                    "focusLocationId": {
+                      "type": "string"
+                    },
+                    "zoom": {
+                      "type": "number",
+                      "minimum": 1,
+                      "maximum": 3
+                    }
+                  },
+                  "required": [
+                    "focusLocationId",
+                    "zoom"
+                  ]
+                },
+                "highlightEventIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 1
+                },
+                "highlightPersonIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "citation": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "type": "string"
+                    },
+                    "recordId": {
+                      "type": "string"
+                    },
+                    "rawFact": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "source",
+                    "recordId",
+                    "rawFact"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "text",
+                "durationMs",
+                "cameraAction",
+                "highlightEventIds",
+                "highlightPersonIds",
+                "citation"
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "category",
+          "fullTitle",
+          "narrationSegments"
+        ]
+      },
+      "minItems": 1
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          },
+          "pattern": {
+            "type": "string"
+          },
+          "answer": {
+            "type": "string"
+          },
+          "eventId": {
+            "type": "string"
+          },
+          "macroIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "personIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "question",
+          "pattern",
+          "answer",
+          "eventId",
+          "macroIds",
+          "personIds"
+        ]
+      }
+    }
+  },
+  "required": [
+    "meta",
+    "visualEncodingGuide",
+    "macroHistory",
+    "locations",
+    "timelineEvents",
+    "routes",
+    "socialNetwork",
+    "acts",
+    "questions"
+  ]
+}
