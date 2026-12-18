@@ -23,3 +23,10 @@ __pycache__/
 .env*
 *.pem
 *.key
+
+# histfig 生成样例（可重新生成）
+histfig/outputs/
+
+system/webapp_data/
+
+system/data/

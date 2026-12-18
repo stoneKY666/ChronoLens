@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>史镜 ChronoLens · 把一段历史，讲成一堂可视化课</title>
+<meta name="description" content="输入一段历史主题，史镜智能体查证 CBDB、分幕编排、撰写讲稿，生成可播放的交互式历史课件。">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="/">
+    <span class="seal">史</span>
+    <span class="brand-text"><b>史镜</b><small>ChronoLens AI</small></span>
+  </a>
+  <nav class="nav" aria-label="主导航">
+    <a href="#create">开始生成</a>
+    <a href="#gallery">课程库</a>
+    <a href="/demo/ChronoLens.html" target="_blank" rel="noopener">示例课件 ↗</a>
+    <a href="#about">关于</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="create">
+    <div class="eyebrow"><span></span>AI 讲历史 · 历史人物可视化智能体</div>
+    <h1 class="headline">把一段历史，<br>讲成一堂<span class="accent">可视化课</span>。</h1>
+    <p class="lede">输入历史主题、听课对象与时长。史镜会查证 CBDB 中的人物、时间、地点与关系，分幕编排讲稿，把地图、时间轴与关系网同步成可播放、可提问的交互课件。</p>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <label class="sr-only" for="prompt">历史主题</label>
+      <textarea id="prompt" rows="2" maxlength="300" placeholder="例如：给高中生讲 10 分钟苏轼的贬谪之路"></textarea>
+      <div class="composer-row">
+        <div class="opt">
+          <label for="audience">听课对象</label>
+          <select id="audience">
+            <option>高中生</option>
+            <option>初中生</option>
+            <option>小学生</option>
+            <option>大学生</option>
+            <option>普通大众</option>
+          </select>
+        </div>
+        <div class="opt">
+          <label for="minutes">课程时长</label>
+          <select id="minutes">
+            <option value="5">5 分钟</option>
+            <option value="10" selected>10 分钟</option>
+            <option value="15">15 分钟</option>
+          </select>
+        </div>
+        <button class="btn primary" id="generate" type="submit">
+          <span>生成这堂课</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </form>
+
+    <div class="chips" aria-label="示例主题">
+      <span class="chips-label">试试</span>
+      <button type="button" data-prompt="给高中生讲 10 分钟苏轼的贬谪之路">苏轼的贬谪之路</button>
+      <button type="button" data-prompt="给高中生讲 10 分钟王安石与熙宁变法">王安石与熙宁变法</button>
+      <button type="button" data-prompt="给高中生讲 10 分钟宋璟：开元名相的刚正与治绩">宋璟：开元名相</button>
+      <button type="button" data-prompt="给高中生讲 10 分钟张居正与万历新政">张居正与万历新政</button>
+    </div>
+  </section>
+
+  <section class="status-panel" id="status" hidden aria-live="polite">
+    <div class="status-head">
+      <div>
+        <div class="status-kicker" id="statusKicker">正在生成</div>
+        <h2 id="statusTitle">史镜智能体工作中…</h2>
+      </div>
+      <div class="status-clock"><span id="elapsed">0</span><small>秒</small></div>
+    </div>
+    <div class="progress"><i id="progressBar"></i></div>
+    <ol class="steps" id="steps"></ol>
+    <p class="status-msg" id="statusMsg">排队中…</p>
+  </section>
+
+  <section class="result" id="result" hidden>
+    <div class="result-head">
+      <div>
+        <div class="status-kicker">课堂已就绪</div>
+        <h2 id="resultTitle"></h2>
+        <div class="meta" id="resultMeta"></div>
+      </div>
+      <div class="result-actions">
+        <a class="btn ghost" id="downloadHtml" download>下载 HTML</a>
+        <a class="btn primary" id="openFull" target="_blank" rel="noopener">全屏播放
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8M10 20H4v-6M4 20l8-8"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="stage">
+      <iframe id="lessonFrame" title="交互课件预览" loading="eager"></iframe>
+    </div>
+    <p class="stage-hint">点击幕名或讲稿定位；空格播放或暂停；拖拽时间轴筛选年份；点击人物、地点查看史料；底部可向助教提问。</p>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow small"><span></span>课程库</div>
+        <h2>已经生成的课堂</h2>
+      </div>
+      <button class="btn ghost small" id="refreshGallery" type="button">刷新</button>
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div>
+        <div class="eyebrow small"><span></span>关于</div>
+        <h2>一套从文字到课堂的智能体流水线</h2>
+        <p>史镜由 <b>histfig</b> 技能驱动：先在本机 CBDB 快照中检索人物生卒、籍贯、任官、地点与交游；再由 DeepSeek 生成课程大纲与五幕讲稿；最后编译校验并打包为单文件交互课件。岳飞课是其中一个示例，任何历史人物都可以用同样的方式生成。</p>
+      </div>
+      <dl class="facts">
+        <div><dt>数据</dt><dd>CBDB 中国历代人物传记资料库（非商业教学使用）</dd></div>
+        <div><dt>模型</dt><dd>DeepSeek（OpenAI 兼容接口，可切换免费本地模型）</dd></div>
+        <div><dt>课件</dt><dd>单文件离线 HTML：3D 沙盘、时间轴、关系网、同步讲稿与问答</dd></div>
+        <div><dt>示例</dt><dd><a href="/demo/ChronoLens.html" target="_blank" rel="noopener">岳飞：北伐之路与风波亭之变 ↗</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>史镜 ChronoLens · AI 讲历史</span>
+  <span>CBDB 数据仅用于非商业教学 · 生成内容请对照史料核对</span>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

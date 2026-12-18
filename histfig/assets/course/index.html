@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>史镜 · ChronoLens AI | AI 历史叙事可视化工作台</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><span class="seal">史</span>史镜 <small>ChronoLens AI</small></div>
+<div class="title"><h1 id="title"></h1><span id="years"></span></div>
+<div class="actions"><button data-do="info" data-icon="book">课程信息</button><button data-do="reset" data-icon="reset">重置视图</button><button data-do="full" data-icon="full" title="切换全屏" aria-label="全屏"></button></div></header>
+<main>
+<section id="left">
+<div class="hd"><h2 data-icon="book">AI 讲堂</h2><span class="quiet" id="duration"></span><button data-help="acts"></button></div>
+<nav id="acts"></nav>
+<div class="hd transcript"><h2 data-icon="wave">同步讲稿</h2><button data-do="voice" id="voice"></button></div>
+<div id="script"></div>
+<div id="qa" hidden></div>
+<div id="ask"><div class="suggest"><button data-do="qa" data-icon="spark">问助教</button><button id="suggested" data-q="0"></button></div>
+<form><input id="question" placeholder="输入你的历史问题…" aria-label="向 AI 助教提问" maxlength="300"><button title="发送提问" aria-label="发送提问" data-icon="send"></button></form></div>
+<div id="player"><input type="range" id="progress" min="0" step="100" aria-label="课程进度">
+<div class="row"><span id="clock"></span><div class="buttons"><button data-do="prev" data-icon="prev" title="上一幕"></button><button data-do="play" id="play" title="播放"></button><button data-do="next" data-icon="next" title="下一幕"></button></div><button data-do="rate" id="rate" title="切换语速">1.0×</button></div></div>
+</section>
+<div class="column mid">
+<section id="mapCard"><div class="hd"><h2 data-icon="map">北伐足迹舆图</h2><span id="focusYear"></span><div id="mapModes" role="group" aria-label="地图视角"><button id="planView" data-do="plan" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24"><path d="M4 4H20V20H4ZM12 4V20M4 12H20"/></svg>2D 俯视</button><button id="tableView" data-do="perspective" aria-pressed="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 2L22 7V17L12 22L2 17V7ZM2 7L12 12L22 7M12 12V22"/></svg>3D 沙盘</button></div><button data-help="map"></button></div>
+<div id="mapArea"><div id="world"></div>
+<div class="compass">北<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="20"/><circle cx="30" cy="30" r="24" stroke-dasharray="1 3"/><path d="M30 1L36 26L55 30L36 34L30 59L24 34L5 30L24 26Z" fill="#fffaf1"/><path d="M30 1V30L24 26ZM30 59V30L36 34ZM5 30H30L24 34ZM55 30H30L36 26Z" fill="currentColor"/></svg></div>
+<div class="zoom"><button data-do="plus" title="放大">＋</button><button data-do="minus" title="缩小">−</button><button data-do="fit" data-icon="fit" title="复位地图"></button></div><span id="scale"></span></div>
+<div class="legend"><span class="arrow blue">北伐推进</span><span class="arrow orange">奉诏班师</span><span class="line gray">早年足迹</span><span class="pulse">遇害地</span></div>
+</section>
+<section><div class="hd"><h2 data-icon="trend">生平与战局</h2><button id="brushHint" data-do="clear"></button><button data-help="timeline"></button></div>
+<div id="chart"></div>
+<div class="legend"><span class="dot gray">早年</span><span class="dot blue">战功升迁</span><span class="dot green">军纪文化</span><span class="dot orange">危机变故</span></div></section></div>
+<div class="column side">
+<section><div class="hd"><h2 data-icon="net">人物关系网</h2><span class="quiet" id="count"></span><button data-help="network"></button></div>
+<div id="network"></div><div class="legend"><span class="line green">恩师伯乐</span><span class="line blue">亲属同袍</span><span class="line orange">君臣政敌</span></div></section>
+<section><div class="hd"><h2 data-icon="scroll">史料检视</h2><button data-do="source" class="source">CBDB 出处 ↗</button><button data-help="inspector"></button></div><article id="inspector"></article></section>
+</div></main>
+<div id="tip" hidden></div><div id="help" hidden></div>
+<dialog><div class="hd"><h2 id="modalTitle"></h2><button data-do="close" data-icon="close" title="关闭"></button></div><div id="modalBody"></div></dialog>
+<script src="lesson.js"></script>
+<script src="three.min.js" data-cdn="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+<script src="OrbitControls.js" data-cdn="https://cdn.jsdelivr.net/npm/three@0.146.0/examples/js/controls/OrbitControls.js"></script>
+<script src="relief.js"></script>
+<script src="surface.js"></script>
+<script src="sandbox.js"></script>
+<script src="app.js"></script></body></html>
