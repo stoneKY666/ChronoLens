@@ -5,8 +5,8 @@
     python system/run.py --offline       # 只跑不需要模型的 M3、M4
     python system/run.py --limit 5       # 每个指标只跑前 5 题（冒烟）
 
-被测系统 = chronolens-kokoro：课件内容 lesson.json（M1–M3）、网页问答逻辑 qa()（M4，见 eval/lib.qa_route 的逐行移植）、
-draft 改稿命令（M5，真实调用 chronolens.py）。密钥从 DEEPSEEK_API_KEY / DEEPSEEK_BASE_URL 读取，传给 ChronoLens 的
+评审模型由 eval/lib.py 决定：根目录 .env 有 OPENROUTER_API_KEY 时用 OpenRouter 免费模型，否则用 DeepSeek（仓库里现有的 eval/结果.csv 是 deepseek-flash 跑的）。被测系统 = chronolens-kokoro：课件内容 lesson.json（M1–M3）、网页问答逻辑 qa()（M4，见 eval/lib.qa_route 的逐行移植）、
+draft 改稿命令（M5，真实调用 chronolens.py）。密钥按 eval/lib.py 选定的服务商读取（OpenRouter 或 DeepSeek），传给 ChronoLens 的
 CHRONOLENS_API_KEY；不写入任何文件。输出 eval/预测.jsonl，然后 eval/judge.py 生成 eval/结果.csv 与 eval/汇总.json。
 """
 import argparse, collections, concurrent.futures as cf, hashlib, json, os, subprocess, sys, tempfile, time, pathlib
@@ -17,9 +17,10 @@ import lib  # noqa: E402
 
 def balance():
     """DeepSeek balance in CNY, used to measure the real cost of a run (None if the endpoint is not DeepSeek)."""
+    if lib.PROVIDER != 'deepseek': return None   # free OpenRouter models cost 0
     try:
         import urllib.request
-        r = urllib.request.Request(lib.base_url() + '/user/balance', headers={'Authorization': 'Bearer ' + os.environ['DEEPSEEK_API_KEY']})
+        r = urllib.request.Request(lib.base_url() + '/user/balance', headers={'Authorization': 'Bearer ' + lib.api_key()})
         return float(json.load(urllib.request.urlopen(r, timeout=30))['balance_infos'][0]['total_balance'])
     except Exception:
         return None
@@ -31,7 +32,7 @@ def draft(seg_id, goal):
     cf_ = lib.CACHE / f'draft-{key}.json'
     if cf_.exists():
         d = json.loads(cf_.read_text()); d['cache_hit'] = True; d['latency_s'] = 0.0; return d
-    env = dict(os.environ, CHRONOLENS_API_KEY=os.environ['DEEPSEEK_API_KEY'])
+    env = dict(os.environ, CHRONOLENS_API_KEY=lib.api_key())
     with tempfile.TemporaryDirectory() as td:
         out = pathlib.Path(td) / 'patch.json'; t0 = time.time()
         p = subprocess.run([sys.executable, str(lib.CHRONOLENS), 'draft', '--base-url', lib.base_url(), '--remote', '--use-key',

@@ -1,0 +1,2392 @@
+{
+  "meta": {
+    "title": "宦官刘瑾的权宦之路与覆灭",
+    "prompt": "给高中生讲 10 分钟刘瑾",
+    "audience": "高中生",
+    "subject": "明朝正德年间",
+    "version": "1.0",
+    "durationMs": 600000,
+    "years": [
+      1505,
+      1510
+    ],
+    "bounds": [
+      105.03,
+      28.8,
+      123.2,
+      40.9
+    ],
+    "terrain": "terrain.webp",
+    "portraitSheet": "portraits.svg",
+    "initialSegment": "seg_3_1",
+    "source": "《明史·刘瑾传》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B7304",
+    "disclaimer": "人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。",
+    "BIOG_MAIN": {
+      "c_personid": -1,
+      "c_name_chn": "刘瑾",
+      "c_birthyear": 1451,
+      "c_deathyear": 1510,
+      "c_name": "刘瑾"
+    },
+    "ALTNAME_DATA": {
+      "c_personid": -1,
+      "c_alt_name_chn": "劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)"
+    },
+    "BIOG_ADDR_DATA": {
+      "c_personid": -1,
+      "c_addr_id": -1
+    },
+    "nativePlace": "陕西兴平",
+    "poems": [
+      {
+        "line": "瑾，陕西兴平人，本姓谈，景泰中自宫，依刘姓太监得进，冒其姓。",
+        "title": "《明史·刘瑾传》"
+      },
+      {
+        "line": "瑾窃权肆虐，流毒四海，罪大恶极，当凌迟处死。",
+        "title": "《明武宗实录》"
+      }
+    ],
+    "audio": "",
+    "scaleStops": [
+      [
+        1505,
+        0.0
+      ],
+      [
+        1506,
+        0.23595505617977527
+      ],
+      [
+        1507,
+        0.4269662921348315
+      ],
+      [
+        1508,
+        0.5730337078651686
+      ],
+      [
+        1509,
+        0.7191011235955057
+      ],
+      [
+        1510,
+        1.0
+      ]
+    ],
+    "mapLabels": [],
+    "regions": [],
+    "compactTicks": [
+      1505,
+      1506,
+      1507,
+      1508,
+      1509,
+      1510
+    ],
+    "ticks": [
+      1505,
+      1506,
+      1507,
+      1508,
+      1509,
+      1510
+    ]
+  },
+  "visualEncodingGuide": {
+    "colors": {
+      "blue": "#0072B2",
+      "orange": "#D55E00",
+      "green": "#009E73",
+      "gray": "#7F8C8D"
+    },
+    "map": [
+      [
+        "ADDR_CODES.x_coord / y_coord",
+        "经纬度决定地点位置"
+      ],
+      [
+        "POSTING_DATA.c_posting_id",
+        "连接事件、地点与课程记录"
+      ],
+      [
+        "routes.type / eventId",
+        "推进为蓝色实线，回程为橙色虚线，早年为灰色点线"
+      ],
+      [
+        "时间与地理",
+        "地貌采用现代地形，路线与足迹为教学示意，非逐日行程。"
+      ]
+    ],
+    "timeline": [
+      [
+        "timelineEvents.year / order",
+        "横轴按年份排列事件"
+      ],
+      [
+        "MACRO_HISTORY.start / end",
+        "背景带按时间排列，表示阶段背景"
+      ],
+      [
+        "index ∈ [−5, +5]",
+        "纵轴为教学合成的权势指数"
+      ],
+      [
+        "color / shape",
+        "蓝圆为推进，橙菱为转折，绿方为治绩，灰圆为早年。拖选年份，双击清除。"
+      ]
+    ],
+    "network": [
+      [
+        "BIOG_MAIN.c_personid",
+        "头像为姓名首字示意，不是历史画像"
+      ],
+      [
+        "ASSOC_DATA",
+        "连线表示人物与主角的关联事件"
+      ],
+      [
+        "weight / activeYears",
+        "头像大小表示叙事权重，按活跃年份筛选。"
+      ]
+    ],
+    "inspector": [
+      [
+        "recordId",
+        "本地演示记录的关联键"
+      ],
+      [
+        "eventIds / personIds",
+        "点击地点、人物或事件查看说明与关联年份"
+      ],
+      [
+        "资料层级",
+        "模型生成的课程内容仅供教学演示，请对照史料核对。"
+      ]
+    ],
+    "acts": [
+      [
+        "narrationSegments.durationMs",
+        "逐句定位课程进度"
+      ],
+      [
+        "cameraAction / highlightEventIds",
+        "聚焦地图与生平事件"
+      ],
+      [
+        "highlightPersonIds / citation",
+        "点亮人物并提供课程记录"
+      ]
+    ]
+  },
+  "macroHistory": [
+    {
+      "start": 1505,
+      "end": 1506,
+      "name": "东宫旧侍",
+      "description": "刘瑾侍奉太子，深得宠信。",
+      "color": "gray",
+      "abbr": "东宫",
+      "compact": "东宫",
+      "id": "macro_0"
+    },
+    {
+      "start": 1506,
+      "end": 1507,
+      "name": "专权之始",
+      "description": "刘瑾掌司礼监，开始专权。",
+      "color": "blue",
+      "abbr": "专权",
+      "compact": "专权",
+      "id": "macro_1"
+    },
+    {
+      "start": 1507,
+      "end": 1509,
+      "name": "权倾朝野",
+      "description": "刘瑾设立内行厂，权倾朝野。",
+      "color": "blue",
+      "abbr": "权倾",
+      "compact": "权倾",
+      "id": "macro_2"
+    },
+    {
+      "start": 1509,
+      "end": 1510,
+      "name": "盛极而衰",
+      "description": "刘瑾权势达到顶峰，但危机四伏。",
+      "color": "orange",
+      "abbr": "盛衰",
+      "compact": "盛衰",
+      "id": "macro_3"
+    },
+    {
+      "start": 1510,
+      "end": 1510,
+      "name": "覆灭",
+      "description": "刘瑾被弹劾，凌迟处死。",
+      "color": "orange",
+      "abbr": "覆灭",
+      "compact": "覆灭",
+      "id": "macro_4"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_1",
+      "name": "北京",
+      "modern": "北京",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -2,
+        "c_name_chn": "北京",
+        "x_coord": 116.4074,
+        "y_coord": 39.9042
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_2",
+      "name": "南京",
+      "modern": "江苏南京",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -3,
+        "c_name_chn": "南京",
+        "x_coord": 118.7969,
+        "y_coord": 32.0603
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_4",
+      "name": "宁夏",
+      "modern": "宁夏银川",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -5,
+        "c_name_chn": "宁夏",
+        "x_coord": 106.2309,
+        "y_coord": 38.4872
+      },
+      "neutral": false,
+      "pulse": false
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "evt_1505_0",
+      "year": 1505,
+      "order": 0,
+      "name": "入侍东宫",
+      "locationId": "loc_1",
+      "index": -2,
+      "color": "gray",
+      "office": "宦官",
+      "description": "刘瑾侍奉太子朱厚照，深得宠信。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -101
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_firstyear": 1505,
+          "c_office_id": null
+        },
+        "officeLabel": "宦官"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1506_1",
+      "year": 1506,
+      "order": 1,
+      "name": "掌司礼监",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "blue",
+      "office": "司礼监掌印太监",
+      "description": "武宗即位，刘瑾掌司礼监，开始专权。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -102
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_firstyear": 1506,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1506_2",
+      "year": 1506,
+      "order": 2,
+      "name": "刘健谢迁致仕",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "司礼监掌印太监",
+      "description": "刘瑾迫使内阁首辅刘健、谢迁致仕，清除异己。",
+      "personIds": [
+        "person_6",
+        "person_7"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -103
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_firstyear": 1506,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1506_3",
+      "year": 1506,
+      "order": 3,
+      "name": "贬谪官员",
+      "locationId": "loc_2",
+      "index": -2,
+      "color": "orange",
+      "office": "司礼监掌印太监",
+      "description": "刘瑾将反对他的官员贬谪至南京等地。",
+      "personIds": [
+        "person_6",
+        "person_7"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -104
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_firstyear": 1506,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1506_4",
+      "year": 1506,
+      "order": 4,
+      "name": "杖责言官",
+      "locationId": "loc_1",
+      "index": -3,
+      "color": "orange",
+      "office": "司礼监掌印太监",
+      "description": "刘瑾杖责上疏弹劾他的言官。",
+      "personIds": [
+        "person_4"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -105
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_firstyear": 1506,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1507_5",
+      "year": 1507,
+      "order": 5,
+      "name": "设立内行厂",
+      "locationId": "loc_1",
+      "index": 4,
+      "color": "blue",
+      "office": "司礼监掌印太监",
+      "description": "刘瑾设立内行厂，加强特务统治。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -106
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_firstyear": 1507,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1507_6",
+      "year": 1507,
+      "order": 6,
+      "name": "镇压异己",
+      "locationId": "loc_1",
+      "index": -3,
+      "color": "orange",
+      "office": "司礼监掌印太监",
+      "description": "刘瑾利用厂卫镇压异己，朝臣多遭迫害。",
+      "personIds": [
+        "person_4"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -107
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_firstyear": 1507,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1507_7",
+      "year": 1507,
+      "order": 7,
+      "name": "矫诏令天下",
+      "locationId": "loc_1",
+      "index": 4,
+      "color": "blue",
+      "office": "司礼监掌印太监",
+      "description": "刘瑾矫诏令天下，权倾朝野。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -108
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_firstyear": 1507,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1508_8",
+      "year": 1508,
+      "order": 8,
+      "name": "清查天下钱粮",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "green",
+      "office": "司礼监掌印太监",
+      "description": "刘瑾推行清查钱粮，整顿财政，但手段严苛。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -109
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_firstyear": 1508,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1508_9",
+      "year": 1508,
+      "order": 9,
+      "name": "改革盐法",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "green",
+      "office": "司礼监掌印太监",
+      "description": "刘瑾推行盐法改革，增加财政收入。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -110
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_firstyear": 1508,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1509_10",
+      "year": 1509,
+      "order": 10,
+      "name": "焦芳入阁",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "blue",
+      "office": "司礼监掌印太监",
+      "description": "刘瑾党羽焦芳入阁，控制内阁。",
+      "personIds": [
+        "person_5"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -111
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_firstyear": 1509,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1509_11",
+      "year": 1509,
+      "order": 11,
+      "name": "整顿军屯",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "green",
+      "office": "司礼监掌印太监",
+      "description": "刘瑾整顿军屯，清查土地。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -112
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_firstyear": 1509,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1510_12",
+      "year": 1510,
+      "order": 12,
+      "name": "安化王叛乱",
+      "locationId": "loc_4",
+      "index": -4,
+      "color": "orange",
+      "office": "司礼监掌印太监",
+      "description": "安化王朱寘鐇以讨伐刘瑾为名起兵，后被平定。",
+      "personIds": [
+        "person_8"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -113
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_addr_id": -5
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_firstyear": 1510,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1510_13",
+      "year": 1510,
+      "order": 13,
+      "name": "杨一清张永定计",
+      "locationId": "loc_4",
+      "index": -3,
+      "color": "orange",
+      "office": "司礼监掌印太监",
+      "description": "杨一清与张永在平定叛乱后密谋除掉刘瑾。",
+      "personIds": [
+        "person_3",
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -114
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_addr_id": -5
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_firstyear": 1510,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1510_14",
+      "year": 1510,
+      "order": 14,
+      "name": "刘瑾被逮下狱",
+      "locationId": "loc_1",
+      "index": -5,
+      "color": "orange",
+      "office": "司礼监掌印太监",
+      "description": "张永弹劾刘瑾，武宗下令逮捕刘瑾。",
+      "personIds": [
+        "person_1",
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -115
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_firstyear": 1510,
+          "c_office_id": null
+        },
+        "officeLabel": "司礼监掌印太监"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1510_15",
+      "year": 1510,
+      "order": 15,
+      "name": "凌迟处死",
+      "locationId": "loc_1",
+      "index": -5,
+      "color": "orange",
+      "office": "无",
+      "description": "刘瑾被凌迟处死，家产抄没。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -116
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_firstyear": 1510,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1510_16",
+      "year": 1510,
+      "order": 16,
+      "name": "籍没家产",
+      "locationId": "loc_1",
+      "index": -5,
+      "color": "orange",
+      "office": "无",
+      "description": "刘瑾家产被抄，发现大量金银财宝。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -117
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -117,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -117,
+          "c_personid": -1,
+          "c_firstyear": 1510,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "from": "loc_1",
+      "to": "loc_2",
+      "eventId": "evt_1506_3",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r1",
+      "from": "loc_4",
+      "to": "loc_1",
+      "eventId": "evt_1510_12",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r2",
+      "from": "loc_4",
+      "to": "loc_1",
+      "eventId": "evt_1510_13",
+      "type": "return",
+      "bend": 0.1
+    }
+  ],
+  "socialNetwork": {
+    "nodes": [
+      {
+        "id": "person_hero",
+        "c_personid": -1,
+        "name": "刘瑾",
+        "role": "宦官",
+        "weight": 10,
+        "color": "ink",
+        "activeYears": [
+          1451,
+          1510
+        ],
+        "sprite": 0,
+        "description": "明武宗时期权宦，掌司礼监，结党营私，人称“立皇帝”。正德五年被凌迟处死。",
+        "slot": 0
+      },
+      {
+        "id": "person_1",
+        "c_personid": -1,
+        "name": "明武宗",
+        "role": "皇帝",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1491,
+          1521
+        ],
+        "sprite": 1,
+        "description": "朱厚照，年号正德，宠信刘瑾，纵其专权。",
+        "slot": 1
+      },
+      {
+        "id": "person_2",
+        "c_personid": -1,
+        "name": "张永",
+        "role": "宦官",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1465,
+          1529
+        ],
+        "sprite": 2,
+        "description": "“八虎”之一，后与刘瑾争权，借安化王叛乱揭发刘瑾。",
+        "slot": 2
+      },
+      {
+        "id": "person_3",
+        "c_personid": -1,
+        "name": "杨一清",
+        "role": "官员",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1454,
+          1530
+        ],
+        "sprite": 3,
+        "description": "曾任三边总制，与张永合谋除掉刘瑾。",
+        "slot": 3
+      },
+      {
+        "id": "person_4",
+        "c_personid": -1,
+        "name": "李东阳",
+        "role": "内阁大学士",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1447,
+          1516
+        ],
+        "sprite": 4,
+        "description": "内阁首辅，表面委蛇，暗中抵制刘瑾。",
+        "slot": 4
+      },
+      {
+        "id": "person_5",
+        "c_personid": -1,
+        "name": "焦芳",
+        "role": "官员",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1434,
+          1517
+        ],
+        "sprite": 5,
+        "description": "依附刘瑾，官至吏部尚书兼文渊阁大学士。",
+        "slot": 5
+      },
+      {
+        "id": "person_6",
+        "c_personid": -1,
+        "name": "刘健",
+        "role": "内阁大学士",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1433,
+          1526
+        ],
+        "sprite": 6,
+        "description": "内阁首辅，曾联合群臣弹劾刘瑾，失败去职。",
+        "slot": 6
+      },
+      {
+        "id": "person_7",
+        "c_personid": -1,
+        "name": "谢迁",
+        "role": "内阁大学士",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1449,
+          1531
+        ],
+        "sprite": 7,
+        "description": "内阁大学士，与刘健一同请诛刘瑾，被罢官。",
+        "slot": 7
+      },
+      {
+        "id": "person_8",
+        "c_personid": -1,
+        "name": "安化王朱寘鐇",
+        "role": "藩王",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1450,
+          1510
+        ],
+        "sprite": 8,
+        "description": "以讨伐刘瑾为名起兵叛乱，后被平定。",
+        "slot": 8
+      }
+    ],
+    "edges": [
+      {
+        "source": "person_hero",
+        "target": "person_1",
+        "type": "君臣",
+        "activeYears": [
+          1491,
+          1521
+        ],
+        "eventIds": [
+          "evt_1505_0",
+          "evt_1506_1",
+          "evt_1507_5",
+          "evt_1507_7",
+          "evt_1508_8",
+          "evt_1508_9",
+          "evt_1509_11",
+          "evt_1510_14",
+          "evt_1510_15",
+          "evt_1510_16"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -2,
+            "c_assoc_year": 1505,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_2",
+        "type": "政敌",
+        "activeYears": [
+          1465,
+          1529
+        ],
+        "eventIds": [
+          "evt_1510_13",
+          "evt_1510_14"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -3,
+            "c_assoc_year": 1510,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_3",
+        "type": "政敌",
+        "activeYears": [
+          1454,
+          1530
+        ],
+        "eventIds": [
+          "evt_1510_13"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -4,
+            "c_assoc_year": 1510,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_4",
+        "type": "政敌",
+        "activeYears": [
+          1447,
+          1516
+        ],
+        "eventIds": [
+          "evt_1506_4",
+          "evt_1507_6"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -5,
+            "c_assoc_year": 1506,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_5",
+        "type": "党羽",
+        "activeYears": [
+          1434,
+          1517
+        ],
+        "eventIds": [
+          "evt_1509_10"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -6,
+            "c_assoc_year": 1509,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_6",
+        "type": "政敌",
+        "activeYears": [
+          1433,
+          1526
+        ],
+        "eventIds": [
+          "evt_1506_2",
+          "evt_1506_3"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -7,
+            "c_assoc_year": 1506,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_7",
+        "type": "政敌",
+        "activeYears": [
+          1449,
+          1531
+        ],
+        "eventIds": [
+          "evt_1506_2",
+          "evt_1506_3"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -8,
+            "c_assoc_year": 1506,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_8",
+        "type": "政敌",
+        "activeYears": [
+          1450,
+          1510
+        ],
+        "eventIds": [
+          "evt_1510_12"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -9,
+            "c_assoc_year": 1510,
+            "c_assoc_code": null
+          }
+        }
+      }
+    ]
+  },
+  "acts": [
+    {
+      "id": "act_1",
+      "title": "东宫旧侍",
+      "category": "早年",
+      "fullTitle": "东宫旧侍：从兴平到北京",
+      "narrationSegments": [
+        {
+          "id": "seg_1_1",
+          "text": "刘瑾是陕西兴平人，早年入宫做了宦官，后来被派去侍奉太子朱厚照。",
+          "durationMs": 9084,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1505_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1505_0",
+            "rawFact": "刘瑾为陕西兴平人，入宫后侍奉太子朱厚照。"
+          }
+        },
+        {
+          "id": "seg_1_2",
+          "text": "他侍奉太子十分尽心，深得太子的信任和喜爱。",
+          "durationMs": 6629,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1505_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1505_0",
+            "rawFact": "刘瑾在东宫侍奉太子，深得宠信。"
+          }
+        },
+        {
+          "id": "seg_1_3",
+          "text": "刘瑾知道太子将来会当皇帝，所以格外用心，太子对他几乎是言听计从。",
+          "durationMs": 9329,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1505_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1505_0",
+            "rawFact": "刘瑾在东宫期间深得太子信任，为日后专权奠定基础。"
+          }
+        },
+        {
+          "id": "seg_1_4",
+          "text": "除了刘瑾，还有几个宦官也一起侍奉太子，但刘瑾最受宠。",
+          "durationMs": 7856,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1505_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1505_0",
+            "rawFact": "刘瑾与马永成、高凤等宦官同侍东宫，而刘瑾最得宠。"
+          }
+        },
+        {
+          "id": "seg_1_5",
+          "text": "刘瑾在太子身边，不仅照顾生活，还经常陪太子玩耍，太子对他越来越依赖。",
+          "durationMs": 9820,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1505_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1505_0",
+            "rawFact": "刘瑾以俳优杂戏等博取太子欢心，太子对他日益依赖。"
+          }
+        },
+        {
+          "id": "seg_1_6",
+          "text": "1505年，明孝宗去世，太子朱厚照即位，就是明武宗。",
+          "durationMs": 7856,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1505_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1505_0",
+            "rawFact": "1505年明孝宗驾崩，太子朱厚照即位，是为明武宗。"
+          }
+        },
+        {
+          "id": "seg_1_7",
+          "text": "武宗即位后，刘瑾立刻被重用，被任命为司礼监掌印太监。",
+          "durationMs": 7856,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1506_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1506_1",
+            "rawFact": "武宗即位后，刘瑾被任命为司礼监掌印太监。"
+          }
+        },
+        {
+          "id": "seg_1_8",
+          "text": "司礼监是宦官机构中最有权力的部门，刘瑾从此开始掌握大权。",
+          "durationMs": 8347,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1506_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1506_1",
+            "rawFact": "司礼监掌印太监有“内相”之称，刘瑾由此开始专权。"
+          }
+        },
+        {
+          "id": "seg_1_9",
+          "text": "刘瑾掌权后，首先排挤了内阁大臣刘健和谢迁，让他们退休回家。",
+          "durationMs": 8593,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1506_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_6",
+            "person_7"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1506_2",
+            "rawFact": "刘瑾迫使内阁首辅刘健、谢迁致仕，清除异己。"
+          }
+        },
+        {
+          "id": "seg_1_10",
+          "text": "刘瑾还把反对他的官员贬到南京去，朝廷里没人敢跟他作对。",
+          "durationMs": 8102,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1506_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1506_3",
+            "rawFact": "刘瑾将反对他的官员贬谪至南京等地。"
+          }
+        },
+        {
+          "id": "seg_1_11",
+          "text": "就这样，刘瑾从东宫旧侍一步步走上了专权之路，他的覆灭也埋下了伏笔。",
+          "durationMs": 9575,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1506_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1506_1",
+            "rawFact": "刘瑾专权引起朝野不满，最终导致其覆灭。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "title": "专权之始",
+      "category": "崛起",
+      "fullTitle": "专权之始：掌司礼监",
+      "narrationSegments": [
+        {
+          "id": "seg_2_1",
+          "text": "1505年，明武宗朱厚照即位，刘瑾作为东宫旧人，很快被提升为司礼监掌印太监。这个职位让他能代皇帝批红，权力极大。",
+          "durationMs": 15221,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1506_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1506_1",
+            "rawFact": "武宗即位后，刘瑾掌司礼监，开始专权。"
+          }
+        },
+        {
+          "id": "seg_2_2",
+          "text": "刘瑾掌权后，首先对付内阁。1506年，他迫使内阁首辅刘健和谢迁致仕，清除了朝中主要反对力量。",
+          "durationMs": 12766,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1506_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_6",
+            "person_7"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1506_2",
+            "rawFact": "刘瑾迫使内阁首辅刘健、谢迁致仕，清除异己。"
+          }
+        },
+        {
+          "id": "seg_2_3",
+          "text": "为了进一步打击异己，刘瑾将反对他的官员贬谪到南京等地，让他们远离政治中心。",
+          "durationMs": 10556,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1506_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1506_3",
+            "rawFact": "刘瑾将反对他的官员贬谪至南京等地。"
+          }
+        },
+        {
+          "id": "seg_2_4",
+          "text": "刘瑾还杖责上疏弹劾他的言官，用暴力压制舆论，朝中大臣多敢怒不敢言。",
+          "durationMs": 9575,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1506_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1506_4",
+            "rawFact": "刘瑾杖责上疏弹劾他的言官。"
+          }
+        },
+        {
+          "id": "seg_2_5",
+          "text": "1507年，刘瑾设立内行厂，由自己直接指挥，加强特务统治，监视百官和百姓。",
+          "durationMs": 10556,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1507_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1507_5",
+            "rawFact": "刘瑾设立内行厂，加强特务统治。"
+          }
+        },
+        {
+          "id": "seg_2_6",
+          "text": "刘瑾利用厂卫镇压异己，许多朝臣遭到迫害，朝廷上下笼罩在恐怖气氛中。",
+          "durationMs": 9575,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1507_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1507_6",
+            "rawFact": "刘瑾利用厂卫镇压异己，朝臣多遭迫害。"
+          }
+        },
+        {
+          "id": "seg_2_7",
+          "text": "刘瑾还矫诏令天下，假借皇帝名义发号施令，权势日盛，人称“立皇帝”。",
+          "durationMs": 9575,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1507_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1507_7",
+            "rawFact": "刘瑾矫诏令天下，权倾朝野。"
+          }
+        },
+        {
+          "id": "seg_2_8",
+          "text": "1508年，刘瑾推行清查天下钱粮，整顿财政，但手段严苛，地方官员苦不堪言。",
+          "durationMs": 10556,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1508_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1508_8",
+            "rawFact": "刘瑾推行清查钱粮，整顿财政，但手段严苛。"
+          }
+        },
+        {
+          "id": "seg_2_9",
+          "text": "同年，刘瑾推行盐法改革，试图增加财政收入，但触动了既得利益者，引发不满。",
+          "durationMs": 10311,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1508_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1508_9",
+            "rawFact": "刘瑾推行盐法改革，增加财政收入。"
+          }
+        },
+        {
+          "id": "seg_2_10",
+          "text": "1509年，刘瑾的党羽焦芳入阁，帮助刘瑾控制内阁，进一步巩固了刘瑾的权力。",
+          "durationMs": 10556,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1509_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1509_10",
+            "rawFact": "刘瑾党羽焦芳入阁，控制内阁。"
+          }
+        },
+        {
+          "id": "seg_2_11",
+          "text": "刘瑾还整顿军屯，清查土地，试图增加军粮供应，但过程中也引发了许多矛盾。",
+          "durationMs": 10065,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1509_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1509_11",
+            "rawFact": "刘瑾整顿军屯，清查土地。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "title": "权倾朝野",
+      "category": "巅峰",
+      "fullTitle": "权倾朝野：立皇帝",
+      "narrationSegments": [
+        {
+          "id": "seg_3_1",
+          "text": "刘瑾掌权后，为了进一步控制朝野，在1507年设立了内行厂。这个机构比东厂、西厂更厉害，专门监视官员和百姓。",
+          "durationMs": 14484,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1507_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1507_5",
+            "rawFact": "1507年刘瑾设立内行厂，加强特务统治。"
+          }
+        },
+        {
+          "id": "seg_3_2",
+          "text": "内行厂一开，刘瑾的权势更大了。他利用厂卫到处抓人，反对他的官员都遭到迫害，朝中人人自危。",
+          "durationMs": 12275,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1507_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1507_6",
+            "rawFact": "刘瑾利用厂卫镇压异己，朝臣多遭迫害。"
+          }
+        },
+        {
+          "id": "seg_3_3",
+          "text": "刘瑾还常常假传圣旨，把自己的意思说成是皇帝的命令，天下大事几乎都由他一人说了算。",
+          "durationMs": 11293,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1507_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1507_7",
+            "rawFact": "刘瑾矫诏令天下，权倾朝野。"
+          }
+        },
+        {
+          "id": "seg_3_4",
+          "text": "当时人们都说，北京城里有两位皇帝：一个是坐着的皇帝朱厚照，一个是站着的皇帝刘瑾。刘瑾的权势达到了顶峰。",
+          "durationMs": 13993,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1507_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1507_5",
+            "rawFact": "刘瑾权倾朝野，人称“立皇帝”。"
+          }
+        },
+        {
+          "id": "seg_3_5",
+          "text": "刘瑾不仅抓权，还推行了一些财政改革。1508年，他下令清查天下钱粮，想整顿财政，但手段非常严苛。",
+          "durationMs": 13257,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1508_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1508_8",
+            "rawFact": "1508年刘瑾推行清查钱粮，整顿财政，但手段严苛。"
+          }
+        },
+        {
+          "id": "seg_3_6",
+          "text": "同年，刘瑾又改革盐法，想增加国家收入。这些措施虽然有一定效果，但也得罪了很多人。",
+          "durationMs": 11293,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1508_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1508_9",
+            "rawFact": "1508年刘瑾推行盐法改革，增加财政收入。"
+          }
+        },
+        {
+          "id": "seg_3_7",
+          "text": "1509年，刘瑾整顿军屯，清查土地，进一步控制军队和财政。他的权力越来越大，党羽也越来越多。",
+          "durationMs": 12766,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1509_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1509_11",
+            "rawFact": "1509年刘瑾整顿军屯，清查土地。"
+          }
+        },
+        {
+          "id": "seg_3_8",
+          "text": "刘瑾还把自己的亲信焦芳安排进内阁，这样内阁也成了他的工具。焦芳入阁后，事事听刘瑾的。",
+          "durationMs": 11784,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1509_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1509_10",
+            "rawFact": "1509年刘瑾党羽焦芳入阁，控制内阁。"
+          }
+        },
+        {
+          "id": "seg_3_9",
+          "text": "内阁首辅李东阳虽然还在位，但也不敢得罪刘瑾，只能委曲求全。朝中大臣大多依附刘瑾，否则就遭打击。",
+          "durationMs": 13011,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1509_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1509_10",
+            "rawFact": "刘瑾控制内阁，李东阳等大臣不敢对抗。"
+          }
+        },
+        {
+          "id": "seg_3_10",
+          "text": "刘瑾的权势如日中天，但他没想到，一场危机正在酝酿。远在宁夏的安化王朱寘鐇，正以讨伐刘瑾为名准备起兵。",
+          "durationMs": 13748,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_8"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_12",
+            "rawFact": "1510年安化王以讨伐刘瑾为名起兵。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "title": "盛极而衰",
+      "category": "转折",
+      "fullTitle": "盛极而衰：安化王叛乱",
+      "narrationSegments": [
+        {
+          "id": "seg_4_1",
+          "text": "刘瑾的专权让很多人不满，尤其是各地的藩王。安化王朱寘鐇在宁夏，觉得这是个机会。",
+          "durationMs": 11047,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_12"
+          ],
+          "highlightPersonIds": [
+            "person_8"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_12",
+            "rawFact": "安化王朱寘鐇在宁夏以讨伐刘瑾为名起兵。"
+          }
+        },
+        {
+          "id": "seg_4_2",
+          "text": "1510年，安化王正式起兵，他打出的旗号就是清除皇帝身边的奸臣刘瑾。",
+          "durationMs": 9820,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_12"
+          ],
+          "highlightPersonIds": [
+            "person_8",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_12",
+            "rawFact": "安化王以讨伐刘瑾为名起兵。"
+          }
+        },
+        {
+          "id": "seg_4_3",
+          "text": "消息传到北京，明武宗赶紧派兵平叛，领兵的是杨一清，监军是太监张永。",
+          "durationMs": 9575,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_12"
+          ],
+          "highlightPersonIds": [
+            "person_1",
+            "person_3",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_12",
+            "rawFact": "明武宗派杨一清和张永平定安化王叛乱。"
+          }
+        },
+        {
+          "id": "seg_4_4",
+          "text": "杨一清和张永到了宁夏，很快就平定了叛乱，安化王被俘。",
+          "durationMs": 7856,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_12"
+          ],
+          "highlightPersonIds": [
+            "person_3",
+            "person_2",
+            "person_8"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_12",
+            "rawFact": "杨一清和张永平定安化王叛乱。"
+          }
+        },
+        {
+          "id": "seg_4_5",
+          "text": "叛乱虽然平定了，但刘瑾的危机才刚刚开始。杨一清和张永在宁夏密谋，要除掉刘瑾。",
+          "durationMs": 10802,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_13"
+          ],
+          "highlightPersonIds": [
+            "person_3",
+            "person_2",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_13",
+            "rawFact": "杨一清与张永在平定叛乱后密谋除掉刘瑾。"
+          }
+        },
+        {
+          "id": "seg_4_6",
+          "text": "刘瑾在朝中树敌太多，连皇帝身边的太监张永都对他不满，这就给了杨一清机会。",
+          "durationMs": 10311,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_13",
+            "rawFact": "张永与刘瑾有矛盾，杨一清利用这一点说服张永。"
+          }
+        },
+        {
+          "id": "seg_4_7",
+          "text": "安化王起兵时，列举了刘瑾的种种罪状，这些罪状让刘瑾非常紧张。",
+          "durationMs": 8838,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_12"
+          ],
+          "highlightPersonIds": [
+            "person_8",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_12",
+            "rawFact": "安化王起兵檄文中列举刘瑾罪状。"
+          }
+        },
+        {
+          "id": "seg_4_8",
+          "text": "刘瑾想压下这些消息，但纸包不住火，朝廷内外都在议论他的专权。",
+          "durationMs": 8838,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_12",
+            "rawFact": "刘瑾试图隐瞒安化王叛乱的真实原因。"
+          }
+        },
+        {
+          "id": "seg_4_9",
+          "text": "杨一清和张永商量，回京后由张永向皇帝揭发刘瑾，杨一清在朝中策应。",
+          "durationMs": 9329,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_13"
+          ],
+          "highlightPersonIds": [
+            "person_3",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_13",
+            "rawFact": "杨一清与张永定计，由张永弹劾刘瑾。"
+          }
+        },
+        {
+          "id": "seg_4_10",
+          "text": "刘瑾的权势看似稳固，但安化王的起兵已经动摇了皇帝对他的信任。",
+          "durationMs": 8838,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_12",
+            "rawFact": "安化王叛乱使明武宗对刘瑾产生疑虑。"
+          }
+        },
+        {
+          "id": "seg_4_11",
+          "text": "盛极而衰，刘瑾的末日就要到了。下一幕，杨一清和张永将联手扳倒他。",
+          "durationMs": 9329,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_13",
+            "rawFact": "杨一清和张永的密谋为刘瑾覆灭埋下伏笔。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_5",
+      "title": "覆灭",
+      "category": "结局",
+      "fullTitle": "覆灭：凌迟处死",
+      "narrationSegments": [
+        {
+          "id": "seg_5_1",
+          "text": "安化王叛乱被平定后，杨一清与监军张永在宁夏相遇。杨一清看出张永与刘瑾有矛盾，便密劝张永趁回京献俘之机向武宗揭发刘瑾。",
+          "durationMs": 15712,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_13"
+          ],
+          "highlightPersonIds": [
+            "person_3",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_13",
+            "rawFact": "杨一清与张永在宁夏密谋，利用张永与刘瑾的矛盾，定计除瑾。"
+          }
+        },
+        {
+          "id": "seg_5_2",
+          "text": "张永回京后，在武宗面前呈上安化王讨伐刘瑾的檄文，并当面弹劾刘瑾十七条大罪。武宗起初犹豫，张永叩头力谏，武宗终于下令逮捕刘瑾。",
+          "durationMs": 16694,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_14"
+          ],
+          "highlightPersonIds": [
+            "person_2",
+            "person_1",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_14",
+            "rawFact": "张永弹劾刘瑾，武宗下令逮捕刘瑾下狱。"
+          }
+        },
+        {
+          "id": "seg_5_3",
+          "text": "刘瑾被抄家时，搜出大量金银财宝、伪玺、玉带等违禁物品，甚至发现他常拿的扇子里藏有匕首。武宗大怒，下令将刘瑾凌迟处死。",
+          "durationMs": 15712,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_15",
+            "evt_1510_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_15",
+            "rawFact": "刘瑾家产被抄，发现违禁物品，武宗下令凌迟处死。"
+          }
+        },
+        {
+          "id": "seg_5_4",
+          "text": "刘瑾被凌迟处死，行刑时许多受害者家属争相购买其肉以祭奠死者。这个权倾一时的宦官最终落得如此下场。",
+          "durationMs": 13257,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_15",
+            "rawFact": "刘瑾被凌迟处死，受害者家属争购其肉。"
+          }
+        },
+        {
+          "id": "seg_5_5",
+          "text": "刘瑾死后，其党羽焦芳等人被清算，内阁首辅李东阳曾与刘瑾周旋，此时也上疏自责。朝政虽有所好转，但武宗依旧宠信宦官，政治并未根本改善。",
+          "durationMs": 17430,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_14"
+          ],
+          "highlightPersonIds": [
+            "person_5",
+            "person_4",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_14",
+            "rawFact": "刘瑾死后，其党羽被清算，李东阳上疏自责。"
+          }
+        },
+        {
+          "id": "seg_5_6",
+          "text": "刘瑾专权期间，曾将反对他的官员贬谪至南京等地，如今这些官员陆续被召回。但武宗并未吸取教训，后来又有江彬等佞臣得宠。",
+          "durationMs": 15466,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1506_3"
+          ],
+          "highlightPersonIds": [
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1506_3",
+            "rawFact": "刘瑾曾贬谪官员至南京，死后部分官员被召回。"
+          }
+        },
+        {
+          "id": "seg_5_7",
+          "text": "刘瑾出身陕西兴平，从一个侍奉太子的宦官到位极人臣，再到凌迟处死，其兴衰不过五年。他的覆灭是正德朝政治斗争的一个缩影。",
+          "durationMs": 15712,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_15",
+            "rawFact": "刘瑾籍贯兴平，从得宠到覆灭仅五年。"
+          }
+        },
+        {
+          "id": "seg_5_8",
+          "text": "刘瑾掌权时推行清查钱粮、整顿军屯等政策，虽有一定成效，但手段严苛，导致民怨沸腾。他的倒台也使得这些政策被废止。",
+          "durationMs": 14975,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1508_8",
+            "evt_1509_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1508_8",
+            "rawFact": "刘瑾推行清查钱粮和整顿军屯，但死后政策被废。"
+          }
+        },
+        {
+          "id": "seg_5_9",
+          "text": "刘瑾设立内行厂，利用厂卫镇压异己，朝臣多遭迫害。他死后，内行厂被撤销，但东厂、西厂依然存在，特务统治并未结束。",
+          "durationMs": 14975,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1507_5",
+            "evt_1507_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1507_5",
+            "rawFact": "刘瑾设立内行厂镇压异己，死后内行厂被撤。"
+          }
+        },
+        {
+          "id": "seg_5_10",
+          "text": "回顾刘瑾的覆灭，杨一清与张永的合谋是关键。杨一清利用张永与刘瑾的矛盾，借张永之手除掉刘瑾，展现了政治斗争的复杂。",
+          "durationMs": 15221,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1510_13"
+          ],
+          "highlightPersonIds": [
+            "person_3",
+            "person_2",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·刘瑾传》",
+            "recordId": "DEMO evt_1510_13",
+            "rawFact": "杨一清与张永定计，利用矛盾除掉刘瑾。"
+          }
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "刘瑾为什么被称为“立皇帝”？",
+      "pattern": "立皇帝|刘瑾|称呼",
+      "answer": "刘瑾专权时，朝政大事多由他决断，武宗只顾玩乐，时人称他为“立皇帝”，意为站着的皇帝。",
+      "eventId": "evt_1507_7",
+      "macroIds": [
+        "macro_2"
+      ],
+      "personIds": [
+        "person_1"
+      ]
+    },
+    {
+      "question": "刘瑾是怎么被除掉的？",
+      "pattern": "除掉|刘瑾|覆灭|张永|杨一清",
+      "answer": "安化王叛乱后，杨一清与张永密谋，张永向武宗揭发刘瑾谋反，武宗下令逮捕刘瑾，最终凌迟处死。",
+      "eventId": "evt_1510_14",
+      "macroIds": [
+        "macro_4"
+      ],
+      "personIds": [
+        "person_2",
+        "person_3"
+      ]
+    },
+    {
+      "question": "刘瑾有哪些改革措施？",
+      "pattern": "改革|刘瑾|措施|清查|盐法|军屯",
+      "answer": "刘瑾曾推行清查天下钱粮、改革盐法、整顿军屯等措施，旨在增加财政收入，但手段严苛，引起不满。",
+      "eventId": "evt_1508_8",
+      "macroIds": [
+        "macro_2"
+      ],
+      "personIds": [
+        "person_1"
+      ]
+    },
+    {
+      "question": "安化王叛乱是怎么回事？",
+      "pattern": "安化王|叛乱|刘瑾|朱寘鐇",
+      "answer": "正德五年，安化王朱寘鐇以讨伐刘瑾为名起兵叛乱，但很快被平定，这次叛乱成为刘瑾覆灭的导火索。",
+      "eventId": "evt_1510_12",
+      "macroIds": [
+        "macro_3"
+      ],
+      "personIds": [
+        "person_8"
+      ]
+    }
+  ]
+}

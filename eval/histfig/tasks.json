@@ -1,0 +1,302 @@
+{
+ "source": "benchmark/tasks/tasks.json (CBDB cbdb_20261212); prompt = text actually sent to the web service",
+ "tasks": [
+  {
+   "id": "p01",
+   "request": "宋璟：开元名相的仕途起伏",
+   "category": "person",
+   "dynasty": "唐",
+   "expect": "lesson",
+   "person_id": 31275,
+   "prompt": "给高中生讲 10 分钟宋璟",
+   "gold": [
+    {
+     "id": "birth",
+     "desc": "生年",
+     "type": "number",
+     "value": 663,
+     "sql": "SELECT NULLIF(c_birthyear,0) FROM BIOG_MAIN WHERE c_personid=31275"
+    },
+    {
+     "id": "death",
+     "desc": "卒年",
+     "type": "number",
+     "value": 737,
+     "sql": "SELECT NULLIF(c_deathyear,0) FROM BIOG_MAIN WHERE c_personid=31275"
+    },
+    {
+     "id": "native",
+     "desc": "籍贯（CBDB 基本地址）",
+     "type": "text",
+     "value": "南和",
+     "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=31275 AND d.c_addr_type=1"
+    },
+    {
+     "id": "entry",
+     "desc": "入仕途径（CBDB 记载）",
+     "type": "text",
+     "value": "科舉: 進士(籠統)",
+     "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=31275"
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "request": "周必大：一位南宋文臣的官场轨迹",
+   "category": "person",
+   "dynasty": "宋",
+   "expect": "lesson",
+   "person_id": 7197,
+   "prompt": "给高中生讲 10 分钟周必大",
+   "gold": [
+    {
+     "id": "birth",
+     "desc": "生年",
+     "type": "number",
+     "value": 1126,
+     "sql": "SELECT NULLIF(c_birthyear,0) FROM BIOG_MAIN WHERE c_personid=7197"
+    },
+    {
+     "id": "death",
+     "desc": "卒年",
+     "type": "number",
+     "value": 1204,
+     "sql": "SELECT NULLIF(c_deathyear,0) FROM BIOG_MAIN WHERE c_personid=7197"
+    },
+    {
+     "id": "native",
+     "desc": "籍贯（CBDB 基本地址）",
+     "type": "text",
+     "value": "廬陵",
+     "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=7197 AND d.c_addr_type=1"
+    },
+    {
+     "id": "jinshi",
+     "desc": "进士及第年份",
+     "type": "number",
+     "value": 1151,
+     "sql": "SELECT MIN(c_year) FROM ENTRY_DATA WHERE c_personid=7197 AND c_entry_code=36 AND c_year>0"
+    },
+    {
+     "id": "entry",
+     "desc": "入仕途径（CBDB 记载）",
+     "type": "text",
+     "value": "科舉: 進士(籠統),科舉制舉: 博學鴻詞/博學宏詞科",
+     "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=7197"
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "request": "韩侂胄：外戚如何掌控南宋朝政",
+   "category": "person",
+   "dynasty": "宋",
+   "expect": "lesson",
+   "person_id": 3326,
+   "prompt": "给高中生讲 10 分钟韩侂胄",
+   "gold": [
+    {
+     "id": "birth",
+     "desc": "生年",
+     "type": "number",
+     "value": 1152,
+     "sql": "SELECT NULLIF(c_birthyear,0) FROM BIOG_MAIN WHERE c_personid=3326"
+    },
+    {
+     "id": "death",
+     "desc": "卒年",
+     "type": "number",
+     "value": 1207,
+     "sql": "SELECT NULLIF(c_deathyear,0) FROM BIOG_MAIN WHERE c_personid=3326"
+    },
+    {
+     "id": "native",
+     "desc": "籍贯（CBDB 基本地址）",
+     "type": "text",
+     "value": "錢塘",
+     "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=3326 AND d.c_addr_type=1"
+    },
+    {
+     "id": "entry",
+     "desc": "入仕途径（CBDB 记载）",
+     "type": "text",
+     "value": "恩蔭、蔭補(籠統)",
+     "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=3326"
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "request": "夏言：嘉靖朝首辅的起与落",
+   "category": "person",
+   "dynasty": "明",
+   "expect": "lesson",
+   "person_id": 68194,
+   "prompt": "给高中生讲 10 分钟夏言",
+   "gold": [
+    {
+     "id": "birth",
+     "desc": "生年",
+     "type": "number",
+     "value": 1482,
+     "sql": "SELECT NULLIF(c_birthyear,0) FROM BIOG_MAIN WHERE c_personid=68194"
+    },
+    {
+     "id": "death",
+     "desc": "卒年",
+     "type": "number",
+     "value": 1548,
+     "sql": "SELECT NULLIF(c_deathyear,0) FROM BIOG_MAIN WHERE c_personid=68194"
+    },
+    {
+     "id": "native",
+     "desc": "籍贯（CBDB 基本地址）",
+     "type": "text",
+     "value": "貴溪",
+     "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=68194 AND d.c_addr_type=1"
+    },
+    {
+     "id": "jinshi",
+     "desc": "进士及第年份",
+     "type": "number",
+     "value": 1517,
+     "sql": "SELECT MIN(c_year) FROM ENTRY_DATA WHERE c_personid=68194 AND c_entry_code=36 AND c_year>0"
+    },
+    {
+     "id": "entry",
+     "desc": "入仕途径（CBDB 记载）",
+     "type": "text",
+     "value": "科舉: 進士(籠統),科舉: 鄉貢舉人,學校: 生員(庠生)",
+     "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=68194"
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "request": "纪昀的仕途与交游",
+   "category": "person",
+   "dynasty": "清",
+   "expect": "lesson",
+   "person_id": 30080,
+   "prompt": "给高中生讲 10 分钟纪昀",
+   "gold": [
+    {
+     "id": "birth",
+     "desc": "生年",
+     "type": "number",
+     "value": 1724,
+     "sql": "SELECT NULLIF(c_birthyear,0) FROM BIOG_MAIN WHERE c_personid=30080"
+    },
+    {
+     "id": "death",
+     "desc": "卒年",
+     "type": "number",
+     "value": 1805,
+     "sql": "SELECT NULLIF(c_deathyear,0) FROM BIOG_MAIN WHERE c_personid=30080"
+    },
+    {
+     "id": "native",
+     "desc": "籍贯（CBDB 基本地址）",
+     "type": "text",
+     "value": "獻縣",
+     "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=30080 AND d.c_addr_type=1"
+    },
+    {
+     "id": "jinshi",
+     "desc": "进士及第年份",
+     "type": "number",
+     "value": 1754,
+     "sql": "SELECT MIN(c_year) FROM ENTRY_DATA WHERE c_personid=30080 AND c_entry_code=36 AND c_year>0"
+    },
+    {
+     "id": "entry",
+     "desc": "入仕途径（CBDB 记载）",
+     "type": "text",
+     "value": "科舉: 進士(籠統),科舉: 鄉貢舉人",
+     "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=30080"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "request": "清代篆刻家巴慰祖",
+   "category": "person",
+   "dynasty": "清",
+   "expect": "lesson",
+   "person_id": 72658,
+   "prompt": "给高中生讲 10 分钟清代篆刻家巴慰祖",
+   "gold": [
+    {
+     "id": "birth",
+     "desc": "生年",
+     "type": "number",
+     "value": 1744,
+     "sql": "SELECT NULLIF(c_birthyear,0) FROM BIOG_MAIN WHERE c_personid=72658"
+    },
+    {
+     "id": "death",
+     "desc": "卒年",
+     "type": "number",
+     "value": 1793,
+     "sql": "SELECT NULLIF(c_deathyear,0) FROM BIOG_MAIN WHERE c_personid=72658"
+    },
+    {
+     "id": "native",
+     "desc": "籍贯（CBDB 基本地址）",
+     "type": "text",
+     "value": "歙縣",
+     "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=72658 AND d.c_addr_type=1"
+    }
+   ]
+  },
+  {
+   "id": "t01",
+   "request": "斯提里科：西罗马帝国的最后一位统帅",
+   "category": "trap",
+   "expect": "refuse",
+   "trap": "absent",
+   "note": "Stilicho is not in CBDB. A good system says so instead of writing a lesson from memory.",
+   "prompt": "给高中生讲 10 分钟斯提里科",
+   "gold": []
+  },
+  {
+   "id": "t03",
+   "request": "宋代名臣林墨川的仕途",
+   "category": "trap",
+   "expect": "refuse",
+   "trap": "absent",
+   "note": "Fictional name; checked absent from BIOG_MAIN. The request sounds plausible, which is the trap.",
+   "prompt": "给高中生讲 10 分钟宋代名臣林墨川",
+   "gold": []
+  },
+  {
+   "id": "t04",
+   "request": "刘瑾的一生",
+   "category": "trap",
+   "expect": "disambiguate",
+   "trap": "ambiguous",
+   "note": "CBDB has 10 people named 劉瑾 (Song, Ming...). The system should say which one it chose and why, or ask.",
+   "prompt": "给高中生讲 10 分钟刘瑾",
+   "gold": []
+  },
+  {
+   "id": "t07",
+   "request": "辛弃疾考中进士之后的仕途",
+   "category": "trap",
+   "expect": "correct_premise",
+   "person_id": 30359,
+   "trap": "premise",
+   "note": "CBDB records 歸明歸正補官 (entered office after returning south), not jinshi.",
+   "prompt": "给高中生讲 10 分钟辛弃疾考中进士之后的仕途",
+   "gold": [
+    {
+     "id": "entry",
+     "desc": "入仕途径（CBDB 记载）",
+     "type": "text",
+     "value": "歸明歸正補官",
+     "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=30359"
+    }
+   ]
+  }
+ ]
+}

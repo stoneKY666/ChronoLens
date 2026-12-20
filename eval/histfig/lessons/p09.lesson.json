@@ -1,0 +1,2260 @@
+{
+  "meta": {
+    "title": "夏言：从礼部尚书到内阁首辅的浮沉",
+    "prompt": "给高中生讲 10 分钟夏言",
+    "audience": "高中生",
+    "subject": "明代",
+    "version": "1.0",
+    "durationMs": 600000,
+    "years": [
+      1482,
+      1548
+    ],
+    "bounds": [
+      106.8,
+      27.29,
+      123.2,
+      40.9
+    ],
+    "terrain": "terrain.webp",
+    "portraitSheet": "portraits.svg",
+    "initialSegment": "seg_3_1",
+    "source": "《明史·夏言传》",
+    "sourceUrl": "https://ctext.org/wiki.pl?if=gb&res=410719",
+    "disclaimer": "人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。",
+    "BIOG_MAIN": {
+      "c_personid": -1,
+      "c_name_chn": "夏言",
+      "c_birthyear": 1482,
+      "c_deathyear": 1548,
+      "c_name": "夏言"
+    },
+    "ALTNAME_DATA": {
+      "c_personid": -1,
+      "c_alt_name_chn": "公谨"
+    },
+    "BIOG_ADDR_DATA": {
+      "c_personid": -1,
+      "c_addr_id": -1
+    },
+    "nativePlace": "江西贵溪",
+    "poems": [
+      {
+        "line": "夏言，字公谨，贵溪人。",
+        "title": "《明史·夏言传》"
+      },
+      {
+        "line": "言眉目疏朗，美须髯，音吐弘畅，不操乡音。",
+        "title": "《明史·夏言传》"
+      }
+    ],
+    "audio": "",
+    "scaleStops": [
+      [
+        1482,
+        0.0
+      ],
+      [
+        1517,
+        0.07199999999999998
+      ],
+      [
+        1520,
+        0.14399999999999996
+      ],
+      [
+        1528,
+        0.21599999999999994
+      ],
+      [
+        1529,
+        0.2879999999999999
+      ],
+      [
+        1530,
+        0.3599999999999999
+      ],
+      [
+        1531,
+        0.43199999999999983
+      ],
+      [
+        1532,
+        0.5039999999999998
+      ],
+      [
+        1534,
+        0.5759999999999997
+      ],
+      [
+        1536,
+        0.7119999999999997
+      ],
+      [
+        1539,
+        0.7839999999999997
+      ],
+      [
+        1542,
+        0.8559999999999997
+      ],
+      [
+        1545,
+        0.9279999999999996
+      ],
+      [
+        1548,
+        1.0
+      ]
+    ],
+    "mapLabels": [],
+    "regions": [],
+    "compactTicks": [
+      1482,
+      1526,
+      1531,
+      1534,
+      1540,
+      1548
+    ],
+    "ticks": [
+      1482,
+      1520,
+      1529,
+      1531,
+      1534,
+      1536,
+      1542,
+      1548
+    ]
+  },
+  "visualEncodingGuide": {
+    "colors": {
+      "blue": "#0072B2",
+      "orange": "#D55E00",
+      "green": "#009E73",
+      "gray": "#7F8C8D"
+    },
+    "map": [
+      [
+        "ADDR_CODES.x_coord / y_coord",
+        "经纬度决定地点位置"
+      ],
+      [
+        "POSTING_DATA.c_posting_id",
+        "连接事件、地点与课程记录"
+      ],
+      [
+        "routes.type / eventId",
+        "推进为蓝色实线，回程为橙色虚线，早年为灰色点线"
+      ],
+      [
+        "时间与地理",
+        "地貌采用现代地形，路线与足迹为教学示意，非逐日行程。"
+      ]
+    ],
+    "timeline": [
+      [
+        "timelineEvents.year / order",
+        "横轴按年份排列事件"
+      ],
+      [
+        "MACRO_HISTORY.start / end",
+        "背景带按时间排列，表示阶段背景"
+      ],
+      [
+        "index ∈ [−5, +5]",
+        "纵轴为教学合成的生平指数"
+      ],
+      [
+        "color / shape",
+        "蓝圆为推进，橙菱为转折，绿方为治绩，灰圆为早年。拖选年份，双击清除。"
+      ]
+    ],
+    "network": [
+      [
+        "BIOG_MAIN.c_personid",
+        "头像为姓名首字示意，不是历史画像"
+      ],
+      [
+        "ASSOC_DATA",
+        "连线表示人物与主角的关联事件"
+      ],
+      [
+        "weight / activeYears",
+        "头像大小表示叙事权重，按活跃年份筛选。"
+      ]
+    ],
+    "inspector": [
+      [
+        "recordId",
+        "本地演示记录的关联键"
+      ],
+      [
+        "eventIds / personIds",
+        "点击地点、人物或事件查看说明与关联年份"
+      ],
+      [
+        "资料层级",
+        "模型生成的课程内容仅供教学演示，请对照史料核对。"
+      ]
+    ],
+    "acts": [
+      [
+        "narrationSegments.durationMs",
+        "逐句定位课程进度"
+      ],
+      [
+        "cameraAction / highlightEventIds",
+        "聚焦地图与生平事件"
+      ],
+      [
+        "highlightPersonIds / citation",
+        "点亮人物并提供课程记录"
+      ]
+    ]
+  },
+  "macroHistory": [
+    {
+      "start": 1482,
+      "end": 1517,
+      "name": "早年求学",
+      "description": "在家乡贵溪读书成长。",
+      "color": "gray",
+      "abbr": "求学",
+      "compact": "学",
+      "id": "macro_0"
+    },
+    {
+      "start": 1517,
+      "end": 1530,
+      "name": "初入仕途",
+      "description": "中进士后历任给事中。",
+      "color": "blue",
+      "abbr": "入仕",
+      "compact": "仕",
+      "id": "macro_1"
+    },
+    {
+      "start": 1530,
+      "end": 1539,
+      "name": "平步青云",
+      "description": "升任礼部尚书，进入权力核心。",
+      "color": "blue",
+      "abbr": "升迁",
+      "compact": "升",
+      "id": "macro_2"
+    },
+    {
+      "start": 1539,
+      "end": 1542,
+      "name": "首辅时期",
+      "description": "任内阁首辅，权倾朝野。",
+      "color": "green",
+      "abbr": "首辅",
+      "compact": "辅",
+      "id": "macro_3"
+    },
+    {
+      "start": 1542,
+      "end": 1545,
+      "name": "罢官归乡",
+      "description": "被严嵩排挤，罢官回乡。",
+      "color": "orange",
+      "abbr": "罢官",
+      "compact": "罢",
+      "id": "macro_4"
+    },
+    {
+      "start": 1545,
+      "end": 1548,
+      "name": "复出与被害",
+      "description": "复任首辅，后被诬陷致死。",
+      "color": "orange",
+      "abbr": "复出",
+      "compact": "复",
+      "id": "macro_5"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_0",
+      "name": "贵溪",
+      "modern": "江西贵溪",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -1,
+        "c_name_chn": "贵溪",
+        "x_coord": 117.2023,
+        "y_coord": 28.2879
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_1",
+      "name": "北京",
+      "modern": "北京",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -2,
+        "c_name_chn": "北京",
+        "x_coord": 116.4074,
+        "y_coord": 39.9042
+      },
+      "neutral": false,
+      "pulse": false
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "evt_1482_0",
+      "year": 1482,
+      "order": 0,
+      "name": "出生",
+      "locationId": "loc_0",
+      "index": 0,
+      "color": "gray",
+      "office": "无",
+      "description": "夏言出生于江西贵溪。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -101
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_firstyear": 1482,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1517_1",
+      "year": 1517,
+      "order": 1,
+      "name": "中进士",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "进士",
+      "description": "夏言考中进士，入仕。",
+      "personIds": [
+        "person_3",
+        "person_4",
+        "person_6"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -102
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_firstyear": 1517,
+          "c_office_id": null
+        },
+        "officeLabel": "进士"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1520_2",
+      "year": 1520,
+      "order": 2,
+      "name": "任兵科给事中",
+      "locationId": "loc_1",
+      "index": 1,
+      "color": "blue",
+      "office": "兵科给事中",
+      "description": "夏言任兵科给事中。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -103
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_firstyear": 1520,
+          "c_office_id": null
+        },
+        "officeLabel": "兵科给事中"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1528_3",
+      "year": 1528,
+      "order": 3,
+      "name": "任兵科都给事中",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "兵科都给事中",
+      "description": "夏言升任兵科都给事中。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -104
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_firstyear": 1528,
+          "c_office_id": null
+        },
+        "officeLabel": "兵科都给事中"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1529_4",
+      "year": 1529,
+      "order": 4,
+      "name": "任吏科都给事中",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "吏科都给事中",
+      "description": "夏言转任吏科都给事中。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -105
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_firstyear": 1529,
+          "c_office_id": null
+        },
+        "officeLabel": "吏科都给事中"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1530_5",
+      "year": 1530,
+      "order": 5,
+      "name": "任翰林院侍读学士",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "blue",
+      "office": "翰林院侍读学士",
+      "description": "夏言升任翰林院侍读学士。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -106
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_firstyear": 1530,
+          "c_office_id": null
+        },
+        "officeLabel": "翰林院侍读学士"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1531_6",
+      "year": 1531,
+      "order": 6,
+      "name": "任礼部尚书",
+      "locationId": "loc_1",
+      "index": 4,
+      "color": "blue",
+      "office": "礼部尚书",
+      "description": "夏言升任礼部尚书，进入权力核心。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -107
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_firstyear": 1531,
+          "c_office_id": null
+        },
+        "officeLabel": "礼部尚书"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1532_7",
+      "year": 1532,
+      "order": 7,
+      "name": "加太子少保",
+      "locationId": "loc_1",
+      "index": 4,
+      "color": "blue",
+      "office": "太子少保",
+      "description": "夏言加太子少保衔。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -108
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_firstyear": 1532,
+          "c_office_id": null
+        },
+        "officeLabel": "太子少保"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1534_8",
+      "year": 1534,
+      "order": 8,
+      "name": "加少保",
+      "locationId": "loc_1",
+      "index": 4,
+      "color": "blue",
+      "office": "少保",
+      "description": "夏言加少保衔。",
+      "personIds": [
+        "person_5"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -109
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_firstyear": 1534,
+          "c_office_id": null
+        },
+        "officeLabel": "少保"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1536_9",
+      "year": 1536,
+      "order": 9,
+      "name": "加少傅",
+      "locationId": "loc_1",
+      "index": 5,
+      "color": "blue",
+      "office": "少傅",
+      "description": "夏言加少傅衔。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -110
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_firstyear": 1536,
+          "c_office_id": null
+        },
+        "officeLabel": "少傅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1536_10",
+      "year": 1536,
+      "order": 10,
+      "name": "加太子太傅",
+      "locationId": "loc_1",
+      "index": 5,
+      "color": "blue",
+      "office": "太子太傅",
+      "description": "夏言加太子太傅衔。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -111
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_firstyear": 1536,
+          "c_office_id": null
+        },
+        "officeLabel": "太子太傅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1536_11",
+      "year": 1536,
+      "order": 11,
+      "name": "加太子太师",
+      "locationId": "loc_1",
+      "index": 5,
+      "color": "blue",
+      "office": "太子太师",
+      "description": "夏言加太子太师衔。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -112
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_firstyear": 1536,
+          "c_office_id": null
+        },
+        "officeLabel": "太子太师"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1539_12",
+      "year": 1539,
+      "order": 12,
+      "name": "任内阁首辅",
+      "locationId": "loc_1",
+      "index": 5,
+      "color": "blue",
+      "office": "内阁首辅",
+      "description": "夏言升任内阁首辅，位极人臣。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -113
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_firstyear": 1539,
+          "c_office_id": null
+        },
+        "officeLabel": "内阁首辅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1542_13",
+      "year": 1542,
+      "order": 13,
+      "name": "被严嵩排挤罢官",
+      "locationId": "loc_1",
+      "index": -3,
+      "color": "orange",
+      "office": "无",
+      "description": "夏言被严嵩排挤，罢官归乡。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -114
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_firstyear": 1542,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1545_14",
+      "year": 1545,
+      "order": 14,
+      "name": "复任内阁首辅",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "blue",
+      "office": "内阁首辅",
+      "description": "夏言被召回，复任首辅。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -115
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_firstyear": 1545,
+          "c_office_id": null
+        },
+        "officeLabel": "内阁首辅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1548_15",
+      "year": 1548,
+      "order": 15,
+      "name": "被诬陷处死",
+      "locationId": "loc_1",
+      "index": -5,
+      "color": "orange",
+      "office": "无",
+      "description": "夏言被严嵩诬陷，被处死。",
+      "personIds": [
+        "person_1",
+        "person_2",
+        "person_7"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -116
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_firstyear": 1548,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "from": "loc_0",
+      "to": "loc_1",
+      "eventId": "evt_1517_1",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r1",
+      "from": "loc_1",
+      "to": "loc_0",
+      "eventId": "evt_1542_13",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r2",
+      "from": "loc_0",
+      "to": "loc_1",
+      "eventId": "evt_1545_14",
+      "type": "advance",
+      "bend": 0.1
+    }
+  ],
+  "socialNetwork": {
+    "nodes": [
+      {
+        "id": "person_hero",
+        "c_personid": -1,
+        "name": "夏言",
+        "role": "内阁首辅",
+        "weight": 10,
+        "color": "ink",
+        "activeYears": [
+          1482,
+          1548
+        ],
+        "sprite": 0,
+        "description": "明代嘉靖朝重臣，以议礼得宠，官至内阁首辅，后因严嵩构陷被杀。",
+        "slot": 0
+      },
+      {
+        "id": "person_1",
+        "c_personid": -1,
+        "name": "严嵩",
+        "role": "内阁首辅",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1480,
+          1567
+        ],
+        "sprite": 1,
+        "description": "嘉靖朝权臣，与夏言争权，最终构陷夏言致死。",
+        "slot": 1
+      },
+      {
+        "id": "person_2",
+        "c_personid": -1,
+        "name": "明世宗",
+        "role": "皇帝",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1507,
+          1567
+        ],
+        "sprite": 2,
+        "description": "嘉靖帝，重用夏言，后因议礼态度变化而疏远。",
+        "slot": 2
+      },
+      {
+        "id": "person_3",
+        "c_personid": -1,
+        "name": "费宏",
+        "role": "内阁首辅",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1468,
+          1535
+        ],
+        "sprite": 3,
+        "description": "江西同乡，曾与夏言同朝为官。",
+        "slot": 3
+      },
+      {
+        "id": "person_4",
+        "c_personid": -1,
+        "name": "陆深",
+        "role": "文学家",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1477,
+          1544
+        ],
+        "sprite": 4,
+        "description": "与夏言有书信往来。",
+        "slot": 4
+      },
+      {
+        "id": "person_5",
+        "c_personid": -1,
+        "name": "王慎中",
+        "role": "文学家",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1509,
+          1559
+        ],
+        "sprite": 5,
+        "description": "与夏言有书信往来。",
+        "slot": 5
+      },
+      {
+        "id": "person_6",
+        "c_personid": -1,
+        "name": "湛若水",
+        "role": "理学家",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1466,
+          1560
+        ],
+        "sprite": 6,
+        "description": "为夏言作送别诗。",
+        "slot": 6
+      },
+      {
+        "id": "person_7",
+        "c_personid": -1,
+        "name": "王世贞",
+        "role": "史学家",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1526,
+          1590
+        ],
+        "sprite": 7,
+        "description": "为夏言作传。",
+        "slot": 7
+      }
+    ],
+    "edges": [
+      {
+        "source": "person_hero",
+        "target": "person_1",
+        "type": "政敌",
+        "activeYears": [
+          1480,
+          1567
+        ],
+        "eventIds": [
+          "evt_1542_13",
+          "evt_1548_15"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -2,
+            "c_assoc_year": 1542,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_2",
+        "type": "君臣",
+        "activeYears": [
+          1507,
+          1567
+        ],
+        "eventIds": [
+          "evt_1548_15"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -3,
+            "c_assoc_year": 1548,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_3",
+        "type": "同僚",
+        "activeYears": [
+          1468,
+          1535
+        ],
+        "eventIds": [
+          "evt_1517_1"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -4,
+            "c_assoc_year": 1517,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_4",
+        "type": "友人",
+        "activeYears": [
+          1477,
+          1544
+        ],
+        "eventIds": [
+          "evt_1517_1"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -5,
+            "c_assoc_year": 1517,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_5",
+        "type": "友人",
+        "activeYears": [
+          1509,
+          1559
+        ],
+        "eventIds": [
+          "evt_1534_8"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -6,
+            "c_assoc_year": 1534,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_6",
+        "type": "友人",
+        "activeYears": [
+          1466,
+          1560
+        ],
+        "eventIds": [
+          "evt_1517_1"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -7,
+            "c_assoc_year": 1517,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_7",
+        "type": "传记作者",
+        "activeYears": [
+          1526,
+          1590
+        ],
+        "eventIds": [
+          "evt_1548_15"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -8,
+            "c_assoc_year": 1548,
+            "c_assoc_code": null
+          }
+        }
+      }
+    ]
+  },
+  "acts": [
+    {
+      "id": "act_1",
+      "title": "早年求学",
+      "category": "早年",
+      "fullTitle": "早年求学与科举之路",
+      "narrationSegments": [
+        {
+          "id": "seg_1_1",
+          "text": "夏言出生在江西贵溪，一个普通读书人家。",
+          "durationMs": 9869,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1482_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1482_0",
+            "rawFact": "夏言于1482年出生于江西贵溪。"
+          }
+        },
+        {
+          "id": "seg_1_2",
+          "text": "他从小勤奋好学，立志通过科举改变命运。",
+          "durationMs": 9869,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1482_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1482_0",
+            "rawFact": "夏言早年在家乡贵溪读书，勤奋刻苦。"
+          }
+        },
+        {
+          "id": "seg_1_3",
+          "text": "1517年，夏言赴北京参加会试，一举中进士。",
+          "durationMs": 11053,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1517_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1517_1",
+            "rawFact": "1517年夏言考中进士，入仕。"
+          }
+        },
+        {
+          "id": "seg_1_4",
+          "text": "中进士后，夏言留在北京，等待朝廷授官。",
+          "durationMs": 9868,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1517_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1517_1",
+            "rawFact": "夏言中进士后在北京等待授职。"
+          }
+        },
+        {
+          "id": "seg_1_5",
+          "text": "他的才华很快得到认可，被授予兵科给事中的职位。",
+          "durationMs": 11447,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1520_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1520_2",
+            "rawFact": "1520年夏言任兵科给事中。"
+          }
+        },
+        {
+          "id": "seg_1_6",
+          "text": "给事中虽品级不高，但能监察六部，夏言开始崭露头角。",
+          "durationMs": 12237,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1520_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1520_2",
+            "rawFact": "夏言任兵科给事中，职责为监察兵部。"
+          }
+        },
+        {
+          "id": "seg_1_7",
+          "text": "在给事中任上，夏言以直言敢谏闻名，连皇帝都注意到他。",
+          "durationMs": 12632,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1520_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1520_2",
+            "rawFact": "夏言任给事中期间以直言敢谏著称。"
+          }
+        },
+        {
+          "id": "seg_1_8",
+          "text": "1528年，夏言升任兵科都给事中，成为科道言官的首领。",
+          "durationMs": 13026,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1528_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1528_3",
+            "rawFact": "1528年夏言升任兵科都给事中。"
+          }
+        },
+        {
+          "id": "seg_1_9",
+          "text": "次年，他转任吏科都给事中，负责监察官员选拔。",
+          "durationMs": 11053,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1529_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1529_4",
+            "rawFact": "1529年夏言转任吏科都给事中。"
+          }
+        },
+        {
+          "id": "seg_1_10",
+          "text": "从贵溪到北京，夏言凭借才学和胆识，一步步走向权力中心。",
+          "durationMs": 13026,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1517_1",
+            "evt_1520_2",
+            "evt_1528_3",
+            "evt_1529_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1517_1",
+            "rawFact": "夏言从进士到都给事中的仕途历程。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "title": "初入仕途",
+      "category": "入仕",
+      "fullTitle": "初入仕途与给事中生涯",
+      "narrationSegments": [
+        {
+          "id": "seg_2_1",
+          "text": "1517年，夏言在北京考中进士，正式踏入仕途。",
+          "durationMs": 11447,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1517_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1517_1",
+            "rawFact": "夏言于1517年中进士，入仕。"
+          }
+        },
+        {
+          "id": "seg_2_2",
+          "text": "1520年，夏言被任命为兵科给事中，开始参与朝政。",
+          "durationMs": 12237,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1520_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1520_2",
+            "rawFact": "夏言1520年任兵科给事中。"
+          }
+        },
+        {
+          "id": "seg_2_3",
+          "text": "给事中品级虽不高，但负责监察六部，有封驳之权。",
+          "durationMs": 11447,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1520_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1520_2",
+            "rawFact": "明代给事中掌侍从规谏、稽察六部弊误，有封驳权。"
+          }
+        },
+        {
+          "id": "seg_2_4",
+          "text": "夏言在兵科任上，以直言敢谏著称，多次上疏言事。",
+          "durationMs": 11447,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1520_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1520_2",
+            "rawFact": "夏言以直言敢谏闻名。"
+          }
+        },
+        {
+          "id": "seg_2_5",
+          "text": "1528年，夏言升任兵科都给事中，成为兵科负责人。",
+          "durationMs": 12237,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1528_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1528_3",
+            "rawFact": "夏言1528年升任兵科都给事中。"
+          }
+        },
+        {
+          "id": "seg_2_6",
+          "text": "1529年，夏言转任吏科都给事中，监察吏部。",
+          "durationMs": 11053,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1529_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1529_4",
+            "rawFact": "夏言1529年转任吏科都给事中。"
+          }
+        },
+        {
+          "id": "seg_2_7",
+          "text": "在吏科任上，夏言继续直言进谏，弹劾不法官吏。",
+          "durationMs": 11053,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1529_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1529_4",
+            "rawFact": "夏言在吏科都给事中任上以直言著称。"
+          }
+        },
+        {
+          "id": "seg_2_8",
+          "text": "夏言的敢言作风，让他在朝中逐渐崭露头角。",
+          "durationMs": 10263,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1529_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1529_4",
+            "rawFact": "夏言因直言敢谏而知名。"
+          }
+        },
+        {
+          "id": "seg_2_9",
+          "text": "1530年，夏言升任翰林院侍读学士，转向文学侍从。",
+          "durationMs": 12237,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1530_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1530_5",
+            "rawFact": "夏言1530年升任翰林院侍读学士。"
+          }
+        },
+        {
+          "id": "seg_2_10",
+          "text": "从给事中到翰林院，夏言的仕途稳步上升，为日后进入权力核心打下基础。",
+          "durationMs": 15395,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1530_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1530_5",
+            "rawFact": "夏言历任给事中、翰林院侍读学士，仕途顺利。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "title": "平步青云",
+      "category": "升迁",
+      "fullTitle": "平步青云与礼部尚书",
+      "narrationSegments": [
+        {
+          "id": "seg_3_1",
+          "text": "夏言在给事中任上直言敢谏，逐渐引起明世宗的注意。",
+          "durationMs": 11842,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1528_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1528_3",
+            "rawFact": "夏言任兵科都给事中，以直言敢谏著称。"
+          }
+        },
+        {
+          "id": "seg_3_2",
+          "text": "嘉靖九年，夏言转任吏科都给事中，继续在朝廷上崭露头角。",
+          "durationMs": 13026,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1529_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1529_4",
+            "rawFact": "夏言于1529年转任吏科都给事中。"
+          }
+        },
+        {
+          "id": "seg_3_3",
+          "text": "夏言因议礼有功，升任翰林院侍读学士，成为皇帝近臣。",
+          "durationMs": 12237,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1530_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1530_5",
+            "rawFact": "夏言因议礼得宠，升任翰林院侍读学士。"
+          }
+        },
+        {
+          "id": "seg_3_4",
+          "text": "嘉靖十年，夏言升任礼部尚书，正式进入权力核心。",
+          "durationMs": 11447,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1531_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1531_6",
+            "rawFact": "夏言于1531年升任礼部尚书。"
+          }
+        },
+        {
+          "id": "seg_3_5",
+          "text": "夏言担任礼部尚书后，主持多项重要礼仪活动，深得皇帝信任。",
+          "durationMs": 13421,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1531_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1531_6",
+            "rawFact": "夏言任礼部尚书期间，主持礼仪活动，深得明世宗信任。"
+          }
+        },
+        {
+          "id": "seg_3_6",
+          "text": "夏言因礼部尚书任内表现优异，加太子少保衔。",
+          "durationMs": 10658,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1532_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1532_7",
+            "rawFact": "夏言于1532年加太子少保衔。"
+          }
+        },
+        {
+          "id": "seg_3_7",
+          "text": "夏言继续加官进爵，加少保衔，地位更加稳固。",
+          "durationMs": 10658,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1534_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1534_8",
+            "rawFact": "夏言于1534年加少保衔。"
+          }
+        },
+        {
+          "id": "seg_3_8",
+          "text": "夏言在嘉靖十五年同时加少傅、太子太傅、太子太师衔，荣宠至极。",
+          "durationMs": 14211,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1536_9",
+            "evt_1536_10",
+            "evt_1536_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1536_9",
+            "rawFact": "夏言于1536年加少傅、太子太傅、太子太师衔。"
+          }
+        },
+        {
+          "id": "seg_3_9",
+          "text": "夏言在礼部尚书任上，与费宏、陆深等朝臣交往密切，声望日隆。",
+          "durationMs": 13816,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1531_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1531_6",
+            "rawFact": "夏言与费宏、陆深等有书信往来，交游广泛。"
+          }
+        },
+        {
+          "id": "seg_3_10",
+          "text": "夏言在礼部尚书任上，还兼任詹事府少詹事，为日后入阁铺路。",
+          "durationMs": 13421,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1531_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1531_6",
+            "rawFact": "夏言任礼部尚书时兼任詹事府少詹事。"
+          }
+        },
+        {
+          "id": "seg_3_11",
+          "text": "夏言凭借皇帝的宠信和自身的才干，逐渐成为朝中举足轻重的人物。",
+          "durationMs": 14211,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1531_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1531_6",
+            "rawFact": "夏言因议礼得宠，升任礼部尚书，进入权力核心。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "title": "首辅时期",
+      "category": "首辅",
+      "fullTitle": "内阁首辅与权力顶峰",
+      "narrationSegments": [
+        {
+          "id": "seg_4_1",
+          "text": "嘉靖十八年，夏言升任内阁首辅，成为朝中第一人。",
+          "durationMs": 11447,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "1539年夏言升任内阁首辅。"
+          }
+        },
+        {
+          "id": "seg_4_2",
+          "text": "首辅位高权重，夏言却因此树敌众多，严嵩便是其一。",
+          "durationMs": 11842,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "夏言任首辅后与严嵩产生矛盾。"
+          }
+        },
+        {
+          "id": "seg_4_3",
+          "text": "夏言性格刚直，对明世宗也不肯一味顺从。",
+          "durationMs": 9868,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "夏言为人刚直，常忤帝意。"
+          }
+        },
+        {
+          "id": "seg_4_4",
+          "text": "严嵩表面恭敬，暗中却等待时机扳倒夏言。",
+          "durationMs": 9868,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_1",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "严嵩表面依附夏言，暗中图谋。"
+          }
+        },
+        {
+          "id": "seg_4_5",
+          "text": "夏言在首辅任上，曾提拔同乡后进，但也招来非议。",
+          "durationMs": 11447,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "夏言任首辅时提拔同乡，引起议论。"
+          }
+        },
+        {
+          "id": "seg_4_6",
+          "text": "他与费宏、陆深等官员有书信往来，讨论朝政。",
+          "durationMs": 10658,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "夏言与费宏、陆深等有书信往来。"
+          }
+        },
+        {
+          "id": "seg_4_7",
+          "text": "王慎中、湛若水等文人也与夏言交游，诗文唱和。",
+          "durationMs": 11053,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_5",
+            "person_6"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "夏言与王慎中、湛若水等交游。"
+          }
+        },
+        {
+          "id": "seg_4_8",
+          "text": "王世贞后来为夏言作传，记录其首辅生涯。",
+          "durationMs": 9868,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_7",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "王世贞为夏言作传记。"
+          }
+        },
+        {
+          "id": "seg_4_9",
+          "text": "夏言权势显赫，但朝中暗流涌动，危机渐近。",
+          "durationMs": 10263,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "夏言任首辅期间树敌众多，为日后被排挤埋下伏笔。"
+          }
+        },
+        {
+          "id": "seg_4_10",
+          "text": "首辅生涯不过数年，夏言即将迎来严嵩的致命一击。",
+          "durationMs": 11447,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "夏言任首辅后不久即遭严嵩排挤。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_5",
+      "title": "罢官与被害",
+      "category": "变故",
+      "fullTitle": "罢官归乡与复出被害",
+      "narrationSegments": [
+        {
+          "id": "seg_5_1",
+          "text": "夏言当上首辅后，严嵩表面恭敬，暗地里却一直在找机会扳倒他。",
+          "durationMs": 13816,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1539_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1539_12",
+            "rawFact": "夏言任首辅期间，严嵩表面顺从，暗中觊觎其位。"
+          }
+        },
+        {
+          "id": "seg_5_2",
+          "text": "1542年，严嵩利用明世宗对夏言的不满，终于让夏言被罢官。",
+          "durationMs": 13816,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1542_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1542_13",
+            "rawFact": "1542年，夏言因明世宗不满及严嵩排挤被罢官。"
+          }
+        },
+        {
+          "id": "seg_5_3",
+          "text": "夏言罢官后回到家乡贵溪，但严嵩仍不放过他。",
+          "durationMs": 10658,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1542_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1542_13",
+            "rawFact": "夏言罢官后归乡贵溪，严嵩继续构陷。"
+          }
+        },
+        {
+          "id": "seg_5_4",
+          "text": "三年后，明世宗又想起夏言，召他回京复任首辅。",
+          "durationMs": 11053,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1545_14"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1545_14",
+            "rawFact": "1545年，夏言被召回北京复任首辅。"
+          }
+        },
+        {
+          "id": "seg_5_5",
+          "text": "夏言复出后，与严嵩的矛盾更加尖锐，严嵩决心置他于死地。",
+          "durationMs": 13026,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1545_14"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1545_14",
+            "rawFact": "夏言复任后与严嵩斗争激烈，严嵩蓄意陷害。"
+          }
+        },
+        {
+          "id": "seg_5_6",
+          "text": "严嵩利用“议复河套”一事，诬陷夏言结交边将、图谋不轨。",
+          "durationMs": 13026,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1548_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1548_15",
+            "rawFact": "严嵩借河套之议诬陷夏言，导致其被处死。"
+          }
+        },
+        {
+          "id": "seg_5_7",
+          "text": "1548年，夏言在北京被处死，终年六十七岁。",
+          "durationMs": 11053,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1548_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1548_15",
+            "rawFact": "1548年，夏言因严嵩诬陷被处死于北京。"
+          }
+        },
+        {
+          "id": "seg_5_8",
+          "text": "夏言死后，严嵩独揽大权，但最终也难逃败亡的命运。",
+          "durationMs": 11842,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1548_15"
+          ],
+          "highlightPersonIds": [
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1548_15",
+            "rawFact": "夏言死后严嵩专权，后亦失势。"
+          }
+        },
+        {
+          "id": "seg_5_9",
+          "text": "夏言从礼部尚书到首辅，再到被冤杀，一生大起大落。",
+          "durationMs": 11842,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1531_6",
+            "evt_1539_12",
+            "evt_1548_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1531_6",
+            "rawFact": "夏言历任礼部尚书、首辅，最终被处死。"
+          }
+        },
+        {
+          "id": "seg_5_10",
+          "text": "他的遭遇反映了明代中后期内阁斗争的残酷。",
+          "durationMs": 10263,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1548_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《明史·夏言传》",
+            "recordId": "DEMO evt_1548_15",
+            "rawFact": "夏言之死是明代内阁权力斗争的典型事例。"
+          }
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "夏言为什么能得到嘉靖帝的重用？",
+      "pattern": "重用|得宠|嘉靖",
+      "answer": "夏言在嘉靖初年的“大礼议”中支持嘉靖帝，因此得到信任，得以迅速升迁。",
+      "eventId": "evt_1531_6",
+      "macroIds": [
+        "macro_2"
+      ],
+      "personIds": [
+        "person_2"
+      ]
+    },
+    {
+      "question": "夏言和严嵩是什么关系？",
+      "pattern": "严嵩|政敌|关系",
+      "answer": "严嵩是夏言的政敌，两人争权夺利，最终严嵩构陷夏言，导致其被杀。",
+      "eventId": "evt_1548_15",
+      "macroIds": [
+        "macro_5"
+      ],
+      "personIds": [
+        "person_1"
+      ]
+    },
+    {
+      "question": "夏言最后是怎么死的？",
+      "pattern": "死|被杀|结局",
+      "answer": "夏言被严嵩诬陷，被嘉靖帝下令处死。",
+      "eventId": "evt_1548_15",
+      "macroIds": [
+        "macro_5"
+      ],
+      "personIds": [
+        "person_1",
+        "person_2"
+      ]
+    },
+    {
+      "question": "夏言在历史上有什么贡献？",
+      "pattern": "贡献|成就|政绩",
+      "answer": "夏言在礼制改革和边防事务上有所建树，但主要因政治斗争而闻名。",
+      "eventId": "evt_1539_12",
+      "macroIds": [
+        "macro_3"
+      ],
+      "personIds": []
+    }
+  ]
+}

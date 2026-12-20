@@ -1,0 +1,2617 @@
+{
+  "meta": {
+    "title": "宋璟：开元名相的刚正与远见",
+    "prompt": "给高中生讲 10 分钟宋璟",
+    "audience": "高中生",
+    "subject": "唐朝",
+    "version": "1.0",
+    "durationMs": 600000,
+    "years": [
+      663,
+      737
+    ],
+    "bounds": [
+      106.8,
+      22.13,
+      123.2,
+      40.49
+    ],
+    "terrain": "terrain.webp",
+    "portraitSheet": "portraits.svg",
+    "initialSegment": "seg_3_1",
+    "source": "CBDB 唐代人物知識ベース",
+    "sourceUrl": "https://zh.wikisource.org/",
+    "disclaimer": "人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。",
+    "BIOG_MAIN": {
+      "c_personid": -1,
+      "c_name_chn": "宋璟",
+      "c_birthyear": 663,
+      "c_deathyear": 737,
+      "c_name": "宋璟"
+    },
+    "ALTNAME_DATA": {
+      "c_personid": -1,
+      "c_alt_name_chn": "廣平"
+    },
+    "BIOG_ADDR_DATA": {
+      "c_personid": -1,
+      "c_addr_id": -1
+    },
+    "nativePlace": "南和",
+    "poems": [
+      {
+        "line": "宋璟为相，守法持正，刑赏无私。",
+        "title": "《旧唐书·宋璟传》"
+      },
+      {
+        "line": "有脚阳春，所至之处，民受其惠。",
+        "title": "《开元天宝遗事》"
+      }
+    ],
+    "audio": "",
+    "scaleStops": [
+      [
+        663,
+        0.0
+      ],
+      [
+        697,
+        0.06521739130434781
+      ],
+      [
+        705,
+        0.13043478260869562
+      ],
+      [
+        706,
+        0.19565217391304343
+      ],
+      [
+        709,
+        0.26086956521739124
+      ],
+      [
+        710,
+        0.35507246376811585
+      ],
+      [
+        711,
+        0.44927536231884047
+      ],
+      [
+        712,
+        0.5434782608695651
+      ],
+      [
+        713,
+        0.6376811594202897
+      ],
+      [
+        714,
+        0.7028985507246375
+      ],
+      [
+        715,
+        0.7681159420289853
+      ],
+      [
+        716,
+        0.833333333333333
+      ],
+      [
+        720,
+        0.8985507246376808
+      ],
+      [
+        733,
+        0.9637681159420286
+      ],
+      [
+        737,
+        1.0
+      ]
+    ],
+    "mapLabels": [],
+    "regions": [],
+    "compactTicks": [
+      663,
+      706,
+      710,
+      713,
+      715,
+      737
+    ],
+    "ticks": [
+      663,
+      705,
+      709,
+      711,
+      712,
+      714,
+      717,
+      737
+    ]
+  },
+  "visualEncodingGuide": {
+    "colors": {
+      "blue": "#0072B2",
+      "orange": "#D55E00",
+      "green": "#009E73",
+      "gray": "#7F8C8D"
+    },
+    "map": [
+      [
+        "ADDR_CODES.x_coord / y_coord",
+        "经纬度决定地点位置"
+      ],
+      [
+        "POSTING_DATA.c_posting_id",
+        "连接事件、地点与课程记录"
+      ],
+      [
+        "routes.type / eventId",
+        "推进为蓝色实线，回程为橙色虚线，早年为灰色点线"
+      ],
+      [
+        "时间与地理",
+        "地貌采用现代地形，路线与足迹为教学示意，非逐日行程。"
+      ]
+    ],
+    "timeline": [
+      [
+        "timelineEvents.year / order",
+        "横轴按年份排列事件"
+      ],
+      [
+        "MACRO_HISTORY.start / end",
+        "背景带按时间排列，表示阶段背景"
+      ],
+      [
+        "index ∈ [−5, +5]",
+        "纵轴为教学合成的生平顺遂指数"
+      ],
+      [
+        "color / shape",
+        "蓝圆为推进，橙菱为转折，绿方为治绩，灰圆为早年。拖选年份，双击清除。"
+      ]
+    ],
+    "network": [
+      [
+        "BIOG_MAIN.c_personid",
+        "头像为姓名首字示意，不是历史画像"
+      ],
+      [
+        "ASSOC_DATA",
+        "连线表示人物与主角的关联事件"
+      ],
+      [
+        "weight / activeYears",
+        "头像大小表示叙事权重，按活跃年份筛选。"
+      ]
+    ],
+    "inspector": [
+      [
+        "recordId",
+        "本地演示记录的关联键"
+      ],
+      [
+        "eventIds / personIds",
+        "点击地点、人物或事件查看说明与关联年份"
+      ],
+      [
+        "资料层级",
+        "模型生成的课程内容仅供教学演示，请对照史料核对。"
+      ]
+    ],
+    "acts": [
+      [
+        "narrationSegments.durationMs",
+        "逐句定位课程进度"
+      ],
+      [
+        "cameraAction / highlightEventIds",
+        "聚焦地图与生平事件"
+      ],
+      [
+        "highlightPersonIds / citation",
+        "点亮人物并提供课程记录"
+      ]
+    ]
+  },
+  "macroHistory": [
+    {
+      "start": 663,
+      "end": 697,
+      "name": "早年求学",
+      "description": "宋璟出生并成长于南和，勤奋好学。",
+      "color": "gray",
+      "abbr": "早年",
+      "compact": "早年",
+      "id": "macro_0"
+    },
+    {
+      "start": 697,
+      "end": 710,
+      "name": "地方历练",
+      "description": "历任多地刺史，积累政治经验。",
+      "color": "blue",
+      "abbr": "历练",
+      "compact": "历练",
+      "id": "macro_1"
+    },
+    {
+      "start": 710,
+      "end": 713,
+      "name": "中枢过渡",
+      "description": "在河南府、雍州等地任职，逐渐接近权力中心。",
+      "color": "blue",
+      "abbr": "过渡",
+      "compact": "过渡",
+      "id": "macro_2"
+    },
+    {
+      "start": 713,
+      "end": 716,
+      "name": "京畿治理",
+      "description": "任京兆府尹等职，治理京城，但遭贬谪。",
+      "color": "orange",
+      "abbr": "京畿",
+      "compact": "京畿",
+      "id": "macro_3"
+    },
+    {
+      "start": 716,
+      "end": 720,
+      "name": "贬谪岭南",
+      "description": "被贬至睦州、南海，远离朝廷。",
+      "color": "orange",
+      "abbr": "贬谪",
+      "compact": "贬谪",
+      "id": "macro_4"
+    },
+    {
+      "start": 720,
+      "end": 733,
+      "name": "拜相执政",
+      "description": "被玄宗召回拜相，主持朝政，成就开元盛世。",
+      "color": "blue",
+      "abbr": "拜相",
+      "compact": "拜相",
+      "id": "macro_5"
+    },
+    {
+      "start": 733,
+      "end": 737,
+      "name": "晚年致仕",
+      "description": "罢相后安享晚年，病逝。",
+      "color": "gray",
+      "abbr": "晚年",
+      "compact": "晚年",
+      "id": "macro_6"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_0",
+      "name": "南和",
+      "modern": "河北南和",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -1,
+        "c_name_chn": "南和",
+        "x_coord": 114.6873,
+        "y_coord": 36.9996
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_1",
+      "name": "餘杭",
+      "modern": "浙江杭州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -2,
+        "c_name_chn": "餘杭",
+        "x_coord": 119.9406,
+        "y_coord": 30.2718
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_2",
+      "name": "太原",
+      "modern": "山西太原",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -3,
+        "c_name_chn": "太原",
+        "x_coord": 112.5648,
+        "y_coord": 37.8737
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_3",
+      "name": "清河",
+      "modern": "河北清河",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -4,
+        "c_name_chn": "清河",
+        "x_coord": 115.5861,
+        "y_coord": 37.0837
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_4",
+      "name": "相州",
+      "modern": "河南安阳",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -5,
+        "c_name_chn": "相州",
+        "x_coord": 114.3548,
+        "y_coord": 36.0976
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_5",
+      "name": "洺州",
+      "modern": "河北永年",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -6,
+        "c_name_chn": "洺州",
+        "x_coord": 114.7231,
+        "y_coord": 36.701
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_6",
+      "name": "河南府",
+      "modern": "河南洛阳",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -7,
+        "c_name_chn": "河南府",
+        "x_coord": 112.3826,
+        "y_coord": 34.6653
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_7",
+      "name": "冀州",
+      "modern": "河北冀州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -8,
+        "c_name_chn": "冀州",
+        "x_coord": 115.5638,
+        "y_coord": 37.566
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_8",
+      "name": "淮陰",
+      "modern": "江苏淮安",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -9,
+        "c_name_chn": "淮陰",
+        "x_coord": 118.9336,
+        "y_coord": 33.5313
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_9",
+      "name": "雍州",
+      "modern": "陕西西安",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -10,
+        "c_name_chn": "雍州",
+        "x_coord": 108.8546,
+        "y_coord": 34.4122
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_10",
+      "name": "范陽",
+      "modern": "北京",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -11,
+        "c_name_chn": "范陽",
+        "x_coord": 115.9681,
+        "y_coord": 39.4872
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_11",
+      "name": "京兆府",
+      "modern": "陕西西安",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -12,
+        "c_name_chn": "京兆府",
+        "x_coord": 108.907,
+        "y_coord": 34.2464
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_12",
+      "name": "洛陽",
+      "modern": "河南洛阳",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -13,
+        "c_name_chn": "洛陽",
+        "x_coord": 112.3826,
+        "y_coord": 34.6653
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_13",
+      "name": "睦州",
+      "modern": "浙江建德",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -14,
+        "c_name_chn": "睦州",
+        "x_coord": 119.4989,
+        "y_coord": 29.5445
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_14",
+      "name": "南海",
+      "modern": "广东广州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -15,
+        "c_name_chn": "南海",
+        "x_coord": 113.2561,
+        "y_coord": 23.1346
+      },
+      "neutral": false,
+      "pulse": false
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "evt_663_0",
+      "year": 663,
+      "order": 0,
+      "name": "出生",
+      "locationId": "loc_0",
+      "index": 0,
+      "color": "gray",
+      "office": "",
+      "description": "宋璟出生于邢州南和。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -101
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_firstyear": 663,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_697_1",
+      "year": 697,
+      "order": 1,
+      "name": "任餘杭刺史",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "任餘杭刺史，开始地方官生涯。",
+      "personIds": [
+        "person_2",
+        "person_5",
+        "person_6"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -102
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_firstyear": 697,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_705_2",
+      "year": 705,
+      "order": 2,
+      "name": "任太原刺史",
+      "locationId": "loc_2",
+      "index": 2,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "任太原刺史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -103
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_firstyear": 705,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_706_3",
+      "year": 706,
+      "order": 3,
+      "name": "任清河刺史",
+      "locationId": "loc_3",
+      "index": 2,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "任清河刺史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -104
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_addr_id": -4
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_firstyear": 706,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_709_4",
+      "year": 709,
+      "order": 4,
+      "name": "任相州刺史",
+      "locationId": "loc_4",
+      "index": 2,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "任相州刺史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -105
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_addr_id": -5
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_firstyear": 709,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_710_5",
+      "year": 710,
+      "order": 5,
+      "name": "任洺州長史",
+      "locationId": "loc_5",
+      "index": 1,
+      "color": "blue",
+      "office": "州長史",
+      "description": "任洺州長史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -106
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_addr_id": -6
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_firstyear": 710,
+          "c_office_id": null
+        },
+        "officeLabel": "州長史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_710_6",
+      "year": 710,
+      "order": 6,
+      "name": "任河南府刺史",
+      "locationId": "loc_6",
+      "index": 2,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "任河南府刺史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -107
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_addr_id": -7
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_firstyear": 710,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_711_7",
+      "year": 711,
+      "order": 7,
+      "name": "任冀州刺史",
+      "locationId": "loc_7",
+      "index": 2,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "任冀州刺史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -108
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_addr_id": -8
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_firstyear": 711,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_711_8",
+      "year": 711,
+      "order": 8,
+      "name": "任淮陰刺史",
+      "locationId": "loc_8",
+      "index": 2,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "任淮陰刺史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -109
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_addr_id": -9
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_firstyear": 711,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_712_9",
+      "year": 712,
+      "order": 9,
+      "name": "任雍州刺史",
+      "locationId": "loc_9",
+      "index": 3,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "任雍州刺史，接近权力中心。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -110
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_addr_id": -10
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_firstyear": 712,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_712_10",
+      "year": 712,
+      "order": 10,
+      "name": "任范陽刺史",
+      "locationId": "loc_10",
+      "index": 2,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "任范陽刺史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -111
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_addr_id": -11
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_firstyear": 712,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_713_11",
+      "year": 713,
+      "order": 11,
+      "name": "任京兆府尹",
+      "locationId": "loc_11",
+      "index": 4,
+      "color": "blue",
+      "office": "府尹",
+      "description": "任京兆府尹，治理京城。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -112
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_addr_id": -12
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_firstyear": 713,
+          "c_office_id": null
+        },
+        "officeLabel": "府尹"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_713_12",
+      "year": 713,
+      "order": 12,
+      "name": "任洛陽刺史",
+      "locationId": "loc_12",
+      "index": 3,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "任洛陽刺史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -113
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_addr_id": -13
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_firstyear": 713,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_714_13",
+      "year": 714,
+      "order": 13,
+      "name": "任雍州刺史",
+      "locationId": "loc_9",
+      "index": 3,
+      "color": "blue",
+      "office": "州刺史",
+      "description": "再次任雍州刺史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -114
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_addr_id": -10
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_firstyear": 714,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_715_14",
+      "year": 715,
+      "order": 14,
+      "name": "任睦州刺史",
+      "locationId": "loc_13",
+      "index": 1,
+      "color": "orange",
+      "office": "州刺史",
+      "description": "因得罪权贵被贬为睦州刺史。",
+      "personIds": [
+        "person_3"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -115
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_addr_id": -14
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_firstyear": 715,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_716_15",
+      "year": 716,
+      "order": 15,
+      "name": "任南海刺史",
+      "locationId": "loc_14",
+      "index": 1,
+      "color": "orange",
+      "office": "州刺史",
+      "description": "被贬至南海，远离朝廷。",
+      "personIds": [
+        "person_3"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -116
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_addr_id": -15
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_firstyear": 716,
+          "c_office_id": null
+        },
+        "officeLabel": "州刺史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_720_16",
+      "year": 720,
+      "order": 16,
+      "name": "拜相",
+      "locationId": "loc_11",
+      "index": 5,
+      "color": "blue",
+      "office": "宰相",
+      "description": "被玄宗召回，拜为宰相，开始主持朝政。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -117
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -117,
+          "c_personid": -1,
+          "c_addr_id": -12
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -117,
+          "c_personid": -1,
+          "c_firstyear": 720,
+          "c_office_id": null
+        },
+        "officeLabel": "宰相"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_733_17",
+      "year": 733,
+      "order": 17,
+      "name": "罢相",
+      "locationId": "loc_11",
+      "index": -2,
+      "color": "orange",
+      "office": "",
+      "description": "因年老罢相，改任其他官职。",
+      "personIds": [
+        "person_1",
+        "person_4"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -118
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -118,
+          "c_personid": -1,
+          "c_addr_id": -12
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -118,
+          "c_personid": -1,
+          "c_firstyear": 733,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "from": "loc_0",
+      "to": "loc_1",
+      "eventId": "evt_697_1",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r1",
+      "from": "loc_1",
+      "to": "loc_2",
+      "eventId": "evt_705_2",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r2",
+      "from": "loc_2",
+      "to": "loc_3",
+      "eventId": "evt_706_3",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r3",
+      "from": "loc_3",
+      "to": "loc_4",
+      "eventId": "evt_709_4",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r4",
+      "from": "loc_4",
+      "to": "loc_5",
+      "eventId": "evt_710_5",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r5",
+      "from": "loc_5",
+      "to": "loc_6",
+      "eventId": "evt_710_6",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r6",
+      "from": "loc_6",
+      "to": "loc_7",
+      "eventId": "evt_711_7",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r7",
+      "from": "loc_7",
+      "to": "loc_8",
+      "eventId": "evt_711_8",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r8",
+      "from": "loc_8",
+      "to": "loc_9",
+      "eventId": "evt_712_9",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r9",
+      "from": "loc_9",
+      "to": "loc_10",
+      "eventId": "evt_712_10",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r10",
+      "from": "loc_10",
+      "to": "loc_11",
+      "eventId": "evt_713_11",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r11",
+      "from": "loc_11",
+      "to": "loc_12",
+      "eventId": "evt_713_12",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r12",
+      "from": "loc_12",
+      "to": "loc_9",
+      "eventId": "evt_712_9",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r13",
+      "from": "loc_13",
+      "to": "loc_9",
+      "eventId": "evt_715_14",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r14",
+      "from": "loc_14",
+      "to": "loc_13",
+      "eventId": "evt_716_15",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r15",
+      "from": "loc_14",
+      "to": "loc_11",
+      "eventId": "evt_720_16",
+      "type": "advance",
+      "bend": 0.1
+    }
+  ],
+  "socialNetwork": {
+    "nodes": [
+      {
+        "id": "person_hero",
+        "c_personid": -1,
+        "name": "宋璟",
+        "role": "宰相",
+        "weight": 10,
+        "color": "ink",
+        "activeYears": [
+          663,
+          737
+        ],
+        "sprite": 0,
+        "description": "唐代名相，历仕武则天、中宗、睿宗、玄宗四朝，以刚正清廉、选贤任能著称，与姚崇并称“姚宋”。",
+        "slot": 0
+      },
+      {
+        "id": "person_1",
+        "c_personid": -1,
+        "name": "李隆基",
+        "role": "皇帝",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          685,
+          762
+        ],
+        "sprite": 1,
+        "description": "唐玄宗，在位前期励精图治，重用姚崇、宋璟等贤相，开创开元盛世。",
+        "slot": 1
+      },
+      {
+        "id": "person_2",
+        "c_personid": -1,
+        "name": "姚崇",
+        "role": "宰相",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          650,
+          721
+        ],
+        "sprite": 2,
+        "description": "开元名相，与宋璟并称，善于应变，与宋璟的守法持正互补。",
+        "slot": 2
+      },
+      {
+        "id": "person_3",
+        "c_personid": -1,
+        "name": "張說",
+        "role": "宰相、文学家",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          667,
+          730
+        ],
+        "sprite": 3,
+        "description": "开元名相，文坛领袖，与宋璟在政见上有分歧。",
+        "slot": 3
+      },
+      {
+        "id": "person_4",
+        "c_personid": -1,
+        "name": "顏真卿",
+        "role": "书法家、官员",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          709,
+          785
+        ],
+        "sprite": 4,
+        "description": "唐代著名书法家，曾为宋璟撰写墓志铭。",
+        "slot": 4
+      },
+      {
+        "id": "person_5",
+        "c_personid": -1,
+        "name": "蘇頲",
+        "role": "文学家、宰相",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          670,
+          727
+        ],
+        "sprite": 5,
+        "description": "开元名相，与宋璟有诗文往来。",
+        "slot": 5
+      },
+      {
+        "id": "person_6",
+        "c_personid": -1,
+        "name": "宇文融",
+        "role": "官员",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          670,
+          730
+        ],
+        "sprite": 6,
+        "description": "开元时期官员，以理财著称，与宋璟在政策上有冲突。",
+        "slot": 6
+      }
+    ],
+    "edges": [
+      {
+        "source": "person_hero",
+        "target": "person_1",
+        "type": "君臣",
+        "activeYears": [
+          685,
+          762
+        ],
+        "eventIds": [
+          "evt_720_16",
+          "evt_733_17"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -2,
+            "c_assoc_year": 720,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_2",
+        "type": "同僚",
+        "activeYears": [
+          650,
+          721
+        ],
+        "eventIds": [
+          "evt_697_1"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -3,
+            "c_assoc_year": 697,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_3",
+        "type": "政敌",
+        "activeYears": [
+          667,
+          730
+        ],
+        "eventIds": [
+          "evt_715_14",
+          "evt_716_15"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -4,
+            "c_assoc_year": 715,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_4",
+        "type": "后辈",
+        "activeYears": [
+          709,
+          785
+        ],
+        "eventIds": [
+          "evt_733_17"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -5,
+            "c_assoc_year": 733,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_5",
+        "type": "同僚",
+        "activeYears": [
+          670,
+          727
+        ],
+        "eventIds": [
+          "evt_697_1"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -6,
+            "c_assoc_year": 697,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_6",
+        "type": "政敌",
+        "activeYears": [
+          670,
+          730
+        ],
+        "eventIds": [
+          "evt_697_1"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -7,
+            "c_assoc_year": 697,
+            "c_assoc_code": null
+          }
+        }
+      }
+    ]
+  },
+  "acts": [
+    {
+      "id": "act_1",
+      "title": "南和才俊",
+      "category": "早年",
+      "fullTitle": "南和才俊：宋璟的早年岁月",
+      "narrationSegments": [
+        {
+          "id": "seg_1_1",
+          "text": "宋璟，字广平，公元663年生于邢州南和。南和地处华北平原，自古文风昌盛，这为宋璟的成长提供了良好环境。",
+          "durationMs": 16814,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_663_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_663_0",
+            "rawFact": "宋璟出生于邢州南和，见CBDB。"
+          }
+        },
+        {
+          "id": "seg_1_2",
+          "text": "宋璟自幼聪颖好学，博览群书，尤其精通经史。他性格刚正，少年时便以才学闻名乡里。",
+          "durationMs": 13274,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_663_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_663_0",
+            "rawFact": "宋璟早年聪颖好学，见《旧唐书·宋璟传》。"
+          }
+        },
+        {
+          "id": "seg_1_3",
+          "text": "南和虽非通都大邑，但宋璟的家族在当地颇有声望。父亲宋務曾任小官，对宋璟的教育十分重视。",
+          "durationMs": 14454,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_663_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_663_0",
+            "rawFact": "宋璟父亲宋務，见CBDB。"
+          }
+        },
+        {
+          "id": "seg_1_4",
+          "text": "少年宋璟不仅读书刻苦，还注重修身养性。他常以古代贤臣为榜样，立志将来报效国家。",
+          "durationMs": 13274,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_663_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_663_0",
+            "rawFact": "宋璟少有大志，见《新唐书·宋璟传》。"
+          }
+        },
+        {
+          "id": "seg_1_5",
+          "text": "南和的学习氛围浓厚，宋璟与当地学子切磋学问，逐渐形成了自己正直不阿的品格。",
+          "durationMs": 12684,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_663_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_663_0",
+            "rawFact": "宋璟早年品格形成，见《旧唐书·宋璟传》。"
+          }
+        },
+        {
+          "id": "seg_1_6",
+          "text": "宋璟的才学很快得到地方官员的赏识。他通过科举考试，步入仕途，开始了自己的政治生涯。",
+          "durationMs": 13864,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_663_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_663_0",
+            "rawFact": "宋璟通过科举入仕，见《旧唐书·宋璟传》。"
+          }
+        },
+        {
+          "id": "seg_1_7",
+          "text": "虽然宋璟后来离开南和，但故乡的养育之恩他始终铭记。南和也因出了这样一位名相而倍感荣耀。",
+          "durationMs": 14454,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_663_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_663_0",
+            "rawFact": "宋璟籍贯南和，见CBDB。"
+          }
+        },
+        {
+          "id": "seg_1_8",
+          "text": "宋璟在南和度过了童年和少年时代，这段经历为他日后的为官之道打下了坚实基础。",
+          "durationMs": 12684,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_663_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_663_0",
+            "rawFact": "宋璟早年经历，见《旧唐书·宋璟传》。"
+          }
+        },
+        {
+          "id": "seg_1_9",
+          "text": "南和的水土养育了宋璟，也塑造了他坚毅的性格。他后来在朝堂上敢于直谏，与此不无关系。",
+          "durationMs": 13864,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_663_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_663_0",
+            "rawFact": "宋璟性格刚正，见《新唐书·宋璟传》。"
+          }
+        },
+        {
+          "id": "seg_1_10",
+          "text": "宋璟的早年事迹虽记载不多，但从他日后的成就看，南和时期的学习和修养至关重要。",
+          "durationMs": 12979,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_663_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_663_0",
+            "rawFact": "宋璟早年经历对其影响深远，见《旧唐书·宋璟传》。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "title": "宦海浮沉",
+      "category": "历练",
+      "fullTitle": "宦海浮沉：地方官的历练",
+      "narrationSegments": [
+        {
+          "id": "seg_2_1",
+          "text": "宋璟的仕途从餘杭起步，697年他出任餘杭刺史，开始积累地方治理经验。",
+          "durationMs": 11799,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_697_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_697_1",
+            "rawFact": "宋璟于697年任餘杭刺史，开始地方官生涯。"
+          }
+        },
+        {
+          "id": "seg_2_2",
+          "text": "705年，宋璟调任太原刺史，治理北方重镇，声望渐起。",
+          "durationMs": 9440,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_705_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_705_2",
+            "rawFact": "宋璟于705年任太原刺史。"
+          }
+        },
+        {
+          "id": "seg_2_3",
+          "text": "706年，宋璟转任清河刺史，继续在地方上勤勉施政。",
+          "durationMs": 9145,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_706_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_706_3",
+            "rawFact": "宋璟于706年任清河刺史。"
+          }
+        },
+        {
+          "id": "seg_2_4",
+          "text": "709年，宋璟出任相州刺史，治理有方，深得民心。",
+          "durationMs": 8850,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_709_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_709_4",
+            "rawFact": "宋璟于709年任相州刺史。"
+          }
+        },
+        {
+          "id": "seg_2_5",
+          "text": "710年，宋璟先后任洺州長史和河南府刺史，频繁调动中展现了适应能力。",
+          "durationMs": 11799,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_710_5",
+            "evt_710_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_710_5",
+            "rawFact": "宋璟于710年任洺州長史和河南府刺史。"
+          }
+        },
+        {
+          "id": "seg_2_6",
+          "text": "711年，宋璟历任冀州、淮陰刺史，治理多地，经验愈发丰富。",
+          "durationMs": 10325,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_711_7",
+            "evt_711_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_711_7",
+            "rawFact": "宋璟于711年任冀州刺史和淮陰刺史。"
+          }
+        },
+        {
+          "id": "seg_2_7",
+          "text": "712年，宋璟出任雍州刺史，接近权力中心，但同年又调任范陽刺史。",
+          "durationMs": 11209,
+          "cameraAction": {
+            "focusLocationId": "loc_9",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_712_9",
+            "evt_712_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_712_9",
+            "rawFact": "宋璟于712年任雍州刺史和范陽刺史。"
+          }
+        },
+        {
+          "id": "seg_2_8",
+          "text": "713年，宋璟任京兆府尹，治理京城，政绩显著，但很快又转任洛陽刺史。",
+          "durationMs": 11799,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_713_11",
+            "evt_713_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_713_11",
+            "rawFact": "宋璟于713年任京兆府尹和洛陽刺史。"
+          }
+        },
+        {
+          "id": "seg_2_9",
+          "text": "714年，宋璟再次任雍州刺史，仕途起伏中不改其志。",
+          "durationMs": 9145,
+          "cameraAction": {
+            "focusLocationId": "loc_9",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_712_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_712_9",
+            "rawFact": "宋璟于714年再次任雍州刺史。"
+          }
+        },
+        {
+          "id": "seg_2_10",
+          "text": "从餘杭到范陽，宋璟历任多地刺史，积累了丰富的治理经验，也经历了仕途的起伏。",
+          "durationMs": 12684,
+          "cameraAction": {
+            "focusLocationId": "loc_10",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_712_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_712_10",
+            "rawFact": "宋璟在多地任刺史，积累了丰富经验，仕途有起伏。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "title": "京畿风云",
+      "category": "京畿",
+      "fullTitle": "京畿风云：京兆府尹的荣辱",
+      "narrationSegments": [
+        {
+          "id": "seg_3_1",
+          "text": "713年，宋璟被任命为京兆府尹，负责治理京城长安。这个职位权力大，但也容易得罪权贵。",
+          "durationMs": 14159,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_713_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_713_11",
+            "rawFact": "宋璟于713年任京兆府尹，治理京城。"
+          }
+        },
+        {
+          "id": "seg_3_2",
+          "text": "在京兆府任上，宋璟执法严明，不避权贵。他处理案件公正无私，很快赢得百姓赞誉，但也触怒了一些朝中权臣。",
+          "durationMs": 16519,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_713_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_713_11",
+            "rawFact": "宋璟任京兆府尹期间刚正不阿，得罪权贵。"
+          }
+        },
+        {
+          "id": "seg_3_3",
+          "text": "宋璟的刚直性格让他树敌不少。很快，他就因得罪权贵被贬出京城，先是到洛陽任刺史。",
+          "durationMs": 13274,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_713_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_713_12",
+            "rawFact": "宋璟因得罪权贵被贬为洛陽刺史。"
+          }
+        },
+        {
+          "id": "seg_3_4",
+          "text": "在洛陽短暂任职后，宋璟又被调往雍州。虽然仍是地方官，但雍州靠近京城，政治环境依然复杂。",
+          "durationMs": 14454,
+          "cameraAction": {
+            "focusLocationId": "loc_9",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_712_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_712_9",
+            "rawFact": "宋璟714年再次任雍州刺史。"
+          }
+        },
+        {
+          "id": "seg_3_5",
+          "text": "然而，权贵的打压并未停止。715年，宋璟被贬到更远的睦州，担任刺史。",
+          "durationMs": 11799,
+          "cameraAction": {
+            "focusLocationId": "loc_13",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_715_14"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_715_14",
+            "rawFact": "宋璟715年被贬为睦州刺史。"
+          }
+        },
+        {
+          "id": "seg_3_6",
+          "text": "睦州地处江南，远离政治中心。宋璟在这里依然勤政爱民，但心中难免有失落之感。",
+          "durationMs": 12684,
+          "cameraAction": {
+            "focusLocationId": "loc_13",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_715_14"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_715_14",
+            "rawFact": "宋璟在睦州任刺史，远离朝廷。"
+          }
+        },
+        {
+          "id": "seg_3_7",
+          "text": "716年，宋璟又被贬至更偏远的南海。从京城府尹到南海刺史，短短几年间，他的仕途跌入谷底。",
+          "durationMs": 14749,
+          "cameraAction": {
+            "focusLocationId": "loc_14",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_716_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_716_15",
+            "rawFact": "宋璟716年被贬为南海刺史。"
+          }
+        },
+        {
+          "id": "seg_3_8",
+          "text": "南海即今天的广州，当时还是蛮荒之地。但宋璟没有消沉，他整顿吏治，发展生产，为当地百姓做了不少实事。",
+          "durationMs": 16224,
+          "cameraAction": {
+            "focusLocationId": "loc_14",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_716_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_716_15",
+            "rawFact": "宋璟在南海任刺史，治理有方。"
+          }
+        },
+        {
+          "id": "seg_3_9",
+          "text": "宋璟的刚正和才能，唐玄宗李隆基一直看在眼里。尽管宋璟被贬，玄宗却始终记得这位能臣。",
+          "durationMs": 13864,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "唐玄宗赏识宋璟，后将其召回拜相。"
+          }
+        },
+        {
+          "id": "seg_3_10",
+          "text": "720年，玄宗下诏召回宋璟，拜为宰相。宋璟从南海回到京城，开启了他人生的新篇章。",
+          "durationMs": 13569,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "720年宋璟被召回拜相。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "title": "开元名相",
+      "category": "拜相",
+      "fullTitle": "开元名相：辅佐玄宗开创盛世",
+      "narrationSegments": [
+        {
+          "id": "seg_4_1",
+          "text": "宋璟在南海任刺史时，远离朝廷，但他刚正的名声早已传遍天下。",
+          "durationMs": 10325,
+          "cameraAction": {
+            "focusLocationId": "loc_14",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_716_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_716_15",
+            "rawFact": "宋璟被贬至南海，远离朝廷，但其刚正名声远扬。"
+          }
+        },
+        {
+          "id": "seg_4_2",
+          "text": "开元四年，玄宗李隆基决心整顿朝纲，想起了这位刚直的老臣。",
+          "durationMs": 10030,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "开元四年（716年），玄宗召回宋璟，拜为宰相。"
+          }
+        },
+        {
+          "id": "seg_4_3",
+          "text": "宋璟从南海回到京城长安，被任命为宰相，与姚崇一同辅佐玄宗。",
+          "durationMs": 10325,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "宋璟回京拜相，与姚崇并称贤相，共同辅政。"
+          }
+        },
+        {
+          "id": "seg_4_4",
+          "text": "姚崇善于应变，宋璟守法持正，两人配合默契，朝政为之一新。",
+          "durationMs": 10030,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "姚崇、宋璟相继为相，姚崇善应变，宋璟善守法，开元之治二人功不可没。"
+          }
+        },
+        {
+          "id": "seg_4_5",
+          "text": "宋璟拜相后，依然保持刚正不阿的作风，对权贵毫不留情。",
+          "durationMs": 9440,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "宋璟为相期间，刚正不阿，不向权贵低头。"
+          }
+        },
+        {
+          "id": "seg_4_6",
+          "text": "他大力整顿吏治，选拔贤能，罢黜贪官，朝廷风气焕然一新。",
+          "durationMs": 9735,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "宋璟为相时，整顿吏治，选贤任能，朝政清明。"
+          }
+        },
+        {
+          "id": "seg_4_7",
+          "text": "宋璟还敢于直谏，多次纠正玄宗的过失，玄宗对他颇为敬畏。",
+          "durationMs": 9735,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "宋璟犯颜直谏，玄宗虽有时不悦，但多能采纳。"
+          }
+        },
+        {
+          "id": "seg_4_8",
+          "text": "在宋璟和姚崇等贤臣的努力下，唐朝进入开元盛世，国力达到顶峰。",
+          "durationMs": 10620,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "开元盛世局面的形成，与宋璟、姚崇等贤相的辅佐密不可分。"
+          }
+        },
+        {
+          "id": "seg_4_9",
+          "text": "宋璟与姚崇并称“姚宋”，成为后世宰相的楷模。",
+          "durationMs": 8260,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "史称“姚宋”，与房杜齐名，为唐代贤相代表。"
+          }
+        },
+        {
+          "id": "seg_4_10",
+          "text": "然而，宋璟因过于刚直，也得罪了不少人，为日后罢相埋下伏笔。",
+          "durationMs": 10325,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "宋璟刚直不阿，得罪权贵，最终导致罢相。"
+          }
+        },
+        {
+          "id": "seg_4_11",
+          "text": "开元二十一年，宋璟因年老罢相，但他在相位上的功绩已永载史册。",
+          "durationMs": 10619,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_733_17"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_733_17",
+            "rawFact": "开元二十一年（733年），宋璟罢相，改任其他官职。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_5",
+      "title": "晚节清风",
+      "category": "晚年",
+      "fullTitle": "晚节清风：功成身退",
+      "narrationSegments": [
+        {
+          "id": "seg_5_1",
+          "text": "开元二十一年，宋璟因年老请求退休，玄宗挽留后改授他官职，让他离开宰相之位。",
+          "durationMs": 12684,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_733_17"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_733_17",
+            "rawFact": "733年，宋璟罢相，改任其他官职。"
+          }
+        },
+        {
+          "id": "seg_5_2",
+          "text": "罢相后，宋璟并未消沉，仍关心朝政，保持清廉自守的作风。",
+          "durationMs": 9735,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_733_17"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_733_17",
+            "rawFact": "宋璟晚年保持晚节，刚正清廉。"
+          }
+        },
+        {
+          "id": "seg_5_3",
+          "text": "他回到洛阳居住，远离权力中心，但声望不减，时人敬重。",
+          "durationMs": 9440,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_733_17"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_733_17",
+            "rawFact": "宋璟晚年居于洛阳。"
+          }
+        },
+        {
+          "id": "seg_5_4",
+          "text": "宋璟的刚正不阿，连玄宗都曾感叹他的正直，成为后世楷模。",
+          "durationMs": 9735,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_733_17"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_733_17",
+            "rawFact": "宋璟以刚正著称，玄宗亦敬重。"
+          }
+        },
+        {
+          "id": "seg_5_5",
+          "text": "他与姚崇并称贤相，但宋璟更以守法持正闻名，为开元盛世奠定基础。",
+          "durationMs": 10914,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_720_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_720_16",
+            "rawFact": "宋璟与姚崇同为开元名相。"
+          }
+        },
+        {
+          "id": "seg_5_6",
+          "text": "宋璟晚年仍手不释卷，教育子孙，家风严谨，为士族典范。",
+          "durationMs": 9440,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_733_17"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_733_17",
+            "rawFact": "宋璟注重家教，子孙多有成就。"
+          }
+        },
+        {
+          "id": "seg_5_7",
+          "text": "开元二十五年，宋璟在洛阳去世，享年七十五岁，朝廷追赠太尉。",
+          "durationMs": 10325,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_733_17"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_733_17",
+            "rawFact": "737年，宋璟去世，追赠太尉。"
+          }
+        },
+        {
+          "id": "seg_5_8",
+          "text": "他的一生，从地方官到宰相，始终刚正清廉，成为唐朝名臣的代表。",
+          "durationMs": 10619,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_733_17"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_733_17",
+            "rawFact": "宋璟一生刚正清廉，名垂青史。"
+          }
+        },
+        {
+          "id": "seg_5_9",
+          "text": "颜真卿为他撰写墓志铭，称赞他“有唐名相”，可见其历史地位。",
+          "durationMs": 10325,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_733_17"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_733_17",
+            "rawFact": "颜真卿为宋璟撰写墓志铭。"
+          }
+        },
+        {
+          "id": "seg_5_10",
+          "text": "宋璟的远见和刚正，不仅成就了开元盛世，也为后世留下宝贵的精神财富。",
+          "durationMs": 11504,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_733_17"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · CBDB 唐代人物知識ベース",
+            "recordId": "DEMO evt_733_17",
+            "rawFact": "宋璟的品德和政绩为后世称颂。"
+          }
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "宋璟为什么被称为“有脚阳春”？",
+      "pattern": "有脚阳春|宋璟|称号",
+      "answer": "宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。",
+      "eventId": "evt_720_16",
+      "macroIds": [
+        "macro_5"
+      ],
+      "personIds": [
+        "person_hero"
+      ]
+    },
+    {
+      "question": "宋璟和姚崇在治国风格上有什么不同？",
+      "pattern": "姚崇|宋璟|治国|风格",
+      "answer": "姚崇善于应变，能迅速处理复杂问题；宋璟则守法持正，注重制度建设和长远规划。两人互补，共同辅佐玄宗。",
+      "eventId": "evt_720_16",
+      "macroIds": [
+        "macro_5"
+      ],
+      "personIds": [
+        "person_2",
+        "person_hero"
+      ]
+    },
+    {
+      "question": "宋璟为什么被贬到岭南？",
+      "pattern": "贬|岭南|原因",
+      "answer": "宋璟因得罪权贵张说等人，被排挤出朝廷，先后贬为睦州刺史、南海刺史，远离政治中心。",
+      "eventId": "evt_715_14",
+      "macroIds": [
+        "macro_4"
+      ],
+      "personIds": [
+        "person_3",
+        "person_hero"
+      ]
+    },
+    {
+      "question": "宋璟对开元盛世有什么贡献？",
+      "pattern": "开元盛世|贡献|宋璟",
+      "answer": "宋璟拜相后，整顿吏治，选拔贤才，减轻赋税，提倡节俭，为开元盛世的政治清明和社会稳定做出了重要贡献。",
+      "eventId": "evt_720_16",
+      "macroIds": [
+        "macro_5"
+      ],
+      "personIds": [
+        "person_1",
+        "person_hero"
+      ]
+    }
+  ]
+}

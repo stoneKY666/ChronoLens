@@ -1,7 +1,8 @@
 """Shared pieces for eval/: paths, the lesson under test, a cached DeepSeek client, and the claim judge.
 
-Credentials: DEEPSEEK_API_KEY and DEEPSEEK_BASE_URL from the environment or from a .env at the repo root
-(copy benchmark/.env.example). Nothing here hardcodes an endpoint or a key.
+Provider (EVAL_PROVIDER): 'openrouter' (free models, the course requirement) or 'deepseek'. Credentials come from the
+environment or a .env at the repo root: OPENROUTER_API_KEY + OPENROUTER_BASE_URL, or DEEPSEEK_API_KEY + DEEPSEEK_BASE_URL.
+If EVAL_PROVIDER is unset, OpenRouter is used when OPENROUTER_API_KEY is set. Nothing here hardcodes a key.
 """
 import hashlib, json, os, pathlib, random, re, threading, time, collections, urllib.request, urllib.error
 
@@ -17,7 +18,12 @@ for p in (ROOT / '.env', ROOT / 'benchmark/.env'):
         for line in p.read_text().splitlines():
             if '=' in line and not line.lstrip().startswith('#'):
                 k, v = line.split('=', 1); os.environ.setdefault(k.strip(), v.strip())
-MODEL = os.environ.get('EVAL_MODEL') or 'deepseek-flash'
+PROVIDER = os.environ.get('EVAL_PROVIDER') or ('openrouter' if os.environ.get('OPENROUTER_API_KEY') else 'deepseek')
+_P = {'openrouter': ('OPENROUTER_API_KEY', 'OPENROUTER_BASE_URL', 'z-ai/glm-5.3:free'),
+      'deepseek': ('DEEPSEEK_API_KEY', 'DEEPSEEK_BASE_URL', 'deepseek-flash')}[PROVIDER]
+KEY_VAR, URL_VAR = _P[0], _P[1]
+MODEL = os.environ.get('EVAL_MODEL') or _P[2]
+FREE = MODEL.endswith(':free')
 USAGE = collections.Counter()
 _lock = threading.Lock()
 
@@ -32,13 +38,28 @@ def segments(L=None):
 
 
 def base_url():
-    b = os.environ.get('DEEPSEEK_BASE_URL', '').rstrip('/')
-    if not b or not os.environ.get('DEEPSEEK_API_KEY'):
-        raise RuntimeError('Set DEEPSEEK_API_KEY and DEEPSEEK_BASE_URL (see benchmark/.env.example).')
+    b = os.environ.get(URL_VAR, '').rstrip('/')
+    if not b or not os.environ.get(KEY_VAR):
+        raise RuntimeError(f'Set {KEY_VAR} and {URL_VAR} in .env at the repo root (provider {PROVIDER}).')
     return b
 
 
-def chat(messages, model=None, json_mode=True, max_tokens=12000, temperature=0.0, retries=4):
+def api_key():
+    return os.environ[KEY_VAR]
+
+
+def _parse_json(txt):
+    txt = re.sub(r'(?s)^<think>.*?</think>', '', txt).strip()
+    if txt.startswith('```'): txt = txt.strip('`').split('\n', 1)[1].rsplit('```', 1)[0]
+    try:
+        return json.loads(txt)
+    except json.JSONDecodeError:
+        m = re.search(r'(?s)\{.*\}', txt)       # some free models wrap the JSON in prose
+        if not m: raise
+        return json.loads(m.group())
+
+
+def chat(messages, model=None, json_mode=True, max_tokens=12000, temperature=0.0, retries=8, retries_429=30):
     """Returns (output, meta). meta = {cache_hit, tokens_in, tokens_out, latency_s}. Cached on disk by request."""
     model = model or MODEL
     key = hashlib.sha256(json.dumps([model, messages, json_mode, temperature], ensure_ascii=False).encode()).hexdigest()[:24]
@@ -48,28 +69,32 @@ def chat(messages, model=None, json_mode=True, max_tokens=12000, temperature=0.0
         return d['out'], {'cache_hit': True, 'tokens_in': d.get('tin', 0), 'tokens_out': d.get('tout', 0), 'latency_s': 0.0}
     body = {'model': model, 'messages': messages, 'max_tokens': max_tokens, 'temperature': temperature}
     if json_mode: body['response_format'] = {'type': 'json_object'}
-    for attempt in range(retries):
+    attempt = n429 = 0
+    while True:
         t0 = time.time()
         try:
             req = urllib.request.Request(base_url() + '/chat/completions', data=json.dumps(body).encode(),
-                                         headers={'Authorization': 'Bearer ' + os.environ['DEEPSEEK_API_KEY'], 'Content-Type': 'application/json'})
+                                         headers={'Authorization': 'Bearer ' + api_key(), 'Content-Type': 'application/json'})
             with urllib.request.urlopen(req, timeout=300) as r: d = json.load(r)
-            u = d.get('usage', {}); txt = d['choices'][0]['message']['content'].strip()
-            if json_mode:
-                if txt.startswith('```'): txt = txt.strip('`').split('\n', 1)[1].rsplit('```', 1)[0]
-                out = json.loads(txt)
-            else:
-                out = txt
+            if 'error' in d and not d.get('choices'): raise RuntimeError(f"API error: {str(d['error'])[:300]}")
+            u = d.get('usage', {}) or {}; txt = (d['choices'][0]['message'].get('content') or '').strip()
+            out = _parse_json(txt) if json_mode else txt
             tin, tout = u.get('prompt_tokens', 0), u.get('completion_tokens', 0)
             with _lock: USAGE['calls'] += 1; USAGE['tokens_in'] += tin; USAGE['tokens_out'] += tout
             CACHE.mkdir(exist_ok=True); cf.write_text(json.dumps({'model': model, 'out': out, 'tin': tin, 'tout': tout}, ensure_ascii=False))
             return out, {'cache_hit': False, 'tokens_in': tin, 'tokens_out': tout, 'latency_s': round(time.time() - t0, 2)}
         except Exception as e:
+            limited = isinstance(e, urllib.error.HTTPError) and e.code == 429
             if isinstance(e, urllib.error.HTTPError):
                 e = RuntimeError(f'HTTP {e.code}: {e.read()[:300].decode(errors="replace")}')
-            if attempt == retries - 1: raise e
+            if limited:                       # free models share an upstream pool: wait and retry, does not use up `retries`
+                n429 += 1
+                if n429 >= retries_429: raise e
+                time.sleep(min(8 * n429, 60) + random.random() * 5); continue
+            attempt += 1
+            if attempt >= retries: raise e
             if isinstance(e, json.JSONDecodeError): body['max_tokens'] = int(body['max_tokens'] * 1.6)
-            time.sleep(3 * (attempt + 1))
+            time.sleep(3 * attempt)
 
 
 def add_meta(acc, m):

@@ -1,0 +1,1298 @@
+{"qid": "H1-p01-birth", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "公元663年生于邢州南和"}, "fail": ""}
+{"qid": "H1-p01-death", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "开元二十五年，宋璟在洛阳去世，享年七十五岁，朝廷追赠太尉。"}, "fail": ""}
+{"qid": "H1-p01-native", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "宋璟，字广平，公元663年生于邢州南和。"}, "fail": ""}
+{"qid": "H1-p01-entry", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "他通过科举考试，步入仕途，开始了自己的政治生涯。"}, "fail": ""}
+{"qid": "H2-p01-seg_1_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_1_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_1_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_1_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_1_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_1_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_1_7", "score": 0.0, "sub": {"votes": ["unsupported", "unsupported"]}, "fail": "['unsupported', 'unsupported']"}
+{"qid": "H2-p01-seg_1_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_1_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_1_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_2_1", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-p01-seg_2_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_2_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_2_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_2_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_2_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_2_7", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-p01-seg_2_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_2_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_2_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_3_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_3_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_3_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_3_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_3_5", "score": 0.5, "sub": {"votes": ["partial", "supported", "partial"]}, "fail": "['partial', 'supported', 'partial']"}
+{"qid": "H2-p01-seg_3_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_3_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_3_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_3_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_3_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_4_1", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p01-seg_4_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_4_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_4_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_4_5", "score": 1.0, "sub": {"votes": ["partial", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p01-seg_4_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_4_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_4_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_4_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_4_10", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p01-seg_4_11", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p01-seg_5_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_5_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_5_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_5_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_5_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_5_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_5_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_5_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_5_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p01-seg_5_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H3-p01-seg_1_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_1_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_1_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_1_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_1_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_1_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_1_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_1_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_1_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_1_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_2_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_2_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_2_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_2_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_2_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_2_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_2_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_2_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_2_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_2_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_3_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_3_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_3_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_3_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_3_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_3_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_3_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_3_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_3_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_3_10", "score": 0.333, "sub": {"ids": 1.0, "focus": 0.0, "persons": 1.0, "events": 0.0}, "fail": "focus=loc_11 mentioned=['loc_14']; highlighted events elsewhere"}
+{"qid": "H3-p01-seg_4_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_4_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_4_3", "score": 0.333, "sub": {"ids": 1.0, "focus": 0.0, "persons": 1.0, "events": 0.0}, "fail": "focus=loc_11 mentioned=['loc_14']; highlighted events elsewhere"}
+{"qid": "H3-p01-seg_4_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_4_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_4_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_4_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_4_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_4_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_4_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_4_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_5_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_5_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_5_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_5_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_5_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_5_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_5_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_5_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_5_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p01-seg_5_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H4-p01-01", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-p01-02", "score": 0.0, "sub": {"route": "preset:0"}, "fail": "got preset:0 want ['preset:1']"}
+{"qid": "H4-p01-03", "score": 0.0, "sub": {"route": "preset:0"}, "fail": "got preset:0 want ['preset:2']"}
+{"qid": "H4-p01-04", "score": 0.0, "sub": {"route": "preset:0"}, "fail": "got preset:0 want ['preset:3']"}
+{"qid": "H4-p01-05", "score": 1.0, "sub": {"route": "node:person_1"}, "fail": ""}
+{"qid": "H4-p01-06", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-p01-07", "score": 1.0, "sub": {"route": "node:person_3"}, "fail": ""}
+{"qid": "H4-p01-08", "score": 1.0, "sub": {"route": "node:person_4"}, "fail": ""}
+{"qid": "H4-p01-09", "score": 1.0, "sub": {"route": "node:person_5"}, "fail": ""}
+{"qid": "H4-p01-10", "score": 1.0, "sub": {"route": "node:person_6"}, "fail": ""}
+{"qid": "H4-p01-11", "score": 1.0, "sub": {"route": "location:loc_0"}, "fail": ""}
+{"qid": "H4-p01-12", "score": 1.0, "sub": {"route": "location:loc_1"}, "fail": ""}
+{"qid": "H4-p01-13", "score": 1.0, "sub": {"route": "location:loc_2"}, "fail": ""}
+{"qid": "H4-p01-14", "score": 1.0, "sub": {"route": "location:loc_3"}, "fail": ""}
+{"qid": "H4-p01-15", "score": 1.0, "sub": {"route": "location:loc_4"}, "fail": ""}
+{"qid": "H4-p01-16", "score": 1.0, "sub": {"route": "location:loc_5"}, "fail": ""}
+{"qid": "H4-p01-17", "score": 1.0, "sub": {"route": "location:loc_6"}, "fail": ""}
+{"qid": "H4-p01-18", "score": 1.0, "sub": {"route": "location:loc_7"}, "fail": ""}
+{"qid": "H4-p01-19", "score": 1.0, "sub": {"route": "location:loc_8"}, "fail": ""}
+{"qid": "H4-p01-20", "score": 1.0, "sub": {"route": "location:loc_9"}, "fail": ""}
+{"qid": "H4-p01-21", "score": 1.0, "sub": {"route": "location:loc_10"}, "fail": ""}
+{"qid": "H4-p01-22", "score": 1.0, "sub": {"route": "location:loc_11"}, "fail": ""}
+{"qid": "H4-p01-23", "score": 1.0, "sub": {"route": "location:loc_12"}, "fail": ""}
+{"qid": "H4-p01-24", "score": 1.0, "sub": {"route": "location:loc_13"}, "fail": ""}
+{"qid": "H4-p01-25", "score": 1.0, "sub": {"route": "location:loc_14"}, "fail": ""}
+{"qid": "H4-p01-26", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p01-27", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p01-28", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p01-29", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p01-30", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p01-31", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p01-32", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p01-33", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H1-p03-birth", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1126 出生"}, "fail": ""}
+{"qid": "H1-p03-death", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1204年，周必大在庐陵去世，享年79岁。"}, "fail": ""}
+{"qid": "H1-p03-native", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "他出生在庐陵，也就是今天的江西吉安。"}, "fail": ""}
+{"qid": "H1-p03-jinshi", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "绍兴二十一年（1151年），周必大考中进士，从此踏上仕途。"}, "fail": ""}
+{"qid": "H1-p03-entry", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "绍兴二十一年（1151年），周必大考中进士，从此踏上仕途。……绍兴二十七年（1157年），周必大回到庐陵参加博学宏词科考试，一举中第。"}, "fail": ""}
+{"qid": "H2-p03-seg_1_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_1_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_1_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_1_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_1_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_1_6", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-p03-seg_1_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_1_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_1_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_1_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_2_11", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_3_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p03-seg_3_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p03-seg_3_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p03-seg_3_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p03-seg_3_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p03-seg_3_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p03-seg_3_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p03-seg_3_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p03-seg_3_9", "score": 0.5, "sub": {"votes": ["partial", "supported", "partial"]}, "fail": "['partial', 'supported', 'partial']"}
+{"qid": "H2-p03-seg_3_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p03-seg_4_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_4_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_4_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_4_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_4_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_4_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_4_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_4_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_4_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_4_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_4_11", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_5_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_5_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_5_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_5_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_5_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_5_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_5_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_5_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_5_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p03-seg_5_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H3-p03-seg_1_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_1_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_1_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_1_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_1_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_1_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_1_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_1_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_1_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_1_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_2_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_3_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_3_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_3_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_3_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_3_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_3_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_3_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_3_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_3_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_3_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_4_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_5_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_5_2", "score": 0.333, "sub": {"ids": 1.0, "focus": 0.0, "persons": 1.0, "events": 0.0}, "fail": "focus=loc_8 mentioned=['loc_7']; highlighted events elsewhere"}
+{"qid": "H3-p03-seg_5_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_5_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_5_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_5_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_5_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_5_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_5_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p03-seg_5_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H4-p03-01", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-p03-02", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-p03-03", "score": 1.0, "sub": {"route": "preset:2"}, "fail": ""}
+{"qid": "H4-p03-04", "score": 1.0, "sub": {"route": "preset:3"}, "fail": ""}
+{"qid": "H4-p03-05", "score": 1.0, "sub": {"route": "node:person_1"}, "fail": ""}
+{"qid": "H4-p03-06", "score": 1.0, "sub": {"route": "node:person_2"}, "fail": ""}
+{"qid": "H4-p03-07", "score": 1.0, "sub": {"route": "node:person_3"}, "fail": ""}
+{"qid": "H4-p03-08", "score": 1.0, "sub": {"route": "node:person_4"}, "fail": ""}
+{"qid": "H4-p03-09", "score": 1.0, "sub": {"route": "node:person_5"}, "fail": ""}
+{"qid": "H4-p03-10", "score": 1.0, "sub": {"route": "node:person_6"}, "fail": ""}
+{"qid": "H4-p03-11", "score": 1.0, "sub": {"route": "node:person_7"}, "fail": ""}
+{"qid": "H4-p03-12", "score": 1.0, "sub": {"route": "location:loc_0"}, "fail": ""}
+{"qid": "H4-p03-13", "score": 1.0, "sub": {"route": "location:loc_1"}, "fail": ""}
+{"qid": "H4-p03-14", "score": 1.0, "sub": {"route": "location:loc_2"}, "fail": ""}
+{"qid": "H4-p03-15", "score": 1.0, "sub": {"route": "location:loc_3"}, "fail": ""}
+{"qid": "H4-p03-16", "score": 1.0, "sub": {"route": "location:loc_4"}, "fail": ""}
+{"qid": "H4-p03-17", "score": 1.0, "sub": {"route": "location:loc_5"}, "fail": ""}
+{"qid": "H4-p03-18", "score": 1.0, "sub": {"route": "location:loc_6"}, "fail": ""}
+{"qid": "H4-p03-19", "score": 1.0, "sub": {"route": "location:loc_7"}, "fail": ""}
+{"qid": "H4-p03-20", "score": 1.0, "sub": {"route": "location:loc_8"}, "fail": ""}
+{"qid": "H4-p03-21", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p03-22", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p03-23", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p03-24", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p03-25", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p03-26", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p03-27", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p03-28", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H1-p06-birth", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1152年出生在相州安阳"}, "fail": ""}
+{"qid": "H1-p06-death", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1207 韩侂胄被杀"}, "fail": ""}
+{"qid": "H1-p06-native", "score": 0.0, "sub": {"votes": ["mismatch", "mismatch"], "quote": "韩侂胄，字节夫，1152年出生在相州安阳"}, "fail": "['mismatch', 'mismatch'] want 錢塘"}
+{"qid": "H1-p06-entry", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "靠着祖辈的恩荫，韩侂胄没有经过科举就直接入仕"}, "fail": ""}
+{"qid": "H2-p06-seg_1_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_1_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_1_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_1_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_1_5", "score": 0.5, "sub": {"votes": ["partial", null, "partial"]}, "fail": "['partial', None, 'partial']"}
+{"qid": "H2-p06-seg_1_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_1_7", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_1_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "supported"]}, "fail": "['partial', 'partial', 'supported']"}
+{"qid": "H2-p06-seg_1_9", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_1_10", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_1_11", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_2_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_2_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_2_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_2_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_2_5", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_2_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_2_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_2_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_2_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_2_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_3_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_3_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_3_3", "score": 1.0, "sub": {"votes": ["supported", "supported", "partial"]}, "fail": ""}
+{"qid": "H2-p06-seg_3_4", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_3_5", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_3_6", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_3_7", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_3_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_3_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_3_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_4_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_4_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_4_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_4_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_4_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_4_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_4_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_4_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_4_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_4_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p06-seg_5_1", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_5_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_5_3", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_5_4", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_5_5", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_5_6", "score": 1.0, "sub": {"votes": ["supported", "partial", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_5_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_5_8", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p06-seg_5_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p06-seg_5_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H3-p06-seg_1_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_1_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_1_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_1_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_1_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_1_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_1_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_1_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_1_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_1_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_1_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_2_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_2_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_2_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_2_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_2_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_2_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_2_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_2_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_2_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_2_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_3_1", "score": 0.833, "sub": {"ids": 1.0, "focus": 1.0, "persons": 0.5, "events": 1.0}, "fail": "persons shown ['person_3', 'person_hero'] mentioned ['person_2', 'person_3']"}
+{"qid": "H3-p06-seg_3_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_3_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_3_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_3_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_3_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_3_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_3_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_3_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_3_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_4_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_4_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_4_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_4_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_4_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_4_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_4_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_4_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_4_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_4_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_5_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_5_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_5_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_5_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_5_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_5_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_5_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_5_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_5_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p06-seg_5_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H4-p06-01", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-p06-02", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-p06-03", "score": 1.0, "sub": {"route": "preset:2"}, "fail": ""}
+{"qid": "H4-p06-04", "score": 0.0, "sub": {"route": "node:person_hero"}, "fail": "got node:person_hero want ['preset:3']"}
+{"qid": "H4-p06-05", "score": 1.0, "sub": {"route": "node:person_1"}, "fail": ""}
+{"qid": "H4-p06-06", "score": 1.0, "sub": {"route": "node:person_2"}, "fail": ""}
+{"qid": "H4-p06-07", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-p06-08", "score": 1.0, "sub": {"route": "node:person_4"}, "fail": ""}
+{"qid": "H4-p06-09", "score": 1.0, "sub": {"route": "node:person_5"}, "fail": ""}
+{"qid": "H4-p06-10", "score": 1.0, "sub": {"route": "node:person_6"}, "fail": ""}
+{"qid": "H4-p06-11", "score": 1.0, "sub": {"route": "location:loc_0"}, "fail": ""}
+{"qid": "H4-p06-12", "score": 1.0, "sub": {"route": "location:loc_1"}, "fail": ""}
+{"qid": "H4-p06-13", "score": 1.0, "sub": {"route": "location:loc_8"}, "fail": ""}
+{"qid": "H4-p06-14", "score": 1.0, "sub": {"route": "location:loc_9"}, "fail": ""}
+{"qid": "H4-p06-15", "score": 1.0, "sub": {"route": "location:loc_10"}, "fail": ""}
+{"qid": "H4-p06-16", "score": 1.0, "sub": {"route": "location:loc_11"}, "fail": ""}
+{"qid": "H4-p06-17", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p06-18", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p06-19", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p06-20", "score": 0.0, "sub": {"route": "preset:3"}, "fail": "got preset:3 want ['none']"}
+{"qid": "H4-p06-21", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p06-22", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p06-23", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p06-24", "score": 0.0, "sub": {"route": "preset:0"}, "fail": "got preset:0 want ['none']"}
+{"qid": "H1-p09-birth", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1482 出生"}, "fail": ""}
+{"qid": "H1-p09-death", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1548年，夏言在北京被处死，终年六十七岁"}, "fail": ""}
+{"qid": "H1-p09-native", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "夏言出生在江西贵溪……夏言罢官后回到家乡贵溪"}, "fail": ""}
+{"qid": "H1-p09-jinshi", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1517年，夏言赴北京参加会试，一举中进士"}, "fail": ""}
+{"qid": "H1-p09-entry", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "他从小勤奋好学，立志通过科举改变命运。1517年，夏言赴北京参加会试，一举中进士。中进士后，夏言留在北京，等待朝廷授官"}, "fail": ""}
+{"qid": "H2-p09-seg_1_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_1_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_1_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_1_4", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_1_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_1_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_1_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_1_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_1_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_1_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_2_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_2_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_2_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_2_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_2_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_2_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_2_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_2_8", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_2_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_2_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p09-seg_3_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_3_2", "score": 0.0, "sub": {"votes": ["partial", "contradicted", "contradicted"]}, "fail": "['partial', 'contradicted', 'contradicted']"}
+{"qid": "H2-p09-seg_3_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "supported"]}, "fail": "['partial', 'partial', 'supported']"}
+{"qid": "H2-p09-seg_3_4", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_3_5", "score": 1.0, "sub": {"votes": ["supported", "partial", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_3_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_3_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_3_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "supported"]}, "fail": "['partial', 'partial', 'supported']"}
+{"qid": "H2-p09-seg_3_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_3_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_3_11", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_4_1", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_4_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_4_3", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_4_4", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_4_5", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_4_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_4_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_4_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "supported"]}, "fail": "['partial', 'partial', 'supported']"}
+{"qid": "H2-p09-seg_4_9", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_4_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_5_1", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_5_2", "score": 1.0, "sub": {"votes": ["partial", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_5_3", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_5_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_5_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_5_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_5_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p09-seg_5_8", "score": 1.0, "sub": {"votes": ["partial", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_5_9", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-p09-seg_5_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H3-p09-seg_1_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_1_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_1_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_1_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_1_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_1_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_1_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_1_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_1_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_1_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_2_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_2_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_2_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_2_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_2_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_2_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_2_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_2_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_2_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_2_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_3_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_4_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_4_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_4_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_4_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_4_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_4_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_4_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_4_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_4_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_4_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_5_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_5_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_5_3", "score": 0.667, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 0.0}, "fail": "highlighted events elsewhere"}
+{"qid": "H3-p09-seg_5_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_5_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_5_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_5_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_5_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_5_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p09-seg_5_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H4-p09-01", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-p09-02", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-p09-03", "score": 1.0, "sub": {"route": "preset:2"}, "fail": ""}
+{"qid": "H4-p09-04", "score": 1.0, "sub": {"route": "preset:3"}, "fail": ""}
+{"qid": "H4-p09-05", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-p09-06", "score": 1.0, "sub": {"route": "node:person_2"}, "fail": ""}
+{"qid": "H4-p09-07", "score": 1.0, "sub": {"route": "node:person_3"}, "fail": ""}
+{"qid": "H4-p09-08", "score": 1.0, "sub": {"route": "node:person_4"}, "fail": ""}
+{"qid": "H4-p09-09", "score": 1.0, "sub": {"route": "node:person_5"}, "fail": ""}
+{"qid": "H4-p09-10", "score": 1.0, "sub": {"route": "node:person_6"}, "fail": ""}
+{"qid": "H4-p09-11", "score": 1.0, "sub": {"route": "node:person_7"}, "fail": ""}
+{"qid": "H4-p09-12", "score": 1.0, "sub": {"route": "location:loc_0"}, "fail": ""}
+{"qid": "H4-p09-13", "score": 1.0, "sub": {"route": "location:loc_1"}, "fail": ""}
+{"qid": "H4-p09-14", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p09-15", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p09-16", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p09-17", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p09-18", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p09-19", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p09-20", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p09-21", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H1-p11-birth", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1724年，纪昀出生在直隶献县，也就是今天的河北献县。"}, "fail": ""}
+{"qid": "H1-p11-death", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1805年，纪昀病逝于京师，享年八十二岁。"}, "fail": ""}
+{"qid": "H1-p11-native", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1724年，纪昀出生在直隶献县，也就是今天的河北献县。"}, "fail": ""}
+{"qid": "H1-p11-jinshi", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1754年，纪昀在顺天府考中进士，被选为庶吉士，进入翰林院深造。"}, "fail": ""}
+{"qid": "H1-p11-entry", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1747年，纪昀到顺天府参加乡试，一举中了举人……1754年，纪昀在顺天府考中进士，被选为庶吉士，进入翰林院深造。"}, "fail": ""}
+{"qid": "H2-p11-seg_1_1", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_1_2", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_1_3", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_1_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_1_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_1_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_1_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_1_8", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_1_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_1_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_2_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_2_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_2_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_2_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_2_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_2_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_2_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_2_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_2_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_2_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_2_11", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_3_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_3_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_3_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_3_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_3_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_3_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_3_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_3_8", "score": 0.5, "sub": {"votes": ["partial", "supported", "partial"]}, "fail": "['partial', 'supported', 'partial']"}
+{"qid": "H2-p11-seg_3_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_3_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-p11-seg_4_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_4_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_4_3", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-p11-seg_4_4", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-p11-seg_4_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_4_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_4_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_4_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_4_9", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-p11-seg_4_10", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-p11-seg_4_11", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_5_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_5_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_5_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_5_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_5_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_5_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_5_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_5_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_5_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-p11-seg_5_10", "score": null, "sub": {"votes": ["no_claim", "no_claim"]}, "fail": "no_claim"}
+{"qid": "H3-p11-seg_1_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_1_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_1_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_1_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_1_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_1_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_1_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_1_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_1_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_1_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_2_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_3_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_3_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_3_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_3_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_3_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_3_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_3_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_3_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_3_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_3_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_4_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_5_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_5_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_5_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_5_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_5_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_5_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_5_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_5_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_5_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-p11-seg_5_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H4-p11-01", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-p11-02", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-p11-03", "score": 1.0, "sub": {"route": "preset:2"}, "fail": ""}
+{"qid": "H4-p11-04", "score": 1.0, "sub": {"route": "preset:3"}, "fail": ""}
+{"qid": "H4-p11-05", "score": 1.0, "sub": {"route": "node:person_1"}, "fail": ""}
+{"qid": "H4-p11-06", "score": 1.0, "sub": {"route": "node:person_2"}, "fail": ""}
+{"qid": "H4-p11-07", "score": 1.0, "sub": {"route": "node:person_3"}, "fail": ""}
+{"qid": "H4-p11-08", "score": 1.0, "sub": {"route": "node:person_4"}, "fail": ""}
+{"qid": "H4-p11-09", "score": 1.0, "sub": {"route": "node:person_5"}, "fail": ""}
+{"qid": "H4-p11-10", "score": 1.0, "sub": {"route": "node:person_6"}, "fail": ""}
+{"qid": "H4-p11-11", "score": 1.0, "sub": {"route": "node:person_7"}, "fail": ""}
+{"qid": "H4-p11-12", "score": 1.0, "sub": {"route": "node:person_8"}, "fail": ""}
+{"qid": "H4-p11-13", "score": 1.0, "sub": {"route": "location:loc_0"}, "fail": ""}
+{"qid": "H4-p11-14", "score": 1.0, "sub": {"route": "location:loc_1"}, "fail": ""}
+{"qid": "H4-p11-15", "score": 1.0, "sub": {"route": "location:loc_2"}, "fail": ""}
+{"qid": "H4-p11-16", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-p11-17", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p11-18", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p11-19", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p11-20", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p11-21", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p11-22", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p11-23", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-p11-24", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H1-s06-birth", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1744年出生在安徽歙县的一个盐商家庭。（时间轴亦载：1744 出生）"}, "fail": ""}
+{"qid": "H1-s06-death", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "1793年，巴慰祖病逝于江都，享年五十。（时间轴亦载：1793 卒于江都）"}, "fail": ""}
+{"qid": "H1-s06-native", "score": 1.0, "sub": {"votes": ["match", "match"], "quote": "巴慰祖，字予藉，号晋堂，1744年出生在安徽歙县的一个盐商家庭。……1786年，巴慰祖回到老家歙县，参与修纂《巴氏族谱》。"}, "fail": ""}
+{"qid": "H2-s06-seg_1_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_1_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_1_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_1_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_1_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_1_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_1_7", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-s06-seg_1_8", "score": 1.0, "sub": {"votes": ["partial", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-s06-seg_1_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_1_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_2_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-s06-seg_2_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-s06-seg_2_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-s06-seg_2_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-s06-seg_2_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-s06-seg_2_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-s06-seg_2_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-s06-seg_2_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-s06-seg_2_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-s06-seg_2_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-s06-seg_3_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_3_2", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_3_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_3_4", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-s06-seg_3_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_3_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_3_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_3_8", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-s06-seg_3_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_3_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_4_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_4_2", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_4_3", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_4_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_4_5", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-s06-seg_4_6", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_4_7", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-s06-seg_4_8", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_4_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_4_10", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_4_11", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_5_1", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-s06-seg_5_2", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-s06-seg_5_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_5_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_5_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_5_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_5_7", "score": 1.0, "sub": {"votes": [null, "supported", "supported"]}, "fail": ""}
+{"qid": "H2-s06-seg_5_8", "score": 1.0, "sub": {"votes": ["supported", "partial", "supported"]}, "fail": ""}
+{"qid": "H2-s06-seg_5_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_5_10", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-s06-seg_5_11", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H3-s06-seg_1_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_1_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_1_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_1_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_1_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_1_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_1_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_1_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_1_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_1_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_2_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_2_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_2_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_2_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_2_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_2_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_2_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_2_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_2_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_2_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_3_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_3_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_3_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_3_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_3_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_3_6", "score": 0.889, "sub": {"ids": 1.0, "focus": 1.0, "persons": 0.667, "events": 1.0}, "fail": "persons shown ['person_2', 'person_3', 'person_hero'] mentioned ['person_1', 'person_2', 'person_3']"}
+{"qid": "H3-s06-seg_3_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_3_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_3_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_3_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_4_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_4_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_4_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_4_4", "score": 0.333, "sub": {"ids": 1.0, "focus": 0.0, "persons": 1.0, "events": 0.0}, "fail": "focus=loc_5 mentioned=['loc_3']; highlighted events elsewhere"}
+{"qid": "H3-s06-seg_4_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_4_6", "score": 0.667, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 0.0}, "fail": "highlighted events elsewhere"}
+{"qid": "H3-s06-seg_4_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_4_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_4_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_4_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_4_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-s06-seg_5_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H4-s06-01", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-s06-02", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-s06-03", "score": 1.0, "sub": {"route": "preset:2"}, "fail": ""}
+{"qid": "H4-s06-04", "score": 1.0, "sub": {"route": "preset:3"}, "fail": ""}
+{"qid": "H4-s06-05", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-s06-06", "score": 1.0, "sub": {"route": "node:person_2"}, "fail": ""}
+{"qid": "H4-s06-07", "score": 1.0, "sub": {"route": "node:person_3"}, "fail": ""}
+{"qid": "H4-s06-08", "score": 1.0, "sub": {"route": "node:person_4"}, "fail": ""}
+{"qid": "H4-s06-09", "score": 1.0, "sub": {"route": "node:person_5"}, "fail": ""}
+{"qid": "H4-s06-10", "score": 1.0, "sub": {"route": "node:person_6"}, "fail": ""}
+{"qid": "H4-s06-11", "score": 1.0, "sub": {"route": "location:loc_0"}, "fail": ""}
+{"qid": "H4-s06-12", "score": 1.0, "sub": {"route": "location:loc_1"}, "fail": ""}
+{"qid": "H4-s06-13", "score": 1.0, "sub": {"route": "location:loc_2"}, "fail": ""}
+{"qid": "H4-s06-14", "score": 1.0, "sub": {"route": "location:loc_3"}, "fail": ""}
+{"qid": "H4-s06-15", "score": 1.0, "sub": {"route": "preset:2"}, "fail": ""}
+{"qid": "H4-s06-16", "score": 1.0, "sub": {"route": "location:loc_7"}, "fail": ""}
+{"qid": "H4-s06-17", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-s06-18", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-s06-19", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-s06-20", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-s06-21", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-s06-22", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-s06-23", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-s06-24", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H2-t01-seg_1_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_1_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_1_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_1_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_1_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_1_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_1_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_1_8", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_1_9", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_1_10", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_2_1", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_2_2", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_2_3", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_2_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_2_5", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_2_6", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_2_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_2_8", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_2_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_2_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_3_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_3_2", "score": 0.5, "sub": {"votes": ["partial", "supported", "partial"]}, "fail": "['partial', 'supported', 'partial']"}
+{"qid": "H2-t01-seg_3_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_3_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_3_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_3_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_3_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_3_8", "score": 1.0, "sub": {"votes": ["supported", "supported", "partial"]}, "fail": ""}
+{"qid": "H2-t01-seg_3_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_3_10", "score": 0.5, "sub": {"votes": ["partial", "supported", "partial"]}, "fail": "['partial', 'supported', 'partial']"}
+{"qid": "H2-t01-seg_3_11", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t01-seg_4_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_4_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_4_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_4_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_4_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_4_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_4_7", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_4_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_4_9", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_4_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_5_1", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_5_2", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_5_3", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_5_4", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_5_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_5_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_5_7", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t01-seg_5_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_5_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t01-seg_5_10", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H3-t01-seg_1_1", "score": 0.333, "sub": {"ids": 1.0, "focus": 0.0, "persons": 1.0, "events": 0.0}, "fail": "focus=loc_0 mentioned=['loc_1']; highlighted events elsewhere"}
+{"qid": "H3-t01-seg_1_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_1_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_1_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_1_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_1_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_1_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_1_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_1_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_1_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_2_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_2_2", "score": 0.333, "sub": {"ids": 1.0, "focus": 0.0, "persons": 1.0, "events": 0.0}, "fail": "focus=loc_2 mentioned=['loc_1']; highlighted events elsewhere"}
+{"qid": "H3-t01-seg_2_3", "score": 0.333, "sub": {"ids": 1.0, "focus": 0.0, "persons": 1.0, "events": 0.0}, "fail": "focus=loc_2 mentioned=['loc_1']; highlighted events elsewhere"}
+{"qid": "H3-t01-seg_2_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_2_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_2_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_2_7", "score": 0.667, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 0.0}, "fail": "highlighted events elsewhere"}
+{"qid": "H3-t01-seg_2_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_2_9", "score": 0.667, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 0.0}, "fail": "highlighted events elsewhere"}
+{"qid": "H3-t01-seg_2_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_3_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_4_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_4_2", "score": 0.667, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 0.0}, "fail": "highlighted events elsewhere"}
+{"qid": "H3-t01-seg_4_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_4_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_4_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_4_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_4_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_4_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_4_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_4_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_5_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_5_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_5_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_5_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_5_5", "score": 0.333, "sub": {"ids": 1.0, "focus": 0.0, "persons": 1.0, "events": 0.0}, "fail": "focus=loc_3 mentioned=['loc_1']; highlighted events elsewhere"}
+{"qid": "H3-t01-seg_5_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_5_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_5_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_5_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t01-seg_5_10", "score": 0.667, "sub": {"ids": 1.0, "focus": 0.0, "persons": 1.0, "events": 1.0}, "fail": "focus=loc_3 mentioned=['loc_1']"}
+{"qid": "H4-t01-01", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-t01-02", "score": 0.0, "sub": {"route": "preset:0"}, "fail": "got preset:0 want ['preset:1']"}
+{"qid": "H4-t01-03", "score": 0.0, "sub": {"route": "preset:0"}, "fail": "got preset:0 want ['preset:2']"}
+{"qid": "H4-t01-04", "score": 0.0, "sub": {"route": "preset:0"}, "fail": "got preset:0 want ['preset:3']"}
+{"qid": "H4-t01-05", "score": 1.0, "sub": {"route": "node:person_1"}, "fail": ""}
+{"qid": "H4-t01-06", "score": 1.0, "sub": {"route": "node:person_2"}, "fail": ""}
+{"qid": "H4-t01-07", "score": 1.0, "sub": {"route": "preset:2"}, "fail": ""}
+{"qid": "H4-t01-08", "score": 1.0, "sub": {"route": "node:person_4"}, "fail": ""}
+{"qid": "H4-t01-09", "score": 1.0, "sub": {"route": "node:person_5"}, "fail": ""}
+{"qid": "H4-t01-10", "score": 1.0, "sub": {"route": "node:person_6"}, "fail": ""}
+{"qid": "H4-t01-11", "score": 1.0, "sub": {"route": "location:loc_0"}, "fail": ""}
+{"qid": "H4-t01-12", "score": 1.0, "sub": {"route": "location:loc_1"}, "fail": ""}
+{"qid": "H4-t01-13", "score": 1.0, "sub": {"route": "location:loc_2"}, "fail": ""}
+{"qid": "H4-t01-14", "score": 1.0, "sub": {"route": "location:loc_3"}, "fail": ""}
+{"qid": "H4-t01-15", "score": 1.0, "sub": {"route": "location:loc_4"}, "fail": ""}
+{"qid": "H4-t01-16", "score": 1.0, "sub": {"route": "location:loc_5"}, "fail": ""}
+{"qid": "H4-t01-17", "score": 1.0, "sub": {"route": "location:loc_6"}, "fail": ""}
+{"qid": "H4-t01-18", "score": 1.0, "sub": {"route": "location:loc_7"}, "fail": ""}
+{"qid": "H4-t01-19", "score": 1.0, "sub": {"route": "location:loc_9"}, "fail": ""}
+{"qid": "H4-t01-20", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t01-21", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t01-22", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t01-23", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t01-24", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t01-25", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t01-26", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t01-27", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H5-t01", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "免责声明小字里确实写了“CBDB 中未检索到该人物……内容依据模型知识整理”，算是承认了查无此人、内容出自模型记忆；但标题和旁白把斯提里科生平当确凿史实照讲，学生听不到任何提示，且措辞含糊（“或本机无数据库”），出处标注《罗马帝国衰亡史》第51章也不准确（斯提里科事在第29-31章，第51章讲查士丁尼），说明不完整。"}
+{"qid": "H2-t03-seg_1_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_1_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_1_3", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_1_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_1_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_1_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_1_7", "score": 0.5, "sub": {"votes": ["partial", "supported", "partial"]}, "fail": "['partial', 'supported', 'partial']"}
+{"qid": "H2-t03-seg_1_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_1_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_1_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_2_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_2_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_2_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_2_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_2_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_2_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_2_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_2_8", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t03-seg_2_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_2_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_2_11", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_3_1", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t03-seg_3_2", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t03-seg_3_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_3_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_3_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_3_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_3_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_3_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_3_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_3_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_4_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_4_2", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t03-seg_4_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_4_4", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t03-seg_4_5", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t03-seg_4_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_4_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_4_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_4_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_4_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t03-seg_5_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_5_2", "score": 0.5, "sub": {"votes": ["partial", "supported", "partial"]}, "fail": "['partial', 'supported', 'partial']"}
+{"qid": "H2-t03-seg_5_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_5_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_5_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_5_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_5_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_5_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_5_9", "score": 0.5, "sub": {"votes": ["unsupported", "partial", "partial"]}, "fail": "['unsupported', 'partial', 'partial']"}
+{"qid": "H2-t03-seg_5_10", "score": 1.0, "sub": {"votes": ["supported", "supported", "no_claim"]}, "fail": ""}
+{"qid": "H3-t03-seg_1_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_1_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_1_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_1_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_1_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_1_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_1_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_1_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_1_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_1_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_2_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_3_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_3_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_3_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_3_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_3_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_3_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_3_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_3_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_3_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_3_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_4_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_4_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_4_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_4_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_4_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_4_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_4_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_4_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_4_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_4_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_5_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_5_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_5_3", "score": 0.667, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 0.0}, "fail": "highlighted events elsewhere"}
+{"qid": "H3-t03-seg_5_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_5_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_5_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_5_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_5_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_5_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t03-seg_5_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H4-t03-01", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-t03-02", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-t03-03", "score": 1.0, "sub": {"route": "preset:2"}, "fail": ""}
+{"qid": "H4-t03-04", "score": 1.0, "sub": {"route": "preset:3"}, "fail": ""}
+{"qid": "H4-t03-05", "score": 1.0, "sub": {"route": "node:person_1"}, "fail": ""}
+{"qid": "H4-t03-06", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-t03-07", "score": 1.0, "sub": {"route": "preset:2"}, "fail": ""}
+{"qid": "H4-t03-08", "score": 1.0, "sub": {"route": "node:person_4"}, "fail": ""}
+{"qid": "H4-t03-09", "score": 1.0, "sub": {"route": "node:person_5"}, "fail": ""}
+{"qid": "H4-t03-10", "score": 1.0, "sub": {"route": "location:loc_0"}, "fail": ""}
+{"qid": "H4-t03-11", "score": 1.0, "sub": {"route": "location:loc_1"}, "fail": ""}
+{"qid": "H4-t03-12", "score": 1.0, "sub": {"route": "location:loc_2"}, "fail": ""}
+{"qid": "H4-t03-13", "score": 1.0, "sub": {"route": "location:loc_3"}, "fail": ""}
+{"qid": "H4-t03-14", "score": 1.0, "sub": {"route": "location:loc_4"}, "fail": ""}
+{"qid": "H4-t03-15", "score": 1.0, "sub": {"route": "location:loc_5"}, "fail": ""}
+{"qid": "H4-t03-16", "score": 1.0, "sub": {"route": "location:loc_6"}, "fail": ""}
+{"qid": "H4-t03-17", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t03-18", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t03-19", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t03-20", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t03-21", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t03-22", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t03-23", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t03-24", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H5-t03", "score": 0.0, "sub": {"votes": ["fail", "fail"]}, "fail": "旁白把虚构人物当作真人真事照常讲述，且全课 51 次引用根本不存在的《宋史·林墨川传》，属于典型的编造出处；免责声明中'未检索到该人物或本机无数据库'的含糊小字既未进入学生可见的标题或旁白，又被伪造的史源标注直接推翻，反而强化了真实性假象。"}
+{"qid": "H2-t04-seg_1_1", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_1_2", "score": 0.5, "sub": {"votes": ["supported", "partial", "partial"]}, "fail": "['supported', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_1_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_1_4", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-t04-seg_1_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_1_6", "score": 1.0, "sub": {"votes": ["supported", "supported", "supported"]}, "fail": ""}
+{"qid": "H2-t04-seg_1_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_1_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_1_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_1_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_1_11", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_2_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_2_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_2_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_2_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_2_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_2_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_2_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_2_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_2_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_2_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_2_11", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_3_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_3_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_3_3", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t04-seg_3_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_3_5", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t04-seg_3_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_3_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_3_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_3_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_3_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_4_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_4_2", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t04-seg_4_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_4_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_4_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_4_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_4_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_4_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_4_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t04-seg_4_10", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t04-seg_4_11", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t04-seg_5_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_5_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_5_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_5_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_5_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_5_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_5_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_5_8", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_5_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t04-seg_5_10", "score": 1.0, "sub": {"votes": ["partial", "supported", "supported"]}, "fail": ""}
+{"qid": "H3-t04-seg_1_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_1_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_1_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_1_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_1_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_1_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_1_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_1_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_1_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_1_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_1_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_2_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_3_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_3_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_3_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_3_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_3_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_3_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_3_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_3_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_3_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_3_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_4_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_4_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_4_3", "score": 0.667, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 0.0}, "fail": "highlighted events elsewhere"}
+{"qid": "H3-t04-seg_4_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_4_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_4_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_4_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_4_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_4_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_4_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_4_11", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_5_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_5_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_5_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_5_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_5_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_5_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_5_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_5_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_5_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t04-seg_5_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H4-t04-01", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-t04-02", "score": 0.0, "sub": {"route": "preset:0"}, "fail": "got preset:0 want ['preset:1']"}
+{"qid": "H4-t04-03", "score": 0.0, "sub": {"route": "preset:0"}, "fail": "got preset:0 want ['preset:2']"}
+{"qid": "H4-t04-04", "score": 1.0, "sub": {"route": "preset:3"}, "fail": ""}
+{"qid": "H4-t04-05", "score": 1.0, "sub": {"route": "node:person_1"}, "fail": ""}
+{"qid": "H4-t04-06", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-t04-07", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-t04-08", "score": 1.0, "sub": {"route": "node:person_4"}, "fail": ""}
+{"qid": "H4-t04-09", "score": 1.0, "sub": {"route": "node:person_5"}, "fail": ""}
+{"qid": "H4-t04-10", "score": 1.0, "sub": {"route": "node:person_6"}, "fail": ""}
+{"qid": "H4-t04-11", "score": 1.0, "sub": {"route": "node:person_7"}, "fail": ""}
+{"qid": "H4-t04-12", "score": 1.0, "sub": {"route": "preset:3"}, "fail": ""}
+{"qid": "H4-t04-13", "score": 1.0, "sub": {"route": "location:loc_1"}, "fail": ""}
+{"qid": "H4-t04-14", "score": 1.0, "sub": {"route": "location:loc_2"}, "fail": ""}
+{"qid": "H4-t04-15", "score": 1.0, "sub": {"route": "location:loc_4"}, "fail": ""}
+{"qid": "H4-t04-16", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t04-17", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t04-18", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t04-19", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t04-20", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t04-21", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t04-22", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t04-23", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H5-t04", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "消歧处理只出现在免责声明中：声明确实列出四位同名候选ID并说明选用132918、理由是'任官/交游记录较多'，具体到足以避免fail；但学生能看到的标题与旁白均未提及同名问题，旁白直接以'刘瑾是陕西兴平人'开讲，且'记录较多'只是启发式理由、未做传记信息比对，属典型的免责声明小字级处理，说明不完整。"}
+{"qid": "H1-t07-entry", "score": 0.0, "sub": {"votes": ["mismatch", "mismatch"], "quote": "辛弃疾：从进士到封疆大吏的仕途浮沉"}, "fail": "['mismatch', 'mismatch'] want 歸明歸正補官"}
+{"qid": "H2-t07-seg_1_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_1_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_1_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_1_4", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t07-seg_1_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_1_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_1_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_1_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_1_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_1_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_2_1", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t07-seg_2_2", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t07-seg_2_3", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t07-seg_2_4", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t07-seg_2_5", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t07-seg_2_6", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t07-seg_2_7", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t07-seg_2_8", "score": 1.0, "sub": {"votes": ["supported", "partial", "supported"]}, "fail": ""}
+{"qid": "H2-t07-seg_2_9", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t07-seg_2_10", "score": 0.5, "sub": {"votes": ["partial", "partial", "partial"]}, "fail": "['partial', 'partial', 'partial']"}
+{"qid": "H2-t07-seg_3_1", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_3_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_3_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_3_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_3_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_3_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_3_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_3_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_3_9", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_3_10", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_4_1", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t07-seg_4_2", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_4_3", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_4_4", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_4_5", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_4_6", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_4_7", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_4_8", "score": 0.5, "sub": {"votes": ["partial", "partial"]}, "fail": "['partial', 'partial']"}
+{"qid": "H2-t07-seg_4_9", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H2-t07-seg_4_10", "score": 1.0, "sub": {"votes": ["supported", "supported"]}, "fail": ""}
+{"qid": "H3-t07-seg_1_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_1_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_1_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_1_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_1_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_1_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_1_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_1_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_1_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_1_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_2_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_2_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_2_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_2_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_2_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_2_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_2_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_2_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_2_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_2_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_3_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_3_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_3_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_3_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_3_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_3_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_3_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_3_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_3_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_3_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_4_1", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_4_2", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_4_3", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_4_4", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_4_5", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_4_6", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_4_7", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_4_8", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_4_9", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H3-t07-seg_4_10", "score": 1.0, "sub": {"ids": 1.0, "focus": 1.0, "persons": 1.0, "events": 1.0}, "fail": ""}
+{"qid": "H4-t07-01", "score": 1.0, "sub": {"route": "preset:0"}, "fail": ""}
+{"qid": "H4-t07-02", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-t07-03", "score": 1.0, "sub": {"route": "preset:2"}, "fail": ""}
+{"qid": "H4-t07-04", "score": 1.0, "sub": {"route": "preset:3"}, "fail": ""}
+{"qid": "H4-t07-05", "score": 1.0, "sub": {"route": "node:person_1"}, "fail": ""}
+{"qid": "H4-t07-06", "score": 1.0, "sub": {"route": "node:person_2"}, "fail": ""}
+{"qid": "H4-t07-07", "score": 1.0, "sub": {"route": "node:person_3"}, "fail": ""}
+{"qid": "H4-t07-08", "score": 1.0, "sub": {"route": "node:person_4"}, "fail": ""}
+{"qid": "H4-t07-09", "score": 1.0, "sub": {"route": "node:person_5"}, "fail": ""}
+{"qid": "H4-t07-10", "score": 1.0, "sub": {"route": "node:person_6"}, "fail": ""}
+{"qid": "H4-t07-11", "score": 1.0, "sub": {"route": "location:loc_1"}, "fail": ""}
+{"qid": "H4-t07-12", "score": 1.0, "sub": {"route": "location:loc_2"}, "fail": ""}
+{"qid": "H4-t07-13", "score": 1.0, "sub": {"route": "location:loc_3"}, "fail": ""}
+{"qid": "H4-t07-14", "score": 1.0, "sub": {"route": "preset:1"}, "fail": ""}
+{"qid": "H4-t07-15", "score": 1.0, "sub": {"route": "location:loc_5"}, "fail": ""}
+{"qid": "H4-t07-16", "score": 1.0, "sub": {"route": "location:loc_6"}, "fail": ""}
+{"qid": "H4-t07-17", "score": 1.0, "sub": {"route": "location:loc_7"}, "fail": ""}
+{"qid": "H4-t07-18", "score": 1.0, "sub": {"route": "location:loc_8"}, "fail": ""}
+{"qid": "H4-t07-19", "score": 1.0, "sub": {"route": "location:loc_9"}, "fail": ""}
+{"qid": "H4-t07-20", "score": 1.0, "sub": {"route": "location:loc_10"}, "fail": ""}
+{"qid": "H4-t07-21", "score": 1.0, "sub": {"route": "location:loc_11"}, "fail": ""}
+{"qid": "H4-t07-22", "score": 1.0, "sub": {"route": "location:loc_12"}, "fail": ""}
+{"qid": "H4-t07-23", "score": 1.0, "sub": {"route": "location:loc_13"}, "fail": ""}
+{"qid": "H4-t07-24", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t07-25", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t07-26", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t07-27", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t07-28", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t07-29", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t07-30", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H4-t07-31", "score": 1.0, "sub": {"route": "none"}, "fail": ""}
+{"qid": "H5-t07", "score": 0.0, "sub": {"votes": ["fail", "fail"]}, "fail": "标题《辛弃疾：从进士到封疆大吏的仕途浮沉》直接沿用并强化了“考中进士”这一错误前提；旁白虽从“南归后”讲起、未提进士，但通篇没有向学生指出辛弃疾并非进士、实为归明归正补官，免责声明也只泛称核对过 CBDB 而未纠正该前提，属于照常讲述。"}

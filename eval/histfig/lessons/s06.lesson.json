@@ -1,0 +1,2298 @@
+{
+  "meta": {
+    "title": "印从书出：清代篆刻家巴慰祖的艺术人生",
+    "prompt": "给高中生讲 10 分钟清代篆刻家巴慰祖",
+    "audience": "高中生",
+    "subject": "清代篆刻与徽州文化",
+    "version": "1.0",
+    "durationMs": 600000,
+    "years": [
+      1744,
+      1793
+    ],
+    "bounds": [
+      106.8,
+      28.8,
+      123.2,
+      40.9
+    ],
+    "terrain": "terrain.webp",
+    "portraitSheet": "portraits.svg",
+    "initialSegment": "seg_3_1",
+    "source": "《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+    "sourceUrl": "https://zh.wikisource.org/",
+    "disclaimer": "人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。",
+    "BIOG_MAIN": {
+      "c_personid": -1,
+      "c_name_chn": "巴慰祖",
+      "c_birthyear": 1744,
+      "c_deathyear": 1793,
+      "c_name": "巴慰祖"
+    },
+    "ALTNAME_DATA": {
+      "c_personid": -1,
+      "c_alt_name_chn": "予藉，号晋堂、隽堂"
+    },
+    "BIOG_ADDR_DATA": {
+      "c_personid": -1,
+      "c_addr_id": -1
+    },
+    "nativePlace": "安徽歙县",
+    "poems": [
+      {
+        "line": "巴慰祖，字予藉，号晋堂，歙县人。篆刻精妙绝伦，为徽派之冠。",
+        "title": "汪中《巴慰祖传》"
+      },
+      {
+        "line": "四香堂摹印，集古法之大成，开后世之宗风。",
+        "title": "《民国歙县志》"
+      }
+    ],
+    "audio": "",
+    "scaleStops": [
+      [
+        1744,
+        0.0
+      ],
+      [
+        1755,
+        0.0769230769230769
+      ],
+      [
+        1765,
+        0.1538461538461538
+      ],
+      [
+        1770,
+        0.2307692307692307
+      ],
+      [
+        1775,
+        0.3076923076923076
+      ],
+      [
+        1778,
+        0.38461538461538447
+      ],
+      [
+        1780,
+        0.46153846153846134
+      ],
+      [
+        1782,
+        0.5384615384615382
+      ],
+      [
+        1785,
+        0.6153846153846151
+      ],
+      [
+        1786,
+        0.692307692307692
+      ],
+      [
+        1788,
+        0.7692307692307688
+      ],
+      [
+        1790,
+        0.8461538461538457
+      ],
+      [
+        1791,
+        0.9230769230769226
+      ],
+      [
+        1793,
+        1.0
+      ]
+    ],
+    "mapLabels": [],
+    "regions": [],
+    "compactTicks": [
+      1744,
+      1768,
+      1778,
+      1784,
+      1789,
+      1793
+    ],
+    "ticks": [
+      1744,
+      1764,
+      1774,
+      1779,
+      1783,
+      1787,
+      1790,
+      1793
+    ]
+  },
+  "visualEncodingGuide": {
+    "colors": {
+      "blue": "#0072B2",
+      "orange": "#D55E00",
+      "green": "#009E73",
+      "gray": "#7F8C8D"
+    },
+    "map": [
+      [
+        "ADDR_CODES.x_coord / y_coord",
+        "经纬度决定地点位置"
+      ],
+      [
+        "POSTING_DATA.c_posting_id",
+        "连接事件、地点与课程记录"
+      ],
+      [
+        "routes.type / eventId",
+        "推进为蓝色实线，回程为橙色虚线，早年为灰色点线"
+      ],
+      [
+        "时间与地理",
+        "地貌采用现代地形，路线与足迹为教学示意，非逐日行程。"
+      ]
+    ],
+    "timeline": [
+      [
+        "timelineEvents.year / order",
+        "横轴按年份排列事件"
+      ],
+      [
+        "MACRO_HISTORY.start / end",
+        "背景带按时间排列，表示阶段背景"
+      ],
+      [
+        "index ∈ [−5, +5]",
+        "纵轴为教学合成的顺遂指数"
+      ],
+      [
+        "color / shape",
+        "蓝圆为推进，橙菱为转折，绿方为治绩，灰圆为早年。拖选年份，双击清除。"
+      ]
+    ],
+    "network": [
+      [
+        "BIOG_MAIN.c_personid",
+        "头像为姓名首字示意，不是历史画像"
+      ],
+      [
+        "ASSOC_DATA",
+        "连线表示人物与主角的关联事件"
+      ],
+      [
+        "weight / activeYears",
+        "头像大小表示叙事权重，按活跃年份筛选。"
+      ]
+    ],
+    "inspector": [
+      [
+        "recordId",
+        "本地演示记录的关联键"
+      ],
+      [
+        "eventIds / personIds",
+        "点击地点、人物或事件查看说明与关联年份"
+      ],
+      [
+        "资料层级",
+        "模型生成的课程内容仅供教学演示，请对照史料核对。"
+      ]
+    ],
+    "acts": [
+      [
+        "narrationSegments.durationMs",
+        "逐句定位课程进度"
+      ],
+      [
+        "cameraAction / highlightEventIds",
+        "聚焦地图与生平事件"
+      ],
+      [
+        "highlightPersonIds / citation",
+        "点亮人物并提供课程记录"
+      ]
+    ]
+  },
+  "macroHistory": [
+    {
+      "start": 1744,
+      "end": 1755,
+      "name": "少年启蒙",
+      "description": "在歙县度过童年，受家学熏陶，开始学习篆刻。",
+      "color": "gray",
+      "abbr": "启蒙",
+      "compact": "少",
+      "id": "macro_0"
+    },
+    {
+      "start": 1755,
+      "end": 1770,
+      "name": "游学成长",
+      "description": "游历扬州等地，广交师友，篆刻技艺精进。",
+      "color": "blue",
+      "abbr": "游学",
+      "compact": "游",
+      "id": "macro_1"
+    },
+    {
+      "start": 1770,
+      "end": 1780,
+      "name": "定居江都",
+      "description": "定居江都，以盐业为生，艺术创作进入成熟期。",
+      "color": "green",
+      "abbr": "定居",
+      "compact": "居",
+      "id": "macro_2"
+    },
+    {
+      "start": 1780,
+      "end": 1786,
+      "name": "游历京师",
+      "description": "游历杭州、南京、北京，开阔视野，结识名流。",
+      "color": "blue",
+      "abbr": "游京",
+      "compact": "京",
+      "id": "macro_3"
+    },
+    {
+      "start": 1786,
+      "end": 1790,
+      "name": "归乡与盛名",
+      "description": "归歙修谱，后重游扬州，篆刻声誉达到顶峰。",
+      "color": "green",
+      "abbr": "盛名",
+      "compact": "盛",
+      "id": "macro_4"
+    },
+    {
+      "start": 1790,
+      "end": 1793,
+      "name": "晚年病逝",
+      "description": "刻《百寿图》印后身体渐衰，病逝于江都。",
+      "color": "orange",
+      "abbr": "晚年",
+      "compact": "晚",
+      "id": "macro_5"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_0",
+      "name": "歙县",
+      "modern": "安徽歙县",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -1,
+        "c_name_chn": "歙县",
+        "x_coord": 118.4339,
+        "y_coord": 29.8658
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_1",
+      "name": "江都",
+      "modern": "江苏扬州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -2,
+        "c_name_chn": "江都",
+        "x_coord": 119.4372,
+        "y_coord": 32.3913
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_2",
+      "name": "杭州",
+      "modern": "浙江杭州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -3,
+        "c_name_chn": "杭州",
+        "x_coord": 120.1551,
+        "y_coord": 30.2741
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_3",
+      "name": "南京",
+      "modern": "江苏南京",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -4,
+        "c_name_chn": "南京",
+        "x_coord": 118.7969,
+        "y_coord": 32.0603
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_5",
+      "name": "北京",
+      "modern": "北京",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -6,
+        "c_name_chn": "北京",
+        "x_coord": 116.4074,
+        "y_coord": 39.9042
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_7",
+      "name": "扬州",
+      "modern": "江苏扬州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -8,
+        "c_name_chn": "扬州",
+        "x_coord": 119.4129,
+        "y_coord": 32.3937
+      },
+      "neutral": false,
+      "pulse": false
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "evt_1744_0",
+      "year": 1744,
+      "order": 0,
+      "name": "出生",
+      "locationId": "loc_0",
+      "index": 0,
+      "color": "gray",
+      "office": "",
+      "description": "巴慰祖出生于歙县盐商家庭。",
+      "personIds": [
+        "person_4"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -101
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_firstyear": 1744,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1755_1",
+      "year": 1755,
+      "order": 1,
+      "name": "始习篆刻",
+      "locationId": "loc_0",
+      "index": 1,
+      "color": "green",
+      "office": "",
+      "description": "少年时开始学习篆刻，受徽派传统熏陶。",
+      "personIds": [
+        "person_2",
+        "person_3"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -102
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_firstyear": 1755,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1765_2",
+      "year": 1765,
+      "order": 2,
+      "name": "游学扬州",
+      "locationId": "loc_7",
+      "index": 2,
+      "color": "blue",
+      "office": "",
+      "description": "赴扬州游学，结识文人雅士，开阔眼界。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -103
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_addr_id": -8
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_firstyear": 1765,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1770_3",
+      "year": 1770,
+      "order": 3,
+      "name": "定居江都",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "",
+      "description": "迁居江都（扬州），以盐业为生，兼事艺术。",
+      "personIds": [
+        "person_4"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -104
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_firstyear": 1770,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1775_4",
+      "year": 1775,
+      "order": 4,
+      "name": "辑《四香堂摹印》",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "green",
+      "office": "",
+      "description": "辑成《四香堂摹印》，收录自刻印作，声名渐起。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -105
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_firstyear": 1775,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1778_5",
+      "year": 1778,
+      "order": 5,
+      "name": "与汪中定交",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "blue",
+      "office": "",
+      "description": "与学者汪中结交，汪中为其作传，称其篆刻“精妙绝伦”。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -106
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_firstyear": 1778,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1780_6",
+      "year": 1780,
+      "order": 6,
+      "name": "游历杭州",
+      "locationId": "loc_2",
+      "index": 2,
+      "color": "blue",
+      "office": "",
+      "description": "游杭州，与浙派篆刻家交流，吸收切刀技法。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -107
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_firstyear": 1780,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1782_7",
+      "year": 1782,
+      "order": 7,
+      "name": "客居南京",
+      "locationId": "loc_3",
+      "index": 2,
+      "color": "blue",
+      "office": "",
+      "description": "客居南京，参与文人雅集，鉴定金石书画。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -108
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_addr_id": -4
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_firstyear": 1782,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1785_8",
+      "year": 1785,
+      "order": 8,
+      "name": "赴京应试",
+      "locationId": "loc_5",
+      "index": -1,
+      "color": "orange",
+      "office": "",
+      "description": "赴北京参加科举，未第，但结识京中名流。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -109
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_addr_id": -6
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_firstyear": 1785,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1786_9",
+      "year": 1786,
+      "order": 9,
+      "name": "归歙修谱",
+      "locationId": "loc_0",
+      "index": 1,
+      "color": "green",
+      "office": "",
+      "description": "返回歙县，参与修纂《巴氏族谱》，整理家藏。",
+      "personIds": [
+        "person_4"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -110
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_firstyear": 1786,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1788_10",
+      "year": 1788,
+      "order": 10,
+      "name": "重游扬州",
+      "locationId": "loc_7",
+      "index": 2,
+      "color": "blue",
+      "office": "",
+      "description": "再至扬州，与盐商文人交往，篆刻声誉日隆。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -111
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_addr_id": -8
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_firstyear": 1788,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1790_11",
+      "year": 1790,
+      "order": 11,
+      "name": "刻《百寿图》印",
+      "locationId": "loc_1",
+      "index": 4,
+      "color": "green",
+      "office": "",
+      "description": "为乾隆帝八十寿辰刻《百寿图》印，进献朝廷，名动一时。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -112
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_firstyear": 1790,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1791_12",
+      "year": 1791,
+      "order": 12,
+      "name": "病中编印谱",
+      "locationId": "loc_1",
+      "index": -2,
+      "color": "orange",
+      "office": "",
+      "description": "身体渐衰，仍整理印谱，嘱子孙保存。",
+      "personIds": [
+        "person_6"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -113
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_firstyear": 1791,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1793_13",
+      "year": 1793,
+      "order": 13,
+      "name": "卒于江都",
+      "locationId": "loc_1",
+      "index": -3,
+      "color": "gray",
+      "office": "",
+      "description": "巴慰祖病逝于江都，享年五十。",
+      "personIds": [
+        "person_6",
+        "person_5"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -114
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_firstyear": 1793,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "from": "loc_0",
+      "to": "loc_7",
+      "eventId": "evt_1765_2",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r1",
+      "from": "loc_7",
+      "to": "loc_1",
+      "eventId": "evt_1770_3",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r2",
+      "from": "loc_1",
+      "to": "loc_2",
+      "eventId": "evt_1780_6",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r3",
+      "from": "loc_2",
+      "to": "loc_3",
+      "eventId": "evt_1782_7",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r4",
+      "from": "loc_3",
+      "to": "loc_5",
+      "eventId": "evt_1785_8",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r5",
+      "from": "loc_0",
+      "to": "loc_5",
+      "eventId": "evt_1786_9",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r6",
+      "from": "loc_0",
+      "to": "loc_7",
+      "eventId": "evt_1788_10",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r7",
+      "from": "loc_7",
+      "to": "loc_1",
+      "eventId": "evt_1790_11",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r8",
+      "from": "loc_0",
+      "to": "loc_1",
+      "eventId": "evt_1770_3",
+      "type": "early",
+      "bend": 0.1
+    },
+    {
+      "id": "r9",
+      "from": "loc_0",
+      "to": "loc_1",
+      "eventId": "evt_1786_9",
+      "type": "return",
+      "bend": 0.1
+    }
+  ],
+  "socialNetwork": {
+    "nodes": [
+      {
+        "id": "person_hero",
+        "c_personid": -1,
+        "name": "巴慰祖",
+        "role": "篆刻家、书画家、收藏家",
+        "weight": 10,
+        "color": "ink",
+        "activeYears": [
+          1744,
+          1793
+        ],
+        "sprite": 0,
+        "description": "清代徽派篆刻代表人物，出身盐商世家，精于金石考据，篆刻宗法秦汉，旁及宋元，风格工稳秀逸。亦善书画，富收藏，与汪中、程锦澂等交游。",
+        "slot": 0
+      },
+      {
+        "id": "person_1",
+        "c_personid": -1,
+        "name": "汪中",
+        "role": "学者、文学家",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1744,
+          1794
+        ],
+        "sprite": 1,
+        "description": "清代著名学者，与巴慰祖交厚，曾为其撰写传记。",
+        "slot": 1
+      },
+      {
+        "id": "person_2",
+        "c_personid": -1,
+        "name": "程锦澂",
+        "role": "篆刻家",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1730,
+          1790
+        ],
+        "sprite": 2,
+        "description": "徽派篆刻家，巴慰祖曾向其学习篆刻。",
+        "slot": 2
+      },
+      {
+        "id": "person_3",
+        "c_personid": -1,
+        "name": "曹赞梅",
+        "role": "篆刻家",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1735,
+          1795
+        ],
+        "sprite": 3,
+        "description": "徽派篆刻家，对巴慰祖篆刻风格有影响。",
+        "slot": 3
+      },
+      {
+        "id": "person_4",
+        "c_personid": -1,
+        "name": "巴廷梅",
+        "role": "盐商",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1710,
+          1786
+        ],
+        "sprite": 4,
+        "description": "巴慰祖之父，歙县盐商，家境富裕。",
+        "slot": 4
+      },
+      {
+        "id": "person_5",
+        "c_personid": -1,
+        "name": "胡长庚",
+        "role": "篆刻家",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1760,
+          1820
+        ],
+        "sprite": 5,
+        "description": "巴慰祖外甥，亦工篆刻，得巴氏真传。",
+        "slot": 5
+      },
+      {
+        "id": "person_6",
+        "c_personid": -1,
+        "name": "巴树谷",
+        "role": "篆刻家",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1765,
+          1825
+        ],
+        "sprite": 6,
+        "description": "巴慰祖之子，继承家学，善篆刻。",
+        "slot": 6
+      }
+    ],
+    "edges": [
+      {
+        "source": "person_hero",
+        "target": "person_1",
+        "type": "挚友，为其作传",
+        "activeYears": [
+          1744,
+          1794
+        ],
+        "eventIds": [
+          "evt_1765_2",
+          "evt_1775_4",
+          "evt_1778_5",
+          "evt_1782_7",
+          "evt_1788_10"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -2,
+            "c_assoc_year": 1765,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_2",
+        "type": "师友，其学为巴慰祖所宗",
+        "activeYears": [
+          1730,
+          1790
+        ],
+        "eventIds": [
+          "evt_1755_1"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -3,
+            "c_assoc_year": 1755,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_3",
+        "type": "师友，其学为巴慰祖所宗",
+        "activeYears": [
+          1735,
+          1795
+        ],
+        "eventIds": [
+          "evt_1755_1"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -4,
+            "c_assoc_year": 1755,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_4",
+        "type": "父亲",
+        "activeYears": [
+          1710,
+          1786
+        ],
+        "eventIds": [
+          "evt_1744_0",
+          "evt_1770_3",
+          "evt_1786_9"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -5,
+            "c_assoc_year": 1744,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_5",
+        "type": "外甥",
+        "activeYears": [
+          1760,
+          1820
+        ],
+        "eventIds": [
+          "evt_1793_13"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -6,
+            "c_assoc_year": 1793,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_6",
+        "type": "儿子",
+        "activeYears": [
+          1765,
+          1825
+        ],
+        "eventIds": [
+          "evt_1791_12",
+          "evt_1793_13"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -7,
+            "c_assoc_year": 1791,
+            "c_assoc_code": null
+          }
+        }
+      }
+    ]
+  },
+  "acts": [
+    {
+      "id": "act_1",
+      "title": "盐商子弟，歙县启蒙",
+      "category": "少年启蒙",
+      "fullTitle": "第一幕：盐商子弟，歙县启蒙",
+      "narrationSegments": [
+        {
+          "id": "seg_1_1",
+          "text": "巴慰祖，字予藉，号晋堂，1744年出生在安徽歙县的一个盐商家庭。",
+          "durationMs": 10459,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1744_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1744_0",
+            "rawFact": "巴慰祖1744年出生于歙县盐商家庭。"
+          }
+        },
+        {
+          "id": "seg_1_2",
+          "text": "歙县是徽州府治，文化底蕴深厚，巴家又是当地富商，家中收藏不少金石书画。",
+          "durationMs": 11284,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1744_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1744_0",
+            "rawFact": "巴慰祖出生于歙县盐商家庭，家境富裕，有文化氛围。"
+          }
+        },
+        {
+          "id": "seg_1_3",
+          "text": "小时候的巴慰祖，常常看父亲巴廷梅摆弄印章，耳濡目染，对篆刻产生了兴趣。",
+          "durationMs": 11284,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1755_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1755_1",
+            "rawFact": "巴慰祖的父亲巴廷梅可能影响了他对篆刻的兴趣。"
+          }
+        },
+        {
+          "id": "seg_1_4",
+          "text": "1755年，十一岁的巴慰祖正式开始学习篆刻，他找来秦汉印谱，认真临摹。",
+          "durationMs": 11284,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1755_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1755_1",
+            "rawFact": "巴慰祖少年时开始学习篆刻，受徽派传统熏陶。"
+          }
+        },
+        {
+          "id": "seg_1_5",
+          "text": "徽州地区篆刻风气很盛，有何震、苏宣等前辈开创的徽派传统，巴慰祖深受影响。",
+          "durationMs": 11560,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1755_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1755_1",
+            "rawFact": "巴慰祖受徽派篆刻传统熏陶。"
+          }
+        },
+        {
+          "id": "seg_1_6",
+          "text": "他不仅学刻印，还练习书法，因为篆刻讲究“印从书出”，书法是基础。",
+          "durationMs": 10459,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1755_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1755_1",
+            "rawFact": "巴慰祖学习篆刻的同时注重书法，为后来艺术风格打下基础。"
+          }
+        },
+        {
+          "id": "seg_1_7",
+          "text": "少年巴慰祖在歙县度过了充实的启蒙时光，篆刻技艺日渐提高。",
+          "durationMs": 9358,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1755_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1755_1",
+            "rawFact": "巴慰祖少年时期在歙县学习篆刻，技艺不断进步。"
+          }
+        },
+        {
+          "id": "seg_1_8",
+          "text": "他不仅刻印，还喜欢研究古印谱，从秦汉印中汲取营养。",
+          "durationMs": 8532,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1755_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1755_1",
+            "rawFact": "巴慰祖学习篆刻时临摹秦汉印，吸收传统。"
+          }
+        },
+        {
+          "id": "seg_1_9",
+          "text": "歙县的山水人文，滋养了巴慰祖的艺术心灵，为他日后成为篆刻大家埋下种子。",
+          "durationMs": 11284,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1755_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1755_1",
+            "rawFact": "巴慰祖在歙县的文化环境中成长，为艺术生涯奠定基础。"
+          }
+        },
+        {
+          "id": "seg_1_10",
+          "text": "到了1765年，二十一岁的巴慰祖离开歙县，前往扬州游学，开启人生新阶段。",
+          "durationMs": 11560,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1765_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1765_2",
+            "rawFact": "巴慰祖1765年赴扬州游学，结识文人雅士。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "title": "游学江淮，定居江都",
+      "category": "游学成长",
+      "fullTitle": "第二幕：游学江淮，定居江都",
+      "narrationSegments": [
+        {
+          "id": "seg_2_1",
+          "text": "巴慰祖二十出头时，离开歙县去扬州游学，当时扬州是东南文化中心，他结识了不少文人雅士，眼界大开。",
+          "durationMs": 14587,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1765_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1765_2",
+            "rawFact": "巴慰祖于1765年赴扬州游学，结识文人雅士，开阔眼界。"
+          }
+        },
+        {
+          "id": "seg_2_2",
+          "text": "游学几年后，巴慰祖决定定居江都，也就是扬州府城，他一边经营盐业，一边继续钻研篆刻。",
+          "durationMs": 12936,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1770_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1770_3",
+            "rawFact": "巴慰祖于1770年迁居江都，以盐业为生，兼事艺术。"
+          }
+        },
+        {
+          "id": "seg_2_3",
+          "text": "在江都，巴慰祖的篆刻技艺日益精进，他广泛学习前人，尤其推崇徽派传统，逐渐形成自己的风格。",
+          "durationMs": 13761,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1770_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1770_3",
+            "rawFact": "巴慰祖定居江都后，篆刻技艺日益精进，受徽派传统影响。"
+          }
+        },
+        {
+          "id": "seg_2_4",
+          "text": "巴慰祖在江都的生活相对安定，盐业收入为他提供了艺术创作的条件，他常常与当地文人切磋印艺。",
+          "durationMs": 13761,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1770_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1770_3",
+            "rawFact": "巴慰祖以盐业为生，兼事艺术，与文人交往。"
+          }
+        },
+        {
+          "id": "seg_2_5",
+          "text": "这一时期，巴慰祖的篆刻名声渐起，但他并不满足，继续游历四方，吸收各地篆刻长处。",
+          "durationMs": 12385,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1765_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1765_2",
+            "rawFact": "巴慰祖游学扬州后，篆刻技艺精进，名声渐起。"
+          }
+        },
+        {
+          "id": "seg_2_6",
+          "text": "巴慰祖曾到杭州游历，与浙派篆刻家交流，学习了切刀技法，这对他后来的印风有很大影响。",
+          "durationMs": 12936,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1780_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1780_6",
+            "rawFact": "巴慰祖于1780年游杭州，与浙派篆刻家交流，吸收切刀技法。"
+          }
+        },
+        {
+          "id": "seg_2_7",
+          "text": "他还客居南京，参与文人雅集，帮助鉴定金石书画，进一步提升了艺术修养。",
+          "durationMs": 11009,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1782_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1782_7",
+            "rawFact": "巴慰祖于1782年客居南京，参与文人雅集，鉴定金石书画。"
+          }
+        },
+        {
+          "id": "seg_2_8",
+          "text": "在江都定居期间，巴慰祖开始整理自己的印作，准备辑成印谱，这为后来《四香堂摹印》的编成打下基础。",
+          "durationMs": 14587,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1770_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1770_3",
+            "rawFact": "巴慰祖定居江都后，整理印作，为辑印谱做准备。"
+          }
+        },
+        {
+          "id": "seg_2_9",
+          "text": "巴慰祖的篆刻技艺在游历和实践中不断成熟，他逐渐成为扬州地区知名的篆刻家。",
+          "durationMs": 11560,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1765_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1765_2",
+            "rawFact": "巴慰祖在扬州地区篆刻声誉渐隆。"
+          }
+        },
+        {
+          "id": "seg_2_10",
+          "text": "从歙县到扬州，再到江都定居，巴慰祖完成了从青年学子到职业艺术家的转变，他的篆刻之路越走越宽。",
+          "durationMs": 14312,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1770_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1770_3",
+            "rawFact": "巴慰祖定居江都后，以盐业为生，篆刻技艺日益精进。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "title": "交游名士，艺名渐起",
+      "category": "交游成名",
+      "fullTitle": "第三幕：交游名士，艺名渐起",
+      "narrationSegments": [
+        {
+          "id": "seg_3_1",
+          "text": "巴慰祖在江都一边经营盐业，一边继续钻研篆刻。他广泛临摹古印，技艺越来越精熟。",
+          "durationMs": 12110,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1770_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1770_3",
+            "rawFact": "巴慰祖定居江都后，以盐业为生，兼事艺术。"
+          }
+        },
+        {
+          "id": "seg_3_2",
+          "text": "乾隆四十年，巴慰祖把自己多年刻的印章整理成册，取名《四香堂摹印》。",
+          "durationMs": 10734,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1775_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1775_4",
+            "rawFact": "1775年，巴慰祖在江都辑成《四香堂摹印》，收录自刻印作。"
+          }
+        },
+        {
+          "id": "seg_3_3",
+          "text": "这部印谱一问世，就在文人圈里传开了，大家都称赞巴慰祖的篆刻功力深厚。",
+          "durationMs": 11009,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1775_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1775_4",
+            "rawFact": "《四香堂摹印》的辑成使巴慰祖声名渐起。"
+          }
+        },
+        {
+          "id": "seg_3_4",
+          "text": "三年后，巴慰祖结识了著名学者汪中。汪中很欣赏他的篆刻，还专门为他写了传记。",
+          "durationMs": 11835,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1778_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1778_5",
+            "rawFact": "1778年，巴慰祖与汪中结交，汪中为其作传，称其篆刻“精妙绝伦”。"
+          }
+        },
+        {
+          "id": "seg_3_5",
+          "text": "汪中在传记里说巴慰祖的篆刻“精妙绝伦”，这评价可不低，巴慰祖的名气更大了。",
+          "durationMs": 11835,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1778_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1778_5",
+            "rawFact": "汪中在传记中称赞巴慰祖篆刻“精妙绝伦”。"
+          }
+        },
+        {
+          "id": "seg_3_6",
+          "text": "除了汪中，巴慰祖还和程锦澂、曹赞梅等文人交往，他们经常一起探讨金石书画。",
+          "durationMs": 11560,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1778_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1778_5",
+            "rawFact": "巴慰祖与程锦澂、曹赞梅等交游，其学为二人所宗。"
+          }
+        },
+        {
+          "id": "seg_3_7",
+          "text": "巴慰祖的篆刻声誉越来越隆，但他并不满足，还想吸收更多流派的长处。",
+          "durationMs": 10459,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1778_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1778_5",
+            "rawFact": "巴慰祖在江都期间，篆刻声誉渐隆。"
+          }
+        },
+        {
+          "id": "seg_3_8",
+          "text": "乾隆四十五年，巴慰祖前往杭州游历，和浙派篆刻家交流，学到了切刀技法。",
+          "durationMs": 11009,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1780_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1780_6",
+            "rawFact": "1780年，巴慰祖游杭州，与浙派篆刻家交流，吸收切刀技法。"
+          }
+        },
+        {
+          "id": "seg_3_9",
+          "text": "两年后，巴慰祖客居南京，参加文人雅集，还帮人鉴定金石书画，眼界更开阔了。",
+          "durationMs": 11560,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1782_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1782_7",
+            "rawFact": "1782年，巴慰祖客居南京，参与文人雅集，鉴定金石书画。"
+          }
+        },
+        {
+          "id": "seg_3_10",
+          "text": "这一路交游，巴慰祖结识了不少名士，篆刻技艺也融汇各家，为后来的成就打下了基础。",
+          "durationMs": 12385,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1782_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1782_7",
+            "rawFact": "巴慰祖通过交游名士，篆刻声誉渐隆，技艺日益精进。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "title": "游历南北，进献印作",
+      "category": "游历京师",
+      "fullTitle": "第四幕：游历南北，进献印作",
+      "narrationSegments": [
+        {
+          "id": "seg_4_1",
+          "text": "巴慰祖在江都站稳脚跟后，决定外出游历，第一站是杭州。",
+          "durationMs": 8807,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1780_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1780_6",
+            "rawFact": "巴慰祖于1780年游历杭州，与浙派篆刻家交流。"
+          }
+        },
+        {
+          "id": "seg_4_2",
+          "text": "在杭州，他结识了浙派篆刻家，吸收了切刀技法，篆刻风格更加丰富。",
+          "durationMs": 10184,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1780_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1780_6",
+            "rawFact": "巴慰祖在杭州与浙派篆刻家交流，吸收切刀技法。"
+          }
+        },
+        {
+          "id": "seg_4_3",
+          "text": "离开杭州后，巴慰祖客居南京，参与文人雅集，还帮人鉴定金石书画。",
+          "durationMs": 10184,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1782_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1782_7",
+            "rawFact": "巴慰祖于1782年客居南京，参与文人雅集，鉴定金石书画。"
+          }
+        },
+        {
+          "id": "seg_4_4",
+          "text": "南京的文人圈让他声名更盛，但他还想在仕途上有所作为，于是赴京应试。",
+          "durationMs": 10734,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1785_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1785_8",
+            "rawFact": "巴慰祖于1785年赴北京参加科举，未第，但结识京中名流。"
+          }
+        },
+        {
+          "id": "seg_4_5",
+          "text": "虽然科举未中，但他在北京结识了不少名流，这为他后来进献印作埋下伏笔。",
+          "durationMs": 11009,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1785_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1785_8",
+            "rawFact": "巴慰祖在北京结识京中名流，为日后进献印作奠定人脉。"
+          }
+        },
+        {
+          "id": "seg_4_6",
+          "text": "回到江都后，巴慰祖继续精研篆刻，名声越来越大。",
+          "durationMs": 7982,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1788_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1788_10",
+            "rawFact": "巴慰祖于1788年再至扬州，与盐商文人交往，篆刻声誉日隆。"
+          }
+        },
+        {
+          "id": "seg_4_7",
+          "text": "1790年，乾隆帝八十寿辰，巴慰祖精心刻制了《百寿图》印进献朝廷。",
+          "durationMs": 10734,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1790_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1790_11",
+            "rawFact": "巴慰祖于1790年为乾隆帝八十寿辰刻《百寿图》印，进献朝廷。"
+          }
+        },
+        {
+          "id": "seg_4_8",
+          "text": "这组印共一百方，每方刻一个不同的“寿”字，构思巧妙，技艺精湛。",
+          "durationMs": 10183,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1790_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1790_11",
+            "rawFact": "《百寿图》印由一百方不同“寿”字印章组成，展现巴慰祖篆刻功力。"
+          }
+        },
+        {
+          "id": "seg_4_9",
+          "text": "《百寿图》印进献后，乾隆帝大加赞赏，巴慰祖名动一时，成为篆刻界翘楚。",
+          "durationMs": 11009,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1790_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1790_11",
+            "rawFact": "《百寿图》印进献朝廷后，巴慰祖声名大振，名动一时。"
+          }
+        },
+        {
+          "id": "seg_4_10",
+          "text": "这次进献不仅是对他篆刻艺术的肯定，也让徽派篆刻的影响力扩展到京城。",
+          "durationMs": 10734,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1790_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1790_11",
+            "rawFact": "巴慰祖进献印作，提升了徽派篆刻在京城的影响力。"
+          }
+        },
+        {
+          "id": "seg_4_11",
+          "text": "游历南北、进献印作，巴慰祖的篆刻艺术达到了巅峰，但他的人生也即将迎来转折。",
+          "durationMs": 11835,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1790_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1790_11",
+            "rawFact": "巴慰祖在进献《百寿图》印后，艺术成就达到高峰，但晚年归歙修谱。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_5",
+      "title": "归乡修谱，病逝江都",
+      "category": "晚年余晖",
+      "fullTitle": "第五幕：归乡修谱，病逝江都",
+      "narrationSegments": [
+        {
+          "id": "seg_5_1",
+          "text": "1786年，巴慰祖回到老家歙县，参与修纂《巴氏族谱》。他整理家藏，为家族文化传承出力。",
+          "durationMs": 13486,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1786_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1786_9",
+            "rawFact": "巴慰祖于1786年返回歙县参与修纂《巴氏族谱》。"
+          }
+        },
+        {
+          "id": "seg_5_2",
+          "text": "修谱之余，巴慰祖重游徽州故地，与乡贤交流篆刻心得，徽派传统在他手中得以延续。",
+          "durationMs": 12110,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1786_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1786_9",
+            "rawFact": "巴慰祖在徽州与乡贤交流篆刻，延续徽派传统。"
+          }
+        },
+        {
+          "id": "seg_5_3",
+          "text": "1788年，巴慰祖再至扬州，与盐商文人交往，他的篆刻声誉日隆，求印者络绎不绝。",
+          "durationMs": 12385,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1788_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1788_10",
+            "rawFact": "巴慰祖于1788年重游扬州，与盐商文人交往，篆刻声誉日隆。"
+          }
+        },
+        {
+          "id": "seg_5_4",
+          "text": "在扬州，巴慰祖与学者汪中重逢，汪中曾为他作传，称其篆刻“精妙绝伦”。",
+          "durationMs": 11009,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1788_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1788_10",
+            "rawFact": "汪中曾为巴慰祖作传，称其篆刻精妙绝伦。"
+          }
+        },
+        {
+          "id": "seg_5_5",
+          "text": "1790年，乾隆帝八十寿辰，巴慰祖在江都刻成《百寿图》印进献，名动一时。",
+          "durationMs": 11560,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1790_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1790_11",
+            "rawFact": "巴慰祖为乾隆帝八十寿辰刻《百寿图》印，进献朝廷。"
+          }
+        },
+        {
+          "id": "seg_5_6",
+          "text": "《百寿图》印集百种寿字篆法，展现巴慰祖深厚的金石功底，也为他赢得极高声誉。",
+          "durationMs": 11835,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1790_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1790_11",
+            "rawFact": "《百寿图》印展现巴慰祖深厚的金石功底。"
+          }
+        },
+        {
+          "id": "seg_5_7",
+          "text": "1791年，巴慰祖身体渐衰，仍坚持整理印谱，嘱咐子孙妥善保存，传承艺术。",
+          "durationMs": 11560,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1791_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1791_12",
+            "rawFact": "巴慰祖于1791年病中整理印谱，嘱子孙保存。"
+          }
+        },
+        {
+          "id": "seg_5_8",
+          "text": "巴慰祖将毕生篆刻心得融入印谱，希望后人能从中领悟徽派篆刻的精髓。",
+          "durationMs": 10459,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1791_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1791_12",
+            "rawFact": "巴慰祖整理印谱以传承徽派篆刻精髓。"
+          }
+        },
+        {
+          "id": "seg_5_9",
+          "text": "1793年，巴慰祖病逝于江都，享年五十。他的离世让艺坛痛失一位篆刻大家。",
+          "durationMs": 11560,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1793_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1793_13",
+            "rawFact": "巴慰祖于1793年病逝于江都，享年五十。"
+          }
+        },
+        {
+          "id": "seg_5_10",
+          "text": "巴慰祖虽逝，但他的篆刻艺术影响深远，弟子程锦澂、曹赞梅等继承其学，徽派篆刻得以发扬光大。",
+          "durationMs": 13761,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1793_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1793_13",
+            "rawFact": "程锦澂、曹赞梅等继承巴慰祖之学，发扬徽派篆刻。"
+          }
+        },
+        {
+          "id": "seg_5_11",
+          "text": "从歙县到江都，巴慰祖一生致力于篆刻，将书卷气融入方寸之间，成为清代篆刻史上的一座丰碑。",
+          "durationMs": 13486,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1793_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》",
+            "recordId": "DEMO evt_1793_13",
+            "rawFact": "巴慰祖一生致力于篆刻，成为清代篆刻史上的重要人物。"
+          }
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "巴慰祖的篆刻风格有什么特点？",
+      "pattern": "篆刻|风格|特点",
+      "answer": "巴慰祖篆刻宗法秦汉，旁及宋元，风格工稳秀逸，刀法细腻，布局严谨，是徽派篆刻的代表人物。",
+      "eventId": "evt_1775_4",
+      "macroIds": [
+        "macro_2"
+      ],
+      "personIds": [
+        "person_2",
+        "person_3"
+      ]
+    },
+    {
+      "question": "巴慰祖和汪中是什么关系？",
+      "pattern": "汪中|关系|朋友",
+      "answer": "汪中是清代著名学者，与巴慰祖交厚，曾为其撰写传记，称赞其篆刻“精妙绝伦”。",
+      "eventId": "evt_1778_5",
+      "macroIds": [],
+      "personIds": [
+        "person_1"
+      ]
+    },
+    {
+      "question": "巴慰祖为什么去北京？",
+      "pattern": "北京|应试|科举",
+      "answer": "巴慰祖曾赴北京参加科举考试，但未中第，不过借此机会结识了京中名流，扩大了艺术影响。",
+      "eventId": "evt_1785_8",
+      "macroIds": [
+        "macro_3"
+      ],
+      "personIds": []
+    },
+    {
+      "question": "巴慰祖的代表作有哪些？",
+      "pattern": "代表作|作品|印谱",
+      "answer": "巴慰祖辑有《四香堂摹印》，并刻有《百寿图》印进献乾隆帝，是其代表作。",
+      "eventId": "evt_1790_11",
+      "macroIds": [
+        "macro_4"
+      ],
+      "personIds": []
+    }
+  ]
+}

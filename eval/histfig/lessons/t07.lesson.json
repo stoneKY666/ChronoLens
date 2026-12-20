@@ -1,0 +1,2250 @@
+{
+  "meta": {
+    "title": "辛弃疾：从进士到封疆大吏的仕途浮沉",
+    "prompt": "给高中生讲 10 分钟辛弃疾考中进士之后的仕途",
+    "audience": "高中生",
+    "subject": "南宋",
+    "version": "1.0",
+    "durationMs": 600000,
+    "years": [
+      1140,
+      1207
+    ],
+    "bounds": [
+      106.8,
+      25.07,
+      123.2,
+      37.1
+    ],
+    "terrain": "terrain.webp",
+    "portraitSheet": "portraits.svg",
+    "initialSegment": "seg_3_1",
+    "source": "辛稼軒年譜",
+    "sourceUrl": "https://zh.wikisource.org/",
+    "disclaimer": "人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。",
+    "BIOG_MAIN": {
+      "c_personid": -1,
+      "c_name_chn": "辛弃疾",
+      "c_birthyear": 1140,
+      "c_deathyear": 1207,
+      "c_name": "辛弃疾"
+    },
+    "ALTNAME_DATA": {
+      "c_personid": -1,
+      "c_alt_name_chn": "幼安、稼轩"
+    },
+    "BIOG_ADDR_DATA": {
+      "c_personid": -1,
+      "c_addr_id": -1
+    },
+    "nativePlace": "歷城",
+    "poems": [
+      {
+        "line": "了却君王天下事，赢得生前身后名。可怜白发生！",
+        "title": "破阵子·为陈同甫赋壮词以寄之"
+      },
+      {
+        "line": "凭谁问，廉颇老矣，尚能饭否？",
+        "title": "永遇乐·京口北固亭怀古"
+      }
+    ],
+    "audio": "",
+    "scaleStops": [
+      [
+        1140,
+        0.0
+      ],
+      [
+        1162,
+        0.0647482014388489
+      ],
+      [
+        1164,
+        0.1294964028776978
+      ],
+      [
+        1168,
+        0.19424460431654672
+      ],
+      [
+        1172,
+        0.2589928057553956
+      ],
+      [
+        1177,
+        0.3525179856115107
+      ],
+      [
+        1179,
+        0.4172661870503596
+      ],
+      [
+        1180,
+        0.4820143884892085
+      ],
+      [
+        1181,
+        0.5467625899280575
+      ],
+      [
+        1193,
+        0.6115107913669064
+      ],
+      [
+        1194,
+        0.6762589928057554
+      ],
+      [
+        1203,
+        0.7410071942446044
+      ],
+      [
+        1204,
+        0.8057553956834533
+      ],
+      [
+        1205,
+        0.8705035971223023
+      ],
+      [
+        1206,
+        0.9352517985611513
+      ],
+      [
+        1207,
+        1.0
+      ]
+    ],
+    "mapLabels": [],
+    "regions": [],
+    "compactTicks": [
+      1140,
+      1168,
+      1178,
+      1191,
+      1204,
+      1207
+    ],
+    "ticks": [
+      1140,
+      1165,
+      1173,
+      1179,
+      1186,
+      1199,
+      1205,
+      1207
+    ]
+  },
+  "visualEncodingGuide": {
+    "colors": {
+      "blue": "#0072B2",
+      "orange": "#D55E00",
+      "green": "#009E73",
+      "gray": "#7F8C8D"
+    },
+    "map": [
+      [
+        "ADDR_CODES.x_coord / y_coord",
+        "经纬度决定地点位置"
+      ],
+      [
+        "POSTING_DATA.c_posting_id",
+        "连接事件、地点与课程记录"
+      ],
+      [
+        "routes.type / eventId",
+        "推进为蓝色实线，回程为橙色虚线，早年为灰色点线"
+      ],
+      [
+        "时间与地理",
+        "地貌采用现代地形，路线与足迹为教学示意，非逐日行程。"
+      ]
+    ],
+    "timeline": [
+      [
+        "timelineEvents.year / order",
+        "横轴按年份排列事件"
+      ],
+      [
+        "MACRO_HISTORY.start / end",
+        "背景带按时间排列，表示阶段背景"
+      ],
+      [
+        "index ∈ [−5, +5]",
+        "纵轴为教学合成的生平顺遂指数"
+      ],
+      [
+        "color / shape",
+        "蓝圆为推进，橙菱为转折，绿方为治绩，灰圆为早年。拖选年份，双击清除。"
+      ]
+    ],
+    "network": [
+      [
+        "BIOG_MAIN.c_personid",
+        "头像为姓名首字示意，不是历史画像"
+      ],
+      [
+        "ASSOC_DATA",
+        "连线表示人物与主角的关联事件"
+      ],
+      [
+        "weight / activeYears",
+        "头像大小表示叙事权重，按活跃年份筛选。"
+      ]
+    ],
+    "inspector": [
+      [
+        "recordId",
+        "本地演示记录的关联键"
+      ],
+      [
+        "eventIds / personIds",
+        "点击地点、人物或事件查看说明与关联年份"
+      ],
+      [
+        "资料层级",
+        "模型生成的课程内容仅供教学演示，请对照史料核对。"
+      ]
+    ],
+    "acts": [
+      [
+        "narrationSegments.durationMs",
+        "逐句定位课程进度"
+      ],
+      [
+        "cameraAction / highlightEventIds",
+        "聚焦地图与生平事件"
+      ],
+      [
+        "highlightPersonIds / citation",
+        "点亮人物并提供课程记录"
+      ]
+    ]
+  },
+  "macroHistory": [
+    {
+      "start": 1162,
+      "end": 1181,
+      "name": "仕途上升期",
+      "description": "从南归到被罢官，历任多地，政绩卓著。",
+      "color": "blue",
+      "abbr": "上升期",
+      "compact": "升",
+      "id": "macro_0"
+    },
+    {
+      "start": 1181,
+      "end": 1192,
+      "name": "上饶闲居",
+      "description": "罢官后在上饶带湖闲居十年。",
+      "color": "gray",
+      "abbr": "闲居",
+      "compact": "闲",
+      "id": "macro_1"
+    },
+    {
+      "start": 1192,
+      "end": 1194,
+      "name": "短暂起复",
+      "description": "起复为福建提刑，后知福州。",
+      "color": "green",
+      "abbr": "起复",
+      "compact": "起",
+      "id": "macro_2"
+    },
+    {
+      "start": 1194,
+      "end": 1203,
+      "name": "再遭罢官",
+      "description": "再次被弹劾，退居铅山。",
+      "color": "orange",
+      "abbr": "再罢",
+      "compact": "罢",
+      "id": "macro_3"
+    },
+    {
+      "start": 1203,
+      "end": 1207,
+      "name": "晚年再起与去世",
+      "description": "晚年再度出山，参与北伐，最终去世。",
+      "color": "blue",
+      "abbr": "晚年",
+      "compact": "晚",
+      "id": "macro_4"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_1",
+      "name": "江陰軍",
+      "modern": "江苏江阴",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -2,
+        "c_name_chn": "江陰軍",
+        "x_coord": 120.2661,
+        "y_coord": 31.9088
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_2",
+      "name": "廣德軍",
+      "modern": "安徽广德",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -3,
+        "c_name_chn": "廣德軍",
+        "x_coord": 119.4202,
+        "y_coord": 30.8947
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_3",
+      "name": "建康府",
+      "modern": "江苏南京",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -4,
+        "c_name_chn": "建康府",
+        "x_coord": 118.769,
+        "y_coord": 32.0526
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_4",
+      "name": "滁州",
+      "modern": "安徽滁州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -5,
+        "c_name_chn": "滁州",
+        "x_coord": 118.3042,
+        "y_coord": 32.317
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_5",
+      "name": "江陵府",
+      "modern": "湖北江陵",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -6,
+        "c_name_chn": "江陵府",
+        "x_coord": 112.1908,
+        "y_coord": 30.3504
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_6",
+      "name": "隆興府",
+      "modern": "江西南昌",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -7,
+        "c_name_chn": "隆興府",
+        "x_coord": 115.8977,
+        "y_coord": 28.6749
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_7",
+      "name": "潭州",
+      "modern": "湖南长沙",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -8,
+        "c_name_chn": "潭州",
+        "x_coord": 112.9781,
+        "y_coord": 28.1982
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_8",
+      "name": "福州",
+      "modern": "福建福州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -9,
+        "c_name_chn": "福州",
+        "x_coord": 119.3216,
+        "y_coord": 26.074
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_9",
+      "name": "建寧府",
+      "modern": "福建建瓯",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -10,
+        "c_name_chn": "建寧府",
+        "x_coord": 118.3238,
+        "y_coord": 27.0389
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_10",
+      "name": "紹興府",
+      "modern": "浙江绍兴",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -11,
+        "c_name_chn": "紹興府",
+        "x_coord": 120.5783,
+        "y_coord": 30.0045
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_11",
+      "name": "鎮江府",
+      "modern": "江苏镇江",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -12,
+        "c_name_chn": "鎮江府",
+        "x_coord": 119.4443,
+        "y_coord": 32.2065
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_12",
+      "name": "上饒",
+      "modern": "江西上饶",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -13,
+        "c_name_chn": "上饒",
+        "x_coord": 117.9649,
+        "y_coord": 28.4507
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_13",
+      "name": "鉛山",
+      "modern": "江西铅山",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -14,
+        "c_name_chn": "鉛山",
+        "x_coord": 117.7766,
+        "y_coord": 28.2084
+      },
+      "neutral": false,
+      "pulse": false
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "evt_1162_0",
+      "year": 1162,
+      "order": 0,
+      "name": "簽書節度判官廳公事",
+      "locationId": "loc_1",
+      "index": 1,
+      "color": "blue",
+      "office": "簽書節度判官廳公事",
+      "description": "南归后初任江阴军签判，开始南宋仕途。",
+      "personIds": [
+        "person_1",
+        "person_5"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -101
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_firstyear": 1162,
+          "c_office_id": null
+        },
+        "officeLabel": "簽書節度判官廳公事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1164_1",
+      "year": 1164,
+      "order": 1,
+      "name": "通判廣德軍",
+      "locationId": "loc_2",
+      "index": 1,
+      "color": "blue",
+      "office": "通判某軍事",
+      "description": "调任广德军通判。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -102
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_firstyear": 1164,
+          "c_office_id": null
+        },
+        "officeLabel": "通判某軍事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1168_2",
+      "year": 1168,
+      "order": 2,
+      "name": "通判建康府",
+      "locationId": "loc_3",
+      "index": 2,
+      "color": "blue",
+      "office": "通判某府軍府事",
+      "description": "任建康府通判，参与地方治理。",
+      "personIds": [
+        "person_3",
+        "person_4"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -103
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_addr_id": -4
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_firstyear": 1168,
+          "c_office_id": null
+        },
+        "officeLabel": "通判某府軍府事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1172_3",
+      "year": 1172,
+      "order": 3,
+      "name": "知滁州",
+      "locationId": "loc_4",
+      "index": 3,
+      "color": "green",
+      "office": "知某州軍州事",
+      "description": "出任滁州知州，政绩显著。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -104
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_addr_id": -5
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_firstyear": 1172,
+          "c_office_id": null
+        },
+        "officeLabel": "知某州軍州事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1177_4",
+      "year": 1177,
+      "order": 4,
+      "name": "知江陵府",
+      "locationId": "loc_5",
+      "index": 3,
+      "color": "blue",
+      "office": "知某府軍府事",
+      "description": "升任江陵知府，兼湖北安抚使。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -105
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_addr_id": -6
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_firstyear": 1177,
+          "c_office_id": null
+        },
+        "officeLabel": "知某府軍府事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1177_5",
+      "year": 1177,
+      "order": 5,
+      "name": "知隆興府",
+      "locationId": "loc_6",
+      "index": 3,
+      "color": "blue",
+      "office": "知某府軍府事",
+      "description": "调任隆兴知府。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -106
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_addr_id": -7
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_firstyear": 1177,
+          "c_office_id": null
+        },
+        "officeLabel": "知某府軍府事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1179_6",
+      "year": 1179,
+      "order": 6,
+      "name": "知潭州",
+      "locationId": "loc_7",
+      "index": 3,
+      "color": "green",
+      "office": "知某州軍州事",
+      "description": "任潭州知州，创置飞虎军。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -107
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_addr_id": -8
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_firstyear": 1179,
+          "c_office_id": null
+        },
+        "officeLabel": "知某州軍州事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1180_7",
+      "year": 1180,
+      "order": 7,
+      "name": "再知隆興府",
+      "locationId": "loc_6",
+      "index": 3,
+      "color": "blue",
+      "office": "知某州軍州事",
+      "description": "再次出任隆兴知府。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -108
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_addr_id": -7
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_firstyear": 1180,
+          "c_office_id": null
+        },
+        "officeLabel": "知某州軍州事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1181_8",
+      "year": 1181,
+      "order": 8,
+      "name": "被彈劾罷官",
+      "locationId": "loc_12",
+      "index": -3,
+      "color": "orange",
+      "office": "無",
+      "description": "遭王藺弹劾，罢官退居上饶带湖。",
+      "personIds": [
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -109
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_addr_id": -13
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_firstyear": 1181,
+          "c_office_id": null
+        },
+        "officeLabel": "無"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1193_9",
+      "year": 1193,
+      "order": 9,
+      "name": "知福州",
+      "locationId": "loc_8",
+      "index": 2,
+      "color": "blue",
+      "office": "知某州軍州事",
+      "description": "起复为福州知州。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -110
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_addr_id": -9
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_firstyear": 1193,
+          "c_office_id": null
+        },
+        "officeLabel": "知某州軍州事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1194_10",
+      "year": 1194,
+      "order": 10,
+      "name": "主管建寧府宮觀",
+      "locationId": "loc_9",
+      "index": -1,
+      "color": "gray",
+      "office": "主管宮觀",
+      "description": "任建宁府宫观官，闲职。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -111
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_addr_id": -10
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_firstyear": 1194,
+          "c_office_id": null
+        },
+        "officeLabel": "主管宮觀"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1203_11",
+      "year": 1203,
+      "order": 11,
+      "name": "知紹興府",
+      "locationId": "loc_10",
+      "index": 2,
+      "color": "blue",
+      "office": "知某府軍府事",
+      "description": "起知绍兴府。",
+      "personIds": [
+        "person_6"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -112
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_addr_id": -11
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_firstyear": 1203,
+          "c_office_id": null
+        },
+        "officeLabel": "知某府軍府事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1204_12",
+      "year": 1204,
+      "order": 12,
+      "name": "知鎮江府",
+      "locationId": "loc_11",
+      "index": 3,
+      "color": "blue",
+      "office": "知某府軍府事",
+      "description": "调任镇江知府，积极备战北伐。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -113
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_addr_id": -12
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_firstyear": 1204,
+          "c_office_id": null
+        },
+        "officeLabel": "知某府軍府事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1205_13",
+      "year": 1205,
+      "order": 13,
+      "name": "知隆興府",
+      "locationId": "loc_6",
+      "index": 2,
+      "color": "blue",
+      "office": "知某府軍府事",
+      "description": "改知隆兴府。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -114
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_addr_id": -7
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_firstyear": 1205,
+          "c_office_id": null
+        },
+        "officeLabel": "知某府軍府事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1206_14",
+      "year": 1206,
+      "order": 14,
+      "name": "知江陵府",
+      "locationId": "loc_5",
+      "index": 2,
+      "color": "blue",
+      "office": "知某府軍府事",
+      "description": "改知江陵府。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -115
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_addr_id": -6
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_firstyear": 1206,
+          "c_office_id": null
+        },
+        "officeLabel": "知某府軍府事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1207_15",
+      "year": 1207,
+      "order": 15,
+      "name": "卒於鉛山",
+      "locationId": "loc_13",
+      "index": -5,
+      "color": "gray",
+      "office": "無",
+      "description": "在铅山去世，临终仍呼杀贼。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -116
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_addr_id": -14
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_firstyear": 1207,
+          "c_office_id": null
+        },
+        "officeLabel": "無"
+      },
+      "xOffset": 0
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "from": "loc_1",
+      "to": "loc_2",
+      "eventId": "evt_1164_1",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r1",
+      "from": "loc_2",
+      "to": "loc_3",
+      "eventId": "evt_1168_2",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r2",
+      "from": "loc_3",
+      "to": "loc_4",
+      "eventId": "evt_1172_3",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r3",
+      "from": "loc_4",
+      "to": "loc_5",
+      "eventId": "evt_1177_4",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r4",
+      "from": "loc_5",
+      "to": "loc_6",
+      "eventId": "evt_1177_5",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r5",
+      "from": "loc_6",
+      "to": "loc_7",
+      "eventId": "evt_1179_6",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r6",
+      "from": "loc_7",
+      "to": "loc_6",
+      "eventId": "evt_1180_7",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r7",
+      "from": "loc_12",
+      "to": "loc_6",
+      "eventId": "evt_1181_8",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r8",
+      "from": "loc_12",
+      "to": "loc_8",
+      "eventId": "evt_1193_9",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r9",
+      "from": "loc_9",
+      "to": "loc_8",
+      "eventId": "evt_1194_10",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r10",
+      "from": "loc_9",
+      "to": "loc_10",
+      "eventId": "evt_1203_11",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r11",
+      "from": "loc_10",
+      "to": "loc_11",
+      "eventId": "evt_1204_12",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r12",
+      "from": "loc_11",
+      "to": "loc_6",
+      "eventId": "evt_1177_5",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r13",
+      "from": "loc_6",
+      "to": "loc_5",
+      "eventId": "evt_1177_4",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r14",
+      "from": "loc_13",
+      "to": "loc_5",
+      "eventId": "evt_1207_15",
+      "type": "return",
+      "bend": 0.1
+    }
+  ],
+  "socialNetwork": {
+    "nodes": [
+      {
+        "id": "person_hero",
+        "c_personid": -1,
+        "name": "辛弃疾",
+        "role": "词人、官员",
+        "weight": 10,
+        "color": "ink",
+        "activeYears": [
+          1140,
+          1207
+        ],
+        "sprite": 0,
+        "description": "南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。",
+        "slot": 0
+      },
+      {
+        "id": "person_1",
+        "c_personid": -1,
+        "name": "葉衡",
+        "role": "宰相",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1122,
+          1183
+        ],
+        "sprite": 1,
+        "description": "南宋宰相，曾推荐辛弃疾。",
+        "slot": 1
+      },
+      {
+        "id": "person_2",
+        "c_personid": -1,
+        "name": "王藺",
+        "role": "官员",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1140,
+          1201
+        ],
+        "sprite": 2,
+        "description": "南宋官员，曾弹劾辛弃疾。",
+        "slot": 2
+      },
+      {
+        "id": "person_3",
+        "c_personid": -1,
+        "name": "陳亮",
+        "role": "思想家",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1143,
+          1194
+        ],
+        "sprite": 3,
+        "description": "南宋思想家、词人，辛弃疾好友。",
+        "slot": 3
+      },
+      {
+        "id": "person_4",
+        "c_personid": -1,
+        "name": "陸游",
+        "role": "诗人",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1125,
+          1210
+        ],
+        "sprite": 4,
+        "description": "南宋诗人，与辛弃疾交好。",
+        "slot": 4
+      },
+      {
+        "id": "person_5",
+        "c_personid": -1,
+        "name": "范邦彥",
+        "role": "岳父",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1100,
+          1170
+        ],
+        "sprite": 5,
+        "description": "辛弃疾岳父。",
+        "slot": 5
+      },
+      {
+        "id": "person_6",
+        "c_personid": -1,
+        "name": "辛㔶",
+        "role": "子",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1170,
+          1230
+        ],
+        "sprite": 6,
+        "description": "辛弃疾之子。",
+        "slot": 6
+      }
+    ],
+    "edges": [
+      {
+        "source": "person_hero",
+        "target": "person_1",
+        "type": "被Y推薦",
+        "activeYears": [
+          1122,
+          1183
+        ],
+        "eventIds": [
+          "evt_1162_0"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -2,
+            "c_assoc_year": 1162,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_2",
+        "type": "被Y彈劾",
+        "activeYears": [
+          1140,
+          1201
+        ],
+        "eventIds": [
+          "evt_1181_8"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -3,
+            "c_assoc_year": 1181,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_3",
+        "type": "友",
+        "activeYears": [
+          1143,
+          1194
+        ],
+        "eventIds": [
+          "evt_1168_2"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -4,
+            "c_assoc_year": 1168,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_4",
+        "type": "友",
+        "activeYears": [
+          1125,
+          1210
+        ],
+        "eventIds": [
+          "evt_1168_2"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -5,
+            "c_assoc_year": 1168,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_5",
+        "type": "亲属",
+        "activeYears": [
+          1100,
+          1170
+        ],
+        "eventIds": [
+          "evt_1162_0"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -6,
+            "c_assoc_year": 1162,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_6",
+        "type": "亲属",
+        "activeYears": [
+          1170,
+          1230
+        ],
+        "eventIds": [
+          "evt_1203_11"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -7,
+            "c_assoc_year": 1203,
+            "c_assoc_code": null
+          }
+        }
+      }
+    ]
+  },
+  "acts": [
+    {
+      "id": "act_1",
+      "title": "南归初仕",
+      "category": "仕途起步",
+      "fullTitle": "南归初仕：从江阴到建康",
+      "narrationSegments": [
+        {
+          "id": "seg_1_1",
+          "text": "辛弃疾南归后，第一份差遣是江阴军签判，一个州郡的属官，负责文书和日常政务。",
+          "durationMs": 17527,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1162_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1162_0",
+            "rawFact": "1162年，辛弃疾南归后初任江阴军签判，开始南宋仕途。"
+          }
+        },
+        {
+          "id": "seg_1_2",
+          "text": "在江阴军历练两年后，辛弃疾调任广德军通判，通判是州郡副长官，有监察之责。",
+          "durationMs": 17120,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1164_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1164_1",
+            "rawFact": "1164年，辛弃疾调任广德军通判。"
+          }
+        },
+        {
+          "id": "seg_1_3",
+          "text": "广德之后，辛弃疾又到建康府任通判，建康是军事重镇，他在这里积累了更多地方治理经验。",
+          "durationMs": 19158,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1168_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1168_2",
+            "rawFact": "1168年，辛弃疾任建康府通判，参与地方治理。"
+          }
+        },
+        {
+          "id": "seg_1_4",
+          "text": "从江阴到建康，辛弃疾在多个地方任职，逐渐熟悉了南宋的地方行政运作。",
+          "durationMs": 15897,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1168_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1168_2",
+            "rawFact": "辛弃疾在江阴、广德、建康等地任职，积累了地方经验。"
+          }
+        },
+        {
+          "id": "seg_1_5",
+          "text": "在建康期间，辛弃疾结识了叶衡，叶衡后来官至宰相，对辛弃疾多有提携。",
+          "durationMs": 15897,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1168_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1168_2",
+            "rawFact": "辛弃疾在建康时与叶衡交往，叶衡后来推荐过他。"
+          }
+        },
+        {
+          "id": "seg_1_6",
+          "text": "辛弃疾的岳父范邦彦也是南归之人，两家联姻，使他在南方有了家族依托。",
+          "durationMs": 15897,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1168_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1168_2",
+            "rawFact": "辛弃疾娶范邦彦之女为妻，范邦彦也是南归之人。"
+          }
+        },
+        {
+          "id": "seg_1_7",
+          "text": "通判建康府任上，辛弃疾不仅处理政务，还关注军事，为日后主政一方打下基础。",
+          "durationMs": 17120,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1168_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1168_2",
+            "rawFact": "辛弃疾在建康府通判任上参与地方治理，关注军事。"
+          }
+        },
+        {
+          "id": "seg_1_8",
+          "text": "从1162年到1170年，辛弃疾在江阴、广德、建康三地任职，完成了从初仕到熟悉地方的转变。",
+          "durationMs": 20788,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1162_0",
+            "evt_1164_1",
+            "evt_1168_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1162_0",
+            "rawFact": "辛弃疾1162-1170年间历任江阴签判、广德通判、建康通判。"
+          }
+        },
+        {
+          "id": "seg_1_9",
+          "text": "建康通判任满后，辛弃疾调任滁州知州，开始独当一面，施展政治抱负。",
+          "durationMs": 15489,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "1172年，辛弃疾出任滁州知州。"
+          }
+        },
+        {
+          "id": "seg_1_10",
+          "text": "滁州地处抗金前线，辛弃疾到任后减免赋税、招抚流民，政绩显著，为下一幕的滁州治理埋下伏笔。",
+          "durationMs": 20380,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "辛弃疾知滁州期间减免赋税、招抚流民，政绩显著。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "title": "滁州治绩",
+      "category": "地方治理",
+      "fullTitle": "滁州治绩：宽征薄赋",
+      "narrationSegments": [
+        {
+          "id": "seg_2_1",
+          "text": "辛弃疾在江阴、广德、建康等地历练后，积累了丰富的地方经验。",
+          "durationMs": 14266,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1168_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1168_2",
+            "rawFact": "辛弃疾于1168年任建康府通判，参与地方治理。"
+          }
+        },
+        {
+          "id": "seg_2_2",
+          "text": "1172年，辛弃疾被任命为滁州知州，这是他第一次主政一方。",
+          "durationMs": 14266,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "1172年辛弃疾出任滁州知州。"
+          }
+        },
+        {
+          "id": "seg_2_3",
+          "text": "滁州地处前线，屡遭战火，百姓流离，经济凋敝。",
+          "durationMs": 11413,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "滁州因宋金战争而残破。"
+          }
+        },
+        {
+          "id": "seg_2_4",
+          "text": "辛弃疾到任后，首先减免赋税，减轻百姓负担。",
+          "durationMs": 11005,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "辛弃疾在滁州减免赋税。"
+          }
+        },
+        {
+          "id": "seg_2_5",
+          "text": "他招抚流民，鼓励回乡耕作，恢复农业生产。",
+          "durationMs": 10598,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "辛弃疾招抚流民，恢复生产。"
+          }
+        },
+        {
+          "id": "seg_2_6",
+          "text": "同时，他整顿治安，打击盗匪，使社会秩序逐渐安定。",
+          "durationMs": 12228,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "辛弃疾在滁州整顿治安。"
+          }
+        },
+        {
+          "id": "seg_2_7",
+          "text": "他还修建市场，招徕商旅，促进商业繁荣。",
+          "durationMs": 10190,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "辛弃疾在滁州修建市场，发展商业。"
+          }
+        },
+        {
+          "id": "seg_2_8",
+          "text": "经过一番治理，滁州面貌焕然一新，政绩显著。",
+          "durationMs": 11005,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "辛弃疾治理滁州政绩显著。"
+          }
+        },
+        {
+          "id": "seg_2_9",
+          "text": "辛弃疾的才能得到朝廷认可，为他日后升迁奠定基础。",
+          "durationMs": 12228,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "滁州治绩为辛弃疾赢得声誉。"
+          }
+        },
+        {
+          "id": "seg_2_10",
+          "text": "离开滁州后，辛弃疾继续在各地任职，但滁州之治成为他仕途的亮点。",
+          "durationMs": 15082,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1172_3",
+            "rawFact": "滁州之治是辛弃疾地方治理的典范。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "title": "飞虎军与罢官",
+      "category": "宦海浮沉",
+      "fullTitle": "飞虎军与罢官：潭州创军与上饶闲居",
+      "narrationSegments": [
+        {
+          "id": "seg_3_1",
+          "text": "1179年，辛弃疾出任潭州知州。面对地方武力薄弱，他着手创建飞虎军，以加强防御。",
+          "durationMs": 18750,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1179_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1179_6",
+            "rawFact": "辛弃疾于1179年知潭州，创置飞虎军。"
+          }
+        },
+        {
+          "id": "seg_3_2",
+          "text": "创建飞虎军需要大量经费，辛弃疾多方筹措，甚至动用官钱，引起朝臣侧目。",
+          "durationMs": 16304,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1179_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1179_6",
+            "rawFact": "辛弃疾为建飞虎军筹措经费，招致非议。"
+          }
+        },
+        {
+          "id": "seg_3_3",
+          "text": "飞虎军建成后，成为一支劲旅，但辛弃疾的专断做法也埋下了被弹劾的隐患。",
+          "durationMs": 16304,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1179_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1179_6",
+            "rawFact": "飞虎军成军后颇有战力，但辛弃疾的施政风格引发争议。"
+          }
+        },
+        {
+          "id": "seg_3_4",
+          "text": "1180年，辛弃疾调任隆兴知府，但次年就遭到王蔺弹劾，说他“用钱如泥沙，杀人如草芥”。",
+          "durationMs": 19973,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1180_7",
+            "evt_1181_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1180_7",
+            "rawFact": "1180年辛弃疾再知隆兴府，1181年被王蔺弹劾罢官。"
+          }
+        },
+        {
+          "id": "seg_3_5",
+          "text": "弹劾的结果是辛弃疾被罢免所有官职，他只能退居上饶带湖，开始了长达二十年的闲居生活。",
+          "durationMs": 19158,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1181_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1181_8",
+            "rawFact": "辛弃疾被罢官后，退居上饶带湖。"
+          }
+        },
+        {
+          "id": "seg_3_6",
+          "text": "在上饶，辛弃疾建了带湖庄园，自号“稼轩居士”，看似悠游，实则心系国事。",
+          "durationMs": 16712,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1181_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1181_8",
+            "rawFact": "辛弃疾闲居上饶，自号稼轩居士。"
+          }
+        },
+        {
+          "id": "seg_3_7",
+          "text": "好友陈亮曾来上饶拜访，两人同游鹅湖，纵论恢复大计，史称“鹅湖之会”。",
+          "durationMs": 16304,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1181_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1181_8",
+            "rawFact": "陈亮曾至上饶与辛弃疾相会，史称鹅湖之会。"
+          }
+        },
+        {
+          "id": "seg_3_8",
+          "text": "闲居期间，辛弃疾与陆游也有交往，两位爱国诗人惺惺相惜，诗词唱和。",
+          "durationMs": 15489,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1181_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1181_8",
+            "rawFact": "辛弃疾与陆游有交游，互有诗词往来。"
+          }
+        },
+        {
+          "id": "seg_3_9",
+          "text": "辛弃疾虽罢官，但并未消沉，他写下大量词作，抒发壮志难酬的悲愤。",
+          "durationMs": 15082,
+          "cameraAction": {
+            "focusLocationId": "loc_12",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1181_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1181_8",
+            "rawFact": "辛弃疾闲居期间创作了大量词作。"
+          }
+        },
+        {
+          "id": "seg_3_10",
+          "text": "直到1193年，辛弃疾才被起复为福州知州，结束了这段漫长的退居生活。",
+          "durationMs": 16304,
+          "cameraAction": {
+            "focusLocationId": "loc_8",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1193_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1193_9",
+            "rawFact": "1193年辛弃疾起知福州。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "title": "晚年再起",
+      "category": "壮志未酬",
+      "fullTitle": "晚年再起：镇江备战与铅山辞世",
+      "narrationSegments": [
+        {
+          "id": "seg_4_1",
+          "text": "辛弃疾晚年再次被起用，先任绍兴知府，这一年是1203年。",
+          "durationMs": 13859,
+          "cameraAction": {
+            "focusLocationId": "loc_10",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1203_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1203_11",
+            "rawFact": "1203年，辛弃疾起知绍兴府。"
+          }
+        },
+        {
+          "id": "seg_4_2",
+          "text": "在绍兴任上，他结识了陆游，两人都主张抗金，常有诗词唱和。",
+          "durationMs": 13859,
+          "cameraAction": {
+            "focusLocationId": "loc_10",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1203_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1203_11",
+            "rawFact": "辛弃疾在绍兴与陆游交往，陆游有诗送别。"
+          }
+        },
+        {
+          "id": "seg_4_3",
+          "text": "1204年，辛弃疾调任镇江知府，这里是抗金前线，他积极备战。",
+          "durationMs": 14674,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1204_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1204_12",
+            "rawFact": "1204年，辛弃疾知镇江府，积极备战北伐。"
+          }
+        },
+        {
+          "id": "seg_4_4",
+          "text": "在镇江，他登上北固亭，写下《永遇乐·京口北固亭怀古》，抒发壮志。",
+          "durationMs": 15489,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1204_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1204_12",
+            "rawFact": "辛弃疾在镇江作《永遇乐·京口北固亭怀古》。"
+          }
+        },
+        {
+          "id": "seg_4_5",
+          "text": "他派人深入敌境侦察，制定北伐计划，但朝廷并未采纳。",
+          "durationMs": 12636,
+          "cameraAction": {
+            "focusLocationId": "loc_11",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1204_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1204_12",
+            "rawFact": "辛弃疾在镇江筹划北伐，但计划未被采纳。"
+          }
+        },
+        {
+          "id": "seg_4_6",
+          "text": "1205年，辛弃疾被调离镇江，改任隆兴知府，北伐之事搁浅。",
+          "durationMs": 14266,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1177_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1177_5",
+            "rawFact": "1205年，辛弃疾改知隆兴府。"
+          }
+        },
+        {
+          "id": "seg_4_7",
+          "text": "不久他又被免职，退居铅山，心情郁闷。",
+          "durationMs": 9783,
+          "cameraAction": {
+            "focusLocationId": "loc_13",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1207_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1207_15",
+            "rawFact": "辛弃疾晚年退居铅山。"
+          }
+        },
+        {
+          "id": "seg_4_8",
+          "text": "1206年，朝廷再次起用他为江陵知府，但此时他已年老多病。",
+          "durationMs": 14266,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1177_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1177_4",
+            "rawFact": "1206年，辛弃疾知江陵府。"
+          }
+        },
+        {
+          "id": "seg_4_9",
+          "text": "1207年，辛弃疾在铅山病逝，临终前仍大呼“杀贼”。",
+          "durationMs": 13044,
+          "cameraAction": {
+            "focusLocationId": "loc_13",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1207_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1207_15",
+            "rawFact": "1207年，辛弃疾卒于铅山，临终呼杀贼。"
+          }
+        },
+        {
+          "id": "seg_4_10",
+          "text": "他一生力主抗金，却壮志未酬，令人叹息。",
+          "durationMs": 10190,
+          "cameraAction": {
+            "focusLocationId": "loc_13",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1207_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 辛稼軒年譜",
+            "recordId": "DEMO evt_1207_15",
+            "rawFact": "辛弃疾一生主张抗金，未能实现抱负。"
+          }
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "辛弃疾为什么被罢官？",
+      "pattern": "罢官|弹劾|王蔺",
+      "answer": "辛弃疾因在湖南创建飞虎军等事被谏官王蔺弹劾，罪名包括“用钱如泥沙，杀人如草芥”，遂被罢官。",
+      "eventId": "evt_1181_8",
+      "macroIds": [
+        "macro_0"
+      ],
+      "personIds": [
+        "person_2"
+      ]
+    },
+    {
+      "question": "辛弃疾在滁州有什么政绩？",
+      "pattern": "滁州|政绩",
+      "answer": "辛弃疾知滁州时，减免赋税，招抚流民，恢复生产，使滁州面貌一新。",
+      "eventId": "evt_1172_3",
+      "macroIds": [
+        "macro_0"
+      ],
+      "personIds": []
+    },
+    {
+      "question": "辛弃疾和陆游、陈亮的关系如何？",
+      "pattern": "陆游|陈亮|朋友",
+      "answer": "辛弃疾与陆游、陈亮均为好友，他们志同道合，力主抗金，常有诗词唱和。",
+      "eventId": "evt_1162_0",
+      "macroIds": [],
+      "personIds": [
+        "person_4",
+        "person_3"
+      ]
+    },
+    {
+      "question": "辛弃疾晚年为什么又出山？",
+      "pattern": "晚年|出山|镇江",
+      "answer": "韩侂胄筹划北伐，起用主战派人士，辛弃疾被任命为镇江知府，参与备战。",
+      "eventId": "evt_1204_12",
+      "macroIds": [
+        "macro_4"
+      ],
+      "personIds": []
+    }
+  ]
+}

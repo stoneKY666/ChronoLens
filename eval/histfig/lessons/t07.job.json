@@ -1,0 +1,65 @@
+{
+  "id": "20261219-000216-3260",
+  "prompt": "给高中生讲 10 分钟辛弃疾考中进士之后的仕途",
+  "topic": "辛弃疾考中进士之后的仕途",
+  "person": "辛弃疾",
+  "audience": "高中生",
+  "minutes": 10,
+  "status": "done",
+  "stage": "done",
+  "message": "课件已生成",
+  "progress": 1.0,
+  "steps": [
+    {
+      "key": "cbdb",
+      "label": "CBDB 人物查证",
+      "status": "done",
+      "message": "命中 辛棄疾（1140–1207，宋），任官 30 条、地点 15 个"
+    },
+    {
+      "key": "outline",
+      "label": "课程大纲编排",
+      "status": "done",
+      "message": "大纲完成：《辛弃疾：从进士到封疆大吏的仕途浮沉》，4 幕、16 个事件、15 个地点"
+    },
+    {
+      "key": "acts",
+      "label": "分幕讲稿撰写",
+      "status": "done",
+      "message": "第 4 幕讲稿完成（10 段）"
+    },
+    {
+      "key": "compile",
+      "label": "编译与校验",
+      "status": "done",
+      "message": "课程数据校验通过：4 幕、40 段、10 分钟"
+    },
+    {
+      "key": "bundle",
+      "label": "打包交互课件",
+      "status": "done",
+      "message": "打包单文件交互课件…"
+    }
+  ],
+  "created_at": "2026-12-19 00:02:16",
+  "started_at": "2026-12-19 00:02:16",
+  "finished_at": "2026-12-19 00:03:11",
+  "title": "辛弃疾：从进士到封疆大吏的仕途浮沉",
+  "html": "/lessons/20261219-000216-3260/ChronoLens.html",
+  "stats": {
+    "acts": 4,
+    "segments": 40,
+    "duration_ms": 600000,
+    "grounding": "cbdb",
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "prompt_tokens": 9108,
+      "completion_tokens": 7704,
+      "calls": 5
+    },
+    "seconds": 54.5,
+    "bytes": 1483346,
+    "audio": "browser-tts"
+  },
+  "error": null
+}
