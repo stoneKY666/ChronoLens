@@ -5,6 +5,7 @@ generator falls back to model knowledge and records that in the lesson.
 """
 from __future__ import annotations
 
+from functools import lru_cache
 import os
 import sqlite3
 from pathlib import Path
@@ -29,13 +30,27 @@ def find_db(path: str | Path | None = None) -> Path | None:
     return None
 
 
+def snapshot_version() -> list[int] | None:
+    """Invalidate the lesson cache when the optional local snapshot changes."""
+    path = find_db()
+    if path is None:
+        return None
+    stat = path.stat()
+    return [stat.st_size, stat.st_mtime_ns]
+
+
+@lru_cache(maxsize=2)
+def _converter(conv):
+    from opencc import OpenCC
+    return OpenCC(conv)
+
+
 def name_variants(name: str) -> list[str]:
     """Simplified/traditional variants so 苏轼 also finds CBDB's 蘇軾."""
     vals = [name]
     try:
-        from opencc import OpenCC
         for conv in ("s2t", "t2s"):
-            v = OpenCC(conv).convert(name)
+            v = _converter(conv).convert(name)
             if v and v not in vals:
                 vals.append(v)
     except Exception:
@@ -50,11 +65,15 @@ def _connect(db: Path) -> sqlite3.Connection:
     return con
 
 
-def _count(con: sqlite3.Connection, table: str, pid: int) -> int:
+def _counts(con, table, ids):
+    if not ids:
+        return {}
     try:
-        return int(con.execute(f"SELECT COUNT(*) FROM {table} WHERE c_personid=?", (pid,)).fetchone()[0])
+        ph = ",".join("?" * len(ids))
+        return dict(con.execute(f"SELECT c_personid, COUNT(*) FROM {table} "
+                                f"WHERE c_personid IN ({ph}) GROUP BY c_personid", ids))
     except sqlite3.Error:
-        return 0
+        return {}
 
 
 def _candidates(con: sqlite3.Connection, name: str) -> list[dict]:
@@ -69,6 +88,10 @@ def _candidates(con: sqlite3.Connection, name: str) -> list[dict]:
            LIMIT 40""",
         (*vs, *vs, *[f"%{v}%" for v in vs], *vs),
     ).fetchall()
+    ids = [r["c_personid"] for r in rows]
+    postings = _counts(con, "POSTED_TO_OFFICE_DATA", ids)
+    assoc = _counts(con, "ASSOC_DATA", ids)
+    kin = _counts(con, "KIN_DATA", ids)
     out = []
     for r in rows:
         pid = int(r["c_personid"])
@@ -79,12 +102,17 @@ def _candidates(con: sqlite3.Connection, name: str) -> list[dict]:
             "death": int(r["c_deathyear"] or 0),
             "dynasty": DY.get(int(r["c_dy"] or 0), ""),
             "exact": r["c_name_chn"] in vs,
-            "postings": _count(con, "POSTED_TO_OFFICE_DATA", pid),
-            "assoc": _count(con, "ASSOC_DATA", pid),
-            "kin": _count(con, "KIN_DATA", pid),
+            "postings": postings.get(pid, 0),
+            "assoc": assoc.get(pid, 0),
+            "kin": kin.get(pid, 0),
         })
     out.sort(key=lambda c: (not c["exact"], -(c["postings"] + min(c["assoc"], 200) + c["kin"]), c["birth"]))
     return out
+
+
+def _in_lifetime(year: int, person: dict) -> bool:
+    return (year > 0 and (not person["birth"] or year >= person["birth"])
+            and (not person["death"] or year <= person["death"]))
 
 
 def _facts(con: sqlite3.Connection, pid: int) -> dict:
@@ -125,10 +153,13 @@ def _facts(con: sqlite3.Connection, pid: int) -> dict:
         for r in con.execute(
             """SELECT e.c_year, c.c_entry_desc_chn
                FROM ENTRY_DATA e LEFT JOIN ENTRY_CODES c ON c.c_entry_code = e.c_entry_code
-               WHERE e.c_personid=? AND e.c_year > 0 ORDER BY e.c_year""",
+               WHERE e.c_personid=? ORDER BY (e.c_year > 0) DESC, e.c_year""",
             (pid,),
         ):
-            entry.append({"year": int(r["c_year"]), "desc": r["c_entry_desc_chn"] or ""})
+            year = int(r["c_year"] or 0)
+            desc = r["c_entry_desc_chn"]
+            if desc and desc not in ("未詳", "[未詳]") and (year <= 0 or _in_lifetime(year, person)):
+                entry.append({"year": max(0, year), "desc": desc})
     except sqlite3.Error:
         pass
 
@@ -157,10 +188,15 @@ def _facts(con: sqlite3.Connection, pid: int) -> dict:
                ORDER BY COALESCE(NULLIF(p.c_firstyear,0), 9999)""",
             (pid,),
         ):
+            first, last = int(r["c_firstyear"] or 0), int(r["c_lastyear"] or 0)
+            if not _in_lifetime(first, person):
+                continue
+            if last > 0 and (last < first or not _in_lifetime(last, person)):
+                continue
             postings.append({
                 "office": r["c_office_chn"] or "",
-                "first": int(r["c_firstyear"] or 0),
-                "last": int(r["c_lastyear"] or 0),
+                "first": first,
+                "last": max(0, last),
                 "places": places_by_posting.get(int(r["c_posting_id"]), []),
             })
     except sqlite3.Error:
@@ -227,18 +263,21 @@ def _facts(con: sqlite3.Connection, pid: int) -> dict:
                FROM ASSOC_DATA a LEFT JOIN BIOG_MAIN b ON b.c_personid = a.c_assoc_id
                LEFT JOIN ASSOC_CODES ac ON ac.c_assoc_code = a.c_assoc_code
                WHERE a.c_personid=? AND b.c_name_chn IS NOT NULL
-               ORDER BY COALESCE(NULLIF(a.c_assoc_first_year,0), 9999) LIMIT 120""",
+               ORDER BY CASE WHEN a.c_assoc_first_year>0 THEN a.c_assoc_first_year ELSE 9999 END LIMIT 120""",
             (pid,),
         ):
             name = r["c_name_chn"]
             if name in seen_assoc:
                 continue
+            year = int(r["c_assoc_first_year"] or 0)
+            if year > 0 and not _in_lifetime(year, person):
+                continue
             seen_assoc.add(name)
             assoc.append({
                 "name": name,
                 "relation": r["c_assoc_desc_chn"] or "",
-                "first": int(r["c_assoc_first_year"] or 0),
-                "last": int(r["c_assoc_last_year"] or 0),
+                "first": max(0, year),
+                "last": max(0, int(r["c_assoc_last_year"] or 0)),
             })
             if len(assoc) >= 20:
                 break
@@ -327,8 +366,20 @@ def extract_person(text: str, db: str | Path | None = None) -> dict | None:
                     g = run[i:i + n]
                     if g not in grams:
                         grams.append(g)
+        # The official SQLite export has no name index. Avoid scanning the
+        # entire biography table once for every substring of the request.
+        variants = {g: name_variants(g) for g in grams}
+        names = list(dict.fromkeys(v for vs in variants.values() for v in vs))
+        present = set()
+        for offset in range(0, len(names), 900):
+            batch = names[offset:offset + 900]
+            ph = ",".join("?" * len(batch))
+            present.update(r[0] for r in con.execute(
+                f"SELECT DISTINCT c_name_chn FROM BIOG_MAIN WHERE c_name_chn IN ({ph})", batch))
         best = None
         for g in grams:
+            if present.isdisjoint(variants[g]):
+                continue
             rows = _candidates(con, g)
             exact = [r for r in rows if r["exact"]]
             if not exact:
@@ -355,7 +406,7 @@ def compact(info: dict) -> str:
     if p["native"]:
         lines.append("籍贯：" + "、".join(n["name"] for n in p["native"]))
     if info["entry"]:
-        lines.append("入仕/科举：" + "；".join(f"{e['year']} 年 {e['desc']}" for e in info["entry"][:4]))
+        lines.append("入仕/科举：" + "；".join((f"{e['year']} 年 " if e["year"] else "年份不详 ") + e["desc"] for e in info["entry"][:4]))
     if info["postings"]:
         items = []
         for x in info["postings"][:18]:

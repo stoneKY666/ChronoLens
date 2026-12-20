@@ -6,6 +6,7 @@ has to write a small, name-based outline and narration segments.
 from __future__ import annotations
 
 import math
+import pacing
 import re
 
 TEMPLATE_BOUNDS = [106.8, 28.8, 123.2, 37.1]
@@ -167,16 +168,29 @@ def ui_config(outline: dict) -> dict:
 def assign_durations(lesson: dict, minutes: float) -> None:
     rows = [s for a in lesson["acts"] for s in a["narrationSegments"]]
     total = max(60_000, int(round(float(minutes) * 60_000)))
-    weights = [max(8, len(r["text"])) + 6 for r in rows]
-    raw = [total * w / sum(weights) for w in weights]
-    base = [int(x) for x in raw]
-    rem = total - sum(base)
-    order = sorted(range(len(rows)), key=lambda i: raw[i] - base[i], reverse=True)
-    for i in order[:rem]:
-        base[i] += 1
-    for r, d in zip(rows, base):
-        r["durationMs"] = max(1, d)
-    lesson["meta"]["durationMs"] = sum(r["durationMs"] for r in rows)
+    if not rows:
+        raise CompileError("没有可计时的讲稿")
+    counts = [max(1, pacing.count(r["text"])) for r in rows]
+    # Preserve the timeline contract even for a legacy rebuild with a different length.
+    # Report incompatible lengths separately; never request accelerated speech to hide one.
+    target = total * .90
+    cpm = min(200, max(180, sum(counts) * 60_000 / target))
+    speech = [round(n * 60_000 / cpm) for n in counts]
+    spare = max(0, total - sum(speech))
+    ends = {id(a["narrationSegments"][-1]) for a in lesson["acts"][:-1] if a["narrationSegments"]}
+    curtain = min(2000, spare // max(1, 2*len(ends)))
+    pause = (spare - curtain*len(ends))/len(rows)
+    weights = [ms + pause + (curtain if id(r) in ends else 0) for r,ms in zip(rows,speech)]
+    scale = total / sum(weights)
+    elapsed = 0
+    last = 0
+    for r,w,n,ms in zip(rows,weights,counts,speech):
+        elapsed += w * scale
+        duration = round(elapsed) - last
+        last += duration
+        r.update(durationMs=duration, speechMs=ms, pauseMs=max(0,duration-ms), spokenChars=n)
+    lesson["meta"].update(durationMs=last, speechCpm=round(cpm,2),
+                          estimatedSpeechMs=sum(speech), timingConflict=sum(speech)>total)
 
 
 def compile_lesson(outline: dict, act_segments: list, cbdb_info: dict | None, *,
@@ -189,9 +203,11 @@ def compile_lesson(outline: dict, act_segments: list, cbdb_info: dict | None, *,
     title = text(outline.get("title")) or text(request) or "历史人物课"
     subject = text(outline.get("subject")) or "历史"
     audience = text(outline.get("audience")) or text(audience) or "高中生"
-    source = text(outline.get("source")) or "公开史料与教材"
-    source_url = text(outline.get("sourceUrl")) or "https://zh.wikisource.org/"
+    source = text(outline.get("source")) or "模型整理（未核实）"
+    source_url = text(outline.get("sourceUrl"))
     cbdb_ok = bool(cbdb_info and cbdb_info.get("matched"))
+    if cbdb_ok and not outline.get("source"):
+        source = "CBDB 节选与模型整理（见逐段标注）"
     cbdb_person = cbdb_info["person"] if cbdb_ok else {}
     cbdb_places = {}
     if cbdb_ok:
@@ -513,8 +529,10 @@ def compile_lesson(outline: dict, act_segments: list, cbdb_info: dict | None, *,
                 "highlightEventIds": hl_events,
                 "highlightPersonIds": hl_people,
                 "citation": {
-                    "source": text(sg.get("source")) or f"课程记录 · {source}",
-                    "recordId": text(sg.get("recordId")) or f"DEMO {e0['id']}",
+                    **({"url": sg["url"]} if text(sg.get("url")).startswith("https://") else {}),
+                    **{k: sg[k] for k in ("flags", "evidence_ids") if k in sg},
+                    "source": text(sg.get("source")) or "课程摘要（未经核实）",
+                    "recordId": text(sg.get("recordId")) or e0["id"],
                     "rawFact": text(sg.get("rawFact")) or e0["description"] or e0["name"],
                 },
             })
@@ -615,13 +633,16 @@ def compile_lesson(outline: dict, act_segments: list, cbdb_info: dict | None, *,
 
     # ---------------------------------------------------------------- disclaimer
     notes = []
+    if any(s["citation"].get("url") for a in acts for s in a["narrationSegments"]):
+        source = "本地检索资料（原文、摘要及其他依据见逐段标注）"
+        notes.append("点击本段依据查看检索材料与来源，资料摘要是转述")
     if cbdb_ok:
-        notes.append(f"人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid={cbdb_person.get('id')}）")
+        notes.append(f"本课参考本机 CBDB 快照，具体依据见逐段标注（c_personid={cbdb_person.get('id')}）")
         if cbdb_info.get("ambiguous") and len(cbdb_info.get("candidates", [])) > 1:
             alt = "、".join(f"{c['name']}(id={c['id']})" for c in cbdb_info["candidates"][:4])
             notes.append(f"CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：{alt}")
     else:
-        notes.append("CBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理")
+        notes.append("本课未采用 CBDB 记录，模型摘要未经外部核实")
     notes.append(f"本课由 {model_label} 生成，仅供教学演示，请对照史料核对")
     notes.append("地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意")
     disclaimer = text(outline.get("disclaimer")) or "；".join(notes) + "。"
@@ -630,7 +651,11 @@ def compile_lesson(outline: dict, act_segments: list, cbdb_info: dict | None, *,
     else:
         disclaimer = disclaimer
 
-    initial = acts[min(2, len(acts) - 1)]["narrationSegments"][0]["id"]
+    quality = outline.get("quality") or {}
+    if quality.get("status") in ("incomplete", "needs_review"):
+        disclaimer = "待复核草稿。" + "。".join(quality.get("warnings", []) + quality.get("issues", [])) + "。" + disclaimer
+
+    initial = acts[0]["narrationSegments"][0]["id"]
 
     guide = {
         "colors": {"blue": "#0072B2", "orange": "#D55E00", "green": "#009E73", "gray": "#7F8C8D"},
@@ -666,6 +691,7 @@ def compile_lesson(outline: dict, act_segments: list, cbdb_info: dict | None, *,
     lesson = {
         "meta": {
             "title": title, "prompt": text(request) or title, "audience": audience, "subject": subject,
+            **({"quality": quality} if quality else {}),
             "version": "1.0", "durationMs": 600_000, "years": [y0, y1], "bounds": bounds,
             "terrain": "terrain.webp", "portraitSheet": "portraits.svg", "initialSegment": initial,
             "source": source, "sourceUrl": source_url, "disclaimer": disclaimer,

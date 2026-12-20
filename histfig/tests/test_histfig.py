@@ -9,6 +9,7 @@ import sys
 import tempfile
 import threading
 import unittest
+from unittest.mock import patch
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -110,6 +111,12 @@ OUTLINE = {
 }
 
 
+# Structural fixture only. Additional synthetic rows exercise the production count limits.
+OUTLINE["locations"].extend([dict(OUTLINE["locations"][0],name=x) for x in ("测试甲","测试乙")])
+OUTLINE["events"].extend([dict(OUTLINE["events"][-1],name=x,location=x) for x in ("测试甲","测试乙")])
+OUTLINE["macros"].append(dict(OUTLINE["macros"][-1],name="补充阶段"))
+
+
 def make_segments(outline=OUTLINE, per_act=10):
     events = outline["events"]
     people = [outline["hero"]["name"]] + [p["name"] for p in outline["people"]]
@@ -119,11 +126,12 @@ def make_segments(outline=OUTLINE, per_act=10):
         for k in range(per_act):
             e = events[(i * 3 + k) % len(events)]
             segs.append({
-                "text": f"第{i + 1}幕第{k + 1}段：{e['description']}",
+                "text": f"第{i + 1}幕第{k + 1}段：请大家对照时间轴与地图，看看这一段记录里出现了哪些地点和人物。",
                 "focus": e["location"],
                 "events": [e["name"]],
                 "people": [p for p in e["people"] if p in people][:2] or [people[0]],
                 "rawFact": e["description"],
+                "basis": f"E{events.index(e)+1}",
             })
         acts.append(segs)
     return acts
@@ -143,6 +151,8 @@ class MockDeepSeek:
     def __init__(self, outline=None, segments=None):
         self.outline = outline or OUTLINE
         self.segments = segments or make_segments(self.outline)
+        self.review = {"status": "ok", "hero": "王安石", "topic": "王安石", "useRecord": False}
+        self.audit = {"outlineOK": True, "supported": {str(i+1): True for i in range(sum(map(len, self.segments)))}}
         self.calls = []
         self.fail_outline_once = False
         self.fail_act_once = set()
@@ -174,7 +184,11 @@ class MockDeepSeek:
                 is_repair = any(m.get("role") == "assistant" for m in msgs)
                 outer.calls.append({"model": body.get("model"), "user": all_user, "repair": is_repair,
                                     "json_mode": "response_format" in body})
-                if "设计一堂" in all_user:
+                if all_user.startswith(histfig.grounding.REVIEW):
+                    content = json.dumps(outer.review, ensure_ascii=False)
+                elif all_user.startswith("逐段核对"):
+                    content = json.dumps(outer.audit)
+                elif "设计一堂" in all_user:
                     if outer.fail_outline_once and not outer._outline_failed:
                         outer._outline_failed = True
                         content = "抱歉，我先说明一下思路，这不是 JSON。"
@@ -186,6 +200,10 @@ class MockDeepSeek:
                         content = "格式错误的输出"
                     else:
                         segs = outer.segments[n_act - 1] if 0 < n_act <= len(outer.segments) else []
+                        marker = "第一段 text 须逐字用这句话开头，并满足30～42字："
+                        if marker in all_user and segs:
+                            intro = all_user.split(marker,1)[1].splitlines()[0]
+                            segs = [dict(segs[0], text=intro), *segs[1:]]
                         content = json.dumps({"segments": segs}, ensure_ascii=False)
                 else:
                     content = json.dumps({"error": "unknown prompt"}, ensure_ascii=False)
@@ -206,6 +224,66 @@ class MockDeepSeek:
     def __exit__(self, *exc):
         self.server.shutdown()
         self.server.server_close()
+
+
+class FullCourseChecks(unittest.TestCase):
+    def test_untruncated_prompt_and_format(self):
+        o = json.loads(json.dumps(OUTLINE))
+        o["events"][0]["description"] = "甲" * 100 + "；末尾限制信息"
+        p = histfig.act_prompt("王安石",o,0,{})
+        self.assertIn("末尾限制信息",p)
+        sample = json.loads(next(x for x in p.splitlines() if x.startswith('{"segments":')))
+        self.assertIn("rawFact",sample["segments"][0])
+        self.assertIn("quotes",histfig.outline_prompt("甲",{},10))
+
+    def test_invalid_counts_and_refs(self):
+        checks = histfig.checks
+        self.assertEqual(checks.outline_errors(OUTLINE),[])
+        for field in ["events","people","locations","routes","acts","macros","questions"]:
+            o = {**OUTLINE,field:OUTLINE[field]*3}
+            if field=="events":
+                o[field]=sorted(o[field],key=lambda x:x["year"])
+            self.assertTrue(any(msg.startswith(field+" 有") for msg in checks.outline_errors(o)))
+        group=make_segments()[0]
+        self.assertTrue(checks.act_errors(group[:5],OUTLINE,0))
+        self.assertTrue(checks.act_errors([{**group[0],"text":"文"*61}]+group[1:],OUTLINE,0))
+        for field,value in (("focus","甲地"),("people",["无名"]),("events",["假名"])):
+            with self.assertRaisesRegex(ValueError,field):
+                checks.act_errors([{**group[0],field:value}]+group[1:],OUTLINE,0)
+
+    def test_no_fake_source_and_bad_url(self):
+        checks=histfig.checks
+        for url in ("https://","http://example.org","javascript:alert(1)","https://a.com@b.com",None,[]):
+            self.assertFalse(checks.safe_url(url))
+        o={"sourceUrl":["broken"],"quotes":[{"line":"并不存在的原文"},{"line":"春风又绿江南岸"}]}
+        warnings=[]
+        checks.publications(o,{"passages":{"R1.1":{"url":"https://example.org/page",
+            "text":"春风又绿江南岸","source":"测试 · 原文"}}},warnings)
+        self.assertEqual(o["sourceUrl"],"")
+        self.assertEqual(o["quotes"],[{"line":"春风又绿江南岸","title":"测试 · 原文"}])
+        self.assertTrue(warnings)
+
+    def test_multi_source_and_overreach(self):
+        checks = histfig.checks
+        info={"matched":True,"person":{"id":123},"compact":"任官：1080 甲地",
+              "passages":{"Rdemo.1":{"text":"记载乙地","url":"https://example.org",
+                                     "source":"测试 · 资料摘要"}}}
+        facts=histfig.grounding.evidence(info,OUTLINE["events"])
+        s=make_segments()[0][0]
+        s.update(rawFact="[C1][Rdemo.1]伪造自述",text="1081年，他为了占据战略要地，心中十分担忧。")
+        bound=checks.bind(s,facts,info,OUTLINE["events"])
+        self.assertEqual(bound["evidence_ids"],["C1","Rdemo.1"])
+        self.assertNotIn("伪造",bound["rawFact"])
+        self.assertIn("甲地",bound["rawFact"])
+        self.assertIn("乙地",bound["rawFact"])
+        for term in ("1081","战略要地","为了","担忧"):
+            self.assertIn(term,str(bound["flags"]))
+
+    def test_needs_evidence_never_gets_repaired_into_a_story(self):
+        with patch.object(histfig.deepseek,"chat",return_value=('{"status":"needs_evidence","reason":"缺材料"}',{})) as chat:
+            with self.assertRaises(histfig.checks.NeedsEvidence):
+                histfig._ask_json([])
+            self.assertEqual(chat.call_count,1)
 
 
 class ParseAndCompileTests(unittest.TestCase):
@@ -266,7 +344,7 @@ class ParseAndCompileTests(unittest.TestCase):
 
 
 class CbdbTests(unittest.TestCase):
-    @unittest.skipUnless(cbdb.DEFAULT_DB.is_file(), "local CBDB snapshot not present")
+    @unittest.skipUnless(cbdb.find_db() is not None, "local CBDB snapshot not present")
     def test_lookup_known_person(self):
         info = cbdb.lookup("王安石")
         self.assertTrue(info["matched"])
@@ -278,7 +356,7 @@ class CbdbTests(unittest.TestCase):
         self.assertIn("王安石", info["compact"])
         self.assertNotIn("sk-", info["compact"])
 
-    @unittest.skipUnless(cbdb.DEFAULT_DB.is_file(), "local CBDB snapshot not present")
+    @unittest.skipUnless(cbdb.find_db() is not None, "local CBDB snapshot not present")
     def test_lookup_ambiguous_and_missing(self):
         info = cbdb.lookup("劉瑾")
         self.assertTrue(info["matched"])
@@ -286,6 +364,20 @@ class CbdbTests(unittest.TestCase):
         self.assertGreaterEqual(len(info["candidates"]), 2)
         missing = cbdb.lookup("林墨川不存在")
         self.assertFalse(missing["matched"])
+
+    def test_cbdb_years_and_unknown_entry(self):
+        subject = {"birth": 1140, "death": 1207}
+        for year in (-9999, -1, 0, 1132, 1208):
+            self.assertFalse(cbdb._in_lifetime(year, subject))
+        self.assertTrue(cbdb._in_lifetime(1162, subject))
+        info = dict(matched=True, person=dict(subject, name="辛棄疾", native=[], dynasty="宋"),
+                    entry=[{"year": 0, "desc": "歸明歸正補官"}],
+                    postings=[], places=[], kin=[], assoc=[], sources=[])
+        self.assertIn("年份不详 歸明歸正補官", cbdb.compact(info))
+
+    def test_duplicate_map_events_rejected(self):
+        with self.assertRaisesRegex(ValueError, "重复"):
+            histfig._check_outline({**OUTLINE, "events": [OUTLINE["events"][0]] * 2})
 
     def test_lookup_missing_db(self):
         info = cbdb.lookup("王安石", db="/nonexistent/cbdb.sqlite3")
@@ -295,7 +387,19 @@ class CbdbTests(unittest.TestCase):
 
 class EndToEndTests(unittest.TestCase):
     def setUp(self):
+        rag_config = patch.dict(os.environ, {"HISTFIG_RAG": "auto", "HISTFIG_SOURCES": "", "HISTFIG_REPAIR_MODEL": ""})
+        rag_config.start()
+        self.addCleanup(rag_config.stop)
         self.tmp = Path(tempfile.mkdtemp(prefix="histfig-test-"))
+        original = histfig.retrieval.documents
+        def docs():
+            yield from original()
+            if os.getenv("HISTFIG_RAG") == "auto":
+                yield {"id":"offline", "title":"测试资料", "url":"https://example.org/mock",
+                       "aliases":["王安石"], "passages":["仅供测试主体范围。"]}
+        sources = patch.object(histfig.retrieval, "documents", docs)
+        sources.start()
+        self.addCleanup(sources.stop)
         self.old_env = {k: os.environ.get(k) for k in ("HISTFIG_BASE_URL", "HISTFIG_MODEL", "HISTFIG_API_KEY", "DEEPSEEK_API_KEY")}
 
     def tearDown(self):
@@ -310,6 +414,154 @@ class EndToEndTests(unittest.TestCase):
         os.environ["HISTFIG_BASE_URL"] = url
         os.environ["HISTFIG_MODEL"] = "mock-model"
         os.environ["HISTFIG_API_KEY"] = "test-key"
+
+    def test_unresolved_subject_stops_before_outline(self):
+        for name, status in [("林墨川", "unknown"), ("刘瑾", "ambiguous")]:
+            with self.subTest(name=name), MockDeepSeek() as mock:
+                self._env(mock.url)
+                mock.review = {"status": status, "opening": "无法确认身份，请补充资料。"}
+                with self.assertRaisesRegex(ValueError, "无法确认身份"):
+                    histfig.generate(name, self.tmp / name, no_cbdb=True)
+                self.assertEqual(len(mock.calls), 1)
+                self.assertFalse((self.tmp / name).exists())
+
+    def test_correction_is_spoken_and_unsupported_text_flagged(self):
+        with MockDeepSeek() as mock:
+            self._env(mock.url)
+            mock.review.update(status="correct", opening="题目中的登基一说有误。王安石在北宋担任过宰相，我们来看看他主持的变法。", avoid=["登基"])
+            mock.audit["supported"]["1"] = False
+            mock.segments[0][1].update(source="伪造传记", rawFact="伪造引文", recordId="假编号")
+            out = self.tmp / "corrected"
+            result = histfig.generate("王安石登基后", out, no_cbdb=True)
+            self.assertEqual(result["coverage"], {"rag":0,"cbdb":0,"model":50,"removed":0})
+            self.assertEqual(result["status"],"needs_review")
+        lesson = json.loads((out/"lesson.json").read_text(encoding="utf8"))
+        rows = lesson["acts"][0]["narrationSegments"]
+        self.assertEqual(lesson["meta"]["initialSegment"], rows[0]["id"])
+        self.assertTrue(rows[0]["text"].startswith(mock.review["opening"]))
+        self.assertIn("审核未完全支持",rows[0]["citation"]["flags"])
+        self.assertIn("未经外部核实", rows[1]["citation"]["source"])
+        for bad in ("伪造", "假编号", "宋史", "王安石登基后"):
+            self.assertNotIn(bad, json.dumps(lesson,ensure_ascii=False))
+
+    def test_audit_veto_and_invalid_basis_fail_closed(self):
+        with MockDeepSeek() as mock:
+            self._env(mock.url)
+            mock.audit["outlineOK"] = False
+            with self.assertRaisesRegex(ValueError, "错误前提"):
+                histfig.generate("王安石", self.tmp / "veto", no_cbdb=True)
+            mock.segments[0][0]["basis"] = "C999"
+            with self.assertRaisesRegex(RuntimeError, "basis"):
+                histfig.generate("王安石", self.tmp / "unknown", no_cbdb=True)
+
+    def test_cbdb_excerpts_and_model_summaries_remain_distinct(self):
+        info = {"matched": True, "available": True, "ambiguous": True,
+                "person": {"name": "王安石", "id": 123, "birth": 1021, "death": 1086, "dynasty": "宋"},
+                "compact": "人物：王安石（1021–1086，宋）", "places": [], "candidates": []}
+        with MockDeepSeek() as mock, patch.object(cbdb, "lookup", return_value=info):
+            self._env(mock.url)
+            mock.review.update(useRecord=True,opening="今天要讲的是北宋的王安石，记住他的朝代和身份，就能和同名人物区分开来。")
+            mock.segments[0][0].update(basis="C1", text="王安石生于1021年。")
+            out = self.tmp / "mixed"
+            result = histfig.generate("王安石", out, request="北宋王安石与变法")
+            self.assertEqual(result["coverage"], {"rag": 0, "cbdb": 1, "model": 49, "removed": 0})
+            rows = json.loads((out / "lesson.json").read_text())["acts"][0]["narrationSegments"]
+            self.assertIn("同名", rows[0]["text"])
+            self.assertEqual(rows[0]["citation"]["rawFact"].splitlines()[0], info["compact"])
+            self.assertIn("C1",rows[0]["citation"]["evidence_ids"])
+            self.assertIn("模型", rows[2]["citation"]["source"])
+            with self.assertRaisesRegex(ValueError, "同名"):
+                histfig.generate("王安石", self.tmp / "ambiguous")
+
+    def test_premise_leak_and_record_binding(self):
+        g = histfig.grounding
+        with self.assertRaisesRegex(ValueError, "错误|未经证实"):
+            g.check_content({"title": "辛弃疾考中进士之后"}, {"status": "correct", "avoid": ["考中进士"]})
+        info = {"matched": True, "person": {"id": 123}, "ambiguous": True,
+                "compact": "任官（CBDB 节选）：1080–1082 知州@甲州；1083–1084 知州@乙州\n史料/出处：不要引作证据"}
+        facts = g.evidence(info, OUTLINE["events"])
+        self.assertNotIn("C3", facts)
+        row = g.bind(dict(make_segments()[0][0], basis="C1"), facts, info, OUTLINE["events"])
+        self.assertIn("123", row["recordId"])
+        self.assertIn("甲州", row["rawFact"])
+        self.assertNotIn("乙州", row["rawFact"])
+        with self.assertRaisesRegex(ValueError,"同名"):
+            g.opening({"status":"ok"},info)
+        self.assertEqual("", g.opening({"status": "ok", "hero": "斯提里科"}, {}))
+        for bad in ({"1": True}, {"1": True, "2": "false"}, {"1": True, "3": True}):
+            with self.assertRaises(ValueError):
+                g.check_audit({"outlineOK": True, "supported": bad}, 2)
+
+    @patch.dict(os.environ, {"HISTFIG_THINKING_STYLE":"boolean"})
+    def test_boolean_thinking_request(self):
+        with patch("urllib.request.urlopen") as send:
+            send.return_value.__enter__.return_value.read.return_value = b'{"choices":[{"message":{"content":"{}"}}]}'
+            deepseek.chat([], api_key="offline", base_url="https://example.org/v1", thinking="disabled")
+            body = json.loads(send.call_args.args[0].data)
+            self.assertIs(body["enable_thinking"], False)
+            self.assertNotIn("thinking", body)
+
+    def test_review_consistency_and_missing_links(self):
+        g = histfig.grounding
+        with self.assertRaises(ValueError):
+            g.check_review({"status":"unknown","opening":"不能确定","avoid":["错误动作"]})
+        with self.assertRaises(ValueError):
+            g.check_review({"status":"correct","hero":"甲","topic":"甲的生平","opening":"需纠正","avoid":["无关事件"]}, "甲的生平")
+        bad, good = {"events": []}, {"events": ["明确的事件"]}
+        self.assertEqual(g.check_links([bad, good]), [good])
+        with self.assertRaises(ValueError):
+            g.check_links([bad])
+
+    def test_local_retrieval(self):
+        r = histfig.retrieval
+        lib = r.Library()
+        for query, key in [("辛弃疾考中进士怎么入仕", "Rsong401.3"), ("Stilicho 408", "Reb1911.7")]:
+            hits = r.search(lib.select(query), query, 3)
+            self.assertEqual(next(iter(hits)), key)
+        if (r.TEXTS / "songshi_365.txt").exists():
+            hits = r.search(lib.select("岳飞"), "十二道金牌班师", 3)
+            self.assertIn("班師", next(iter(hits.values()))["text"])
+        self.assertFalse(lib.select("林墨川"))
+        self.assertFalse(lib.select("刘瑾"))
+        self.assertFalse(lib.select("明代刘瑾", "辛弃疾"))
+        self.assertTrue(lib.select("明代宦官刘瑾", "劉瑾"))
+        with patch.dict(os.environ, {"HISTFIG_RAG": "off"}):
+            self.assertFalse(r.Library().select("辛弃疾"))
+            self.assertNotEqual(lib.fingerprint(), r.Library().fingerprint())
+
+    def test_retrieval_strict_mode_and_rebuild(self):
+        source = self.tmp / "fixture.json"
+        url = "https://example.org/fixture"
+        passage = "王安石生于抚州临川，此处为本地离线测试专门撰写的一段检索材料正文，供验证使用。"
+        source.write_text(json.dumps([{"id": "fixture", "title": "本地测试资料", "url": url,
+                                      "aliases": ["王安石"], "passages": [passage]}]), encoding="utf-8")
+        with MockDeepSeek() as mock, patch.dict(os.environ, {"HISTFIG_RAG": "strict"}):
+            self._env(mock.url)
+            with self.assertRaisesRegex(ValueError, "缺少可用的史料"):
+                histfig.generate("王安石", self.tmp / "missing", no_cbdb=True)
+            os.environ["HISTFIG_SOURCES"] = str(source)
+            with self.assertRaisesRegex(RuntimeError, "basis"):
+                histfig.generate("王安石", self.tmp / "no_fallback", no_cbdb=True)
+            for i,group in enumerate(mock.segments):
+                for j,seg in enumerate(group):
+                    seg.update(basis="Rfixture.1", text=passage.replace("本地离线测试",f"第{i*10+j+1}次测试"), url="https://invalid.example",
+                               rawFact="不可信引文", source="不存在的书")
+            out = self.tmp / "rag"
+            result = histfig.generate("王安石", out, no_cbdb=True)
+            self.assertEqual(result["coverage"]["rag"], 50)
+            self.assertEqual(result["coverage"]["model"], 0)
+            for call in mock.calls[-8:]:
+                self.assertIn(passage, call["user"])
+        rebuilt = self.tmp / "rag-rebuilt"
+        histfig.rebuild(str(out / "storyboard.json"), rebuilt)
+        for folder in (out, rebuilt):
+            lesson = json.loads((folder / "lesson.json").read_text(encoding="utf-8"))
+            citation = lesson["acts"][0]["narrationSegments"][1]["citation"]
+            self.assertEqual(citation["url"], url)
+            self.assertEqual(citation["rawFact"], passage)
+            self.assertEqual(citation["recordId"], "Rfixture.1")
+            self.assertNotIn("不存在的书", citation["source"])
+            self.assertIn("查看来源", (folder / "ChronoLens.html").read_text(encoding="utf-8"))
 
     def test_generate_with_mock(self):
         with MockDeepSeek() as mock:
@@ -332,7 +584,7 @@ class EndToEndTests(unittest.TestCase):
             self.assertTrue((out / "lesson.json").is_file())
             self.assertTrue((out / "prompt.txt").is_file())
             raw = json.loads((out / "raw-response.json").read_text(encoding="utf-8"))
-            self.assertEqual(raw["usage"]["calls"], 6)  # outline + 5 acts
+            self.assertEqual(raw["usage"]["calls"], 8)  # review + outline + 5 acts + audit
             # every model call requested JSON mode and carried the expected model name
             self.assertTrue(all(c["json_mode"] for c in mock.calls))
             self.assertTrue(all(c["model"] == "mock-model" for c in mock.calls))

@@ -1,0 +1,1715 @@
+{
+  "request": "讲讲明代宦官刘瑾如何得势又如何失势，并说明如何避免同名混淆。",
+  "topic": "明代宦官刘瑾的得势与失势",
+  "audience": "高中生",
+  "generator": {
+    "prompt_version": "histfig-6-tts"
+  },
+  "grounding": "rag",
+  "retrieval_mode": "auto",
+  "coverage": {
+    "rag": 48,
+    "cbdb": 2,
+    "model": 0,
+    "removed": 0
+  },
+  "quality": {
+    "timing": {
+      "spoken": 1704,
+      "display": 1915,
+      "acts": [
+        340,
+        342,
+        341,
+        341,
+        340
+      ],
+      "segments": 50,
+      "minimum": 30,
+      "maximum": 38,
+      "mean": 34.08,
+      "defensive": {},
+      "seconds190": 538.11,
+      "withPauses": [
+        591.92,
+        618.82
+      ],
+      "requiredCpm": 189.33
+    },
+    "status": "incomplete",
+    "issues": [
+      "events 有 12 项，要求 14～18",
+      "macros 有 4 项，要求 5～8",
+      "routes 有 3 项，要求 8～12",
+      "事件未覆盖地点兴平、南京、大同、宣府、成都、杭州、武昌、西安",
+      "有效地图地点不足8个"
+    ],
+    "warnings": [
+      "材料有限，事件不足，未强制补足",
+      "原文可核验 0/2 条，未核实引文不展示",
+      "材料未直接列出的事件年份需确认：1505、1506、1507、1508、1509、1510",
+      "有16段需复核，请查看逐段依据"
+    ],
+    "flagged": [
+      3,
+      4,
+      5,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      34,
+      35,
+      36,
+      44,
+      45,
+      50
+    ]
+  },
+  "status": "incomplete",
+  "cbdb": {
+    "matched": true,
+    "ambiguous": true,
+    "candidates": [
+      {
+        "id": 132918,
+        "name": "劉瑾",
+        "birth": 0,
+        "death": 1510,
+        "dynasty": "明"
+      },
+      {
+        "id": 1188,
+        "name": "劉瑾",
+        "birth": 0,
+        "death": 0,
+        "dynasty": "宋"
+      },
+      {
+        "id": 437917,
+        "name": "劉瑾",
+        "birth": 0,
+        "death": 0,
+        "dynasty": ""
+      },
+      {
+        "id": 99971,
+        "name": "劉瑾",
+        "birth": 0,
+        "death": 0,
+        "dynasty": "宋"
+      },
+      {
+        "id": 111044,
+        "name": "劉瑾",
+        "birth": 0,
+        "death": 0,
+        "dynasty": "元"
+      }
+    ],
+    "person": {
+      "id": 132918,
+      "name": "劉瑾",
+      "birth": 0,
+      "death": 1510,
+      "dynasty": "明",
+      "native": [
+        {
+          "name": "興平",
+          "lon": 108.482605,
+          "lat": 34.298721
+        }
+      ],
+      "index_addr": {
+        "name": "興平",
+        "lon": 108.482605,
+        "lat": 34.298721
+      }
+    },
+    "places": [
+      {
+        "name": "興平",
+        "lon": 108.4826,
+        "lat": 34.2987
+      }
+    ]
+  },
+  "minutes": 10,
+  "outline": {
+    "title": "明代宦官刘瑾的得势与失势",
+    "subject": "明代正德朝政治",
+    "audience": "高中生",
+    "years": [
+      1505,
+      1510
+    ],
+    "summary": "从东宫旧侍到司礼监掌印，刘瑾如何在正德初年迅速掌权，又如何在安化王之变后覆灭。",
+    "hero": {
+      "name": "刘瑾",
+      "altName": "本姓谈",
+      "nativePlace": "陕西兴平",
+      "role": "明代宦官",
+      "description": "刘瑾本姓谈，后随刘姓宦官改姓。武宗为太子时入东宫侍奉，正德初年掌司礼监，权倾一时，正德五年因安化王起兵及张永揭发而被捕处死。",
+      "activeYears": [
+        1451,
+        1510
+      ]
+    },
+    "people": [
+      {
+        "name": "明武宗",
+        "role": "皇帝",
+        "relation": "君臣",
+        "description": "朱厚照，年号正德，刘瑾曾在其东宫侍奉，即位后重用刘瑾。",
+        "activeYears": [
+          1491,
+          1521
+        ],
+        "color": "blue"
+      },
+      {
+        "name": "张永",
+        "role": "宦官",
+        "relation": "同僚",
+        "description": "正德初年与刘瑾同为“八虎”之一，后奉命平定安化王之乱，回朝后向武宗揭发刘瑾。",
+        "activeYears": [
+          1465,
+          1529
+        ],
+        "color": "orange"
+      },
+      {
+        "name": "刘健",
+        "role": "内阁大学士",
+        "relation": "政敌",
+        "description": "正德初年内阁首辅，曾与谢迁、李东阳等进谏，请武宗疏远刘瑾等宦官。",
+        "activeYears": [
+          1433,
+          1526
+        ],
+        "color": "gray"
+      },
+      {
+        "name": "谢迁",
+        "role": "内阁大学士",
+        "relation": "政敌",
+        "description": "正德初年与刘健一同进谏，反对武宗宠信宦官，后因刘瑾专权去位。",
+        "activeYears": [
+          1449,
+          1531
+        ],
+        "color": "gray"
+      },
+      {
+        "name": "李东阳",
+        "role": "内阁大学士",
+        "relation": "政敌",
+        "description": "正德初年与刘健、谢迁一同进谏，刘瑾专权时留任内阁，处境复杂。",
+        "activeYears": [
+          1447,
+          1516
+        ],
+        "color": "gray"
+      },
+      {
+        "name": "安化王",
+        "role": "宗室藩王",
+        "relation": "政敌",
+        "description": "朱寘鐇，正德五年在宁夏起兵，檄文列举刘瑾罪状，成为刘瑾失势的导火索。",
+        "activeYears": [
+          1450,
+          1510
+        ],
+        "color": "orange"
+      },
+      {
+        "name": "马永成",
+        "role": "宦官",
+        "relation": "同僚",
+        "description": "正德初年“八虎”之一，刘瑾掌司礼监时受命掌东厂。",
+        "activeYears": [
+          1460,
+          1520
+        ],
+        "color": "blue"
+      },
+      {
+        "name": "谷大用",
+        "role": "宦官",
+        "relation": "同僚",
+        "description": "正德初年“八虎”之一，刘瑾掌司礼监时受命掌西厂。",
+        "activeYears": [
+          1460,
+          1530
+        ],
+        "color": "blue"
+      }
+    ],
+    "locations": [
+      {
+        "name": "北京",
+        "modern": "北京",
+        "lon": 116.4074,
+        "lat": 39.9042
+      },
+      {
+        "name": "宁夏",
+        "modern": "宁夏银川",
+        "lon": 106.2309,
+        "lat": 38.4872
+      }
+    ],
+    "events": [
+      {
+        "year": 1505,
+        "name": "武宗即位",
+        "location": "北京",
+        "index": 1,
+        "color": "blue",
+        "office": "东宫旧侍",
+        "description": "明武宗即位，刘瑾以旧侍身份继续在宫中任职，为日后掌权奠定基础。",
+        "people": [
+          "明武宗",
+          "刘瑾"
+        ]
+      },
+      {
+        "year": 1505,
+        "name": "掌钟鼓司",
+        "location": "北京",
+        "index": 0,
+        "color": "gray",
+        "office": "钟鼓司掌印",
+        "description": "武宗即位后，刘瑾掌管钟鼓司，开始接近权力中心。",
+        "people": [
+          "刘瑾",
+          "明武宗"
+        ]
+      },
+      {
+        "year": 1506,
+        "name": "八虎得宠",
+        "location": "北京",
+        "index": 2,
+        "color": "blue",
+        "office": "内侍",
+        "description": "刘瑾与马永成、张永等八名宦官受武宗宠信，时称“八虎”，引导皇帝游乐。",
+        "people": [
+          "刘瑾",
+          "马永成",
+          "张永",
+          "谷大用"
+        ]
+      },
+      {
+        "year": 1506,
+        "name": "阁臣进谏",
+        "location": "北京",
+        "index": -2,
+        "color": "orange",
+        "office": "内阁大学士",
+        "description": "刘健、谢迁、李东阳等大臣就八虎引导皇帝游乐一事进谏，要求疏远宦官。",
+        "people": [
+          "刘健",
+          "谢迁",
+          "李东阳",
+          "刘瑾"
+        ]
+      },
+      {
+        "year": 1506,
+        "name": "刘瑾掌司礼监",
+        "location": "北京",
+        "index": 4,
+        "color": "blue",
+        "office": "司礼监掌印太监",
+        "description": "正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂，宦官权势大盛。",
+        "people": [
+          "刘瑾",
+          "马永成",
+          "谷大用",
+          "明武宗"
+        ]
+      },
+      {
+        "year": 1507,
+        "name": "刘健谢迁去位",
+        "location": "北京",
+        "index": -3,
+        "color": "orange",
+        "office": "内阁大学士",
+        "description": "刘瑾专权后，刘健、谢迁等阁臣被迫去位，李东阳留任，朝局进一步受宦官影响。",
+        "people": [
+          "刘健",
+          "谢迁",
+          "李东阳",
+          "刘瑾"
+        ]
+      },
+      {
+        "year": 1508,
+        "name": "设内行厂",
+        "location": "北京",
+        "index": 3,
+        "color": "blue",
+        "office": "司礼监掌印太监",
+        "description": "刘瑾掌权期间另设内行厂，加强对官员和东厂、西厂的控制，权势达到顶峰。",
+        "people": [
+          "刘瑾"
+        ]
+      },
+      {
+        "year": 1509,
+        "name": "干预官员任命",
+        "location": "北京",
+        "index": 3,
+        "color": "blue",
+        "office": "司礼监掌印太监",
+        "description": "刘瑾干预官员任命，排斥异己，朝中官员多依附其门下。",
+        "people": [
+          "刘瑾"
+        ]
+      },
+      {
+        "year": 1510,
+        "name": "安化王起兵",
+        "location": "宁夏",
+        "index": -4,
+        "color": "orange",
+        "office": "宗室藩王",
+        "description": "正德五年，安化王朱寘鐇在宁夏起兵，檄文列举刘瑾罪状，震动朝野。",
+        "people": [
+          "安化王",
+          "刘瑾"
+        ]
+      },
+      {
+        "year": 1510,
+        "name": "张永平叛",
+        "location": "宁夏",
+        "index": 1,
+        "color": "blue",
+        "office": "监军宦官",
+        "description": "张永奉命监军平定安化王之乱，回朝后成为揭发刘瑾的关键人物。",
+        "people": [
+          "张永",
+          "安化王"
+        ]
+      },
+      {
+        "year": 1510,
+        "name": "张永揭发刘瑾",
+        "location": "北京",
+        "index": -5,
+        "color": "orange",
+        "office": "司礼监掌印太监",
+        "description": "张永回朝后向武宗揭发刘瑾罪状，刘瑾随后被捕。",
+        "people": [
+          "张永",
+          "刘瑾",
+          "明武宗"
+        ]
+      },
+      {
+        "year": 1510,
+        "name": "刘瑾被处死",
+        "location": "北京",
+        "index": -5,
+        "color": "orange",
+        "office": "罪囚",
+        "description": "刘瑾被捕后，武宗下令抄家并处以死刑，其专权时代结束。",
+        "people": [
+          "刘瑾",
+          "明武宗"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "from": "兴平",
+        "to": "北京",
+        "event": "武宗即位",
+        "type": "early",
+        "bend": 0.1
+      },
+      {
+        "from": "北京",
+        "to": "宁夏",
+        "event": "安化王起兵",
+        "type": "transfer",
+        "bend": 0.1
+      },
+      {
+        "from": "宁夏",
+        "to": "北京",
+        "event": "张永揭发刘瑾",
+        "type": "return",
+        "bend": 0.1
+      }
+    ],
+    "macros": [
+      {
+        "start": 1505,
+        "end": 1506,
+        "name": "东宫旧侍与八虎得宠",
+        "abbr": "得宠",
+        "compact": "宠",
+        "description": "刘瑾以武宗旧侍身份得宠，与马永成、张永等并称八虎。",
+        "color": "blue"
+      },
+      {
+        "start": 1506,
+        "end": 1506,
+        "name": "阁臣进谏与宦官掌权",
+        "abbr": "掌权",
+        "compact": "权",
+        "description": "刘健等阁臣进谏失败，刘瑾掌司礼监，宦官权势大盛。",
+        "color": "orange"
+      },
+      {
+        "start": 1507,
+        "end": 1509,
+        "name": "刘瑾专权",
+        "abbr": "专权",
+        "compact": "专",
+        "description": "刘瑾排斥异己、干预官员任命，另设内行厂，权势达到顶峰。",
+        "color": "blue"
+      },
+      {
+        "start": 1510,
+        "end": 1510,
+        "name": "安化王之变与刘瑾覆灭",
+        "abbr": "覆灭",
+        "compact": "灭",
+        "description": "安化王起兵檄文列刘瑾罪状，张永回朝揭发，刘瑾被捕处死。",
+        "color": "orange"
+      }
+    ],
+    "acts": [
+      {
+        "title": "从兴平到东宫",
+        "category": "早年",
+        "fullTitle": "从兴平到东宫：刘瑾的出身与入宫",
+        "summary": "明代宦官刘瑾是陕西兴平人，正德年间权倾一时。他本姓谈，后随刘姓宦官改姓，曾在东宫侍奉后来的明武宗。"
+      },
+      {
+        "title": "八虎得宠与阁臣进谏",
+        "category": "得势",
+        "fullTitle": "八虎得宠与阁臣进谏",
+        "summary": "武宗即位后，刘瑾与马永成、张永等八名宦官得宠，时称八虎。刘健、谢迁、李东阳等阁臣进谏，请武宗疏远宦官。"
+      },
+      {
+        "title": "司礼监掌印与专权",
+        "category": "专权",
+        "fullTitle": "司礼监掌印与刘瑾专权",
+        "summary": "正德元年十月，刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。刘瑾排斥异己、干预官员任命，另设内行厂。"
+      },
+      {
+        "title": "安化王之变",
+        "category": "转折",
+        "fullTitle": "安化王之变与刘瑾失势",
+        "summary": "正德五年，安化王朱寘鐇在宁夏起兵，檄文列举刘瑾罪状。张永奉命平叛，回朝后向武宗揭发刘瑾。"
+      },
+      {
+        "title": "刘瑾的覆灭",
+        "category": "结局",
+        "fullTitle": "刘瑾的覆灭与历史评价",
+        "summary": "刘瑾被捕后，武宗下令抄家并处以死刑。其专权时代结束，成为明代宦官干政的典型。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "刘瑾为什么能迅速掌权？",
+        "pattern": "掌权|得宠|八虎|司礼监",
+        "answer": "刘瑾是武宗为太子时的东宫旧侍，武宗即位后对他十分信任。正德元年十月，武宗命刘瑾掌司礼监，同时让马永成掌东厂、谷大用掌西厂，宦官权势迅速膨胀。",
+        "event": "刘瑾掌司礼监",
+        "macros": [
+          "东宫旧侍与八虎得宠"
+        ],
+        "people": [
+          "刘瑾",
+          "明武宗"
+        ]
+      },
+      {
+        "question": "刘健、谢迁等阁臣为什么没能阻止刘瑾？",
+        "pattern": "阁臣|进谏|刘健|谢迁|李东阳",
+        "answer": "刘健、谢迁、李东阳等阁臣曾就八虎引导皇帝游乐一事进谏，但武宗更信任刘瑾等宦官。进谏失败后，刘健、谢迁去位，李东阳留任，宦官反而进一步掌握权力。",
+        "event": "阁臣进谏",
+        "macros": [
+          "阁臣进谏与宦官掌权"
+        ],
+        "people": [
+          "刘健",
+          "谢迁",
+          "李东阳",
+          "刘瑾"
+        ]
+      },
+      {
+        "question": "安化王起兵和刘瑾失势有什么关系？",
+        "pattern": "安化王|起兵|檄文|宁夏",
+        "answer": "正德五年，安化王朱寘鐇在宁夏起兵，檄文列举刘瑾罪状，使刘瑾成为众矢之的。张永奉命平叛后回朝，向武宗揭发刘瑾，直接导致刘瑾被捕。",
+        "event": "安化王起兵",
+        "macros": [
+          "安化王之变与刘瑾覆灭"
+        ],
+        "people": [
+          "安化王",
+          "张永",
+          "刘瑾"
+        ]
+      },
+      {
+        "question": "刘瑾最后是怎么死的？",
+        "pattern": "处死|被捕|覆灭|抄家",
+        "answer": "张永回朝后向武宗揭发刘瑾罪状，刘瑾随后被捕。武宗下令抄家，刘瑾被处以死刑，其专权时代结束。",
+        "event": "刘瑾被处死",
+        "macros": [
+          "安化王之变与刘瑾覆灭"
+        ],
+        "people": [
+          "刘瑾",
+          "张永",
+          "明武宗"
+        ]
+      }
+    ],
+    "ui": {
+      "mapTitle": "刘瑾生平地图",
+      "mapLegend": [
+        "推进",
+        "回程",
+        "早年",
+        "关键地"
+      ],
+      "timelineTitle": "刘瑾生平时间轴",
+      "timelineLegend": [
+        "早年",
+        "升迁",
+        "治绩",
+        "变故"
+      ],
+      "networkLegend": [
+        "师友",
+        "亲属同袍",
+        "政敌"
+      ],
+      "indexLabel": "权势指数",
+      "axisNote": "年轴：1505—1510",
+      "sourceLabel": "资料说明"
+    },
+    "quotes": [],
+    "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+    "sourceUrl": ""
+  },
+  "acts": [
+    {
+      "title": "从兴平到东宫",
+      "category": "早年",
+      "segments": [
+        {
+          "text": "明代宦官刘瑾是陕西兴平人，正德年间权倾一时。他本姓谈，后来随一位姓刘的宦官改姓。",
+          "events": [
+            "武宗即位"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.1",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.1、Rming304.2",
+          "rawFact": "明代宦官刘瑾来自兴平，本姓谈，后随一位姓刘的宦官改姓。\n刘瑾曾在东宫侍奉后来的明武宗。武宗即位后，他掌管钟鼓司。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.1",
+            "Rming304.2"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘瑾曾在东宫侍奉后来的明武宗，武宗即位后他掌管钟鼓司。武宗即位以后，刘瑾掌管钟鼓司。",
+          "events": [
+            "武宗即位"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "明武宗"
+          ],
+          "basis": "Rming304.2",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.2",
+          "rawFact": "刘瑾曾在东宫侍奉后来的明武宗。武宗即位后，他掌管钟鼓司。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.2"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘瑾和马永成、张永等八名宦官被称为八虎。咱们在关系图上找找这八个人。",
+          "events": [
+            "武宗即位"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "明武宗"
+          ],
+          "basis": "Rming304.2",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.2",
+          "rawFact": "刘瑾曾在东宫侍奉后来的明武宗。武宗即位后，他掌管钟鼓司。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.2"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "哪些大臣曾向武宗进谏？刘健、谢迁、李东阳等大臣就八名宦官引导皇帝游乐一事进谏。",
+          "events": [
+            "掌钟鼓司"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "明武宗"
+          ],
+          "basis": "Rming304.2",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.2",
+          "rawFact": "刘瑾曾在东宫侍奉后来的明武宗。武宗即位后，他掌管钟鼓司。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.2"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "正德元年十月，武宗让谁掌管司礼监？他命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "events": [
+            "掌钟鼓司"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.2",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.2",
+          "rawFact": "刘瑾曾在东宫侍奉后来的明武宗。武宗即位后，他掌管钟鼓司。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.2"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "刘瑾与马永成、张永等八名宦官受武宗宠信，时称八虎。他们常引导皇帝游乐。",
+          "events": [
+            "八虎得宠"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "马永成",
+            "张永",
+            "明武宗"
+          ],
+          "basis": "Rming304.3",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.3",
+          "rawFact": "刘瑾和马永成、张永等八名受宠的宦官被称为八虎。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "八虎得宠后，刘健、谢迁、李东阳等阁臣进谏，请武宗疏远这些宦官。朝中矛盾开始显现。",
+          "events": [
+            "阁臣进谏"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘健",
+            "谢迁",
+            "李东阳",
+            "明武宗"
+          ],
+          "basis": "Rming304.4",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.4",
+          "rawFact": "刘健、谢迁、李东阳等大臣曾就八名宦官引导皇帝游乐一事向武宗进谏。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "阁臣的进谏并未阻止宦官势力。刘瑾反而在同年十月被任命掌司礼监，权势迅速上升。",
+          "events": [
+            "刘瑾掌司礼监"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "明武宗"
+          ],
+          "basis": "Rming304.5",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.5",
+          "rawFact": "正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "掌司礼监后，刘瑾开始参与机要。马永成掌东厂，谷大用掌西厂，宦官系统全面扩张。",
+          "events": [
+            "刘瑾掌司礼监"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "马永成",
+            "谷大用"
+          ],
+          "basis": "Rming304.5",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.5",
+          "rawFact": "正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘瑾早年入宫，本姓谈，后随一位刘姓宦官改姓。他曾在东宫侍奉后来的明武宗。",
+          "events": [
+            "刘瑾掌司礼监"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.1",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.1、Rming304.2、Rming304.5",
+          "rawFact": "明代宦官刘瑾来自兴平，本姓谈，后随一位姓刘的宦官改姓。\n刘瑾曾在东宫侍奉后来的明武宗。武宗即位后，他掌管钟鼓司。\n正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.1",
+            "Rming304.2",
+            "Rming304.5"
+          ],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "title": "八虎得宠与阁臣进谏",
+      "category": "得势",
+      "segments": [
+        {
+          "text": "武宗即位后，刘瑾从东宫旧侍转为钟鼓司主管。你能指出他下一步的职务变化吗？",
+          "events": [
+            "武宗即位",
+            "掌钟鼓司"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "明武宗"
+          ],
+          "basis": "Rming304.2",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.2",
+          "rawFact": "刘瑾曾在东宫侍奉后来的明武宗。武宗即位后，他掌管钟鼓司。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.2"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘瑾和马永成、张永等八名宦官受宠，请看关系图上的这八个人。他们被合称为八虎。",
+          "events": [
+            "八虎得宠"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "马永成",
+            "张永"
+          ],
+          "basis": "Rming304.3",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.3",
+          "rawFact": "刘瑾和马永成、张永等八名受宠的宦官被称为八虎。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "八虎常引导皇帝游乐，引起内阁大臣忧虑。刘健等进谏。你能说出进谏的阁臣姓名吗？",
+          "events": [
+            "八虎得宠"
+          ],
+          "focus": "北京",
+          "people": [
+            "明武宗",
+            "刘瑾"
+          ],
+          "basis": "Rming304.4",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.4",
+          "rawFact": "刘健、谢迁、李东阳等大臣曾就八名宦官引导皇帝游乐一事向武宗进谏。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘健、谢迁、李东阳等大臣曾向武宗进谏。他们说的是八名宦官引导皇帝游乐一事。",
+          "events": [
+            "阁臣进谏"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘健",
+            "谢迁",
+            "李东阳",
+            "明武宗"
+          ],
+          "basis": "Rming304.4",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.4",
+          "rawFact": "刘健、谢迁、李东阳等大臣曾就八名宦官引导皇帝游乐一事向武宗进谏。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "进谏未获采纳，宦官势力反而继续上升。刘瑾掌司礼监。你能指出宦官掌控的侦缉机构吗？",
+          "events": [
+            "阁臣进谏"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "明武宗"
+          ],
+          "basis": "Rming304.5",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.5",
+          "rawFact": "正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "正德元年十月，东厂由谁掌管？武宗命马永成掌东厂，刘瑾掌司礼监，谷大用掌西厂。",
+          "events": [
+            "刘瑾掌司礼监"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "马永成"
+          ],
+          "basis": "Rming304.5",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.5",
+          "rawFact": "正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "正德元年十月，武宗命谷大用掌管西厂。同一道任命中，刘瑾掌司礼监，马永成掌东厂。",
+          "events": [
+            "刘瑾掌司礼监"
+          ],
+          "focus": "北京",
+          "people": [
+            "谷大用"
+          ],
+          "basis": "Rming304.5",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.5",
+          "rawFact": "正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘瑾由此接近权力中心，为排斥异己铺路。他另设内行厂。你能指出他干预官员任命的证据吗？",
+          "events": [
+            "刘瑾掌司礼监"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.6",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.6",
+          "rawFact": "刘瑾掌权期间另设内行厂。传记也记载了他干预官员任命的情况。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.6"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘健、谢迁、李东阳等大臣曾向武宗进谏。他们进谏说的是八名宦官引导皇帝游乐。",
+          "events": [
+            "刘健谢迁去位"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘健",
+            "谢迁",
+            "刘瑾"
+          ],
+          "basis": "Rming304.4",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.4",
+          "rawFact": "刘健、谢迁、李东阳等大臣曾就八名宦官引导皇帝游乐一事向武宗进谏。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘健、谢迁、李东阳等大臣曾向武宗进谏。他们进谏针对的是八名宦官引导皇帝游乐。",
+          "events": [
+            "刘健谢迁去位"
+          ],
+          "focus": "北京",
+          "people": [
+            "李东阳",
+            "刘瑾"
+          ],
+          "basis": "Rming304.4",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.4",
+          "rawFact": "刘健、谢迁、李东阳等大臣曾就八名宦官引导皇帝游乐一事向武宗进谏。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.4"
+          ],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "title": "司礼监掌印与专权",
+      "category": "专权",
+      "segments": [
+        {
+          "text": "正德元年十月，刘瑾升任司礼监掌印太监。马永成掌东厂，谷大用掌西厂，宦官势力大增。",
+          "events": [
+            "刘瑾掌司礼监"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "马永成",
+            "谷大用"
+          ],
+          "basis": "Rming304.5",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.5",
+          "rawFact": "正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂。同时，武宗还任命谷大用掌管西厂。",
+          "events": [
+            "刘瑾掌司礼监"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.5",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.5",
+          "rawFact": "正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘健、谢迁、李东阳等大臣曾向武宗进谏。他们进谏是因为八名宦官引导皇帝游乐。",
+          "events": [
+            "刘健谢迁去位"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾",
+            "刘健",
+            "谢迁",
+            "李东阳"
+          ],
+          "basis": "Rming304.4",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.4",
+          "rawFact": "刘健、谢迁、李东阳等大臣曾就八名宦官引导皇帝游乐一事向武宗进谏。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘瑾掌权期间另设内行厂，监督东厂西厂。这个机构连东厂、西厂也要受它监督，权势极大。",
+          "events": [
+            "设内行厂"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.6",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.6",
+          "rawFact": "刘瑾掌权期间另设内行厂。传记也记载了他干预官员任命的情况。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.6"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "刘瑾掌权期间另设内行厂，官员人人自危。刘瑾的权势由此达到顶峰，朝中无人敢言。",
+          "events": [
+            "设内行厂"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.6",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.6",
+          "rawFact": "刘瑾掌权期间另设内行厂。传记也记载了他干预官员任命的情况。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.6"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "正德四年，刘瑾干预官员任命。朝中许多官员依附其门下，形成势力网络，刘瑾权势更盛。",
+          "events": [
+            "干预官员任命"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.6",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.6",
+          "rawFact": "刘瑾掌权期间另设内行厂。传记也记载了他干预官员任命的情况。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.6"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "刘瑾对不顺从的官员或弹劾、或排挤。史良佐、汪循等人曾遭到弹劾，朝中正直之士多受打压。",
+          "events": [
+            "干预官员任命"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "C4",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=132918 · C4、c_personid=132918 · C5",
+          "rawFact": "交游（CBDB 节选）：史良佐（被Y彈劾）\n交游（CBDB 节选）：汪循（被Y彈劾）",
+          "evidence_ids": [
+            "C4",
+            "C5"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "王鸿儒、胡富等官员也受到刘瑾排挤或忌恨。朝中正直之士多受打压，刘瑾权势日盛。",
+          "events": [
+            "干预官员任命"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "C13",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=132918 · C13、c_personid=132918 · C14",
+          "rawFact": "交游（CBDB 节选）：王鴻儒（排擠）\n交游（CBDB 节选）：胡富（忌/惡）",
+          "evidence_ids": [
+            "C13",
+            "C14"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "刘瑾专权期间，北京朝堂风气大变。官员升迁多由宦官意志决定，正直之士受压。",
+          "events": [
+            "干预官员任命"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.6",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.6",
+          "rawFact": "刘瑾掌权期间另设内行厂。传记也记载了他干预官员任命的情况。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.6"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永揭发刘瑾，刘瑾随后被捕。",
+          "events": [
+            "安化王起兵"
+          ],
+          "focus": "宁夏",
+          "people": [
+            "刘瑾",
+            "安化王",
+            "张永"
+          ],
+          "basis": "Rming304.7",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "title": "安化王之变",
+      "category": "转折",
+      "segments": [
+        {
+          "text": "正德五年，宁夏突然传来急报。安化王朱寘鐇起兵，公开檄文直指刘瑾罪状，朝野震动。",
+          "events": [
+            "安化王起兵"
+          ],
+          "focus": "宁夏",
+          "people": [
+            "安化王",
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "正德五年安化王起兵，檄文列举了刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "events": [
+            "张永平叛"
+          ],
+          "focus": "北京",
+          "people": [
+            "明武宗",
+            "张永"
+          ],
+          "basis": "Rming304.7",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "张永回朝向武宗揭发刘瑾，刘瑾随后被捕。咱们在关系图上看看张永和武宗。",
+          "events": [
+            "张永揭发刘瑾"
+          ],
+          "focus": "北京",
+          "people": [
+            "张永",
+            "明武宗",
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘瑾此前在北京权势极盛，另设内行厂，又干预官员任命。如今，这些罪状被一一摆到御前。",
+          "events": [
+            "设内行厂",
+            "干预官员任命"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.6",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.6",
+          "rawFact": "刘瑾掌权期间另设内行厂。传记也记载了他干预官员任命的情况。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.6"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "安化王的檄文从宁夏传到北京。张永的揭发让武宗终于下令逮捕刘瑾，刘瑾权势终结。",
+          "events": [
+            "安化王起兵",
+            "张永揭发刘瑾"
+          ],
+          "focus": "北京",
+          "people": [
+            "安化王",
+            "张永",
+            "明武宗",
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "正德五年安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "events": [
+            "安化王起兵"
+          ],
+          "focus": "宁夏",
+          "people": [
+            "安化王",
+            "张永"
+          ],
+          "basis": "Rming304.7",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": [
+            "讲稿与材料逐字相同"
+          ]
+        },
+        {
+          "text": "刘瑾掌权期间，另外设立了一个内行厂。王鴻儒遭到排挤，章瑞对刘瑾心怀忌恶。",
+          "events": [
+            "干预官员任命"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.6",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要、CBDB 数据库节选",
+          "recordId": "Rming304.6、c_personid=132918 · C13、c_personid=132918 · C18",
+          "rawFact": "刘瑾掌权期间另设内行厂。传记也记载了他干预官员任命的情况。\n交游（CBDB 节选）：王鴻儒（排擠）\n交游（CBDB 节选）：章瑞（忌/惡）",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.6",
+            "C13",
+            "C18"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘瑾和马永成、张永等八名受宠宦官被称为八虎。后来安化王起兵，檄文列举刘瑾罪状。",
+          "events": [
+            "张永揭发刘瑾"
+          ],
+          "focus": "北京",
+          "people": [
+            "张永",
+            "刘瑾"
+          ],
+          "basis": "Rming304.3",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.3、Rming304.7",
+          "rawFact": "刘瑾和马永成、张永等八名受宠的宦官被称为八虎。\n正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.3",
+            "Rming304.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "正德五年安化王起兵，檄文列举刘瑾的罪状。张永回朝揭发刘瑾，刘瑾随后被捕。",
+          "events": [
+            "张永揭发刘瑾"
+          ],
+          "focus": "北京",
+          "people": [
+            "明武宗",
+            "刘瑾",
+            "张永"
+          ],
+          "basis": "Rming304.7",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "正德五年安化王起兵，檄文列举刘瑾的罪状。张永回朝向武宗揭发刘瑾，刘瑾被捕。",
+          "events": [
+            "安化王起兵",
+            "张永揭发刘瑾"
+          ],
+          "focus": "宁夏",
+          "people": [
+            "安化王",
+            "张永",
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "title": "刘瑾的覆灭",
+      "category": "结局",
+      "segments": [
+        {
+          "text": "张永从宁夏回京后，向武宗当面揭发刘瑾的罪状。刘瑾随后被捕，权势就此终结。",
+          "events": [
+            "张永揭发刘瑾"
+          ],
+          "focus": "北京",
+          "people": [
+            "张永",
+            "明武宗",
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘瑾是明代人物，生年不详。正德五年，安化王起兵，檄文列举了刘瑾的罪状。",
+          "events": [
+            "刘瑾被处死"
+          ],
+          "focus": "北京",
+          "people": [
+            "明武宗",
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要、CBDB 数据库节选",
+          "recordId": "Rming304.7、c_personid=132918 · C1",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。\n人物：劉瑾（?–1510，明）",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7",
+            "C1"
+          ],
+          "flags": []
+        },
+        {
+          "text": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾被捕。",
+          "events": [
+            "刘瑾被处死"
+          ],
+          "focus": "北京",
+          "people": [
+            "明武宗",
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。安化王起兵，檄文列刘瑾罪状。",
+          "events": [
+            "刘瑾被处死"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低"
+          ]
+        },
+        {
+          "text": "刘瑾曾在东宫侍奉武宗，后从钟鼓司升任司礼监。随着掌管司礼监，他的权势一度达到顶峰。",
+          "events": [
+            "掌钟鼓司",
+            "刘瑾掌司礼监"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.2",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.2、Rming304.5",
+          "rawFact": "刘瑾曾在东宫侍奉后来的明武宗。武宗即位后，他掌管钟鼓司。\n正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.2",
+            "Rming304.5"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "刘瑾掌权期间另设内行厂，并干预官员的任命。他还排斥异己，使朝局受到他的控制。",
+          "events": [
+            "设内行厂",
+            "干预官员任命"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.6",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.6",
+          "rawFact": "刘瑾掌权期间另设内行厂。传记也记载了他干预官员任命的情况。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.6"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘健、谢迁、李东阳等大臣曾就八名宦官引导皇帝游乐一事向武宗进谏。武宗命刘瑾掌司礼监。",
+          "events": [
+            "刘健谢迁去位"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘健",
+            "谢迁",
+            "刘瑾"
+          ],
+          "basis": "Rming304.4",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.4、Rming304.5",
+          "rawFact": "刘健、谢迁、李东阳等大臣曾就八名宦官引导皇帝游乐一事向武宗进谏。\n正德元年十月，武宗命刘瑾掌司礼监，马永成掌东厂，谷大用掌西厂。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.4",
+            "Rming304.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "安化王在宁夏起兵，檄文中列举了刘瑾的罪状。张永回朝后向武宗揭发了刘瑾的罪状。",
+          "events": [
+            "安化王起兵"
+          ],
+          "focus": "宁夏",
+          "people": [
+            "安化王",
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "刘瑾和马永成、张永等八名受宠的宦官被称为八虎。安化王起兵，檄文列刘瑾罪状。",
+          "events": [
+            "张永平叛"
+          ],
+          "focus": "宁夏",
+          "people": [
+            "张永",
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7、Rming304.3",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。\n刘瑾和马永成、张永等八名受宠的宦官被称为八虎。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7",
+            "Rming304.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。正德五年，安化王起兵，檄文列举了刘瑾的罪状。",
+          "events": [
+            "刘瑾被处死"
+          ],
+          "focus": "北京",
+          "people": [
+            "刘瑾"
+          ],
+          "basis": "Rming304.7",
+          "source": "待核实 · 《明史》卷304·劉瑾（明代宦官） · 资料摘要",
+          "recordId": "Rming304.7",
+          "rawFact": "正德五年，安化王起兵，檄文列举刘瑾的罪状。张永回朝后向武宗揭发刘瑾，刘瑾随后被捕。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304#劉瑾",
+          "evidence_ids": [
+            "Rming304.7"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低"
+          ]
+        }
+      ]
+    }
+  ],
+  "ui": {
+    "mapTitle": "刘瑾生平地图",
+    "mapLegend": [
+      "推进",
+      "回程",
+      "早年",
+      "关键地"
+    ],
+    "timelineTitle": "刘瑾生平时间轴",
+    "timelineLegend": [
+      "早年",
+      "升迁",
+      "治绩",
+      "变故"
+    ],
+    "networkLegend": [
+      "师友",
+      "亲属同袍",
+      "政敌"
+    ],
+    "indexLabel": "权势指数",
+    "axisNote": "年轴：1505—1510",
+    "sourceLabel": "资料说明"
+  }
+}
