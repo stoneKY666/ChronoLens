@@ -1,0 +1,77 @@
+{"id": "M4-001", "metric": "M4", "input": {"question": "为何连发十二道金牌？"}, "gold": {"accept": ["preset:0"]}, "gold_src": "question writer", "stratum": {"kind": "preset_original"}}
+{"id": "M4-002", "metric": "M4", "input": {"question": "朝廷为什么急着用十二道金牌把岳飞召回来？"}, "gold": {"accept": ["preset:0"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-003", "metric": "M4", "input": {"question": "皇上为啥一连下了那么多道紧急命令催他回朝？"}, "gold": {"accept": ["preset:0"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-004", "metric": "M4", "input": {"question": "当时怎么会接连传来十二道金牌，非得把人叫回来不可？"}, "gold": {"accept": ["preset:0"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-005", "metric": "M4", "input": {"question": "宋高宗为什么这么急，一道不够还连下十二道金牌？"}, "gold": {"accept": ["preset:0"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-006", "metric": "M4", "input": {"question": "为啥要用一连串金牌催岳飞班师，背后到底图什么？"}, "gold": {"accept": ["preset:0"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-007", "metric": "M4", "input": {"question": "怎么会出现连发十二道急令召回岳飞这种事？"}, "gold": {"accept": ["preset:0"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-008", "metric": "M4", "input": {"question": "“莫须有”出自哪里？"}, "gold": {"accept": ["preset:1"]}, "gold_src": "question writer", "stratum": {"kind": "preset_original"}}
+{"id": "M4-009", "metric": "M4", "input": {"question": "“莫须有”这个说法最早是从哪儿来的？"}, "gold": {"accept": ["preset:1"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-010", "metric": "M4", "input": {"question": "“莫须有”的典故出处是哪本书或哪段记载？"}, "gold": {"accept": ["preset:1"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-011", "metric": "M4", "input": {"question": "历史上“莫须有”这句话是谁先说的？"}, "gold": {"accept": ["preset:1"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-012", "metric": "M4", "input": {"question": "“莫须有”这个词的由来是什么？"}, "gold": {"accept": ["preset:1"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-013", "metric": "M4", "input": {"question": "我们常说“莫须有”，它最早见于哪份史料？"}, "gold": {"accept": ["preset:1"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-014", "metric": "M4", "input": {"question": "“莫须有”这个典故是怎么来的？"}, "gold": {"accept": ["preset:1"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-015", "metric": "M4", "input": {"question": "四次北伐去了哪里？"}, "gold": {"accept": ["preset:2"]}, "gold_src": "question writer", "stratum": {"kind": "preset_original"}}
+{"id": "M4-016", "metric": "M4", "input": {"question": "那四次北伐分别都打到哪儿了？"}, "gold": {"accept": ["preset:2"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-017", "metric": "M4", "input": {"question": "历史上四回北上征讨，军队最远到了哪些地方？"}, "gold": {"accept": ["preset:2"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-018", "metric": "M4", "input": {"question": "四次北征的进军路线都经过哪儿、最后到哪儿？"}, "gold": {"accept": ["preset:2"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-019", "metric": "M4", "input": {"question": "那四场北伐各自推进到什么地方？"}, "gold": {"accept": ["preset:2"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-020", "metric": "M4", "input": {"question": "四次北上用兵，分别都开到哪些地儿？"}, "gold": {"accept": ["preset:2"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-021", "metric": "M4", "input": {"question": "这四回往北打，最后都到过哪里？"}, "gold": {"accept": ["preset:2"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-022", "metric": "M4", "input": {"question": "《满江红》是岳飞写的吗？"}, "gold": {"accept": ["preset:3"]}, "gold_src": "question writer", "stratum": {"kind": "preset_original"}}
+{"id": "M4-023", "metric": "M4", "input": {"question": "《满江红》真的是岳飞写的吗？"}, "gold": {"accept": ["preset:3"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-024", "metric": "M4", "input": {"question": "那首《满江红》的作者到底是不是岳飞？"}, "gold": {"accept": ["preset:3"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-025", "metric": "M4", "input": {"question": "咱们常说的岳飞《满江红》，真是他本人作的吗？"}, "gold": {"accept": ["preset:3"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-026", "metric": "M4", "input": {"question": "《满江红》到底出自岳飞之手吗？"}, "gold": {"accept": ["preset:3"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-027", "metric": "M4", "input": {"question": "岳飞是不是《满江红》的真正作者？"}, "gold": {"accept": ["preset:3"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-028", "metric": "M4", "input": {"question": "这首《满江红》会不会其实不是岳飞写的？"}, "gold": {"accept": ["preset:3"]}, "gold_src": "LLM paraphrase, to be human-checked", "stratum": {"kind": "preset_paraphrase"}}
+{"id": "M4-029", "metric": "M4", "input": {"question": "岳飞是谁？"}, "gold": {"accept": ["node:person_yuefei"]}, "gold_src": "question writer", "stratum": {"kind": "person"}}
+{"id": "M4-030", "metric": "M4", "input": {"question": "宗泽是谁？"}, "gold": {"accept": ["node:person_zongze"]}, "gold_src": "question writer", "stratum": {"kind": "person"}}
+{"id": "M4-031", "metric": "M4", "input": {"question": "宗泽和岳飞是什么关系？"}, "gold": {"accept": ["node:person_zongze"]}, "gold_src": "question writer", "stratum": {"kind": "person_relation"}}
+{"id": "M4-032", "metric": "M4", "input": {"question": "岳云是谁？"}, "gold": {"accept": ["node:person_yueyun"]}, "gold_src": "question writer", "stratum": {"kind": "person"}}
+{"id": "M4-033", "metric": "M4", "input": {"question": "岳云和岳飞是什么关系？"}, "gold": {"accept": ["node:person_yueyun"]}, "gold_src": "question writer", "stratum": {"kind": "person_relation"}}
+{"id": "M4-034", "metric": "M4", "input": {"question": "张宪是谁？"}, "gold": {"accept": ["node:person_zhangxian"]}, "gold_src": "question writer", "stratum": {"kind": "person"}}
+{"id": "M4-035", "metric": "M4", "input": {"question": "张宪和岳飞是什么关系？"}, "gold": {"accept": ["node:person_zhangxian"]}, "gold_src": "question writer", "stratum": {"kind": "person_relation"}}
+{"id": "M4-036", "metric": "M4", "input": {"question": "牛皋是谁？"}, "gold": {"accept": ["node:person_niugao"]}, "gold_src": "question writer", "stratum": {"kind": "person"}}
+{"id": "M4-037", "metric": "M4", "input": {"question": "牛皋和岳飞是什么关系？"}, "gold": {"accept": ["node:person_niugao"]}, "gold_src": "question writer", "stratum": {"kind": "person_relation"}}
+{"id": "M4-038", "metric": "M4", "input": {"question": "韩世忠是谁？"}, "gold": {"accept": ["node:person_hanshizhong"]}, "gold_src": "question writer", "stratum": {"kind": "person"}}
+{"id": "M4-039", "metric": "M4", "input": {"question": "韩世忠和岳飞是什么关系？"}, "gold": {"accept": ["node:person_hanshizhong"]}, "gold_src": "question writer", "stratum": {"kind": "person_relation"}}
+{"id": "M4-040", "metric": "M4", "input": {"question": "赵构是谁？"}, "gold": {"accept": ["node:person_zhaogou"]}, "gold_src": "question writer", "stratum": {"kind": "person"}}
+{"id": "M4-041", "metric": "M4", "input": {"question": "赵构和岳飞是什么关系？"}, "gold": {"accept": ["node:person_zhaogou"]}, "gold_src": "question writer", "stratum": {"kind": "person_relation"}}
+{"id": "M4-042", "metric": "M4", "input": {"question": "秦桧是谁？"}, "gold": {"accept": ["node:person_qinhui"]}, "gold_src": "question writer", "stratum": {"kind": "person"}}
+{"id": "M4-043", "metric": "M4", "input": {"question": "秦桧和岳飞是什么关系？"}, "gold": {"accept": ["node:person_qinhui"]}, "gold_src": "question writer", "stratum": {"kind": "person_relation"}}
+{"id": "M4-044", "metric": "M4", "input": {"question": "万俟卨是谁？"}, "gold": {"accept": ["node:person_moqixie"]}, "gold_src": "question writer", "stratum": {"kind": "person"}}
+{"id": "M4-045", "metric": "M4", "input": {"question": "万俟卨和岳飞是什么关系？"}, "gold": {"accept": ["node:person_moqixie"]}, "gold_src": "question writer", "stratum": {"kind": "person_relation"}}
+{"id": "M4-046", "metric": "M4", "input": {"question": "汤阴发生过什么？"}, "gold": {"accept": ["location:loc_tangyin", "event:evt_1103_birth", "event:evt_1122_army"]}, "gold_src": "question writer", "stratum": {"kind": "place"}}
+{"id": "M4-047", "metric": "M4", "input": {"question": "汴京发生过什么？"}, "gold": {"accept": ["location:loc_kaifeng", "event:evt_1127_mentor"]}, "gold_src": "question writer", "stratum": {"kind": "place"}}
+{"id": "M4-048", "metric": "M4", "input": {"question": "建康发生过什么？"}, "gold": {"accept": ["location:loc_jiankang", "event:evt_1129_retreat", "event:evt_1130_jiankang"]}, "gold_src": "question writer", "stratum": {"kind": "place"}}
+{"id": "M4-049", "metric": "M4", "input": {"question": "鄂州发生过什么？"}, "gold": {"accept": ["location:loc_ezhou", "event:evt_1134_base", "event:evt_1135_discipline"]}, "gold_src": "question writer", "stratum": {"kind": "place"}}
+{"id": "M4-050", "metric": "M4", "input": {"question": "襄阳发生过什么？"}, "gold": {"accept": ["location:loc_xiangyang", "event:evt_1134_xiangyang"]}, "gold_src": "question writer", "stratum": {"kind": "place"}}
+{"id": "M4-051", "metric": "M4", "input": {"question": "商州发生过什么？"}, "gold": {"accept": ["location:loc_shangzhou", "event:evt_1136_shangzhou"]}, "gold_src": "question writer", "stratum": {"kind": "place"}}
+{"id": "M4-052", "metric": "M4", "input": {"question": "蔡州发生过什么？"}, "gold": {"accept": ["location:loc_caizhou", "event:evt_1136_caizhou"]}, "gold_src": "question writer", "stratum": {"kind": "place"}}
+{"id": "M4-053", "metric": "M4", "input": {"question": "郾城发生过什么？"}, "gold": {"accept": ["location:loc_yancheng", "event:evt_1140_yancheng"]}, "gold_src": "question writer", "stratum": {"kind": "place"}}
+{"id": "M4-054", "metric": "M4", "input": {"question": "朱仙镇发生过什么？"}, "gold": {"accept": ["location:loc_zhuxian", "event:evt_1140_zhuxian", "event:evt_1140_gold_plaques"]}, "gold_src": "question writer", "stratum": {"kind": "place"}}
+{"id": "M4-055", "metric": "M4", "input": {"question": "临安发生过什么？"}, "gold": {"accept": ["location:loc_linan", "event:evt_1138_peace", "event:evt_1141_dismiss", "event:evt_1142_death"]}, "gold_src": "question writer", "stratum": {"kind": "place"}}
+{"id": "M4-056", "metric": "M4", "input": {"question": "1103年发生了什么？"}, "gold": {"accept": ["event:evt_1103_birth"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-057", "metric": "M4", "input": {"question": "1122年发生了什么？"}, "gold": {"accept": ["event:evt_1122_army"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-058", "metric": "M4", "input": {"question": "1127年发生了什么？"}, "gold": {"accept": ["event:evt_1127_mentor"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-059", "metric": "M4", "input": {"question": "1129年发生了什么？"}, "gold": {"accept": ["event:evt_1129_retreat"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-060", "metric": "M4", "input": {"question": "1130年发生了什么？"}, "gold": {"accept": ["event:evt_1130_jiankang"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-061", "metric": "M4", "input": {"question": "1134年发生了什么？"}, "gold": {"accept": ["event:evt_1134_base", "event:evt_1134_xiangyang"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-062", "metric": "M4", "input": {"question": "1135年发生了什么？"}, "gold": {"accept": ["event:evt_1135_discipline"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-063", "metric": "M4", "input": {"question": "1136年发生了什么？"}, "gold": {"accept": ["event:evt_1136_shangzhou", "event:evt_1136_caizhou"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-064", "metric": "M4", "input": {"question": "1138年发生了什么？"}, "gold": {"accept": ["event:evt_1138_peace"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-065", "metric": "M4", "input": {"question": "1140年发生了什么？"}, "gold": {"accept": ["event:evt_1140_yancheng", "event:evt_1140_zhuxian", "event:evt_1140_gold_plaques"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-066", "metric": "M4", "input": {"question": "1141年发生了什么？"}, "gold": {"accept": ["event:evt_1141_dismiss"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-067", "metric": "M4", "input": {"question": "1142年发生了什么？"}, "gold": {"accept": ["event:evt_1142_death"]}, "gold_src": "question writer", "stratum": {"kind": "year"}}
+{"id": "M4-068", "metric": "M4", "input": {"question": "李白是谁？"}, "gold": {"accept": ["none"]}, "gold_src": "question writer", "stratum": {"kind": "out_of_scope"}}
+{"id": "M4-069", "metric": "M4", "input": {"question": "唐朝为什么会灭亡？"}, "gold": {"accept": ["none"]}, "gold_src": "question writer", "stratum": {"kind": "out_of_scope"}}
+{"id": "M4-070", "metric": "M4", "input": {"question": "长安城有多少人口？"}, "gold": {"accept": ["none"]}, "gold_src": "question writer", "stratum": {"kind": "out_of_scope"}}
+{"id": "M4-071", "metric": "M4", "input": {"question": "郑和下西洋去了哪里？"}, "gold": {"accept": ["none"]}, "gold_src": "question writer", "stratum": {"kind": "out_of_scope"}}
+{"id": "M4-072", "metric": "M4", "input": {"question": "王安石变法是怎么回事？"}, "gold": {"accept": ["none"]}, "gold_src": "question writer", "stratum": {"kind": "out_of_scope"}}
+{"id": "M4-073", "metric": "M4", "input": {"question": "为什么要学历史？"}, "gold": {"accept": ["none"]}, "gold_src": "question writer", "stratum": {"kind": "out_of_scope"}}
+{"id": "M4-074", "metric": "M4", "input": {"question": "成吉思汗打到了哪里？"}, "gold": {"accept": ["none"]}, "gold_src": "question writer", "stratum": {"kind": "out_of_scope"}}
+{"id": "M4-075", "metric": "M4", "input": {"question": "清朝是哪一年灭亡的？"}, "gold": {"accept": ["none"]}, "gold_src": "question writer", "stratum": {"kind": "out_of_scope"}}
+{"id": "M4-076", "metric": "M4", "input": {"question": "苏轼写过哪些词？"}, "gold": {"accept": ["none"]}, "gold_src": "question writer", "stratum": {"kind": "out_of_scope"}}
+{"id": "M4-077", "metric": "M4", "input": {"question": "诸葛亮北伐成功了吗？"}, "gold": {"accept": ["none"]}, "gold_src": "question writer", "stratum": {"kind": "out_of_scope"}}

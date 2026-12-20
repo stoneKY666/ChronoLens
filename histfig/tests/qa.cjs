@@ -46,7 +46,7 @@ for (const folder of ['histfig', 'chronolens-kokoro']) {
 
   // Execute the template against the repository's original M4 gold labels, without modifying eval outputs.
   const lesson = JSON.parse(fs.readFileSync(path.join(root, 'chronolens-kokoro/assets/course/lesson.json')));
-  const items = fs.readFileSync(path.join(root, 'eval/题库.jsonl'), 'utf8').trim().split(/\r?\n/)
+  const items = fs.readFileSync(path.join(root, 'histfig/tests/fixtures/m4_qa.jsonl'), 'utf8').trim().split(/\r?\n/)
     .map(JSON.parse).filter(it => it.metric === 'M4');
   const nodes = lesson.socialNetwork.nodes;
   const locations = lesson.locations;

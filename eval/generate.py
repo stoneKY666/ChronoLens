@@ -1,6 +1,6 @@
 """生成被测课件：把 tasks.json 里每个任务的 prompt 发给 histfig 网站服务，保存 lesson.json 与 job.json。
 
-    HISTFIG_SERVER=https://<服务地址> python eval/histfig/generate.py [--only p01,t03]
+    HISTFIG_SERVER=https://<服务地址> python eval/generate.py [--only p01,t03]
 
 服务接口见 system/server.py：POST /api/generate {"prompt": ...} → job；GET /api/jobs/<id> 轮询；
 GET /lessons/<id>/lesson.json 取课件。耗时写入 lessons/timing.csv。已存在的课件不会重新生成（加 --force 重做）。

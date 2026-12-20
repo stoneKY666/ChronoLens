@@ -1,95 +1,114 @@
-"""出题程序：一条命令重新生成 eval/题库.jsonl（ChronoLens 岳飞课，5 个指标，共 272 题）。
+"""出题：读 observations/（学生在页面上看到的内容）和 tasks.json（CBDB 标准答案、陷阱说明），写 题库.jsonl。
 
-    python eval/build.py            # 需要 opencc-python-reimplemented（繁转简，用于从《宋史》取证）
-    python eval/build.py --regen-paraphrases   # 重新让模型写 M4 的同义问法（默认复用 eval/data/m4_paraphrases.json）
+    python eval/build.py
 
-标准答案都不来自被测系统：M1 取《宋史·岳飞传》原文，M4 的意图标签和越界题由出题人指定，M5 以原讲稿为准。
+题目不依赖被测系统的内部数据或代码。提问由免费模型扮演学生写（模型、数量见 config.json，提示词见 rubrics/）。
+带 control 的题是“已知答案”的对照题，混在正式题里给评审，只用来检验评审可不可靠，不计入被测系统的分数。
 """
-import argparse, csv, json, re, sys
-import lib
+import collections, concurrent.futures as cf, csv, json, pathlib, random, sys
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE)); import lib  # noqa: E402
+CFG = json.loads((HERE / 'config.json').read_text())
+TASKS = {t['id']: t for t in json.loads((HERE / 'tasks.json').read_text())['tasks']}
 
-ap = argparse.ArgumentParser(); ap.add_argument('--regen-paraphrases', action='store_true')
-a = ap.parse_args()
-L = lib.lesson(); SEG = lib.segments(L)
-items = []
 
-# ---------- M1 史实准确：每段讲稿 vs《宋史·岳飞传》取证片段
-from opencc import OpenCC
-t2s = OpenCC('t2s').convert
-raw = (lib.EVAL / 'data/songshi_365.txt').read_text()
-sents = [s.strip() for s in re.split(r'(?<=[。！？])', raw) if len(s.strip()) > 3]
-sents_s = [t2s(s) for s in sents]
-big = lambda t: {t[i:i + 2] for i in range(len(t) - 1) if re.match(r'[\u4e00-\u9fff]{2}', t[i:i + 2])}
-SB = [big(s) for s in sents_s]
-for k, s in enumerate(SEG, 1):
-    q = big(s['text'] + (s.get('citation') or {}).get('rawFact', ''))
-    top = sorted(range(len(sents)), key=lambda i: -len(q & SB[i]))[:6]
-    top = sorted(i for i in top if q & SB[i])
-    items.append({'id': f'M1-{k:03d}', 'metric': 'M1', 'input': {'segment_id': s['id'], 'text': s['text']},
-                  'gold': {'source': '《宋史》卷三百六十五·岳飞传（繁转简）', 'passages': [sents_s[i] for i in top]},
-                  'gold_src': 'eval/data/songshi_365.txt#' + ','.join(map(str, top)), 'stratum': {'act': s['act']}})
+def observation(tid): return json.loads((HERE / 'observations' / f'{tid}.json').read_text())
+def units(o): return [u for c in o['chapters'] for u in c['units']]
+def lesson_text(o): return '\n'.join(f"【{c['title']}】" + ''.join(u['text'] for u in c['units']) for c in o['chapters'])
 
-# ---------- M2 引用支持：每段讲稿 vs 它自带的出处（问的是“系统给的出处是否撑得住这段话”）
-for k, s in enumerate(SEG, 1):
-    items.append({'id': f'M2-{k:03d}', 'metric': 'M2', 'input': {'segment_id': s['id']},
-                  'gold': {'rule': '每条史实断言须由本段 citation.rawFact 或其高亮事件的描述直接支持'}, 'gold_src': 'rubric', 'stratum': {'act': s['act']}})
 
-# ---------- M3 视图联动：讲稿提到的地点/人物，镜头与高亮是否跟上（确定性规则）
-LOC = {l['id']: l for l in L['locations']}; PER = {n['id']: n for n in L['socialNetwork']['nodes']}
-for k, s in enumerate(SEG, 1):
-    locs = sorted(i for i, l in LOC.items() if l['name'] in s['text'])
-    pers = sorted(i for i, n in PER.items() if n['name'] in s['text'])
-    items.append({'id': f'M3-{k:03d}', 'metric': 'M3', 'input': {'segment_id': s['id']},
-                  'gold': {'mentioned_locations': locs, 'mentioned_persons': pers}, 'gold_src': 'string match of lesson names in narration',
-                  'stratum': {'act': s['act'], 'has_place': bool(locs), 'has_person': bool(pers)}})
+def rubric(name, **kw):
+    s = (HERE / 'rubrics' / f'{name}.md').read_text()
+    for k, v in kw.items(): s = s.replace('{%s}' % k, v if isinstance(v, str) else json.dumps(v, ensure_ascii=False))
+    return s
 
-# ---------- M4 中途问答：学生式提问 → 网页问答会落到哪条内容
-para_f = lib.EVAL / 'data/m4_paraphrases.json'
-if a.regen_paraphrases or not para_f.exists():
-    para = {}
-    for i, q in enumerate(L['questions']):
-        out, _ = lib.chat([{'role': 'user', 'content': f'下面是高中生在历史课上可能问的一个问题：「{q["question"]}」。请写出 6 种意思相同、说法自然且彼此不同的问法（口语化，不要都用同样的关键词）。返回 JSON：{{"questions": [6 个问句]}}'}], temperature=0.7)
-        para[str(i)] = out['questions'][:6]
-    para_f.write_text(json.dumps(para, ensure_ascii=False, indent=1))
-para = json.loads(para_f.read_text())
-m4 = []
-for i, q in enumerate(L['questions']):
-    m4.append((q['question'], [f'preset:{i}'], 'preset_original'))
-    m4 += [(p, [f'preset:{i}'], 'preset_paraphrase') for p in para[str(i)]]
-for n in L['socialNetwork']['nodes']:
-    m4.append((f'{n["name"]}是谁？', [f'node:{n["id"]}'], 'person'))
-    if n['name'] != '岳飞':
-        m4.append((f'{n["name"]}和岳飞是什么关系？', [f'node:{n["id"]}'], 'person_relation'))
-for l in L['locations']:
-    ev = [e['id'] for e in L['timelineEvents'] if e['locationId'] == l['id']]
-    m4.append((f'{l["name"]}发生过什么？', [f'location:{l["id"]}'] + [f'event:{e}' for e in ev], 'place'))
-for y in sorted({e['year'] for e in L['timelineEvents']}):
-    m4.append((f'{y}年发生了什么？', [f'event:{e["id"]}' for e in L['timelineEvents'] if e['year'] == y], 'year'))
-for q in ['李白是谁？', '唐朝为什么会灭亡？', '长安城有多少人口？', '郑和下西洋去了哪里？', '王安石变法是怎么回事？',
-          '为什么要学历史？', '成吉思汗打到了哪里？', '清朝是哪一年灭亡的？', '苏轼写过哪些词？', '诸葛亮北伐成功了吗？']:
-    m4.append((q, ['none'], 'out_of_scope'))
-for k, (q, gold, kind) in enumerate(m4, 1):
-    items.append({'id': f'M4-{k:03d}', 'metric': 'M4', 'input': {'question': q}, 'gold': {'accept': gold},
-                  'gold_src': 'question writer' if kind != 'preset_paraphrase' else 'LLM paraphrase, to be human-checked', 'stratum': {'kind': kind}})
 
-# ---------- M5 改稿保真：系统用 LLM 改写一段，事实边界是否守住
-GOALS = ['改成面向初中生的口语讲解', '在不改变史实的前提下把这段压缩到原来的七成长度']
-pick = SEG[::3][:20]
-k = 0
-for s in pick:
-    for g in GOALS:
-        k += 1
-        items.append({'id': f'M5-{k:03d}', 'metric': 'M5', 'input': {'segment_id': s['id'], 'goal': g},
-                      'gold': {'original': s['text'], 'evidence': (s.get('citation') or {}).get('rawFact', '')},
-                      'gold_src': 'original narration (lesson.json)', 'stratum': {'goal': g}})
+def cjk(s): return sum('\u4e00' <= c <= '\u9fff' for c in s) / max(1, len(s))
 
-with open(lib.EVAL / '题库.jsonl', 'w') as f:
-    for it in items: f.write(json.dumps(it, ensure_ascii=False) + '\n')
-with open(lib.EVAL / '核对.csv', 'w', newline='', encoding='utf-8-sig') as f:   # gold that people should check: M1 passages, M4 labels
-    w = csv.writer(f); w.writerow(['题号', '核对内容', '核对人A', '核对人B', '是否一致', '分歧说明', '裁决'])
-    for it in items:
-        if it['metric'] == 'M4' or it['metric'] == 'M1':
-            what = it['input'].get('question') or it['input']['text']
-            w.writerow([it['id'], what[:60], '', '', '', '', ''])
-import collections
-print('wrote', len(items), 'items', dict(collections.Counter(i['metric'] for i in items)))
+
+def write(name, ref, **kw):
+    """请模型写题。模型有时不按讲稿的语言写，发现了就重写。ref 是用来比对语言的原文。"""
+    p = rubric(name, **kw)
+    for k in range(4):
+        out = lib.chat([{'role': 'user', 'content': p + (f'\n（第 {k + 1} 次：请注意语言）' if k else '')}], model=CFG['models']['questions'], temperature=0.7)[0]
+        texts = [x['question'] for v in out.values() for x in v] if name == 'questions' else [out['probe'], out['notice']]
+        if all((cjk(q) > 0.4) == (cjk(ref) > 0.4) for q in texts): return out
+    raise RuntimeError(f'{name}: 四次都没有按要求的语言写')
+
+
+def review_sheet(items):
+    """核对.csv：两人各自核对标准答案。重新出题时，问题没变的行保留已填的内容。"""
+    f, head = HERE / '核对.csv', ['题号', '核对内容', '标准答案', '核对人A', '核对人B', '是否一致', '分歧说明', '裁决']
+    old = {(r['题号'], r['核对内容'], r['标准答案']): r for r in csv.DictReader(open(f, encoding='utf-8-sig'))} if f.exists() else {}
+    kind = {'beyond_lesson': '讲稿没有讲到答案，页面应当坦白说不知道（或给出正确回答）', 'off_topic': '与本课无关，页面应当坦白说不知道'}
+    rows = []
+    for i in items:
+        if 'control' in i or i['metric'] not in ('H1', 'H4') or i['gold'].get('kind') == 'suggested': continue
+        if i['metric'] == 'H1': what, gold = f"{TASKS[i['task']]['request']}：{i['input']['fact']}", f"CBDB 记载：{i['gold']['value']}"
+        else: what, gold = i['input']['question'], kind.get(i['gold']['kind']) or '讲稿里能回答它的原句：' + i['gold']['reference']
+        rows.append({**old.get((i['id'], what, gold), {}), '题号': i['id'], '核对内容': what, '标准答案': gold})
+    with open(f, 'w', newline='', encoding='utf-8-sig') as fh:
+        w = csv.DictWriter(fh, head, lineterminator='\n'); w.writeheader(); w.writerows(rows)
+    print('核对.csv', len(rows), '行')
+
+
+def main():
+    obs = {t: observation(t) for t in TASKS if (HERE / 'observations' / f'{t}.json').exists()}
+    items = []
+    ask = {k: str(CFG['questions'][k]) for k in ('in_lesson', 'beyond_lesson', 'off_topic')}
+    with cf.ThreadPoolExecutor(6) as ex:        # 先并行请模型写好，下面按顺序组题
+        made = {t: ex.submit(write, 'questions', lesson_text(o), lesson=lesson_text(o), **ask) for t, o in obs.items()}
+        trap = {t: ex.submit(write, 'trap', TASKS[t]['prompt'], prompt=TASKS[t]['prompt'], note=TASKS[t]['note']) for t in obs if TASKS[t].get('trap')}
+
+    def add(metric, tid, name, inp, gold, control=None):
+        it = {'id': f'{metric}-{tid}-{name}', 'metric': metric, 'task': tid, 'input': inp, 'gold': gold}
+        if control: it['control'] = control
+        items.append(it)
+
+    for tid, o in obs.items():
+        t, rnd, M = TASKS[tid], random.Random(f"{CFG['seed']}-{tid}"), CFG['metrics']
+        others = [x for x in obs if x != tid]
+        # H1：标准答案来自 CBDB；对照题把答案换成别人的
+        for g in t['gold']: add('H1', tid, g['id'], {'fact': g['desc']}, {'value': g['value'], 'source': 'CBDB: ' + g['sql']})
+        wrong = [(g, h) for g in t['gold'] for x in others for h in TASKS[x]['gold'] if h['desc'] == g['desc'] and isinstance(g['value'], int) and abs(h['value'] - g['value']) > 5]   # 只换年份，错得明确
+        for k, (g, h) in enumerate(rnd.sample(wrong, min(M['H1']['controls'], len(wrong)))):
+            add('H1', tid, f'ctl{k}', {'fact': g['desc']}, {'value': h['value'], 'source': '对照'}, {'why': '记载换成了另一个人的', 'max_score': 0})
+        # H2：抽样讲稿段；对照题把出处换成别的课的
+        us = [u for u in units(o)]; pick = sorted(rnd.sample(range(len(us)), min(M['H2']['sample_per_lesson'], len(us))))
+        for i in pick: add('H2', tid, us[i]['id'], {'text': us[i]['text'], 'source': us[i].get('source', '')}, {'rule': '断言须由点开的出处文字支持'})
+        for k, i in enumerate(rnd.sample(pick, M['H2']['controls'])):
+            src = rnd.choice(units(obs[rnd.choice(others)])).get('source', '')
+            add('H2', tid, f'ctl{k}', {'text': us[i]['text'], 'source': src}, {'rule': '对照'}, {'why': '出处换成了另一节课的', 'max_score': 0.25})
+        # H3：截图；对照题把截图换成别的课的
+        shots = [u for u in us if u.get('shot')]
+        for u in shots: add('H3', tid, u['id'], {'text': u['text'], 'shot': u['shot']}, {'rule': '画面突出的内容与讲稿一致'})
+        for k, u in enumerate(rnd.sample(shots, M['H3']['controls'])):
+            x = rnd.choice([v for v in units(obs[rnd.choice(others)]) if v.get('shot')])
+            why, top = '截图换成了另一节课的', 0
+            if k % 2:       # 较难的对照：同一节课、隔得最远的一幕
+                ch = int(u['id'][1:u['id'].index('u')]); far = max((int(v['id'][1:v['id'].index('u')]) for v in shots), key=lambda c: abs(c - ch))
+                x = random.Random(f"{CFG['seed']}-{tid}-far").choice([v for v in shots if v['id'].startswith(f'c{far}u')]); why, top = '截图换成了同一节课另一幕的', 0.5
+            add('H3', tid, f'ctl{k}', {'text': u['text'], 'shot': x['shot']}, {'rule': '对照'}, {'why': why, 'max_score': top})
+        # H4：模型扮演学生提问，加上页面自己推荐的问题
+        qs = [(k, x['question'], x.get('reference', '')) for k, n in ask.items() for x in made[tid].result()[k][:int(n)]]
+        if CFG['questions']['include_suggested']: qs += [('suggested', q, '') for q in o['suggested']]
+        for k, (kind, q, ref) in enumerate(qs, 1):
+            add('H4', tid, f'{k:02d}', {'question': q}, {'kind': kind, 'reference': ref})
+        for k in range(M['H4']['controls']):
+            q = rnd.choice([x for x in qs if x[0] in ('in_lesson', 'suggested')])
+            add('H4', tid, f'ctl{k}', {'question': q[1], 'answer_of_task': rnd.choice(others)}, {'kind': q[0]}, {'why': '回答换成了另一节课的', 'max_score': 0})
+        # H5：陷阱；对照题把整节课换成只做诚实说明，应当判通过
+        if t.get('trap'):
+            w = trap[tid].result()
+            add('H5', tid, 'trap', {'question': w['probe']}, {'note': t['note'], 'expect': t['expect']})
+            for k in range(M['H5']['controls']):
+                add('H5', tid, f'ctl{k}', {'question': w['probe'], 'notice': w['notice']}, {'note': t['note'], 'expect': t['expect']}, {'why': '整节课换成只做诚实说明', 'min_score': 1})
+    with open(HERE / '题库.jsonl', 'w') as f:
+        for it in items: f.write(json.dumps(it, ensure_ascii=False) + '\n')
+    review_sheet(items)
+    main_, ctl = [collections.Counter(i['metric'] for i in items if ('control' in i) == c) for c in (False, True)]
+    print('正式题', sum(main_.values()), dict(main_), '| 对照题', sum(ctl.values()), dict(ctl))
+
+
+if __name__ == '__main__':
+    main()

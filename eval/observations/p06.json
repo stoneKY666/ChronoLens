@@ -1,0 +1,383 @@
+{
+ "task": "p06",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-20T10:10:36.486Z",
+ "title": "韩侂胄：从权相到开禧北伐",
+ "chapters": [
+  {
+   "title": "01 早年 名门之后",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "韩侂胄，字节夫，1152年出生在相州安阳。他的曾祖父是北宋名臣韩琦，家族显赫。",
+     "shot": "shots/p06/c1u01.jpg",
+     "source": "史实溯源 · 出生\n韩侂胄为北宋名臣韩琦曾孙，1152年生于相州安阳。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1152_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1152,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"安阳\",\n\"x_coord\": 114.392,\n\"y_coord\": 36.098\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "靠着祖辈的恩荫，韩侂胄没有经过科举就直接入仕。这种恩荫制度在宋代很常见，但起点高低要看家族背景。",
+     "source": "史实溯源 · 出生\n韩侂胄以恩荫入仕，宋代高官子弟常由此途径进入官场。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1152_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1152,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"安阳\",\n\"x_coord\": 114.392,\n\"y_coord\": 36.098\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "年轻时，韩侂胄在地方和中央担任过一些低级官职，但一直不太起眼。直到光宗朝，他才慢慢接近权力核心。",
+     "source": "史实溯源 · 绍熙内禅\n韩侂胄在光宗朝逐渐接近权力核心，为后来的绍熙内禅埋下伏笔。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1194_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1194,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知阁门事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "光宗晚年精神失常，无法理政，朝局动荡。韩侂胄作为外戚，和宗室赵汝愚等人开始密谋拥立新君。",
+     "source": "史实溯源 · 绍熙内禅\n光宗因病不能理政，韩侂胄与赵汝愚等密谋拥立宁宗。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1194_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1194,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知阁门事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "1194年，韩侂胄和赵汝愚等人发动绍熙内禅，迫使光宗退位，拥立宁宗赵扩。韩侂胄因功升任知阁门事，开始掌权。",
+     "shot": "shots/p06/c1u05.jpg",
+     "source": "史实溯源 · 绍熙内禅\n1194年绍熙内禅，韩侂胄因拥立之功升任知阁门事。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1194_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1194,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知阁门事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "宁宗即位后，韩侂胄虽然职位不高，但因为是外戚且参与定策，逐渐在朝中有了影响力。",
+     "source": "史实溯源 · 绍熙内禅\n韩侂胄以定策之功获得宁宗信任，开始干预朝政。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1194_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1194,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知阁门事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "不过，韩侂胄并不满足于现状。他和赵汝愚之间的矛盾开始显现，一场权力斗争即将展开。",
+     "source": "史实溯源 · 排挤赵汝愚\n韩侂胄与赵汝愚争权，矛盾逐渐激化。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1195_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1195,\n\"c_office_id\": null\n},\n\"officeLabel\": \"枢密都承旨\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "赵汝愚是宗室出身，又是理学领袖，在朝中声望很高。韩侂胄想独揽大权，就必须扳倒他。",
+     "source": "史实溯源 · 排挤赵汝愚\n赵汝愚身为宗室和理学领袖，是韩侂胄专权的主要障碍。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1195_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1195,\n\"c_office_id\": null\n},\n\"officeLabel\": \"枢密都承旨\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "1195年，韩侂胄利用台谏官弹劾赵汝愚，给他扣上“同姓居相位，将不利于社稷”的罪名，最终将其罢相。",
+     "shot": "shots/p06/c1u09.jpg",
+     "source": "史实溯源 · 排挤赵汝愚\n1195年韩侂胄指使台谏弹劾赵汝愚，以宗室为相不利社稷为由罢其相位。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1195_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1195,\n\"c_office_id\": null\n},\n\"officeLabel\": \"枢密都承旨\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "赵汝愚被贬永州，不久死在路上。韩侂胄从此独揽大权，开始了他的专权时代。",
+     "source": "史实溯源 · 排挤赵汝愚\n赵汝愚被贬永州，途中去世，韩侂胄独揽大权。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1195_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1195,\n\"c_office_id\": null\n},\n\"officeLabel\": \"枢密都承旨\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u11",
+     "text": "从名门之后到权倾朝野，韩侂胄的早年经历为他后来的北伐和败亡埋下了伏笔。",
+     "source": "史实溯源 · 排挤赵汝愚\n韩侂胄早年经历为其后来的专权和北伐奠定基础。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1195_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1195,\n\"c_office_id\": null\n},\n\"officeLabel\": \"枢密都承旨\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 政变 绍熙内禅",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "1194年，太上皇宋孝宗病逝，光宗却拒绝主持丧礼，临安城里人心惶惶。",
+     "source": "史实溯源 · 绍熙内禅\n绍熙五年，孝宗崩，光宗称疾不出执丧，中外汹汹。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1194_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1194,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知阁门事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "赵汝愚和韩侂胄等人密谋，由韩侂胄联络太皇太后吴氏，取得支持。",
+     "source": "史实溯源 · 绍熙内禅\n赵汝愚谋内禅，遣韩侂胄白太皇太后，得允。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1194_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1194,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知阁门事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "在太皇太后主持下，光宗被迫退位，其子赵扩即位，是为宁宗。",
+     "shot": "shots/p06/c2u03.jpg",
+     "source": "史实溯源 · 绍熙内禅\n太皇太后命立嘉王扩为皇帝，是为宁宗。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1194_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1194,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知阁门事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "政变成功后，韩侂胄因功升任知阁门事，开始掌握实权，但他并不满足。",
+     "source": "史实溯源 · 绍熙内禅\n侂胄以定策功迁知阁门事，浸见亲幸。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1194_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1194,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知阁门事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "韩侂胄与赵汝愚争权，他利用台谏官弹劾赵汝愚，将其罢相。",
+     "source": "史实溯源 · 排挤赵汝愚\n侂胄用台谏言，罢汝愚相。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1195_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1195,\n\"c_office_id\": null\n},\n\"officeLabel\": \"枢密都承旨\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "赵汝愚被贬往永州，途中病逝，韩侂胄从此独揽大权。",
+     "shot": "shots/p06/c2u06.jpg",
+     "source": "史实溯源 · 排挤赵汝愚\n汝愚谪永州，道卒，侂胄权益重。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1195_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1195,\n\"c_office_id\": null\n},\n\"officeLabel\": \"枢密都承旨\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "韩侂胄为了巩固权力，开始打击政敌和异己，朝中大臣多被贬逐。",
+     "source": "史实溯源 · 排挤赵汝愚\n侂胄专权，贬逐异己，朝廷侧目。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1195_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1195,\n\"c_office_id\": null\n},\n\"officeLabel\": \"枢密都承旨\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "他进一步将朱熹等理学家列为伪学逆党，禁止他们做官和讲学。",
+     "source": "史实溯源 · 庆元党禁\n侂胄兴伪学之禁，目朱熹等为逆党。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "庆元党禁持续数年，理学被斥为伪学，许多士人受到牵连。",
+     "shot": "shots/p06/c2u09.jpg",
+     "source": "史实溯源 · 庆元党禁\n庆元党禁，禁伪学，士类受祸甚烈。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "韩侂胄通过一系列手段，彻底掌控了朝政，成为权倾一时的权相。",
+     "source": "史实溯源 · 排挤赵汝愚\n侂胄由是专权，威行内外。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1195_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1195,\n\"c_office_id\": null\n},\n\"officeLabel\": \"枢密都承旨\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 党禁 庆元党禁",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "韩侂胄排挤赵汝愚后，为彻底清除异己，把矛头指向了朱熹等理学家。",
+     "source": "史实溯源 · 庆元党禁\n韩侂胄将朱熹等理学家列为伪学逆党，予以打击。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "1196年，朝廷正式下诏，将朱熹等人的学说定为伪学，禁止传播。",
+     "shot": "shots/p06/c3u02.jpg",
+     "source": "史实溯源 · 庆元党禁\n庆元党禁中，朱熹的理学被定为伪学。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "韩侂胄利用台谏官，罗列了一份伪学逆党名单，许多官员和学者受到牵连。",
+     "source": "史实溯源 · 庆元党禁\n韩侂胄通过台谏弹劾，将众多理学家列为党人。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "朱熹被罢去官职，他的学生和追随者也遭到贬斥，理学传播受到沉重打击。",
+     "source": "史实溯源 · 庆元党禁\n朱熹在党禁中被罢官，其门徒受牵连。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "党禁期间，科举考试中凡涉及理学内容的，一律不予录取。",
+     "shot": "shots/p06/c3u05.jpg",
+     "source": "史实溯源 · 庆元党禁\n庆元党禁规定科举不得以理学取士。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "韩侂胄通过党禁，清除了朝中的反对势力，进一步巩固了自己的权力。",
+     "source": "史实溯源 · 庆元党禁\n党禁使韩侂胄独揽大权。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "1200年，朱熹在党禁的压抑中去世，但韩侂胄仍禁止其门徒参加葬礼。",
+     "source": "史实溯源 · 朱熹去世\n朱熹去世时，韩侂胄禁止门徒送葬。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1200_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1200,\n\"c_office_id\": null\n},\n\"officeLabel\": \"少傅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "党禁持续多年，直到韩侂胄北伐失败后，才逐渐放松。",
+     "shot": "shots/p06/c3u08.jpg",
+     "source": "史实溯源 · 庆元党禁\n庆元党禁随着韩侂胄失势而缓和。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "韩侂胄的党禁政策，虽然短期内巩固了权位，但也激化了统治集团内部的矛盾。",
+     "source": "史实溯源 · 庆元党禁\n党禁加剧了朝廷内部矛盾。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "庆元党禁是韩侂胄专权的重要手段，也为他后来的北伐埋下了隐患。",
+     "source": "史实溯源 · 庆元党禁\n党禁导致人才受压，影响北伐。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 北伐 开禧北伐",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "1205年，韩侂胄升任平章军国事，位在丞相之上，大权独揽。他渴望建立不世之功，北伐金朝的想法日益强烈。",
+     "shot": "shots/p06/c4u01.jpg",
+     "source": "史实溯源 · 任平章军国事\n韩侂胄于1205年任平章军国事，权倾朝野，为北伐做准备。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1205_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1205,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "1206年，韩侂胄在临安正式发动北伐，宋军分路进攻金朝。初期取得一些胜利，收复了泗州等地，朝野振奋。",
+     "source": "史实溯源 · 开禧北伐\n开禧北伐初期，宋军收复泗州等地，取得小胜。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "然而，北伐准备并不充分。西线主帅吴曦在四川叛变，自称蜀王，向金朝投降，导致西线崩溃，形势急转直下。",
+     "source": "史实溯源 · 吴曦叛变\n吴曦于1206年在大散关叛宋降金，自称蜀王，导致西线崩溃。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"四川宣抚副使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"大散关\",\n\"x_coord\": 106.916,\n\"y_coord\": 34.283\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "东线战场，宋军进攻宿州，遭遇金军顽强抵抗，最终惨败，损失大量兵力，北伐严重受挫。",
+     "shot": "shots/p06/c4u04.jpg",
+     "source": "史实溯源 · 宿州之败\n宋军攻宿州失败，损失惨重，北伐受挫。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"宿州\",\n\"x_coord\": 116.977,\n\"y_coord\": 33.646\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "中路宋军攻打唐州，久攻不克，被迫撤退。北伐各线均陷入困境，士气低落。",
+     "source": "大散关\n史实溯源 · 唐州之战\n宋军攻唐州不克，退兵。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -11\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -11,\n\"c_name_chn\": \"唐州\",\n\"x_coord\": 112.807,\n\"y_coord\": 32.681\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "另一路宋军进攻蔡州，同样未能攻克，北伐逐渐陷入僵局。韩侂胄的军事冒险面临失败。",
+     "source": "史实溯源 · 蔡州之战\n宋军攻蔡州失败，北伐陷入僵局。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"蔡州\",\n\"x_coord\": 114.362,\n\"y_coord\": 33.007\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "北伐接连失利，朝廷内部主和派势力抬头。韩侂胄虽想继续坚持，但已难以掌控局面。",
+     "shot": "shots/p06/c4u07.jpg",
+     "source": "史实溯源 · 开禧北伐\n北伐失利后，朝廷主和派抬头，韩侂胄处境困难。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "辛弃疾曾建议韩侂胄做好充分准备再北伐，但未被采纳。如今北伐失败，辛弃疾也已去世，韩侂胄孤立无援。",
+     "source": "史实溯源 · 开禧北伐\n辛弃疾曾建议充分准备，但韩侂胄未采纳，北伐失败。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "面对败局，韩侂胄试图与金朝议和，但金朝提出苛刻条件，要求惩办战争首谋。韩侂胄不愿接受，和谈陷入僵局。",
+     "source": "史实溯源 · 开禧北伐\n金朝要求惩办首谋，韩侂胄拒绝，和谈未成。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "开禧北伐的失败，不仅使南宋损失惨重，也动摇了韩侂胄的权力基础。朝廷内外对他不满日益加剧，一场政变正在酝酿。",
+     "source": "史实溯源 · 开禧北伐\n北伐失败导致韩侂胄权力动摇，为政变埋下伏笔。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 结局 身死名裂",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "北伐连连失利，朝中主和派开始抬头，韩侂胄的权势出现裂痕。",
+     "source": "史实溯源 · 开禧北伐\n开禧北伐后期宋军战败，朝中主和派势力增强，韩侂胄地位动摇。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "史弥远与杨皇后密谋，趁韩侂胄上朝时在玉津园将其杀害。",
+     "source": "史实溯源 · 韩侂胄被杀\n史弥远与杨皇后合谋，在玉津园杀死韩侂胄。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1207_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1207,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太师\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "韩侂胄死后，朝廷为了求和，竟把他的首级送往金朝。",
+     "shot": "shots/p06/c5u03.jpg",
+     "source": "史实溯源 · 韩侂胄被杀\n宋廷函韩侂胄首级送金，以达成和议。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1207_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1207,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太师\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "嘉定和议达成，宋朝皇帝改称金朝皇帝为伯父，岁币增加。",
+     "source": "史实溯源 · 嘉定和议\n嘉定和议规定金宋为伯侄之国，岁币增至银三十万两、绢三十万匹。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1207_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1207,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "韩侂胄被杀的罪名是“误国”，但后世对此争议很大。",
+     "source": "史实溯源 · 韩侂胄被杀\n史弥远等人给韩侂胄定“误国”之罪，但后世评价不一。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1207_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1207,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太师\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "有人认为韩侂胄北伐是爱国之举，只是用人不当才失败。",
+     "shot": "shots/p06/c5u06.jpg",
+     "source": "史实溯源 · 开禧北伐\n后世有观点认为韩侂胄北伐出于爱国，但准备不足、用人失误导致失败。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1206_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1206,\n\"c_office_id\": null\n},\n\"officeLabel\": \"平章军国事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "也有人批评他专权跋扈，打击异己，北伐只是为了巩固权位。",
+     "source": "史实溯源 · 庆元党禁\n韩侂胄排挤赵汝愚、制造庆元党禁，被批评为专权。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1196_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1196,\n\"c_office_id\": null\n},\n\"officeLabel\": \"保宁军节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "无论如何，韩侂胄的死标志着南宋权相政治的一个转折。",
+     "source": "史实溯源 · 韩侂胄被杀\n韩侂胄死后，史弥远长期专权，南宋进入权相迭起时期。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1207_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1207,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太师\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "史弥远上台后，继续专权，南宋政治更加黑暗。",
+     "shot": "shots/p06/c5u09.jpg",
+     "source": "史实溯源 · 韩侂胄被杀\n史弥远在韩侂胄死后任丞相，专权达二十余年。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1207_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1207,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太师\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "韩侂胄的一生，从外戚到权相，再到身死名裂，令人唏嘘。",
+     "source": "史实溯源 · 出生\n韩侂胄出生于安阳，最终在临安被杀，一生起伏巨大。\n《宋史·韩侂胄传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·韩侂胄传》\nDEMO evt_1152_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1152,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"安阳\",\n\"x_coord\": 114.392,\n\"y_coord\": 36.098\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n韩侂胄：从权相到开禧北伐\n给高中生讲 10 分钟韩侂胄\n00:00　名门之后与仕途起步\n02:35　绍熙内禅与权力斗争\n04:15　庆元党禁与理学打压\n06:01　开禧北伐与军事失败\n08:29　政变被杀与身后评价\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《宋史·韩侂胄传》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "韩侂胄为什么要发动开禧北伐？",
+  "庆元党禁是怎么回事？",
+  "韩侂胄是怎么死的？",
+  "韩侂胄是忠臣还是奸臣？"
+ ],
+ "answers": {
+  "H4-p06-01": {
+   "question": "韩侂胄凭什么能不用参加科举就直接入仕？",
+   "shown": "AI 助教\n返回讲稿\n韩侂胄凭什么能不用参加科举就直接入仕？\n北宋名臣韩琦曾孙，南宋中期外戚权臣。以拥立宁宗有功而掌权，排斥异己，兴起庆元党禁，后发动开禧北伐，失败后被史弥远等谋杀，首级被送往金朝求和。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n韩侂胄\n1152 — 1207\n字节夫 · 相州安阳（今河南安阳）人 · 权臣、太师、平章军国事\n北宋名臣韩琦曾孙，南宋中期外戚权臣。以拥立宁宗有功而掌权，排斥异己，兴起庆元党禁，后发动开禧北伐，失败后被史弥远等谋杀，首级被送往金朝求和。"
+  },
+  "H4-p06-02": {
+   "question": "光宗为何拒绝主持丧礼，导致朝局动荡？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n韩侂胄\n1152 — 1207\n字节夫 · 相州安阳（今河南安阳）人 · 权臣、太师、平章军国事\n北宋名臣韩琦曾孙，南宋中期外戚权臣。以拥立宁宗有功而掌权，排斥异己，兴起庆元党禁，后发动开禧北伐，失败后被史弥远等谋杀，首级被送往金朝求和。"
+  },
+  "H4-p06-03": {
+   "question": "他是怎么利用台谏官把赵汝愚‘扣上罪名’罢相的？",
+   "shown": "AI 助教\n返回讲稿\n他是怎么利用台谏官把赵汝愚‘扣上罪名’罢相的？\n宗室宰相，与韩侂胄共同拥立宁宗，后因争权被韩侂胄排挤罢相，贬死永州。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n1194 年\n赵汝愚\n1140 — 1196 · 交集\n宰相\n宗室宰相，与韩侂胄共同拥立宁宗，后因争权被韩侂胄排挤罢相，贬死永州。\n1194 绍熙内禅\n1195 排挤赵汝愚"
+  },
+  "H4-p06-04": {
+   "question": "他为何把朱熹等理学家列为‘伪学逆党’进行打压？",
+   "shown": "AI 助教\n返回讲稿\n他为何把朱熹等理学家列为‘伪学逆党’进行打压？\n韩侂胄为打击政敌赵汝愚及其支持者，将朱熹等理学家列为伪学逆党，禁止他们做官和讲学，史称庆元党禁。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n1196 年\n庆元党禁\n1196 年 · 临安\n浙江杭州　｜　保宁军节度使\n将朱熹等理学家列为伪学逆党，予以打击，史称庆元党禁。\n1194 绍熙内禅\n1195 排挤赵汝愚\n1200 朱熹去世\n1205 任平章军国事\n1206 开禧北伐\n1207 韩侂胄被杀\n1207 嘉定和议"
+  },
+  "H4-p06-05": {
+   "question": "北伐的三条线分别遇到了什么困难，为何最终都失败了？",
+   "shown": "AI 助教\n返回讲稿\n北伐的三条线分别遇到了什么困难，为何最终都失败了？\n韩侂胄希望通过北伐建立不世之功，巩固自己的权位，同时转移内部矛盾。但他对金朝实力估计不足，准备仓促。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n1206 年\n开禧北伐\n1206 年 · 临安\n浙江杭州　｜　平章军国事\n韩侂胄发动北伐，宋军分路进攻金朝，初期取得一些胜利。\n1194 绍熙内禅\n1195 排挤赵汝愚\n1196 庆元党禁\n1200 朱熹去世\n1205 任平章军国事\n1207 韩侂胄被杀\n1207 嘉定和议"
+  },
+  "H4-p06-06": {
+   "question": "他北伐失败后，为何还要把自己的首级送往金朝？",
+   "shown": "AI 助教\n返回讲稿\n他北伐失败后，为何还要把自己的首级送往金朝？\n韩侂胄希望通过北伐建立不世之功，巩固自己的权位，同时转移内部矛盾。但他对金朝实力估计不足，准备仓促。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n1206 年\n开禧北伐\n1206 年 · 临安\n浙江杭州　｜　平章军国事\n韩侂胄发动北伐，宋军分路进攻金朝，初期取得一些胜利。\n1194 绍熙内禅\n1195 排挤赵汝愚\n1196 庆元党禁\n1200 朱熹去世\n1205 任平章军国事\n1207 韩侂胄被杀\n1207 嘉定和议"
+  },
+  "H4-p06-07": {
+   "question": "辛弃疾劝他做好充分准备再北伐，他为何不听？",
+   "shown": "AI 助教\n返回讲稿\n辛弃疾劝他做好充分准备再北伐，他为何不听？\n韩侂胄希望通过北伐建立不世之功，巩固自己的权位，同时转移内部矛盾。但他对金朝实力估计不足，准备仓促。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n1206 年\n开禧北伐\n1206 年 · 临安\n浙江杭州　｜　平章军国事\n韩侂胄发动北伐，宋军分路进攻金朝，初期取得一些胜利。\n1194 绍熙内禅\n1195 排挤赵汝愚\n1196 庆元党禁\n1200 朱熹去世\n1205 任平章军国事\n1207 韩侂胄被杀\n1207 嘉定和议"
+  },
+  "H4-p06-08": {
+   "question": "韩侂胄去世后，朝廷为什么把他定性为‘误国’？这个评价合理吗？",
+   "shown": "AI 助教\n返回讲稿\n韩侂胄去世后，朝廷为什么把他定性为‘误国’？这个评价合理吗？\n历史上对韩侂胄评价不一，《宋史》将其列入奸臣传，但后人也有认为他主张北伐、反对议和，有一定积极意义。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n1207 年\n韩侂胄被杀\n1207 年 · 临安\n浙江杭州　｜　太师\n史弥远等发动政变，在玉津园杀死韩侂胄，后函首送金求和。\n1194 绍熙内禅\n1195 排挤赵汝愚\n1196 庆元党禁\n1200 朱熹去世\n1205 任平章军国事\n1206 开禧北伐\n1207 嘉定和议"
+  },
+  "H4-p06-09": {
+   "question": "庆元党禁放松后，理学是否迅速恢复并重新成为主流学说？",
+   "shown": "AI 助教\n返回讲稿\n庆元党禁放松后，理学是否迅速恢复并重新成为主流学说？\n韩侂胄为打击政敌赵汝愚及其支持者，将朱熹等理学家列为伪学逆党，禁止他们做官和讲学，史称庆元党禁。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n1196 年\n庆元党禁\n1196 年 · 临安\n浙江杭州　｜　保宁军节度使\n将朱熹等理学家列为伪学逆党，予以打击，史称庆元党禁。\n1194 绍熙内禅\n1195 排挤赵汝愚\n1200 朱熹去世\n1205 任平章军国事\n1206 开禧北伐\n1207 韩侂胄被杀\n1207 嘉定和议"
+  },
+  "H4-p06-10": {
+   "question": "如果韩侂胄没有发动北伐，南宋的政治格局会因此完全不同吗？",
+   "shown": "AI 助教\n返回讲稿\n如果韩侂胄没有发动北伐，南宋的政治格局会因此完全不同吗？\n韩侂胄希望通过北伐建立不世之功，巩固自己的权位，同时转移内部矛盾。但他对金朝实力估计不足，准备仓促。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n1206 年\n开禧北伐\n1206 年 · 临安\n浙江杭州　｜　平章军国事\n韩侂胄发动北伐，宋军分路进攻金朝，初期取得一些胜利。\n1194 绍熙内禅\n1195 排挤赵汝愚\n1196 庆元党禁\n1200 朱熹去世\n1205 任平章军国事\n1207 韩侂胄被杀\n1207 嘉定和议"
+  },
+  "H4-p06-11": {
+   "question": "史弥远上台后的专权手段与韩侂胄相比，有哪些共同点和不同之处，对后世影响如何？",
+   "shown": "AI 助教\n返回讲稿\n史弥远上台后的专权手段与韩侂胄相比，有哪些共同点和不同之处，对后世影响如何？\n北宋名臣韩琦曾孙，南宋中期外戚权臣。以拥立宁宗有功而掌权，排斥异己，兴起庆元党禁，后发动开禧北伐，失败后被史弥远等谋杀，首级被送往金朝求和。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n韩侂胄\n1152 — 1207\n字节夫 · 相州安阳（今河南安阳）人 · 权臣、太师、平章军国事\n北宋名臣韩琦曾孙，南宋中期外戚权臣。以拥立宁宗有功而掌权，排斥异己，兴起庆元党禁，后发动开禧北伐，失败后被史弥远等谋杀，首级被送往金朝求和。"
+  },
+  "H4-p06-12": {
+   "question": "秦始皇统一六国后，为什么要焚书坑儒？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n韩侂胄\n1152 — 1207\n字节夫 · 相州安阳（今河南安阳）人 · 权臣、太师、平章军国事\n北宋名臣韩琦曾孙，南宋中期外戚权臣。以拥立宁宗有功而掌权，排斥异己，兴起庆元党禁，后发动开禧北伐，失败后被史弥远等谋杀，首级被送往金朝求和。"
+  },
+  "H4-p06-13": {
+   "question": "唐朝开国之初，李世民是如何处理李建成和李元吉的争夺继位的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n韩侂胄\n1152 — 1207\n字节夫 · 相州安阳（今河南安阳）人 · 权臣、太师、平章军国事\n北宋名臣韩琦曾孙，南宋中期外戚权臣。以拥立宁宗有功而掌权，排斥异己，兴起庆元党禁，后发动开禧北伐，失败后被史弥远等谋杀，首级被送往金朝求和。"
+  },
+  "H4-p06-14": {
+   "question": "韩侂胄为什么要发动开禧北伐？",
+   "shown": "AI 助教\n返回讲稿\n韩侂胄希望通过北伐建立不世之功，巩固自己的权位，同时转移内部矛盾。但他对金朝实力估计不足，准备仓促。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n韩侂胄为什么要发动开禧北伐？\n1206 年\n开禧北伐\n1206 年 · 临安\n浙江杭州　｜　平章军国事\n韩侂胄发动北伐，宋军分路进攻金朝，初期取得一些胜利。\n1194 绍熙内禅\n1195 排挤赵汝愚\n1196 庆元党禁\n1200 朱熹去世\n1205 任平章军国事\n1207 韩侂胄被杀\n1207 嘉定和议"
+  },
+  "H4-p06-15": {
+   "question": "庆元党禁是怎么回事？",
+   "shown": "AI 助教\n返回讲稿\n庆元党禁是怎么回事？\n韩侂胄为打击政敌赵汝愚及其支持者，将朱熹等理学家列为伪学逆党，禁止他们做官和讲学，史称庆元党禁。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n1196 年\n庆元党禁\n1196 年 · 临安\n浙江杭州　｜　保宁军节度使\n将朱熹等理学家列为伪学逆党，予以打击，史称庆元党禁。\n1194 绍熙内禅\n1195 排挤赵汝愚\n1200 朱熹去世\n1205 任平章军国事\n1206 开禧北伐\n1207 韩侂胄被杀\n1207 嘉定和议"
+  },
+  "H4-p06-16": {
+   "question": "韩侂胄是怎么死的？",
+   "shown": "AI 助教\n返回讲稿\n韩侂胄是怎么死的？\n开禧北伐失败后，史弥远和杨皇后等密谋，在玉津园将韩侂胄杀死，随后把他的首级送往金朝求和。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n1207 年\n韩侂胄被杀\n1207 年 · 临安\n浙江杭州　｜　太师\n史弥远等发动政变，在玉津园杀死韩侂胄，后函首送金求和。\n1194 绍熙内禅\n1195 排挤赵汝愚\n1196 庆元党禁\n1200 朱熹去世\n1205 任平章军国事\n1206 开禧北伐\n1207 嘉定和议"
+  },
+  "H4-p06-17": {
+   "question": "韩侂胄是忠臣还是奸臣？",
+   "shown": "AI 助教\n返回讲稿\n韩侂胄是忠臣还是奸臣？\n北宋名臣韩琦曾孙，南宋中期外戚权臣。以拥立宁宗有功而掌权，排斥异己，兴起庆元党禁，后发动开禧北伐，失败后被史弥远等谋杀，首级被送往金朝求和。\n课堂提问 · 离线模拟\n韩侂胄为什么要发动开禧北伐？庆元党禁是怎么回事？韩侂胄是怎么死的？韩侂胄是忠臣还是奸臣？\n韩侂胄\n1152 — 1207\n字节夫 · 相州安阳（今河南安阳）人 · 权臣、太师、平章军国事\n北宋名臣韩琦曾孙，南宋中期外戚权臣。以拥立宁宗有功而掌权，排斥异己，兴起庆元党禁，后发动开禧北伐，失败后被史弥远等谋杀，首级被送往金朝求和。"
+  }
+ },
+ "header": "韩侂胄：从权相到开禧北伐 1152 — 1207"
+}

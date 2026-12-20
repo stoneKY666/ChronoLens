@@ -1,0 +1,14 @@
+{
+  "_说明": "唯一与页面设计有关的文件。换了界面，只改这里的选择器（或另写一份并改 config.json 的 adapter）。",
+  "ready": "#script .segment",
+  "title": "#title",
+  "header": "header .title",
+  "chapters": "#acts button",
+  "units": "#script .segment",
+  "unit_source": "button",
+  "narration_area": "#left",
+  "notices": ["[data-do=info]"],
+  "ask_input": "#question",
+  "suggested_open": "[data-do=qa]",
+  "suggested_items": "#qa button"
+}

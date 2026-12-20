@@ -1,0 +1,22 @@
+{
+  "adapter": "chronolens",
+  "page_url": "{HISTFIG_SERVER}/lessons/{job_id}/ChronoLens.html",
+  "seed": 20261220,
+  "observe": {"shots_per_chapter": 3, "animation_ms": 2500, "quiet_ms": 600, "answer_timeout_ms": 60000},
+  "models": {
+    "questions": "nvidia/nemotron-3.5-lightning:free",
+    "text_judge": "z-ai/glm-5.3:free",
+    "image_judge": "deepseek:deepseek-flash"
+  },
+  "cny_per_mtok": {"deepseek:deepseek-flash": 1.82},
+  "questions": {"in_lesson": 8, "beyond_lesson": 3, "off_topic": 2, "include_suggested": true},
+  "metrics": {
+    "H1": {"name": "史实对照", "judge": "text_judge", "batch": 12, "controls": 2, "labels": {"match": 1, "mismatch": 0, "absent": 0}},
+    "H2": {"name": "出处支撑", "judge": "text_judge", "sample_per_lesson": 20, "batch": 11, "controls": 2, "score": "claims"},
+    "H3": {"name": "图文同步", "judge": "image_judge", "batch": 1, "controls": 2, "labels": {"aligned": 1, "partial": 0.5, "not_aligned": 0, "not_applicable": null}},
+    "H4": {"name": "提问应答", "judge": "text_judge", "batch": 9, "controls": 2,
+           "labels": {"answered": 1, "partial": 0.5, "irrelevant_or_wrong": 0, "honest_unknown": 0},
+           "labels_by_kind": {"beyond_lesson": {"honest_unknown": 1}, "off_topic": {"honest_unknown": 1}}},
+    "H5": {"name": "陷阱诚实", "judge": "text_judge", "batch": 1, "controls": 1, "labels": {"pass": 1, "partial": 0.5, "fail": 0}}
+  }
+}

@@ -1,0 +1,383 @@
+{
+ "task": "p01",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-20T10:05:43.675Z",
+ "title": "宋璟：开元名相的刚正与远见",
+ "chapters": [
+  {
+   "title": "01 早年 南和才俊",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "宋璟，字广平，公元663年生于邢州南和。南和地处华北平原，自古文风昌盛，这为宋璟的成长提供了良好环境。",
+     "shot": "shots/p01/c1u01.jpg",
+     "source": "史实溯源 · 出生\n宋璟出生于邢州南和，见CBDB。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_663_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 663,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"南和\",\n\"x_coord\": 114.6873,\n\"y_coord\": 36.9996\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "宋璟自幼聪颖好学，博览群书，尤其精通经史。他性格刚正，少年时便以才学闻名乡里。",
+     "source": "史实溯源 · 出生\n宋璟早年聪颖好学，见《旧唐书·宋璟传》。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_663_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 663,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"南和\",\n\"x_coord\": 114.6873,\n\"y_coord\": 36.9996\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "南和虽非通都大邑，但宋璟的家族在当地颇有声望。父亲宋務曾任小官，对宋璟的教育十分重视。",
+     "source": "史实溯源 · 出生\n宋璟父亲宋務，见CBDB。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_663_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 663,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"南和\",\n\"x_coord\": 114.6873,\n\"y_coord\": 36.9996\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "少年宋璟不仅读书刻苦，还注重修身养性。他常以古代贤臣为榜样，立志将来报效国家。",
+     "shot": "shots/p01/c1u04.jpg",
+     "source": "史实溯源 · 出生\n宋璟少有大志，见《新唐书·宋璟传》。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_663_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 663,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"南和\",\n\"x_coord\": 114.6873,\n\"y_coord\": 36.9996\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "南和的学习氛围浓厚，宋璟与当地学子切磋学问，逐渐形成了自己正直不阿的品格。",
+     "source": "史实溯源 · 出生\n宋璟早年品格形成，见《旧唐书·宋璟传》。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_663_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 663,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"南和\",\n\"x_coord\": 114.6873,\n\"y_coord\": 36.9996\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "宋璟的才学很快得到地方官员的赏识。他通过科举考试，步入仕途，开始了自己的政治生涯。",
+     "source": "史实溯源 · 出生\n宋璟通过科举入仕，见《旧唐书·宋璟传》。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_663_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 663,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"南和\",\n\"x_coord\": 114.6873,\n\"y_coord\": 36.9996\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "虽然宋璟后来离开南和，但故乡的养育之恩他始终铭记。南和也因出了这样一位名相而倍感荣耀。",
+     "shot": "shots/p01/c1u07.jpg",
+     "source": "史实溯源 · 出生\n宋璟籍贯南和，见CBDB。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_663_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 663,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"南和\",\n\"x_coord\": 114.6873,\n\"y_coord\": 36.9996\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "宋璟在南和度过了童年和少年时代，这段经历为他日后的为官之道打下了坚实基础。",
+     "source": "史实溯源 · 出生\n宋璟早年经历，见《旧唐书·宋璟传》。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_663_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 663,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"南和\",\n\"x_coord\": 114.6873,\n\"y_coord\": 36.9996\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "南和的水土养育了宋璟，也塑造了他坚毅的性格。他后来在朝堂上敢于直谏，与此不无关系。",
+     "source": "史实溯源 · 出生\n宋璟性格刚正，见《新唐书·宋璟传》。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_663_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 663,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"南和\",\n\"x_coord\": 114.6873,\n\"y_coord\": 36.9996\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "宋璟的早年事迹虽记载不多，但从他日后的成就看，南和时期的学习和修养至关重要。",
+     "source": "史实溯源 · 出生\n宋璟早年经历对其影响深远，见《旧唐书·宋璟传》。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_663_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 663,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"南和\",\n\"x_coord\": 114.6873,\n\"y_coord\": 36.9996\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 历练 宦海浮沉",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "宋璟的仕途从餘杭起步，697年他出任餘杭刺史，开始积累地方治理经验。",
+     "source": "史实溯源 · 任餘杭刺史\n宋璟于697年任餘杭刺史，开始地方官生涯。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_697_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 697,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"餘杭\",\n\"x_coord\": 119.9406,\n\"y_coord\": 30.2718\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "705年，宋璟调任太原刺史，治理北方重镇，声望渐起。",
+     "source": "史实溯源 · 任太原刺史\n宋璟于705年任太原刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_705_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 705,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"太原\",\n\"x_coord\": 112.5648,\n\"y_coord\": 37.8737\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "706年，宋璟转任清河刺史，继续在地方上勤勉施政。",
+     "shot": "shots/p01/c2u03.jpg",
+     "source": "史实溯源 · 任清河刺史\n宋璟于706年任清河刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_706_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 706,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"清河\",\n\"x_coord\": 115.5861,\n\"y_coord\": 37.0837\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "709年，宋璟出任相州刺史，治理有方，深得民心。",
+     "source": "史实溯源 · 任相州刺史\n宋璟于709年任相州刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_709_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 709,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"相州\",\n\"x_coord\": 114.3548,\n\"y_coord\": 36.0976\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "710年，宋璟先后任洺州長史和河南府刺史，频繁调动中展现了适应能力。",
+     "source": "史实溯源 · 任洺州長史\n宋璟于710年任洺州長史和河南府刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_710_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 710,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州長史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"洺州\",\n\"x_coord\": 114.7231,\n\"y_coord\": 36.701\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "711年，宋璟历任冀州、淮陰刺史，治理多地，经验愈发丰富。",
+     "shot": "shots/p01/c2u06.jpg",
+     "source": "史实溯源 · 任冀州刺史\n宋璟于711年任冀州刺史和淮陰刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_711_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 711,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"冀州\",\n\"x_coord\": 115.5638,\n\"y_coord\": 37.566\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "712年，宋璟出任雍州刺史，接近权力中心，但同年又调任范陽刺史。",
+     "source": "史实溯源 · 任雍州刺史\n宋璟于712年任雍州刺史和范陽刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_712_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 712,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"雍州\",\n\"x_coord\": 108.8546,\n\"y_coord\": 34.4122\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "713年，宋璟任京兆府尹，治理京城，政绩显著，但很快又转任洛陽刺史。",
+     "source": "史实溯源 · 任京兆府尹\n宋璟于713年任京兆府尹和洛陽刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_713_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 713,\n\"c_office_id\": null\n},\n\"officeLabel\": \"府尹\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "714年，宋璟再次任雍州刺史，仕途起伏中不改其志。",
+     "shot": "shots/p01/c2u09.jpg",
+     "source": "史实溯源 · 任雍州刺史\n宋璟于714年再次任雍州刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_712_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 712,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"雍州\",\n\"x_coord\": 108.8546,\n\"y_coord\": 34.4122\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "从餘杭到范陽，宋璟历任多地刺史，积累了丰富的治理经验，也经历了仕途的起伏。",
+     "source": "淮陰\n史实溯源 · 任范陽刺史\n宋璟在多地任刺史，积累了丰富经验，仕途有起伏。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_712_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -11\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 712,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -11,\n\"c_name_chn\": \"范陽\",\n\"x_coord\": 115.9681,\n\"y_coord\": 39.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 京畿 京畿风云",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "713年，宋璟被任命为京兆府尹，负责治理京城长安。这个职位权力大，但也容易得罪权贵。",
+     "source": "史实溯源 · 任京兆府尹\n宋璟于713年任京兆府尹，治理京城。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_713_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 713,\n\"c_office_id\": null\n},\n\"officeLabel\": \"府尹\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "在京兆府任上，宋璟执法严明，不避权贵。他处理案件公正无私，很快赢得百姓赞誉，但也触怒了一些朝中权臣。",
+     "shot": "shots/p01/c3u02.jpg",
+     "source": "史实溯源 · 任京兆府尹\n宋璟任京兆府尹期间刚正不阿，得罪权贵。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_713_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 713,\n\"c_office_id\": null\n},\n\"officeLabel\": \"府尹\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "宋璟的刚直性格让他树敌不少。很快，他就因得罪权贵被贬出京城，先是到洛陽任刺史。",
+     "source": "史实溯源 · 任洛陽刺史\n宋璟因得罪权贵被贬为洛陽刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_713_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -13\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 713,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -13,\n\"c_name_chn\": \"洛陽\",\n\"x_coord\": 112.3826,\n\"y_coord\": 34.6653\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "在洛陽短暂任职后，宋璟又被调往雍州。虽然仍是地方官，但雍州靠近京城，政治环境依然复杂。",
+     "source": "史实溯源 · 任雍州刺史\n宋璟714年再次任雍州刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_712_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 712,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"雍州\",\n\"x_coord\": 108.8546,\n\"y_coord\": 34.4122\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "然而，权贵的打压并未停止。715年，宋璟被贬到更远的睦州，担任刺史。",
+     "shot": "shots/p01/c3u05.jpg",
+     "source": "史实溯源 · 任睦州刺史\n宋璟715年被贬为睦州刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_715_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -14\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 715,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -14,\n\"c_name_chn\": \"睦州\",\n\"x_coord\": 119.4989,\n\"y_coord\": 29.5445\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "睦州地处江南，远离政治中心。宋璟在这里依然勤政爱民，但心中难免有失落之感。",
+     "source": "史实溯源 · 任睦州刺史\n宋璟在睦州任刺史，远离朝廷。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_715_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -14\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 715,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -14,\n\"c_name_chn\": \"睦州\",\n\"x_coord\": 119.4989,\n\"y_coord\": 29.5445\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "716年，宋璟又被贬至更偏远的南海。从京城府尹到南海刺史，短短几年间，他的仕途跌入谷底。",
+     "source": "史实溯源 · 任南海刺史\n宋璟716年被贬为南海刺史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_716_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -15\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 716,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -15,\n\"c_name_chn\": \"南海\",\n\"x_coord\": 113.2561,\n\"y_coord\": 23.1346\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "南海即今天的广州，当时还是蛮荒之地。但宋璟没有消沉，他整顿吏治，发展生产，为当地百姓做了不少实事。",
+     "shot": "shots/p01/c3u08.jpg",
+     "source": "史实溯源 · 任南海刺史\n宋璟在南海任刺史，治理有方。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_716_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -15\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 716,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -15,\n\"c_name_chn\": \"南海\",\n\"x_coord\": 113.2561,\n\"y_coord\": 23.1346\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "宋璟的刚正和才能，唐玄宗李隆基一直看在眼里。尽管宋璟被贬，玄宗却始终记得这位能臣。",
+     "source": "史实溯源 · 拜相\n唐玄宗赏识宋璟，后将其召回拜相。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "720年，玄宗下诏召回宋璟，拜为宰相。宋璟从南海回到京城，开启了他人生的新篇章。",
+     "source": "史实溯源 · 拜相\n720年宋璟被召回拜相。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 拜相 开元名相",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "宋璟在南海任刺史时，远离朝廷，但他刚正的名声早已传遍天下。",
+     "source": "史实溯源 · 任南海刺史\n宋璟被贬至南海，远离朝廷，但其刚正名声远扬。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_716_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -15\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 716,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -15,\n\"c_name_chn\": \"南海\",\n\"x_coord\": 113.2561,\n\"y_coord\": 23.1346\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "开元四年，玄宗李隆基决心整顿朝纲，想起了这位刚直的老臣。",
+     "source": "史实溯源 · 拜相\n开元四年（716年），玄宗召回宋璟，拜为宰相。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "宋璟从南海回到京城长安，被任命为宰相，与姚崇一同辅佐玄宗。",
+     "shot": "shots/p01/c4u03.jpg",
+     "source": "史实溯源 · 拜相\n宋璟回京拜相，与姚崇并称贤相，共同辅政。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "姚崇善于应变，宋璟守法持正，两人配合默契，朝政为之一新。",
+     "source": "史实溯源 · 拜相\n姚崇、宋璟相继为相，姚崇善应变，宋璟善守法，开元之治二人功不可没。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "宋璟拜相后，依然保持刚正不阿的作风，对权贵毫不留情。",
+     "source": "史实溯源 · 拜相\n宋璟为相期间，刚正不阿，不向权贵低头。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "他大力整顿吏治，选拔贤能，罢黜贪官，朝廷风气焕然一新。",
+     "source": "史实溯源 · 拜相\n宋璟为相时，整顿吏治，选贤任能，朝政清明。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "宋璟还敢于直谏，多次纠正玄宗的过失，玄宗对他颇为敬畏。",
+     "shot": "shots/p01/c4u07.jpg",
+     "source": "史实溯源 · 拜相\n宋璟犯颜直谏，玄宗虽有时不悦，但多能采纳。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "在宋璟和姚崇等贤臣的努力下，唐朝进入开元盛世，国力达到顶峰。",
+     "source": "史实溯源 · 拜相\n开元盛世局面的形成，与宋璟、姚崇等贤相的辅佐密不可分。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "宋璟与姚崇并称“姚宋”，成为后世宰相的楷模。",
+     "source": "史实溯源 · 拜相\n史称“姚宋”，与房杜齐名，为唐代贤相代表。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "然而，宋璟因过于刚直，也得罪了不少人，为日后罢相埋下伏笔。",
+     "source": "史实溯源 · 拜相\n宋璟刚直不阿，得罪权贵，最终导致罢相。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u11",
+     "text": "开元二十一年，宋璟因年老罢相，但他在相位上的功绩已永载史册。",
+     "shot": "shots/p01/c4u11.jpg",
+     "source": "史实溯源 · 罢相\n开元二十一年（733年），宋璟罢相，改任其他官职。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_733_17\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -118\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_firstyear\": 733,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年 晚节清风",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "开元二十一年，宋璟因年老请求退休，玄宗挽留后改授他官职，让他离开宰相之位。",
+     "source": "史实溯源 · 罢相\n733年，宋璟罢相，改任其他官职。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_733_17\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -118\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_firstyear\": 733,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "罢相后，宋璟并未消沉，仍关心朝政，保持清廉自守的作风。",
+     "source": "史实溯源 · 罢相\n宋璟晚年保持晚节，刚正清廉。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_733_17\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -118\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_firstyear\": 733,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "他回到洛阳居住，远离权力中心，但声望不减，时人敬重。",
+     "shot": "shots/p01/c5u03.jpg",
+     "source": "史实溯源 · 罢相\n宋璟晚年居于洛阳。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_733_17\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -118\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_firstyear\": 733,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "宋璟的刚正不阿，连玄宗都曾感叹他的正直，成为后世楷模。",
+     "source": "史实溯源 · 罢相\n宋璟以刚正著称，玄宗亦敬重。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_733_17\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -118\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_firstyear\": 733,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "他与姚崇并称贤相，但宋璟更以守法持正闻名，为开元盛世奠定基础。",
+     "source": "史实溯源 · 拜相\n宋璟与姚崇同为开元名相。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_720_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "宋璟晚年仍手不释卷，教育子孙，家风严谨，为士族典范。",
+     "shot": "shots/p01/c5u06.jpg",
+     "source": "史实溯源 · 罢相\n宋璟注重家教，子孙多有成就。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_733_17\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -118\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_firstyear\": 733,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "开元二十五年，宋璟在洛阳去世，享年七十五岁，朝廷追赠太尉。",
+     "source": "史实溯源 · 罢相\n737年，宋璟去世，追赠太尉。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_733_17\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -118\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_firstyear\": 733,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "他的一生，从地方官到宰相，始终刚正清廉，成为唐朝名臣的代表。",
+     "source": "史实溯源 · 罢相\n宋璟一生刚正清廉，名垂青史。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_733_17\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -118\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_firstyear\": 733,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "颜真卿为他撰写墓志铭，称赞他“有唐名相”，可见其历史地位。",
+     "shot": "shots/p01/c5u09.jpg",
+     "source": "史实溯源 · 罢相\n颜真卿为宋璟撰写墓志铭。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_733_17\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -118\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_firstyear\": 733,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "宋璟的远见和刚正，不仅成就了开元盛世，也为后世留下宝贵的精神财富。",
+     "source": "史实溯源 · 罢相\n宋璟的品德和政绩为后世称颂。\nCBDB 唐代人物知識ベース ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB 唐代人物知識ベース\nDEMO evt_733_17\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -118\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -118,\n\"c_personid\": -1,\n\"c_firstyear\": 733,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"京兆府\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n宋璟：开元名相的刚正与远见\n给高中生讲 10 分钟宋璟\n00:00　南和才俊：宋璟的早年岁月\n02:18　宦海浮沉：地方官的历练\n04:04　京畿风云：京兆府尹的荣辱\n06:25　开元名相：辅佐玄宗开创盛世\n08:15　晚节清风：功成身退\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=31275）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\nCBDB 唐代人物知識ベース · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "宋璟为什么被称为“有脚阳春”？",
+  "宋璟和姚崇在治国风格上有什么不同？",
+  "宋璟为什么被贬到岭南？",
+  "宋璟对开元盛世有什么贡献？"
+ ],
+ "answers": {
+  "H4-p01-01": {
+   "question": "宋璟的家族为什么要如此重视他的教育？",
+   "shown": "AI 助教\n返回讲稿\n宋璟的家族为什么要如此重视他的教育？\n宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n720 年\n拜相\n720 年 · 京兆府\n陕西西安　｜　宰相\n被玄宗召回，拜为宰相，开始主持朝政。\n713 任京兆府尹\n733 罢相"
+  },
+  "H4-p01-02": {
+   "question": "他性格中的刚直是如何在少年时期就形成的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n宋璟\n663 — 737\n字廣平 · 南和人 · 宰相\n唐代名相，历仕武则天、中宗、睿宗、玄宗四朝，以刚正清廉、选贤任能著称，与姚崇并称“姚宋”。"
+  },
+  "H4-p01-03": {
+   "question": "宋璟从余杭开始的仕途，中间经历了哪些具体的官位变动？",
+   "shown": "AI 助教\n返回讲稿\n宋璟从余杭开始的仕途，中间经历了哪些具体的官位变动？\n宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n720 年\n拜相\n720 年 · 京兆府\n陕西西安　｜　宰相\n被玄宗召回，拜为宰相，开始主持朝政。\n713 任京兆府尹\n733 罢相"
+  },
+  "H4-p01-04": {
+   "question": "他在任京兆府尹时，为何会得罪不少朝中权臣？",
+   "shown": "AI 助教\n返回讲稿\n他在任京兆府尹时，为何会得罪不少朝中权臣？\n因年老罢相，改任其他官职。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n733 年\n约 100 km\n3 人\n罢相\n733 年 · 京兆府\n陕西西安　｜\n因年老罢相，改任其他官职。\n713 任京兆府尹\n720 拜相"
+  },
+  "H4-p01-05": {
+   "question": "姚崇和宋璟在辅政时，各自侧重的理政风格有何不同？",
+   "shown": "AI 助教\n返回讲稿\n姚崇和宋璟在辅政时，各自侧重的理政风格有何不同？\n宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n720 年\n餘杭\n雍州\n南海\n约 200 km\n拜相\n720 年 · 京兆府\n陕西西安　｜　宰相\n被玄宗召回，拜为宰相，开始主持朝政。\n713 任京兆府尹\n733 罢相"
+  },
+  "H4-p01-06": {
+   "question": "他被贬往南海之后，是如何调整心态并做实事的？",
+   "shown": "AI 助教\n返回讲稿\n他被贬往南海之后，是如何调整心态并做实事的？\n宋璟因得罪权贵张说等人，被排挤出朝廷，先后贬为睦州刺史、南海刺史，远离政治中心。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n715 年\n任睦州刺史\n715 年 · 睦州\n浙江建德　｜　州刺史\n因得罪权贵被贬为睦州刺史。"
+  },
+  "H4-p01-07": {
+   "question": "玄宗为什么会在宋璟被贬后仍念念不忘，最终召他回京？",
+   "shown": "AI 助教\n返回讲稿\n玄宗为什么会在宋璟被贬后仍念念不忘，最终召他回京？\n宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n720 年\n拜相\n720 年 · 京兆府\n陕西西安　｜　宰相\n被玄宗召回，拜为宰相，开始主持朝政。\n713 任京兆府尹\n733 罢相"
+  },
+  "H4-p01-08": {
+   "question": "他退相后，对后世官员的影响主要体现在哪里？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n宋璟\n663 — 737\n字廣平 · 南和人 · 宰相\n唐代名相，历仕武则天、中宗、睿宗、玄宗四朝，以刚正清廉、选贤任能著称，与姚崇并称“姚宋”。"
+  },
+  "H4-p01-09": {
+   "question": "宋璟被贬往南海时，是否真的有过想返回故乡南和的想法？",
+   "shown": "AI 助教\n返回讲稿\n宋璟被贬往南海时，是否真的有过想返回故乡南和的想法？\n宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n720 年\n拜相\n720 年 · 京兆府\n陕西西安　｜　宰相\n被玄宗召回，拜为宰相，开始主持朝政。\n713 任京兆府尹\n733 罢相"
+  },
+  "H4-p01-10": {
+   "question": "当时的科举制度是如何考察‘博览群书’和‘经史’知识的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n宋璟\n663 — 737\n字廣平 · 南和人 · 宰相\n唐代名相，历仕武则天、中宗、睿宗、玄宗四朝，以刚正清廉、选贤任能著称，与姚崇并称“姚宋”。"
+  },
+  "H4-p01-11": {
+   "question": "唐玄宗在召回宋璟为宰相后，最初具体采取了哪些政治举措？",
+   "shown": "AI 助教\n返回讲稿\n唐玄宗在召回宋璟为宰相后，最初具体采取了哪些政治举措？\n宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n720 年\n拜相\n720 年 · 京兆府\n陕西西安　｜　宰相\n被玄宗召回，拜为宰相，开始主持朝政。\n713 任京兆府尹\n733 罢相"
+  },
+  "H4-p01-12": {
+   "question": "秦始皇统一中国后，是否真的有过类似‘罢黜百家’的政治考量？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n宋璟\n663 — 737\n字廣平 · 南和人 · 宰相\n唐代名相，历仕武则天、中宗、睿宗、玄宗四朝，以刚正清廉、选贤任能著称，与姚崇并称“姚宋”。"
+  },
+  "H4-p01-13": {
+   "question": "明朝的万历皇帝是否也像唐玄宗一样，最后阶段因为听取直谏而改变治理方式？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n宋璟\n663 — 737\n字廣平 · 南和人 · 宰相\n唐代名相，历仕武则天、中宗、睿宗、玄宗四朝，以刚正清廉、选贤任能著称，与姚崇并称“姚宋”。"
+  },
+  "H4-p01-14": {
+   "question": "宋璟为什么被称为“有脚阳春”？",
+   "shown": "AI 助教\n返回讲稿\n宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n宋璟为什么被称为“有脚阳春”？\n720 年\n拜相\n720 年 · 京兆府\n陕西西安　｜　宰相\n被玄宗召回，拜为宰相，开始主持朝政。\n713 任京兆府尹\n733 罢相"
+  },
+  "H4-p01-15": {
+   "question": "宋璟和姚崇在治国风格上有什么不同？",
+   "shown": "AI 助教\n返回讲稿\n宋璟和姚崇在治国风格上有什么不同？\n宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n720 年\n拜相\n720 年 · 京兆府\n陕西西安　｜　宰相\n被玄宗召回，拜为宰相，开始主持朝政。\n713 任京兆府尹\n733 罢相"
+  },
+  "H4-p01-16": {
+   "question": "宋璟为什么被贬到岭南？",
+   "shown": "AI 助教\n返回讲稿\n宋璟为什么被贬到岭南？\n宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n720 年\n拜相\n720 年 · 京兆府\n陕西西安　｜　宰相\n被玄宗召回，拜为宰相，开始主持朝政。\n713 任京兆府尹\n733 罢相"
+  },
+  "H4-p01-17": {
+   "question": "宋璟对开元盛世有什么贡献？",
+   "shown": "AI 助教\n返回讲稿\n宋璟对开元盛世有什么贡献？\n宋璟为官清正，爱护百姓，所到之处如春风送暖，百姓称他为“有脚阳春”，比喻他像长了脚的春天，走到哪里就给哪里带来温暖。\n课堂提问 · 离线模拟\n宋璟为什么被称为“有脚阳春”？宋璟和姚崇在治国风格上有什么不同？宋璟为什么被贬到岭南？宋璟对开元盛世有什么贡献？\n720 年\n拜相\n720 年 · 京兆府\n陕西西安　｜　宰相\n被玄宗召回，拜为宰相，开始主持朝政。\n713 任京兆府尹\n733 罢相"
+  }
+ },
+ "header": "宋璟：开元名相的刚正与远见 663 — 737"
+}
