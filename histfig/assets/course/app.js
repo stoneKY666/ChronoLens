@@ -26,7 +26,7 @@ let seg=by(segments,M.initialSegment)||segments[0],pos=seg.start,playing=false,v
 const event=()=>by(E,ids[0]),has=e=>ids.includes(e.id),profile=n=>`<div class="avatar" style="background-image:url(${asset(M.portraitSheet)});background-position:${n.sprite%3*50}% ${Math.floor(n.sprite/3)*50}%"></div>`;
 document.querySelectorAll('[data-icon]').forEach(el=>el.insertAdjacentHTML('afterbegin',ico(el.dataset.icon)));
 document.querySelectorAll('[data-help]').forEach(el=>{el.textContent="?";el.setAttribute("aria-label","视觉编码说明")})
-$('title').textContent=M.title;$('years').textContent=M.years.join(" — ");$('suggested').textContent=S.questions[0].question;
+$('title').textContent=(M.quality?.status==='incomplete'?'[未完成] ':M.quality?.status==='needs_review'?'[待复核] ':'')+M.title;$('years').textContent=M.years.join(" — ");$('suggested').textContent=S.questions[0].question;
 $('duration').textContent=S.acts.length+" 幕 · "+fmt(total);$('progress').max=total;
 let sandbox=null;
 function previewPlace(id){
@@ -72,23 +72,28 @@ function script(){
  document.querySelector('[data-do="prev"]').disabled=seg.act===0;document.querySelector('[data-do="next"]').disabled=seg.act===S.acts.length-1
 }
 const speech=window.speechSynthesis;
+let utterance=null, speechDeadline=0;
 const audio=new Audio();let fallback=!M.audio;
 if(M.audio){audio.src=asset(M.audio);audio.preload='auto';audio.onerror=()=>{fallback=true;if(playing)speak()}}
 function syncAudio(){if(!fallback){audio.currentTime=pos/1000;audio.playbackRate=speed;audio.muted=!voice}}
 function speak(){
- speech?.cancel();
+ utterance=null;speech?.cancel();
  if(!fallback){
    syncAudio();
    if(playing&&audio.paused)audio.play().catch(err=>{if(err.name!=='AbortError'){fallback=true;speak()}});
    return
  }
  if(!voice||!speech||!playing)return;
- const offset=(pos-seg.start)/seg.durationMs;
+ const offset=(pos-seg.start)/(seg.speechMs||seg.durationMs);
+ if(offset>=1)return;
  let text=seg.text.slice(Math.floor(offset*seg.text.length)).replaceAll("万俟卨","莫其谢").replaceAll("郾","偃").replaceAll("〇","零");
  let msg=new SpeechSynthesisUtterance(text);msg.lang="zh-CN";
  const v=speech.getVoices().find(v=>v.localService&&/^zh[-_]CN/i.test(v.lang));if(v)msg.voice=v;
- msg.rate=speed*clamp(seg.text.length*1000/seg.durationMs/3.95,.88,1.25);
- msg.onerror=e=>{if(!['canceled','interrupted'].includes(e.error)&&playing){voice=false;controls();$('voice').textContent="无可用语音 · 字幕"}};
+ msg.rate=speed*(seg.speechMs?clamp(seg.spokenChars*1000/seg.speechMs/3.95,.75,.85):clamp(seg.text.length*1000/seg.durationMs/3.95,.88,1.25));
+ utterance=msg;
+ speechDeadline=performance.now()+Math.max(seg.speechMs||0,seg.durationMs)*2/speed+3000;
+ msg.onend=()=>{if(utterance===msg)utterance=null};
+ msg.onerror=e=>{if(utterance!==msg)return;utterance=null;if(!['canceled','interrupted'].includes(e.error)&&playing){voice=false;controls();$('voice').textContent="无可用语音 · 字幕"}};
  speech.speak(msg)
 }
 function progress(){
@@ -107,6 +112,10 @@ function seek(value,continuous=false){
 }
 function toggle(){if(playing)return stop();playing=true;seek(pos>=total?0:pos)}
 setInterval(()=>{if(!playing)return;let t=performance.now();pos=fallback?pos+(t-clock)*speed:audio.currentTime*1000;clock=t;
+ // Voices differ across platforms. Let an active sentence finish before moving on.
+ if(fallback&&voice&&utterance&&t<speechDeadline&&pos>=seg.start+seg.durationMs){
+   pos=seg.start+seg.durationMs-1;progress();return
+ }
  if(pos>=total||!fallback&&audio.ended){pos=total;stop()}else if(pos>=seg.start+seg.durationMs)seek(pos,true);else progress()
 },80)
 $('progress').oninput=e=>seek(+e.target.value)
@@ -275,22 +284,46 @@ function source(s){
  let raw=hero?{BIOG_MAIN:M.BIOG_MAIN,ALTNAME_DATA:M.ALTNAME_DATA,BIOG_ADDR_DATA:M.BIOG_ADDR_DATA}:person?{...edges.find(r=>r.target===n.id).record,type:n.role,activeYears:n.activeYears}:H.includes(n)?{MACRO_HISTORY:n}:!s&&mode==='range'?E.filter(has).map(v=>v.record):{...e?.record,ADDR_CODES:l?.ADDR_CODES};
  if(s&&s.citation.source.includes('BIOG_MAIN'))raw={BIOG_MAIN:M.BIOG_MAIN,...raw};
  if(s&&s.citation.source.includes('ASSOC'))raw.links=edges.filter(r=>s.highlightPersonIds.includes(r.target)).map(r=>r.record)
- modal("史实溯源 · "+n.name,`<p>${s?s.citation.rawFact:person||H.includes(n)||mode==='range'?n.description:e.description}</p><p><a href="${M.sourceUrl}" target="_blank" rel="noopener">${M.source} ↗</a></p><b>CBDB 字段映射 · 演示记录</b><div class="quiet">${s?s.citation.source+'<br>'+s.citation.recordId:n.id||''}</div><pre>${esc(JSON.stringify(raw,null,2))}</pre><p class="quiet">${M.disclaimer}</p>`)
+ const fact=s?s.citation.rawFact:person||H.includes(n)||mode==='range'?n.description:e.description;
+ const label=s?esc(s.citation.source)+' · '+esc(s.citation.recordId):'课程示意数据';
+ const link=s?.citation.url?.startsWith('https://')?`<p><a href="${esc(s.citation.url)}" target="_blank" rel="noopener noreferrer">查看来源 ↗</a></p>`:'';
+ modal("资料说明 · "+esc(n.name),`<b>${label}</b><p>${esc(fact)}</p>${s?.citation.flags?.length?esc(s.citation.flags.join("、")):""}${link}<details><summary>课件字段映射（非史料原文）</summary><pre>${esc(JSON.stringify(raw,null,2))}</pre></details><p class="quiet">${esc(M.disclaimer)}</p>`)
 }
 function info(){
  modal('课程信息',`<h3>${M.title}</h3><p>${M.prompt}</p><p>${S.acts.map((a,i)=>fmt(segments.find(s=>s.act===i).start)+'　'+a.fullTitle).join('<br>')}</p><b>课堂操作</b><p>点击幕名或讲稿定位，空格播放或暂停。内置本地合成中文旁白，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。</p><b>资料说明</b><p>${M.disclaimer} 头像为 AI 插画。传记的朱仙镇记述与后世风波亭故事均作了来源区分。</p><a href="${M.sourceUrl}" target="_blank">《宋史·岳飞传》</a> · <a href="https://cbdb.hsites.harvard.edu/download-cbdb-standalone-database" target="_blank">CBDB</a> · <a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/" target="_blank">Natural Earth</a> · <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank">Mapzen Terrain Tiles</a><p>地貌为现代地形，黄河南流、宋金分界和足迹为教学示意。</p><button data-do="export" class="source">下载课程 Schema ↓</button>`)
 }
-function qa(text){
+function matchQuestion(questions,text,entities){
+ const clean=s=>s.replace(/[\s？?。！!]+/g,'');
+ const input=clean(text);
+ if(!input)return;
+ const exact=questions.find(q=>clean(q.question)===input);
+ if(exact)return exact;
+ // A name alone should route to its information card, never a preset.
+ const ignored=new Set(['为什么','为何','怎么','什么','如何','哪里','谁','哪年','何时','什么时候','哪里人','人物','原因','影响','结果','经历','生平','故事','关系','评价','介绍','讲讲','请问','结局','情况','哪个','怎么样','什么意思','有什么',...entities.map(n=>clean(n.name))]);
+ const named=entities.some(n=>input.includes(clean(n.name)));
+ const counts=new Map();
+ for(const q of questions)for(const key of new Set(q.pattern.split('|').map(clean)))counts.set(key,(counts.get(key)||0)+1);
+ let best,score=0;
+ for(const q of questions){
+  const keys=new Set(q.pattern.split('|').map(clean));
+  let points=0;
+  for(const key of keys)if(key&&(key.length>=2||named)&&counts.get(key)===1&&!ignored.has(key)&&input.includes(key))points+=key.length;
+  if(points>score){best=q;score=points}
+  else if(points===score)best=undefined;
+ }
+ return best
+}
+function qa(text,preset){
  manual();$('qa').hidden=false;$('script').hidden=true;$('question').value='';
- let q=S.questions.find(item=>new RegExp(item.pattern).test(text)),ans='';
+ let q=preset||matchQuestion(S.questions,text,[...N,...L]),ans='';
  if(q){mode='qa';selection=by(E,q.eventId);ids=[q.eventId];macros=q.macroIds;persons=q.personIds;ans=q.answer;camera();render()}
  else if(text){
- const item=[...N,...L,...E].find(n=>text.includes(n.name)||n.year&&text.includes(n.year));
+ const item=[...N.slice(1),...L,...E,N[0]].find(n=>text.includes(n.name)||n.year&&text.includes(n.year));
  if(item){choose(item.id);ans=item.description||event().description}
  else{reset();qa('');$('qa').insertAdjacentHTML('afterbegin','<p>课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。</p>');return}
  }
  document.querySelector('.transcript h2').innerHTML=ico('spark')+'AI 助教';$('voice').innerHTML='返回讲稿 '+ico('close');$('voice').dataset.do='back';
- $('qa').innerHTML=(text?'<b>'+esc(text)+'</b><p>'+esc(ans)+'</p>':'')+'<div class="quiet">课堂提问 · 离线模拟</div>'+S.questions.map((v,i)=>`<button data-q="${i}">${v.question}</button>`).join('');$('qa').scrollTop=0
+ $('qa').innerHTML=(text?'<b>'+esc(text)+'</b><p>'+esc(ans)+'</p>':'')+'<div class="quiet">课堂提问 · 离线模拟</div>'+S.questions.map((v,i)=>`<button data-q="${i}">${esc(v.question)}</button>`).join('');$('qa').scrollTop=0
 }
 const actions={
  prev:()=>seek(segments.find(s=>s.act===seg.act-1).start),next:()=>seek(segments.find(s=>s.act===seg.act+1).start),
@@ -310,7 +343,7 @@ document.addEventListener('click',e=>{
  if(d.act)return seek(segments.find(s=>s.act===+d.act).start);
  if(d.cite)return source(by(segments,d.cite));
  if(d.seg)return seek(by(segments,d.seg).start);
- if(d.q)return qa(S.questions[d.q].question);
+ if(d.q!==undefined){const q=S.questions[d.q];if(q)return qa(q.question,q)}
  if(d.help){showHelp(t);return}
  if(t.matches(pick))choose(d.person||d.place||d.id||d.macro)
 })

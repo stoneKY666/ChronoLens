@@ -162,10 +162,29 @@ def judge_claims(text, evidence, allow_background=True):
 # ------------------------------------------------------------------ ChronoLens Q&A, ported line by line from app.js qa()
 def qa_route(L, text):
     """Returns ('preset', index) | ('node'|'location'|'event', id) | ('none', None), exactly as the web page decides."""
+    def clean(s):
+        return re.sub(r'[\s？?。！!]+', '', s)
+    query = clean(text)
+    nodes = L['socialNetwork']['nodes']
+    ignored = {'为什么','为何','怎么','什么','如何','哪里','谁','哪年','何时','什么时候','哪里人','人物','原因','影响','结果','经历','生平','故事','关系','评价','介绍','讲讲','请问','结局','情况','哪个','怎么样','什么意思','有什么'}
+    ignored.update(clean(n['name']) for n in nodes + L['locations'])
+    from collections import Counter
+    named = any(clean(n["name"]) in query for n in nodes + L["locations"])
+    counts = Counter(k for q in L["questions"] for k in {clean(w) for w in q["pattern"].split("|")})
+    best, score = None, 0
     for i, q in enumerate(L['questions']):
-        if re.search(q['pattern'], text): return 'preset', i
+        if query and clean(q['question']) == query:
+            return 'preset', i
+        keys = {clean(k) for k in q['pattern'].split('|')}
+        points = sum(len(k) for k in keys if k and (len(k)>=2 or named) and counts[k]==1 and k not in ignored and k in query)
+        if points > score:
+            best, score = i, points
+        elif points == score:
+            best = None
+    if best is not None:
+        return 'preset', best
     if text:
-        pools = [('node', L['socialNetwork']['nodes']), ('location', L['locations']), ('event', L['timelineEvents'])]
+        pools = [('node', nodes[1:]), ('location', L['locations']), ('event', L['timelineEvents']), ('node', nodes[:1])]
         for kind, items in pools:
             for n in items:
                 if n['name'] in text or (n.get('year') and str(n['year']) in text):

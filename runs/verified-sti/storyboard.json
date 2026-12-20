@@ -1,0 +1,1576 @@
+{
+  "request": "讲讲斯提里科（Stilicho）的生平、与阿拉里克的战争及其结局。",
+  "topic": "斯提里科的生平、与阿拉里克的战争及其结局",
+  "audience": "高中生",
+  "generator": {
+    "prompt_version": "histfig-6-tts"
+  },
+  "grounding": "rag",
+  "retrieval_mode": "auto",
+  "coverage": {
+    "rag": 50,
+    "cbdb": 0,
+    "model": 0,
+    "removed": 0
+  },
+  "quality": {
+    "timing": {
+      "spoken": 1706,
+      "display": 1861,
+      "acts": [
+        341,
+        344,
+        340,
+        341,
+        340
+      ],
+      "segments": 50,
+      "minimum": 30,
+      "maximum": 39,
+      "mean": 34.12,
+      "defensive": {},
+      "seconds190": 538.74,
+      "withPauses": [
+        592.61,
+        619.55
+      ],
+      "requiredCpm": 189.56
+    },
+    "status": "incomplete",
+    "issues": [
+      "events 有 7 项，要求 14～18",
+      "事件未覆盖地点佛罗伦萨、罗马",
+      "有效地图地点不足8个"
+    ],
+    "warnings": [
+      "未采用 CBDB 记录，仅使用所列检索材料，需复核适用范围",
+      "材料有限，事件不足，未强制补足",
+      "原文可核验 0/2 条，未核实引文不展示",
+      "材料未直接列出的事件年份需确认：359、395、406",
+      "有6段需复核，请查看逐段依据"
+    ],
+    "flagged": [
+      25,
+      29,
+      30,
+      35,
+      43,
+      48
+    ]
+  },
+  "status": "incomplete",
+  "cbdb": {
+    "matched": false
+  },
+  "minutes": 10,
+  "outline": {
+    "title": "斯提里科：罗马最后的屏障",
+    "subject": "罗马帝国晚期",
+    "audience": "高中生",
+    "years": [
+      359,
+      408
+    ],
+    "summary": "从蛮族之子到西罗马最高统帅，斯提里科在帝国崩溃前夜苦苦支撑，最终死于猜忌。",
+    "hero": {
+      "name": "斯提里科",
+      "altName": "Flavius Stilicho",
+      "nativePlace": "不详",
+      "role": "西罗马帝国统帅",
+      "description": "西罗马帝国晚期最重要的军事将领，父亲为汪达尔裔罗马军官。他长期辅佐霍诺留，多次击退蛮族入侵，但最终因宫廷猜忌被杀。",
+      "activeYears": [
+        359,
+        408
+      ]
+    },
+    "people": [
+      {
+        "name": "霍诺留",
+        "role": "西罗马皇帝",
+        "relation": "君臣",
+        "description": "狄奥多西一世幼子，西罗马皇帝，性格软弱多疑，最终下令处死斯提里科。",
+        "activeYears": [
+          384,
+          423
+        ],
+        "color": "orange"
+      },
+      {
+        "name": "狄奥多西一世",
+        "role": "罗马皇帝",
+        "relation": "君臣",
+        "description": "最后一位统一罗马帝国的皇帝，斯提里科的提拔者，临终托孤。",
+        "activeYears": [
+          347,
+          395
+        ],
+        "color": "blue"
+      },
+      {
+        "name": "阿拉里克",
+        "role": "西哥特国王",
+        "relation": "政敌",
+        "description": "西哥特人领袖，多次率部入侵意大利，与斯提里科反复交锋。",
+        "activeYears": [
+          370,
+          410
+        ],
+        "color": "orange"
+      },
+      {
+        "name": "塞蕾娜",
+        "role": "斯提里科之妻",
+        "relation": "亲属",
+        "description": "狄奥多西一世的养女，霍诺留的表姐，与斯提里科共同监护幼帝。",
+        "activeYears": [
+          365,
+          408
+        ],
+        "color": "green"
+      },
+      {
+        "name": "拉达盖苏斯",
+        "role": "哥特人首领",
+        "relation": "政敌",
+        "description": "率大军入侵意大利的哥特首领，在菲耶索莱被斯提里科包围并俘杀。",
+        "activeYears": [
+          370,
+          406
+        ],
+        "color": "gray"
+      }
+    ],
+    "locations": [
+      {
+        "name": "君士坦丁堡",
+        "modern": "土耳其伊斯坦布尔",
+        "lon": 28.9784,
+        "lat": 41.0082
+      },
+      {
+        "name": "波伦提亚",
+        "modern": "意大利波伦扎",
+        "lon": 7.9,
+        "lat": 44.7
+      },
+      {
+        "name": "维罗纳",
+        "modern": "意大利维罗纳",
+        "lon": 10.9916,
+        "lat": 45.4384
+      },
+      {
+        "name": "菲耶索莱",
+        "modern": "意大利菲耶索莱",
+        "lon": 11.294,
+        "lat": 43.807
+      },
+      {
+        "name": "拉文纳",
+        "modern": "意大利拉文纳",
+        "lon": 12.196,
+        "lat": 44.418
+      },
+      {
+        "name": "米兰",
+        "modern": "意大利米兰",
+        "lon": 9.19,
+        "lat": 45.464
+      },
+      {
+        "name": "波斯",
+        "modern": "伊朗一带",
+        "lon": 51.389,
+        "lat": 35.689
+      }
+    ],
+    "events": [
+      {
+        "year": 359,
+        "name": "斯提里科出生",
+        "location": "君士坦丁堡",
+        "index": 0,
+        "color": "gray",
+        "office": "无",
+        "description": "斯提里科约于359年出生，父亲是汪达尔裔罗马军官，具体出生地不详。",
+        "people": [
+          "斯提里科"
+        ]
+      },
+      {
+        "year": 383,
+        "name": "出使波斯",
+        "location": "波斯",
+        "index": 1,
+        "color": "blue",
+        "office": "使节",
+        "description": "383年，狄奥多西一世派斯提里科率使团前往波斯，显示其早年已受重用。",
+        "people": [
+          "斯提里科",
+          "狄奥多西一世"
+        ]
+      },
+      {
+        "year": 395,
+        "name": "受托辅政",
+        "location": "米兰",
+        "index": 3,
+        "color": "blue",
+        "office": "摄政统帅",
+        "description": "狄奥多西一世临终前将幼子霍诺留托付给斯提里科和塞蕾娜监护。",
+        "people": [
+          "斯提里科",
+          "狄奥多西一世",
+          "霍诺留",
+          "塞蕾娜"
+        ]
+      },
+      {
+        "year": 402,
+        "name": "波伦提亚之战",
+        "location": "波伦提亚",
+        "index": 4,
+        "color": "blue",
+        "office": "统帅",
+        "description": "402年，斯提里科在波伦提亚击败阿拉里克率领的西哥特军队。",
+        "people": [
+          "斯提里科",
+          "阿拉里克"
+        ]
+      },
+      {
+        "year": 403,
+        "name": "维罗纳之战",
+        "location": "维罗纳",
+        "index": 4,
+        "color": "blue",
+        "office": "统帅",
+        "description": "403年，斯提里科在维罗纳再次击败阿拉里克，迫使其退出意大利。",
+        "people": [
+          "斯提里科",
+          "阿拉里克"
+        ]
+      },
+      {
+        "year": 406,
+        "name": "菲耶索莱之围",
+        "location": "菲耶索莱",
+        "index": 4,
+        "color": "blue",
+        "office": "统帅",
+        "description": "406年，斯提里科在佛罗伦萨附近的菲耶索莱包围拉达盖苏斯，迫使其投降。",
+        "people": [
+          "斯提里科",
+          "拉达盖苏斯"
+        ]
+      },
+      {
+        "year": 408,
+        "name": "拉文纳之死",
+        "location": "拉文纳",
+        "index": -5,
+        "color": "orange",
+        "office": "失势统帅",
+        "description": "408年，斯提里科失去霍诺留信任，逃到拉文纳后被杀。",
+        "people": [
+          "斯提里科",
+          "霍诺留"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "from": "君士坦丁堡",
+        "to": "波斯",
+        "event": "出使波斯",
+        "type": "early",
+        "bend": 0.1
+      },
+      {
+        "from": "波斯",
+        "to": "君士坦丁堡",
+        "event": "出使波斯",
+        "type": "return",
+        "bend": 0.1
+      },
+      {
+        "from": "君士坦丁堡",
+        "to": "米兰",
+        "event": "受托辅政",
+        "type": "transfer",
+        "bend": 0.1
+      },
+      {
+        "from": "米兰",
+        "to": "波伦提亚",
+        "event": "波伦提亚之战",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "波伦提亚",
+        "to": "维罗纳",
+        "event": "维罗纳之战",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "维罗纳",
+        "to": "米兰",
+        "event": "维罗纳之战",
+        "type": "return",
+        "bend": 0.1
+      },
+      {
+        "from": "米兰",
+        "to": "菲耶索莱",
+        "event": "菲耶索莱之围",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "菲耶索莱",
+        "to": "拉文纳",
+        "event": "拉文纳之死",
+        "type": "return",
+        "bend": 0.1
+      }
+    ],
+    "macros": [
+      {
+        "start": 359,
+        "end": 383,
+        "name": "早年与崛起",
+        "abbr": "早年",
+        "compact": "早年",
+        "description": "斯提里科从蛮族军官之子成长为狄奥多西一世信任的将领。",
+        "color": "gray"
+      },
+      {
+        "start": 383,
+        "end": 395,
+        "name": "出使与联姻",
+        "abbr": "联姻",
+        "compact": "联姻",
+        "description": "出使波斯并与皇室联姻，成为狄奥多西家族核心成员。",
+        "color": "blue"
+      },
+      {
+        "start": 395,
+        "end": 403,
+        "name": "辅政与抗敌",
+        "abbr": "辅政",
+        "compact": "辅政",
+        "description": "受托辅佐幼帝霍诺留，两次击败阿拉里克保卫意大利。",
+        "color": "blue"
+      },
+      {
+        "start": 403,
+        "end": 406,
+        "name": "危机再起",
+        "abbr": "危机",
+        "compact": "危机",
+        "description": "拉达盖苏斯入侵意大利，斯提里科再次成功应对。",
+        "color": "orange"
+      },
+      {
+        "start": 406,
+        "end": 408,
+        "name": "失势与遇害",
+        "abbr": "遇害",
+        "compact": "遇害",
+        "description": "宫廷猜忌加剧，斯提里科失去信任并在拉文纳被杀。",
+        "color": "orange"
+      }
+    ],
+    "acts": [
+      {
+        "title": "蛮族之子",
+        "category": "早年",
+        "fullTitle": "第一幕：蛮族之子",
+        "summary": "斯提里科出身汪达尔裔军官家庭，在狄奥多西一世麾下崭露头角，383年出使波斯显示其才能。"
+      },
+      {
+        "title": "托孤重臣",
+        "category": "辅政",
+        "fullTitle": "第二幕：托孤重臣",
+        "summary": "狄奥多西一世临终托孤，斯提里科与塞蕾娜共同辅佐年幼的霍诺留，成为西罗马实际掌权者。"
+      },
+      {
+        "title": "两战阿拉里克",
+        "category": "抗敌",
+        "fullTitle": "第三幕：两战阿拉里克",
+        "summary": "402至403年，斯提里科在波伦提亚和维罗纳两次击败阿拉里克，暂时解除意大利的危机。"
+      },
+      {
+        "title": "菲耶索莱之围",
+        "category": "平乱",
+        "fullTitle": "第四幕：菲耶索莱之围",
+        "summary": "406年，斯提里科在菲耶索莱包围并迫降拉达盖苏斯，再次证明其军事才能。"
+      },
+      {
+        "title": "拉文纳之死",
+        "category": "结局",
+        "fullTitle": "第五幕：拉文纳之死",
+        "summary": "408年，宫廷猜忌达到顶点，斯提里科逃往拉文纳后被杀，西罗马失去最后屏障。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "斯提里科为什么会被霍诺留处死？",
+        "pattern": "处死|被杀|霍诺留|猜忌",
+        "answer": "408年，宫廷中有人散布斯提里科企图拥立自己儿子的谣言，霍诺留因此失去对他的信任。斯提里科逃到拉文纳后被杀。关于拥立儿子的传闻，史料记载相互矛盾，不能当作已证实的事实。",
+        "event": "拉文纳之死",
+        "macros": [
+          "失势与遇害"
+        ],
+        "people": [
+          "斯提里科",
+          "霍诺留"
+        ]
+      },
+      {
+        "question": "斯提里科和阿拉里克交手过几次？",
+        "pattern": "阿拉里克|波伦提亚|维罗纳",
+        "answer": "根据可靠记载，402至403年间，斯提里科在波伦提亚和维罗纳两次与阿拉里克交战，均取得胜利，迫使阿拉里克退出意大利。",
+        "event": "波伦提亚之战",
+        "macros": [
+          "辅政与抗敌"
+        ],
+        "people": [
+          "斯提里科",
+          "阿拉里克"
+        ]
+      },
+      {
+        "question": "斯提里科是蛮族出身吗？",
+        "pattern": "蛮族|汪达尔|出身",
+        "answer": "斯提里科的父亲是汪达尔人，曾在罗马军中担任军官。斯提里科本人是罗马将领和政治人物，不能简单称为蛮族。",
+        "event": "斯提里科出生",
+        "macros": [
+          "早年与崛起"
+        ],
+        "people": [
+          "斯提里科"
+        ]
+      },
+      {
+        "question": "菲耶索莱之围是怎么回事？",
+        "pattern": "菲耶索莱|拉达盖苏斯|包围",
+        "answer": "406年，哥特首领拉达盖苏斯率大军入侵意大利，斯提里科在佛罗伦萨附近的菲耶索莱将其包围，迫使其投降。",
+        "event": "菲耶索莱之围",
+        "macros": [
+          "危机再起"
+        ],
+        "people": [
+          "斯提里科",
+          "拉达盖苏斯"
+        ]
+      }
+    ],
+    "ui": {
+      "mapTitle": "斯提里科活动地图",
+      "mapLegend": [
+        "推进",
+        "回程",
+        "早年",
+        "关键地"
+      ],
+      "timelineTitle": "斯提里科生平时间轴",
+      "timelineLegend": [
+        "早年",
+        "升迁",
+        "治绩",
+        "变故"
+      ],
+      "networkLegend": [
+        "师友",
+        "亲属同袍",
+        "政敌"
+      ],
+      "indexLabel": "生平顺遂指数",
+      "axisNote": "年轴：359—408年",
+      "sourceLabel": "资料说明"
+    },
+    "quotes": [],
+    "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+    "sourceUrl": ""
+  },
+  "acts": [
+    {
+      "title": "蛮族之子",
+      "category": "早年",
+      "segments": [
+        {
+          "text": "斯提里科是谁？他是罗马将领和政治人物，父亲出身汪达尔人，曾在罗马军中担任军官。",
+          "events": [
+            "斯提里科出生"
+          ],
+          "focus": "君士坦丁堡",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.1",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.1",
+          "rawFact": "斯提里科是罗马将领和政治人物。他的父亲出身汪达尔人，曾在罗马军中担任军官。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.1"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科在罗马担任将领，也参与政治事务。他父亲是汪达尔人，曾在罗马军中任军官。",
+          "events": [
+            "斯提里科出生"
+          ],
+          "focus": "君士坦丁堡",
+          "people": [
+            "斯提里科",
+            "狄奥多西一世"
+          ],
+          "basis": "Reb1911.1",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.1",
+          "rawFact": "斯提里科是罗马将领和政治人物。他的父亲出身汪达尔人，曾在罗马军中担任军官。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.1"
+          ],
+          "flags": []
+        },
+        {
+          "text": "383年，狄奥多西派斯提里科率使团去波斯。斯提里科受命带领使团，前往波斯。",
+          "events": [
+            "出使波斯"
+          ],
+          "focus": "波斯",
+          "people": [
+            "斯提里科",
+            "狄奥多西一世"
+          ],
+          "basis": "Reb1911.2",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.2",
+          "rawFact": "383年，狄奥多西派斯提里科率领使团前往波斯。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.2"
+          ],
+          "flags": []
+        },
+        {
+          "text": "383年去波斯的使团由谁率领？狄奥多西派斯提里科率领使团前往波斯。",
+          "events": [
+            "出使波斯"
+          ],
+          "focus": "波斯",
+          "people": [
+            "斯提里科",
+            "狄奥多西一世"
+          ],
+          "basis": "Reb1911.2",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.2",
+          "rawFact": "383年，狄奥多西派斯提里科率领使团前往波斯。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.2"
+          ],
+          "flags": []
+        },
+        {
+          "text": "先看年幼的霍诺留，再在关系图上找到斯提里科和塞蕾娜，他们受命监护他。",
+          "events": [
+            "出使波斯"
+          ],
+          "focus": "君士坦丁堡",
+          "people": [
+            "斯提里科",
+            "狄奥多西一世",
+            "塞蕾娜"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科和塞蕾娜受命监护年幼的霍诺留。霍诺留年纪还小，由他们两人监护。",
+          "events": [
+            "出使波斯"
+          ],
+          "focus": "君士坦丁堡",
+          "people": [
+            "斯提里科",
+            "塞蕾娜",
+            "狄奥多西一世"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科是罗马将领和政治人物，他父亲出身汪达尔人，383年狄奥多西派他率使团去波斯。",
+          "events": [
+            "出使波斯"
+          ],
+          "focus": "君士坦丁堡",
+          "people": [
+            "斯提里科",
+            "狄奥多西一世",
+            "塞蕾娜"
+          ],
+          "basis": "Reb1911.1",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.1、Reb1911.2",
+          "rawFact": "斯提里科是罗马将领和政治人物。他的父亲出身汪达尔人，曾在罗马军中担任军官。\n383年，狄奥多西派斯提里科率领使团前往波斯。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.1",
+            "Reb1911.2"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科和塞蕾娜受命监护霍诺留。他们两人共同承担监护年幼霍诺留的任务。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "斯提里科",
+            "狄奥多西一世",
+            "霍诺留",
+            "塞蕾娜"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科和塞蕾娜受命监护年幼的霍诺留。霍诺留年纪尚小，由他们两人负责监护。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "斯提里科",
+            "霍诺留",
+            "塞蕾娜",
+            "狄奥多西一世"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "先看383年的波斯使团，再在关系图上找到年幼的霍诺留，斯提里科和塞蕾娜受命监护他。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "斯提里科",
+            "霍诺留",
+            "塞蕾娜"
+          ],
+          "basis": "Reb1911.2",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.2、Reb1911.3",
+          "rawFact": "383年，狄奥多西派斯提里科率领使团前往波斯。\n斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.2",
+            "Reb1911.3"
+          ],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "title": "托孤重臣",
+      "category": "辅政",
+      "segments": [
+        {
+          "text": "狄奥多西一世病重时，把幼子霍诺留托付给斯提里科。你能说出受托监护霍诺留的两个人吗？",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "狄奥多西一世",
+            "霍诺留",
+            "斯提里科",
+            "塞蕾娜"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科和塞蕾娜受命监护年幼的霍诺留。请在关系图上标出他们与霍诺留的连线。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "霍诺留",
+            "斯提里科"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科既是罗马将领，也是政治人物。他的父亲出身汪达尔人，在罗马军中当过军官。",
+          "events": [
+            "斯提里科出生"
+          ],
+          "focus": "君士坦丁堡",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.1",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.1",
+          "rawFact": "斯提里科是罗马将领和政治人物。他的父亲出身汪达尔人，曾在罗马军中担任军官。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.1"
+          ],
+          "flags": []
+        },
+        {
+          "text": "383年，狄奥多西派斯提里科率领使团前往波斯。请在地图上找到波斯的方向。",
+          "events": [
+            "出使波斯"
+          ],
+          "focus": "波斯",
+          "people": [
+            "斯提里科",
+            "狄奥多西一世"
+          ],
+          "basis": "Reb1911.2",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.2",
+          "rawFact": "383年，狄奥多西派斯提里科率领使团前往波斯。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.2"
+          ],
+          "flags": []
+        },
+        {
+          "text": "383年，狄奥多西派斯提里科率领使团前往波斯。请在路线图上标出波斯的位置。",
+          "events": [
+            "出使波斯"
+          ],
+          "focus": "波斯",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.2",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.2",
+          "rawFact": "383年，狄奥多西派斯提里科率领使团前往波斯。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.2"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科和塞蕾娜受命监护年幼的霍诺留。请在人物关系图上找到霍诺留。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "斯提里科",
+            "霍诺留"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科和塞蕾娜受命监护年幼的霍诺留。请在地图上找到霍诺留所在的位置。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "塞蕾娜",
+            "斯提里科",
+            "霍诺留"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科和塞蕾娜受命监护年幼的霍诺留。请在关系图上标出这两人的位置。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "霍诺留",
+            "斯提里科"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "关于斯提里科企图拥立儿子的传闻，不同说法相互矛盾。请对照关系图看这些说法的差异。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "斯提里科",
+            "霍诺留"
+          ],
+          "basis": "Reb1911.6",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.6",
+          "rawFact": "关于斯提里科企图拥立儿子的传闻，不同说法相互矛盾，不能当作已证实的事实。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.6"
+          ],
+          "flags": []
+        },
+        {
+          "text": "关于斯提里科拥立儿子的传闻能当事实吗？不同说法相互矛盾，不能当作已证实的事实。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "斯提里科",
+            "霍诺留"
+          ],
+          "basis": "Reb1911.6",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.6",
+          "rawFact": "关于斯提里科企图拥立儿子的传闻，不同说法相互矛盾，不能当作已证实的事实。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.6"
+          ],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "title": "两战阿拉里克",
+      "category": "抗敌",
+      "segments": [
+        {
+          "text": "监护年幼霍诺留这件事，落在了斯提里科和塞蕾娜身上，大家看关系图找找这两人。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "斯提里科",
+            "霍诺留",
+            "阿拉里克"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科在波伦提亚与阿拉里克展开交战。随后他又在维罗纳与阿拉里克再次交锋。",
+          "events": [
+            "波伦提亚之战"
+          ],
+          "focus": "波伦提亚",
+          "people": [
+            "斯提里科",
+            "阿拉里克"
+          ],
+          "basis": "Reb1911.4",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.4",
+          "rawFact": "据该版百科记载，402至403年间，斯提里科在波伦提亚和维罗纳与阿拉里克作战。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科在维罗纳与阿拉里克作战。这场与阿拉里克的作战发生在维罗纳。",
+          "events": [
+            "波伦提亚之战"
+          ],
+          "focus": "波伦提亚",
+          "people": [
+            "斯提里科",
+            "阿拉里克"
+          ],
+          "basis": "Reb1911.4",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.4",
+          "rawFact": "据该版百科记载，402至403年间，斯提里科在波伦提亚和维罗纳与阿拉里克作战。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "402至403年间，斯提里科与阿拉里克作战。参与这场作战的一方是斯提里科。",
+          "events": [
+            "维罗纳之战"
+          ],
+          "focus": "维罗纳",
+          "people": [
+            "斯提里科",
+            "阿拉里克"
+          ],
+          "basis": "Reb1911.4",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.4",
+          "rawFact": "据该版百科记载，402至403年间，斯提里科在波伦提亚和维罗纳与阿拉里克作战。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "402至403年间，阿拉里克是斯提里科的作战对手。与斯提里科作战的是阿拉里克。",
+          "events": [
+            "维罗纳之战"
+          ],
+          "focus": "维罗纳",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.4",
+          "source": "待核实 · Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.4",
+          "rawFact": "据该版百科记载，402至403年间，斯提里科在波伦提亚和维罗纳与阿拉里克作战。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.4"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低"
+          ]
+        },
+        {
+          "text": "在地图上找到波伦提亚和维罗纳，斯提里科就在这两处与阿拉里克作战。",
+          "events": [
+            "维罗纳之战"
+          ],
+          "focus": "维罗纳",
+          "people": [
+            "阿拉里克",
+            "斯提里科"
+          ],
+          "basis": "Reb1911.4",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.4",
+          "rawFact": "据该版百科记载，402至403年间，斯提里科在波伦提亚和维罗纳与阿拉里克作战。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科和塞蕾娜两人受命，监护年幼的霍诺留。他们受命监护的对象是年幼的霍诺留。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "霍诺留",
+            "斯提里科"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "402至403年间，斯提里科在波伦提亚与阿拉里克作战。这场作战发生在波伦提亚。",
+          "events": [
+            "波伦提亚之战",
+            "维罗纳之战"
+          ],
+          "focus": "波伦提亚",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.4",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.4",
+          "rawFact": "据该版百科记载，402至403年间，斯提里科在波伦提亚和维罗纳与阿拉里克作战。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "拉达盖苏斯率部南下，斯提里科率军迎击。他在菲耶索莱包围敌军，并迫使对方投降。",
+          "events": [
+            "菲耶索莱之围"
+          ],
+          "focus": "菲耶索莱",
+          "people": [
+            "拉达盖苏斯"
+          ],
+          "basis": "Reb1911.5",
+          "source": "待核实 · Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.5",
+          "rawFact": "斯提里科在佛罗伦萨附近的菲耶索莱包围拉达盖苏斯，迫使其投降。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.5"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "斯提里科两战阿拉里克，为西罗马赢得喘息。你能指出这两战分别发生在哪一年吗？",
+          "events": [
+            "波伦提亚之战",
+            "维罗纳之战"
+          ],
+          "focus": "维罗纳",
+          "people": [
+            "斯提里科",
+            "阿拉里克"
+          ],
+          "basis": "Reb1911.4",
+          "source": "待核实 · Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.4",
+          "rawFact": "据该版百科记载，402至403年间，斯提里科在波伦提亚和维罗纳与阿拉里克作战。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.4"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "菲耶索莱之围",
+      "category": "平乱",
+      "segments": [
+        {
+          "text": "斯提里科在菲耶索莱包围拉达盖苏斯，迫使其投降。你能在地图上找到菲耶索莱的位置吗？",
+          "events": [
+            "菲耶索莱之围"
+          ],
+          "focus": "菲耶索莱",
+          "people": [
+            "拉达盖苏斯"
+          ],
+          "basis": "Reb1911.5",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.5",
+          "rawFact": "斯提里科在佛罗伦萨附近的菲耶索莱包围拉达盖苏斯，迫使其投降。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科把拉达盖苏斯围在菲耶索莱。拉达盖苏斯在包围之下向斯提里科投降。",
+          "events": [
+            "菲耶索莱之围"
+          ],
+          "focus": "菲耶索莱",
+          "people": [
+            "斯提里科",
+            "拉达盖苏斯"
+          ],
+          "basis": "Reb1911.5",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.5",
+          "rawFact": "斯提里科在佛罗伦萨附近的菲耶索莱包围拉达盖苏斯，迫使其投降。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科在菲耶索莱围困拉达盖苏斯。拉达盖苏斯在围困中被迫向斯提里科投降。",
+          "events": [
+            "菲耶索莱之围"
+          ],
+          "focus": "菲耶索莱",
+          "people": [
+            "斯提里科",
+            "拉达盖苏斯"
+          ],
+          "basis": "Reb1911.5",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.5",
+          "rawFact": "斯提里科在佛罗伦萨附近的菲耶索莱包围拉达盖苏斯，迫使其投降。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科包围拉达盖苏斯的地点在哪里？就在佛罗伦萨附近的菲耶索莱，包围后迫使其投降。",
+          "events": [
+            "菲耶索莱之围"
+          ],
+          "focus": "菲耶索莱",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.5",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.5",
+          "rawFact": "斯提里科在佛罗伦萨附近的菲耶索莱包围拉达盖苏斯，迫使其投降。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "回想几年前，他先在波伦提亚挡住阿拉里克，又在维罗纳把对手逼出意大利。",
+          "events": [
+            "波伦提亚之战",
+            "维罗纳之战"
+          ],
+          "focus": "维罗纳",
+          "people": [
+            "斯提里科",
+            "阿拉里克"
+          ],
+          "basis": "Reb1911.4",
+          "source": "待核实 · Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.4",
+          "rawFact": "据该版百科记载，402至403年间，斯提里科在波伦提亚和维罗纳与阿拉里克作战。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.4"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "斯提里科在菲耶索莱包围的是谁？是拉达盖苏斯，他包围对方并迫使其投降。",
+          "events": [
+            "菲耶索莱之围"
+          ],
+          "focus": "菲耶索莱",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.5",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.5",
+          "rawFact": "斯提里科在佛罗伦萨附近的菲耶索莱包围拉达盖苏斯，迫使其投降。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科和塞蕾娜受命监护年幼的霍诺留。看关系图，霍诺留身边连着斯提里科和塞蕾娜。",
+          "events": [
+            "受托辅政"
+          ],
+          "focus": "米兰",
+          "people": [
+            "霍诺留",
+            "斯提里科"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3"
+          ],
+          "flags": []
+        },
+        {
+          "text": "408年，斯提里科失去霍诺留的信任，逃到拉文纳。斯提里科逃到拉文纳后，在那里被杀。",
+          "events": [
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "霍诺留",
+            "斯提里科"
+          ],
+          "basis": "Reb1911.7",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.7",
+          "rawFact": "408年，斯提里科失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科在菲耶索莱包围拉达盖苏斯。拉达盖苏斯被迫向斯提里科投降。",
+          "events": [
+            "菲耶索莱之围"
+          ],
+          "focus": "菲耶索莱",
+          "people": [
+            "斯提里科",
+            "霍诺留"
+          ],
+          "basis": "Reb1911.5",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.5",
+          "rawFact": "斯提里科在佛罗伦萨附近的菲耶索莱包围拉达盖苏斯，迫使其投降。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科失去霍诺留的信任，逃往拉文纳。他最终在拉文纳被杀，生命就此走到终点。",
+          "events": [
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.7",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.7",
+          "rawFact": "408年，斯提里科失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.7"
+          ],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "title": "拉文纳之死",
+      "category": "结局",
+      "segments": [
+        {
+          "text": "斯提里科最后落得什么下场？他失去霍诺留的信任，逃到拉文纳，后来在那里被杀。",
+          "events": [
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "霍诺留",
+            "斯提里科"
+          ],
+          "basis": "Reb1911.7",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.7",
+          "rawFact": "408年，斯提里科失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科真的想拥立儿子吗？关于这个传闻，不同说法相互矛盾，不能当作已证实的事实。",
+          "events": [
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "斯提里科",
+            "霍诺留"
+          ],
+          "basis": "Reb1911.6",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.6",
+          "rawFact": "关于斯提里科企图拥立儿子的传闻，不同说法相互矛盾，不能当作已证实的事实。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.6"
+          ],
+          "flags": []
+        },
+        {
+          "text": "408年，斯提里科失去霍诺留的信任，逃到拉文纳。他离开米兰，寻求安全却未如愿。",
+          "events": [
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.7",
+          "source": "待核实 · Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.7",
+          "rawFact": "408年，斯提里科失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.7"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "斯提里科逃到拉文纳。请大家在关系图上找找霍诺留，看看两人之间的信任变化。",
+          "events": [
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.7",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.7",
+          "rawFact": "408年，斯提里科失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科逃到拉文纳。请大家在地图上找到拉文纳，看看他最后遇害的地方。",
+          "events": [
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.7",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.7",
+          "rawFact": "408年，斯提里科失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科和塞蕾娜两人受命，监护年幼的霍诺留。后来斯提里科失去信任，逃到拉文纳被杀。",
+          "events": [
+            "受托辅政",
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "斯提里科",
+            "狄奥多西一世",
+            "霍诺留"
+          ],
+          "basis": "Reb1911.3",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.3、Reb1911.7",
+          "rawFact": "斯提里科和塞蕾娜受命监护年幼的霍诺留。\n408年，斯提里科失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.3",
+            "Reb1911.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科在波伦提亚和维罗纳与阿拉里克作战。他还在菲耶索莱包围拉达盖苏斯，迫使其投降。",
+          "events": [
+            "波伦提亚之战",
+            "维罗纳之战",
+            "菲耶索莱之围"
+          ],
+          "focus": "菲耶索莱",
+          "people": [
+            "斯提里科",
+            "阿拉里克",
+            "拉达盖苏斯"
+          ],
+          "basis": "Reb1911.4",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.4、Reb1911.5",
+          "rawFact": "据该版百科记载，402至403年间，斯提里科在波伦提亚和维罗纳与阿拉里克作战。\n斯提里科在佛罗伦萨附近的菲耶索莱包围拉达盖苏斯，迫使其投降。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.4",
+            "Reb1911.5"
+          ],
+          "flags": []
+        },
+        {
+          "text": "408年，斯提里科失去霍诺留的信任，逃到拉文纳。他此前的胜利未能换来信任。",
+          "events": [
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "斯提里科",
+            "霍诺留"
+          ],
+          "basis": "Reb1911.7",
+          "source": "待核实 · Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.7",
+          "rawFact": "408年，斯提里科失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.7"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "问：408年斯提里科为何逃往拉文纳？答：他失去了霍诺留的信任，到拉文纳后被杀。",
+          "events": [
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.7",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.7",
+          "rawFact": "408年，斯提里科失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "斯提里科失去谁的信任？他失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "events": [
+            "拉文纳之死"
+          ],
+          "focus": "拉文纳",
+          "people": [
+            "斯提里科"
+          ],
+          "basis": "Reb1911.7",
+          "source": "Encyclopaedia Britannica 第11版·Stilicho（1911 年） · 资料摘要",
+          "recordId": "Reb1911.7",
+          "rawFact": "408年，斯提里科失去霍诺留的信任，逃到拉文纳，后在那里被杀。",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Stilicho/Britannica_1911%2A.html",
+          "evidence_ids": [
+            "Reb1911.7"
+          ],
+          "flags": []
+        }
+      ]
+    }
+  ],
+  "ui": {
+    "mapTitle": "斯提里科活动地图",
+    "mapLegend": [
+      "推进",
+      "回程",
+      "早年",
+      "关键地"
+    ],
+    "timelineTitle": "斯提里科生平时间轴",
+    "timelineLegend": [
+      "早年",
+      "升迁",
+      "治绩",
+      "变故"
+    ],
+    "networkLegend": [
+      "师友",
+      "亲属同袍",
+      "政敌"
+    ],
+    "indexLabel": "生平顺遂指数",
+    "axisNote": "年轴：359—408年",
+    "sourceLabel": "资料说明"
+  }
+}

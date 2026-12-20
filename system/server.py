@@ -122,6 +122,8 @@ def new_job(parsed: dict) -> dict:
     jid = time.strftime("%Y%m%d-%H%M%S") + "-" + secrets.token_hex(2)
     return {
         "id": jid,
+        "prompt_version": histfig.PROMPT_VERSION,
+        "generation_config": parsed["generation_config"],
         "prompt": parsed["prompt"],
         "topic": parsed["topic"],
         "person": parsed["person"],
@@ -225,18 +227,18 @@ def run_job(job_id: str) -> None:
             progress=progress,
         )
         with LOCK:
-            job["status"] = "done"
+            job["status"] = result.get("status", "done")
             job["finished_at"] = now_iso()
             job["title"] = result.get("title")
             job["html"] = f"/lessons/{job_id}/ChronoLens.html"
-            job["stats"] = {k: result.get(k) for k in ("acts", "segments", "duration_ms", "grounding", "model", "usage", "seconds", "bytes", "audio")}
-            job["message"] = "课件已生成"
+            job["stats"] = {k: result.get(k) for k in ("acts", "segments", "duration_ms", "grounding", "coverage", "quality", "model", "usage", "seconds", "bytes", "audio")}
+            job["message"] = {"incomplete":"结构未达标，仅供预览", "needs_review":"证据待复核，仅供预览"}.get(job["status"], "课件已生成")
             job["progress"] = 1.0
             for st in job["steps"]:
                 st["status"] = "done"
     except Exception as exc:  # noqa: BLE001
         with LOCK:
-            job["status"] = "error"
+            job["status"] = getattr(exc, "status", "error")
             job["finished_at"] = now_iso()
             job["error"] = str(exc)
             job["message"] = "生成失败：" + str(exc)
@@ -323,7 +325,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json(404, {"error": "not found"})
             with LOCK:
                 job = JOBS.get(jid)
-            if not job or job.get("status") != "done":
+            if not job or job.get("status") not in ("done","incomplete","needs_review"):
                 return self._json(404, {"error": "课件尚未生成"})
             return self._file(JOBS_DIR / jid / "out" / fn, cache="no-cache")
         return self._json(404, {"error": "not found"})
@@ -350,10 +352,15 @@ class Handler(BaseHTTPRequestHandler):
                 parsed["audience"] = str(body["audience"]).strip()[:20] or parsed["audience"]
         except Exception:
             pass
+        cfg = histfig.deepseek.config()
+        parsed["generation_config"] = [cfg["model"], cfg["thinking"], histfig.retrieval.Library().fingerprint(),
+                                       cbdb.snapshot_version(), os.getenv("HISTFIG_REPAIR_MODEL","")]
         with LOCK:
             # Same request already finished: reuse it instead of spending another model call.
             for job in JOBS.values():
-                if (job.get("status") == "done" and job.get("prompt") == parsed["prompt"]
+                if (job.get("prompt_version") == histfig.PROMPT_VERSION
+                        and job.get("generation_config") == parsed["generation_config"]
+                        and job.get("status") == "done" and job.get("prompt") == parsed["prompt"]
                         and job.get("minutes") == parsed["minutes"] and job.get("audience") == parsed["audience"]):
                     return self._json(200, job)
             active = sum(1 for j in JOBS.values() if j.get("status") in ("queued", "running"))

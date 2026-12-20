@@ -41,8 +41,8 @@
 
   function renderStatus(job) {
     statusPanel.hidden = false;
-    const failed = job.status === 'error';
-    statusKicker.textContent = failed ? '生成失败' : job.status === 'queued' ? '排队中' : '正在生成';
+    const failed = ['error','needs_evidence'].includes(job.status);
+    statusKicker.textContent = job.status === 'needs_evidence' ? '待补资料' : failed ? '生成失败' : job.status === 'queued' ? '排队中' : '正在生成';
     statusTitle.textContent = `《${job.title || job.topic || job.prompt || ''}》`;
     const steps = Array.isArray(job.steps) && job.steps.length ? job.steps : STEP_FALLBACK.map(([key, label]) => ({ key, label, status: 'pending', message: '' }));
     stepsEl.innerHTML = steps.map((st) => {
@@ -70,11 +70,11 @@
         if (!r.ok) throw new Error('任务查询失败');
         const j = await r.json();
         renderStatus(j);
-        if (j.status === 'done') {
+        if (preview(j)) {
           stopTimers(); setBusy(false); statusPanel.hidden = true;
           showJob(j); loadGallery(); return;
         }
-        if (j.status === 'error') {
+        if (['error','needs_evidence'].includes(j.status)) {
           stopTimers(); setBusy(false); return;
         }
         pollTimer = setTimeout(tick, 1300);
@@ -85,15 +85,24 @@
     pollTimer = setTimeout(tick, 500);
   }
 
+  function preview(job) {
+    return ['done','needs_review','incomplete'].includes(job.status);
+  }
+
   function showJob(job) {
     if (!job || !job.html) return;
     resultTitle.textContent = job.title || job.topic || job.prompt || '交互课件';
     const s = job.stats || {};
     const parts = [];
+    if (job.status !== 'done') parts.push(job.message, ...(s.quality?.warnings || []), ...(s.quality?.issues || []).slice(0,3));
     if (s.acts) parts.push(`${s.acts} 幕`);
     if (s.segments) parts.push(`${s.segments} 段`);
     if (s.duration_ms) parts.push(fmtDuration(s.duration_ms));
-    if (s.grounding) parts.push(s.grounding === 'cbdb' ? 'CBDB 锚定' : '模型知识');
+    if (s.coverage) {
+      if (s.coverage.rag) parts.push('检索资料 ' + s.coverage.rag + ' 段');
+      parts.push('引用 CBDB ' + s.coverage.cbdb + ' 段', '模型摘要 ' + s.coverage.model + ' 段');
+      if (s.coverage.removed) parts.push('已过滤 ' + s.coverage.removed + ' 段');
+    } else if (s.grounding) parts.push(s.grounding === 'cbdb' ? '参考 CBDB' : '模型知识');
     if (s.seconds) parts.push(`${Math.round(s.seconds)} 秒生成`);
     if (s.model) parts.push(s.model);
     resultMeta.innerHTML = parts.map((p) => `<span>${esc(p)}</span>`).join('');
@@ -139,7 +148,7 @@
     for (const j of jobs) {
       const s = j.stats || {};
       const glyph = (j.title || j.person || j.topic || '史').trim().charAt(0);
-      const badge = j.status === 'done' ? (s.grounding === 'cbdb' ? 'CBDB 锚定' : '模型知识') : j.status === 'error' ? '失败' : '生成中';
+      const badge = j.status === 'incomplete' ? '未完成' : j.status === 'needs_review' ? '待复核' : j.status === 'done' ? (s.grounding === 'rag' ? '检索资料' : s.grounding === 'cbdb' ? '参考 CBDB' : '模型知识') : ['error','needs_evidence'].includes(j.status) ? '失败' : '生成中';
       const meta = j.status === 'done'
         ? `${s.acts || '-'} 幕 · ${s.segments || '-'} 段 · ${fmtDuration(s.duration_ms)}`
         : (j.message || '');
@@ -148,7 +157,7 @@
         <div class="card-cover" style="${coverStyle(j.title || j.prompt)}"><span class="glyph">${esc(glyph)}</span><span class="tag">${esc(badge)}</span></div>
         <div class="card-body">
           <h3 class="card-title">${esc(j.title || j.topic || j.prompt)}</h3>
-          <p class="card-prompt">${esc(j.prompt)}</p>
+          <p class="card-prompt">原始提问 · ${esc(j.prompt)}</p>
           <div class="card-meta"><span>${esc(meta)}</span><span>${esc(time)}</span></div>
         </div></article>`);
     }
@@ -164,8 +173,8 @@
         fetch('/api/jobs/' + encodeURIComponent(id), { cache: 'no-store', signal: signalTimeout(8000) })
           .then((r) => r.ok ? r.json() : Promise.reject(new Error('not found')))
           .then((j) => {
-            if (j.status === 'done') showJob(j);
-            else if (j.status === 'error') { renderStatus(j); statusPanel.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+            if (preview(j)) showJob(j);
+            else if (['error','needs_evidence'].includes(j.status)) { renderStatus(j); statusPanel.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
             else { startPolling(j); }
           }).catch(() => {});
       };
@@ -178,7 +187,7 @@
     try {
       const r = await fetch('/api/jobs', { cache: 'no-store' });
       const data = r.ok ? await r.json() : { jobs: [] };
-      renderCards((data.jobs || []).filter((j) => j.status === 'done' || j.status === 'running' || j.status === 'queued'));
+      renderCards((data.jobs || []).filter((j) => preview(j) || j.status === 'running' || j.status === 'queued'));
     } catch (e) {
       renderCards([]);
     }
@@ -199,7 +208,7 @@
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || `请求失败（HTTP ${res.status}）`);
-      if (data.status === 'done') {
+      if (preview(data)) {
         statusPanel.hidden = true; setBusy(false); showJob(data); loadGallery();
       } else {
         startPolling(data);
@@ -231,7 +240,7 @@
     const id = decodeURIComponent(hash.slice(8));
     fetch('/api/jobs/' + encodeURIComponent(id), { cache: 'no-store', signal: signalTimeout(8000) })
       .then((r) => r.ok ? r.json() : null)
-      .then((j) => { if (j && j.status === 'done') showJob(j); else if (j && (j.status === 'running' || j.status === 'queued')) startPolling(j); })
+      .then((j) => { if (j && preview(j)) showJob(j); else if (j && (j.status === 'running' || j.status === 'queued')) startPolling(j); })
       .catch(() => {});
   } else if (hash === '#demo') {
     showDemo();

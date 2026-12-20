@@ -85,7 +85,7 @@ def patch_app(src: str, ui: dict, has_audio: bool) -> str:
     src = _replace(src, "头像为 AI 插画。传记的朱仙镇记述与后世风波亭故事均作了来源区分。", "头像为姓名首字示意。", "app.js")
     src = _replace(
         src, '<a href="${M.sourceUrl}" target="_blank">《宋史·岳飞传》</a>',
-        '<a href="${M.sourceUrl}" target="_blank">${M.source}</a>', "app.js",
+        '${esc(M.source)}', "app.js",
     )
     src = _replace(src, "地貌为现代地形，黄河南流、宋金分界和足迹为教学示意。", "地貌为现代地形，足迹与路线为教学示意。", "app.js")
     if not has_audio:
@@ -94,7 +94,7 @@ def patch_app(src: str, ui: dict, has_audio: bool) -> str:
         src, "蓝色实线为北伐，橙色虚线为班师，灰色点线为早期足迹。棕色虚线示意宋金分界。",
         "蓝色实线为主线推进，橙色虚线为回程，灰色点线为早期足迹。", "app.js",
     )
-    src = _replace(src, ">CBDB 出处</button>", ">史料出处</button>", "app.js")
+    src = _replace(src, ">CBDB 出处</button>", ">本段依据</button>", "app.js")
     return src
 
 

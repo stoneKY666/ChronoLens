@@ -17,7 +17,7 @@ CONFIG_FILE = Path.home() / ".config" / "histfig" / ".env"
 def _read_env_file(path: Path) -> dict[str, str]:
     out: dict[str, str] = {}
     try:
-        for line in path.read_text(encoding="utf-8").splitlines():
+        for line in path.read_text(encoding="utf-8-sig").splitlines():
             line = line.strip()
             if not line or line.startswith("#") or "=" not in line:
                 continue
@@ -108,7 +108,10 @@ def chat(messages: list[dict], *, model: str | None = None, base_url: str | None
         "max_tokens": max_tokens,
         "stream": False,
     }
-    body.update(_thinking_fields(thinking))
+    if os.getenv("HISTFIG_THINKING_STYLE") == "boolean":
+        body["enable_thinking"] = thinking not in ("disabled", "none", "off", "")
+    else:
+        body.update(_thinking_fields(thinking))
     if json_mode:
         body["response_format"] = {"type": "json_object"}
     last_err: Exception | None = None

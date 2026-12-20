@@ -30,3 +30,8 @@ histfig/outputs/
 system/webapp_data/
 
 system/data/
+
+runs/calls/
+**/raw-response.json
+**/prompt.txt
+histfig/outputs/
