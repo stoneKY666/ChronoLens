@@ -13,6 +13,10 @@
 
 ![史镜三栏工作台与三维沙盘](demo/preview.png)
 
+**▶ 演示视频**：[demo.mp4](demo.mp4)（2:59 · 1920×1080）· [分镜与解说词](docs/demo/解说词.md)
+
+![演示片段 · 三维沙盘随讲稿推进](docs/demo/demo.gif)
+
 ---
 
 ## 目录
@@ -294,7 +298,7 @@ legacy/                   上一版六幕《一卷山河》归档
 | 每个视图的「数据 → 视觉通道」与理由 | [`docs/visual-design.md`](docs/visual-design.md) | ✅ |
 | 至少 3 个视图联动、动画可暂停回放、色盲友好 | 课件模板 + `docs/visual-design.md` | ✅ |
 | `report.pdf`（≤ 6 页） | [`report/`](report/) | ⏳ 草稿已按报告提纲写好，用户测试后补数据并导出 PDF |
-| `poster.pdf`（A0）、`demo.mp4`（3 分钟） | — | ⏳ 旧版在 `legacy/` 归档，需按新版重做 |
+| `poster.pdf`（A0）、`demo.mp4`（3 分钟） | [`poster.pdf`](poster.pdf)（源文件 [`poster/`](poster/)）、[`demo.mp4`](demo.mp4)（分镜与解说词 [`docs/demo/`](docs/demo/)） | ✅ 海报 841×1189 mm；视频 2:58，含线上真实生成与岳飞课交互演示 |
 | `分工.csv` | [`分工.csv`](分工.csv) | ⏳ 模板已就位，待组员填写 |
 
 ---

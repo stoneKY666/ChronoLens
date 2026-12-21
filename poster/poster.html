@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>史镜 ChronoLens · A0 海报</title>
+<style>
+@page{size:841mm 1189mm;margin:0}
+:root{
+  --ink:#0c302c; --ink2:#14423c; --paper:#f5efe1; --paper2:#ece4d1;
+  --gold:#d8b678; --cinnabar:#b0432a; --text:#1b2a2c; --muted:#6d7773; --line:#d6ccb6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:841mm;height:1189mm;overflow:hidden}
+body{background:var(--paper);color:var(--text);
+  font:20pt/1.5 "PingFang SC","Hiragino Sans GB",sans-serif}
+
+.page{position:relative;width:841mm;height:1189mm;overflow:hidden}
+
+/* ---------- ink field ---------- */
+.field{position:absolute;left:0;top:0;width:841mm;height:660mm;
+  background:
+    radial-gradient(ellipse 520mm 300mm at 50% 470mm, rgba(216,182,120,.16), transparent 70%),
+    linear-gradient(180deg,#0a2a27 0%,#0e3632 60%,#2f5a50 80%,#a9b29a 93%,var(--paper) 100%)}
+.rings{position:absolute;right:-170mm;top:-210mm;width:640mm;height:640mm;border-radius:50%;
+  border:.9mm solid rgba(216,182,120,.20);
+  box-shadow:0 0 0 46mm rgba(216,182,120,.035), 0 0 0 47mm rgba(216,182,120,.14)}
+.rings::after{content:"";position:absolute;inset:118mm;border-radius:50%;border:.5mm solid rgba(216,182,120,.16)}
+
+.top{position:absolute;left:52mm;right:52mm;top:30mm;display:flex;justify-content:space-between;
+  font-size:17pt;letter-spacing:.32em;color:rgba(245,239,225,.62)}
+
+.title{position:absolute;left:48mm;top:78mm;color:var(--paper)}
+.title h1{font:900 300pt/1 "Songti SC",serif;letter-spacing:.04em}
+.title .en{font:italic 400 64pt/1 Didot,serif;color:var(--gold);letter-spacing:.06em;margin:4mm 0 0 6mm}
+.seal{position:absolute;left:404mm;top:92mm;width:44mm;height:44mm;background:var(--cinnabar);border-radius:3mm;
+  color:#fbe9d8;font:900 32pt/1 "Songti SC",serif;display:grid;grid-template-columns:1fr 1fr;align-content:center;
+  justify-items:center;padding:4mm;gap:1mm 0;box-shadow:inset 0 0 0 1.2mm rgba(255,235,215,.35);transform:rotate(-3deg)}
+
+.verse{position:absolute;right:60mm;top:84mm;writing-mode:vertical-rl;color:var(--paper);
+  font:700 54pt/1.62 "Songti SC",serif;letter-spacing:.14em}
+.verse em{font-style:normal;color:var(--gold)}
+
+.lede{position:absolute;left:54mm;top:244mm;width:470mm;color:rgba(245,239,225,.82);font-size:23pt;line-height:1.7;letter-spacing:.04em}
+
+/* ---------- hero ---------- */
+.hero{position:absolute;left:14mm;top:284mm;width:814mm}
+.hero img{display:block;width:100%;filter:drop-shadow(0 14mm 18mm rgba(5,25,22,.35))}
+.hero .cap{position:absolute;right:28mm;top:100%;margin-top:3mm;font-size:14pt;color:var(--muted);letter-spacing:.12em}
+
+/* ---------- sections ---------- */
+section{position:absolute;left:54mm;right:54mm}
+.head{display:flex;align-items:baseline;gap:7mm;margin-bottom:9mm}
+.head .no{font:400 22pt/1 "Songti SC",serif;color:var(--cinnabar);letter-spacing:.2em;border:.5mm solid var(--cinnabar);padding:1.6mm 3mm 1.6mm 3.6mm}
+.head h2{font:900 50pt/1.1 "Songti SC",serif;color:var(--ink);letter-spacing:.06em}
+.head .k{margin-left:auto;font-size:15.5pt;color:var(--muted);letter-spacing:.14em}
+
+/* 1 flow */
+.flow{top:744mm}
+.rail{display:flex;align-items:center}
+.ask{flex:none;background:#fffdf7;border:.6mm solid var(--line);border-radius:30mm;padding:4.6mm 9mm;
+  font-size:19pt;color:var(--text);box-shadow:0 3mm 8mm rgba(30,40,30,.08)}
+.ask b{color:var(--cinnabar);margin-right:3mm;font-weight:600}
+.steps{flex:1;display:flex;align-items:flex-start;position:relative;margin:0 6mm}
+.steps::before{content:"";position:absolute;left:0;right:0;top:6.5mm;height:.5mm;background:linear-gradient(90deg,var(--line),var(--ink2) 12%,var(--ink2) 88%,var(--line))}
+.step{flex:1;text-align:center;position:relative}
+.step i{display:block;width:13mm;height:13mm;margin:0 auto 4mm;border-radius:50%;background:var(--paper);border:.7mm solid var(--ink2);
+  font:700 16pt/11.6mm "Songti SC",serif;font-style:normal;color:var(--ink2)}
+.step b{display:block;font:700 24pt/1.2 "Songti SC",serif;color:var(--ink)}
+.step span{display:block;font-size:14.5pt;color:var(--muted);margin-top:1.6mm;letter-spacing:.06em}
+.out{flex:none;text-align:right;border-left:.5mm solid var(--line);padding-left:9mm}
+.out b{font:400 78pt/1 Didot,serif;color:var(--ink)}
+.out b small{font:700 26pt "Songti SC",serif;margin-left:2mm}
+.out span{display:block;font-size:14.5pt;color:var(--muted);letter-spacing:.08em;margin-top:2mm}
+
+/* 2 views */
+.views{top:850mm}
+.tiles{display:flex;gap:9mm;height:146mm}
+.tile{position:relative;background:#fffdf7;border-radius:4mm;overflow:hidden;box-shadow:0 4mm 12mm rgba(30,40,30,.10);border:.4mm solid #e6dcc6}
+.tile img{display:block;height:100%;width:100%;object-fit:cover;object-position:50% 0}
+.t2 img{object-position:50% 38%}
+.t1{flex:1.6}.t2{flex:.88}.t3{flex:.86}
+.caps{display:flex;gap:9mm;margin-top:5mm}
+.caps div{font-size:16pt;color:var(--text);letter-spacing:.04em}
+.caps div b{font:700 19pt "Songti SC",serif;color:var(--ink);margin-right:3mm}
+.caps .c1{flex:1.6}.caps .c2{flex:.88}.caps .c3{flex:.86}
+
+/* 3 eval */
+.eval{top:1040mm;display:grid;grid-template-columns:auto 1fr;gap:20mm;align-items:end}
+.quote{font:900 44pt/1.25 "Songti SC",serif;color:var(--ink);letter-spacing:.04em}
+.quote small{display:block;font:400 16pt/1.5 "PingFang SC",sans-serif;color:var(--muted);letter-spacing:.04em;margin-top:3mm}
+.quote small b{color:var(--cinnabar);font-weight:600}
+.nums{display:flex;gap:10mm;justify-content:flex-end;margin-bottom:3mm;align-items:baseline}
+.nums div{font-size:14.5pt;color:var(--muted);letter-spacing:.1em}
+.nums b{font:400 46pt/1 Didot,serif;color:var(--ink);letter-spacing:0;margin-right:2.5mm}
+.bars{padding-bottom:1mm}
+.bar{display:grid;grid-template-columns:64mm 1fr 22mm;align-items:center;gap:4mm;margin:2.6mm 0}
+.bar span{font-size:15.5pt;color:var(--text);white-space:nowrap}
+.bar span em{font-style:normal;color:var(--muted);margin-right:2mm;font-family:Didot,serif}
+.bar .tr{height:2.4mm;background:#e4dccb;border-radius:2mm;position:relative}
+.bar .tr i{position:absolute;left:0;top:0;bottom:0;background:var(--ink2);border-radius:2mm}
+.bar .tr i::after{content:"";position:absolute;right:-2.2mm;top:-1.6mm;width:5.6mm;height:5.6mm;border-radius:50%;background:inherit}
+.bar b{font:400 22pt/1 Didot,serif;text-align:right;color:var(--ink)}
+.bar.low .tr i{background:var(--cinnabar)}
+.bar.low b,.bar.low span{color:var(--cinnabar)}
+
+/* ---------- footer ---------- */
+footer{position:absolute;left:0;right:0;bottom:0;height:52mm;background:var(--ink);color:rgba(245,239,225,.78);
+  display:flex;align-items:center;padding:0 54mm;gap:14mm;font-size:15pt;letter-spacing:.06em}
+footer .who b{display:block;font:700 22pt/1.3 "Songti SC",serif;color:var(--paper);letter-spacing:.1em;margin-bottom:1.5mm}
+footer .src{margin-left:auto;text-align:right;font-size:13pt;line-height:1.7;color:rgba(245,239,225,.55)}
+footer .qr{display:flex;align-items:center;gap:5mm}
+footer .qr img{width:34mm;height:34mm;background:var(--paper);padding:2.4mm;border-radius:2mm}
+footer .qr span{font-size:14pt;line-height:1.6}
+footer .qr span b{display:block;color:var(--gold);font:700 18pt "Songti SC",serif;letter-spacing:.12em}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="field"></div>
+<div class="rings"></div>
+
+<div class="top"><span>数据可视化应用及实现　·　2026 秋　·　G09</span><span>题目三　·　AI 讲历史</span></div>
+
+<div class="title">
+  <h1>史镜</h1>
+  <div class="en">ChronoLens</div>
+</div>
+<div class="seal"><span>史</span><span>镜</span><span>讲</span><span>堂</span></div>
+
+<div class="verse">把一段历史<br>讲成一堂<em>可视化课</em></div>
+
+<p class="lede">输入一句话，智能体查证 CBDB 人物传记，编排五幕讲稿，<br>交付一堂可以播放、提问、查证出处的交互课。</p>
+
+<figure class="hero">
+  <img src="assets/sandbox.png" alt="岳飞北伐之路三维沙盘">
+  <figcaption class="cap">岳飞 · 北伐之路与风波亭之变　｜　三维沙盘随讲稿移动镜头</figcaption>
+</figure>
+
+<section class="flow">
+  <div class="head"><span class="no">壹</span><h2>一句话，到一堂课</h2><span class="k">histfig 智能体 · 网页系统</span></div>
+  <div class="rail">
+    <div class="ask"><b>“</b>给高中生讲 10 分钟陆游的家国情怀</div>
+    <div class="steps">
+      <div class="step"><i>1</i><b>CBDB 查证</b><span>人物 · 任官 · 地点 · 关系</span></div>
+      <div class="step"><i>2</i><b>五幕编排</b><span>事件 · 路线 · 问答</span></div>
+      <div class="step"><i>3</i><b>同步讲稿</b><span>每段标注出处</span></div>
+      <div class="step"><i>4</i><b>交互课件</b><span>单文件 · 离线播放</span></div>
+    </div>
+    <div class="out"><b>63<small>秒</small></b><span>线上实测 · 5 幕 52 段</span></div>
+  </div>
+</section>
+
+<section class="views">
+  <div class="head"><span class="no">贰</span><h2>讲到哪里，看到哪里</h2><span class="k">三视图联动 · 色盲友好 · 可暂停回放</span></div>
+  <div class="tiles">
+    <div class="tile t1"><img src="assets/timeline.png" alt="生平时间轴"></div>
+    <div class="tile t2"><img src="assets/network.png" alt="人物关系网"></div>
+    <div class="tile t3"><img src="assets/transcript.png" alt="同步讲稿与问助教"></div>
+  </div>
+  <div class="caps">
+    <div class="c1"><b>时间轴</b>拖选年份，地图与关系网随之筛选</div>
+    <div class="c2"><b>关系网</b>讲到谁，谁就亮起</div>
+    <div class="c3"><b>讲稿</b>每句可点开出处，随时提问</div>
+  </div>
+</section>
+
+<section class="eval">
+  <div>
+    <div class="head" style="margin-bottom:6mm"><span class="no">叁</span><h2>评测</h2></div>
+    <p class="quote">说对了，<br>不等于有出处。<small>39 段史实满分的讲稿中，<b>27 段</b>的出处撑不住每一句话。</small></p>
+  </div>
+  <div class="bars">
+    <div class="nums"><div><b>272</b>道评测题</div><div><b>0.801</b>五项等权总分</div></div>
+    <div class="bar"><span><em>M3</em>视图联动一致率</span><div class="tr"><i style="width:95%"></i></div><b>.950</b></div>
+    <div class="bar"><span><em>M5</em>改稿保真率</span><div class="tr"><i style="width:95.8%"></i></div><b>.958</b></div>
+    <div class="bar"><span><em>M1</em>讲稿史实准确率</span><div class="tr"><i style="width:86.7%"></i></div><b>.867</b></div>
+    <div class="bar"><span><em>M4</em>中途问答命中率</span><div class="tr"><i style="width:71.4%"></i></div><b>.714</b></div>
+    <div class="bar low"><span><em>M2</em>出处可追溯率</span><div class="tr"><i style="width:51.3%"></i></div><b>.513</b></div>
+  </div>
+</section>
+
+<footer>
+  <div class="who"><b>G09　史镜 ChronoLens</b>杨金石　罗开诚　艾义全　张宇杰　周景涛　杨景茜</div>
+  <div class="src">数据：CBDB 中国历代人物传记资料库（CC BY-NC-SA 4.0，非商业教学）<br>《宋史》卷三百六十五 · Natural Earth · Mapzen Terrain Tiles</div>
+  <div class="qr"><img src="assets/qr.svg" alt="线上系统二维码"><span><b>扫码试用</b>47.101.176.229</span></div>
+</footer>
+
+</div>
+</body>
+</html>

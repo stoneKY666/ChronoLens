@@ -35,3 +35,6 @@ runs/calls/
 **/raw-response.json
 **/prompt.txt
 histfig/outputs/
+
+# poster 渲染产物（与根目录 poster.pdf 相同；源文件在 poster/poster.html + poster/assets/）
+poster/poster.pdf
