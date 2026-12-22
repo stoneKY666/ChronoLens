@@ -170,6 +170,7 @@ H1、H2、H4、H5 由免费模型 `nvidia/nemotron-3.5-super-vl:free` 评审，H
 - 一条命令跑完整流程：`HISTFIG_SERVER=https://<服务地址> python system/run.py`
 - 不联网检查题库、结果并重算得分：`python system/run.py --offline`
 - 需两人交叉核对的标准答案共 118 行，模板在 [`eval/核对.csv`](eval/核对.csv)（核对人列待两人填写后统计一致率）。
+- 第二组测试：随机抽取的 5 位唐代诗人，课件由网站旧版（12-18）生成，按 H1–H4 评审，与旧版 7 课相比没有明显差别（H1 0.850、H2 0.551、H3 0.844、H4 0.418）；见 [`eval/results/tang-poets/`](eval/results/tang-poets/README.md)。
 
 `benchmark/` 另有一套独立的 AI 讲历史基准框架，与 `eval/` 互不影响。此前针对岳飞示例课的 272 题旧评测已被替换，可在 git 历史中查看。
 

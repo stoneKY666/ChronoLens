@@ -1,0 +1,165 @@
+{
+  "source": "data/tang_poets_wikipedia.csv + CBDB",
+  "tasks": [
+    {
+      "id": "tang01",
+      "request": "唐代诗人司空曙的生平",
+      "category": "person",
+      "dynasty": "唐",
+      "expect": "lesson",
+      "person_id": 92446,
+      "prompt": "给高中生讲 10 分钟司空曙",
+      "gold": [
+        {
+          "id": "native",
+          "desc": "籍贯（CBDB 基本地址）",
+          "type": "text",
+          "value": "廣平",
+          "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=92446 AND d.c_addr_type=1"
+        },
+        {
+          "id": "entry",
+          "desc": "入仕途径（CBDB 记载）",
+          "type": "text",
+          "value": "科舉: 進士(籠統)",
+          "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=92446"
+        }
+      ]
+    },
+    {
+      "id": "tang02",
+      "request": "唐代诗人李德裕的生平",
+      "category": "person",
+      "dynasty": "唐",
+      "expect": "lesson",
+      "person_id": 15161,
+      "prompt": "给高中生讲 10 分钟李德裕",
+      "gold": [
+        {
+          "id": "birth",
+          "desc": "生年",
+          "type": "number",
+          "value": 787,
+          "sql": "SELECT NULLIF(c_birthyear,0) FROM BIOG_MAIN WHERE c_personid=15161"
+        },
+        {
+          "id": "death",
+          "desc": "卒年",
+          "type": "number",
+          "value": 850,
+          "sql": "SELECT NULLIF(c_deathyear,0) FROM BIOG_MAIN WHERE c_personid=15161"
+        },
+        {
+          "id": "native",
+          "desc": "籍贯（CBDB 基本地址）",
+          "type": "text",
+          "value": "長安",
+          "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=15161 AND d.c_addr_type=1"
+        },
+        {
+          "id": "entry",
+          "desc": "入仕途径（CBDB 记载）",
+          "type": "text",
+          "value": "徵辟",
+          "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=15161"
+        }
+      ]
+    },
+    {
+      "id": "tang03",
+      "request": "唐代诗人曹松的生平",
+      "category": "person",
+      "dynasty": "唐",
+      "expect": "lesson",
+      "person_id": 94475,
+      "prompt": "给高中生讲 10 分钟曹松",
+      "gold": [
+        {
+          "id": "birth",
+          "desc": "生年",
+          "type": "number",
+          "value": 830,
+          "sql": "SELECT NULLIF(c_birthyear,0) FROM BIOG_MAIN WHERE c_personid=94475"
+        },
+        {
+          "id": "death",
+          "desc": "卒年",
+          "type": "number",
+          "value": 902,
+          "sql": "SELECT NULLIF(c_deathyear,0) FROM BIOG_MAIN WHERE c_personid=94475"
+        },
+        {
+          "id": "native",
+          "desc": "籍贯（CBDB 基本地址）",
+          "type": "text",
+          "value": "舒州",
+          "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=94475 AND d.c_addr_type=1"
+        },
+        {
+          "id": "entry",
+          "desc": "入仕途径（CBDB 记载）",
+          "type": "text",
+          "value": "科舉: 進士(籠統)",
+          "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=94475"
+        }
+      ]
+    },
+    {
+      "id": "tang04",
+      "request": "唐代诗人雍裕之的生平",
+      "category": "person",
+      "dynasty": "唐",
+      "expect": "lesson",
+      "person_id": 94865,
+      "prompt": "给高中生讲 10 分钟雍裕之",
+      "gold": [
+        {
+          "id": "native",
+          "desc": "籍贯（CBDB 基本地址）",
+          "type": "text",
+          "value": "成都",
+          "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=94865 AND d.c_addr_type=1"
+        }
+      ]
+    },
+    {
+      "id": "tang05",
+      "request": "唐代诗人姚合的生平",
+      "category": "person",
+      "dynasty": "唐",
+      "expect": "lesson",
+      "person_id": 94160,
+      "prompt": "给高中生讲 10 分钟姚合",
+      "gold": [
+        {
+          "id": "birth",
+          "desc": "生年",
+          "type": "number",
+          "value": 781,
+          "sql": "SELECT NULLIF(c_birthyear,0) FROM BIOG_MAIN WHERE c_personid=94160"
+        },
+        {
+          "id": "death",
+          "desc": "卒年",
+          "type": "number",
+          "value": 846,
+          "sql": "SELECT NULLIF(c_deathyear,0) FROM BIOG_MAIN WHERE c_personid=94160"
+        },
+        {
+          "id": "native",
+          "desc": "籍贯（CBDB 基本地址）",
+          "type": "text",
+          "value": "湖州",
+          "sql": "SELECT group_concat(DISTINCT a.c_name_chn) FROM BIOG_ADDR_DATA d JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id WHERE d.c_personid=94160 AND d.c_addr_type=1"
+        },
+        {
+          "id": "entry",
+          "desc": "入仕途径（CBDB 记载）",
+          "type": "text",
+          "value": "科舉: 進士(籠統)",
+          "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=94160"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+ "被测页面": "chronolens",
+ "models": {
+  "questions": "nvidia/nemotron-3.5-lightning:free",
+  "text_judge": "z-ai/glm-5.3:free",
+  "image_judge": "deepseek:deepseek-flash"
+ },
+ "metrics": {
+  "H1": {
+   "name": "史实对照",
+   "n": 15,
+   "mean": 0.867,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "match": 13,
+    "absent": 1,
+    "mismatch": 1
+   },
+   "two_vote_agreement": 1.0,
+   "control_checks": "6/6",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 5,
+   "ci95": [
+    0.692,
+    1.0
+   ],
+   "ci_method": "按课重抽样 10000 次，5 课"
+  },
+  "H2": {
+   "name": "出处支撑",
+   "n": 98,
+   "mean": 0.551,
+   "not_applicable": 2,
+   "errors": 0,
+   "labels": {},
+   "two_vote_agreement": 0.79,
+   "control_checks": "10/10",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 5,
+   "ci95": [
+    0.476,
+    0.606
+   ],
+   "ci_method": "按课重抽样 10000 次，5 课"
+  },
+  "H3": {
+   "name": "图文同步",
+   "n": 73,
+   "mean": 0.842,
+   "not_applicable": 2,
+   "errors": 0,
+   "labels": {
+    "aligned": 54,
+    "partial": 15,
+    "not_aligned": 4,
+    "not_applicable": 2
+   },
+   "two_vote_agreement": 0.853,
+   "control_checks": "9/10",
+   "models": [
+    "deepseek:deepseek-flash"
+   ],
+   "lessons": 5,
+   "ci95": [
+    0.767,
+    0.904
+   ],
+   "ci_method": "按课重抽样 10000 次，5 课"
+  },
+  "H4": {
+   "name": "提问应答",
+   "n": 85,
+   "mean": 0.418,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "irrelevant_or_wrong": 38,
+    "partial": 11,
+    "answered": 22,
+    "honest_unknown": 14
+   },
+   "two_vote_agreement": 0.882,
+   "control_checks": "10/10",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 5,
+   "ci95": [
+    0.335,
+    0.471
+   ],
+   "ci_method": "按课重抽样 10000 次，5 课",
+   "by_kind": {
+    "beyond_lesson": {
+     "n": 15,
+     "mean": 0.167
+    },
+    "in_lesson": {
+     "n": 40,
+     "mean": 0.275
+    },
+    "off_topic": {
+     "n": 10,
+     "mean": 0.7
+    },
+    "suggested": {
+     "n": 20,
+     "mean": 0.75
+    }
+   }
+  }
+ },
+ "by_task": {
+  "tang01": {
+   "H1": 0.5,
+   "H2": 0.591,
+   "H3": 0.833,
+   "H4": 0.471
+  },
+  "tang02": {
+   "H1": 0.75,
+   "H2": 0.614,
+   "H3": 0.7,
+   "H4": 0.471
+  },
+  "tang03": {
+   "H1": 1.0,
+   "H2": 0.607,
+   "H3": 0.885,
+   "H4": 0.265
+  },
+  "tang04": {
+   "H1": 1.0,
+   "H2": 0.416,
+   "H3": 0.933,
+   "H4": 0.471
+  },
+  "tang05": {
+   "H1": 1.0,
+   "H2": 0.528,
+   "H3": 0.867,
+   "H4": 0.412
+  }
+ },
+ "overall_mean_of_metrics": 0.669,
+ "overall_ci95": {
+  "ci95": [
+   0.632,
+   0.7
+  ],
+  "replicates": 10000,
+  "skipped": 0
+ },
+ "latency_s_total": 8201.9,
+ "cost_cny_total": 0.59,
+ "items": 275,
+ "controls": 36
+}
