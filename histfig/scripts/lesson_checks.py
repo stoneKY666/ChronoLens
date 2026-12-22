@@ -87,6 +87,62 @@ class _Refs:
             raise ValueError("；".join([*self.errors, *others]))
 
 
+HERO_TEXT_KEYS = ("title", "summary")
+DEGREE = re.compile(r"进士|状元|榜眼|探花")
+POSTHUMOUS = re.compile(r"追|谥|赠|祀|纪念|身后|死后|去世后|卒后|平反|昭雪|后人|后世")
+NEGATED = re.compile(r"未|没|不第|落第|落榜|并非|不是|而非|无缘|误传|误以为|讹传|并无")
+
+
+def _sentences(o):
+    """Text that speaks about the hero: title, summary, hero card, acts, and events the hero takes part in."""
+    hero = o.get("hero") or {}
+    texts = [o.get(k) for k in HERO_TEXT_KEYS] + [hero.get("description"), hero.get("role")]
+    texts += [a.get(k) for a in o.get("acts") or [] if isinstance(a, dict) for k in ("title", "fullTitle", "summary")]
+    texts += [e.get(k) for e in o.get("events") or [] if isinstance(e, dict) and hero.get("name") in (e.get("people") or [])
+              for k in ("name", "description", "office")]
+    others = [cbdb.simplified(x["name"]) for x in o.get("people") or [] if isinstance(x, dict) and x.get("name")]
+    for t in texts:
+        if isinstance(t, str):     # a sentence that names someone else may be about that person (苏轼兄弟同科进士)
+            yield from (s for s in re.split(r"[。！？；\n]", cbdb.simplified(t)) if s.strip() and not any(n in s for n in others))
+
+
+def cbdb_conflicts(o, info):
+    """Deterministic contradictions between the outline and the matched CBDB record (never a model verdict).
+    Checked: birth and death years, a jinshi/zhuangyuan claim when CBDB lists entry records without 进士, and the
+    native place. Facts CBDB does not record are not conflicts."""
+    if not info.get("matched") or not isinstance(info.get("person"), dict):
+        return []
+    p, hero, out = info["person"], o.get("hero") or {}, []
+    years = hero.get("activeYears")
+    if isinstance(years, list) and len(years) == 2:
+        for label, mine, rec in (("生年", years[0], p.get("birth")), ("卒年", years[1], p.get("death"))):
+            if type(mine) is int and rec and mine != rec:
+                out.append(f"hero.activeYears {label}为 {mine}，CBDB 记录为 {rec}")
+    entries = [cbdb.simplified(str(e.get("desc") or "")) for e in info.get("entry") or []]
+    if entries and not any("进士" in e for e in entries):
+        for s in _sentences(o):
+            if DEGREE.search(s) and not NEGATED.search(s):
+                out.append(f"大纲称主角考中进士或状元（「{s.strip()[:30]}」），CBDB 入仕记录为 {'、'.join(dict.fromkeys(entries))}")
+                break
+    jinshi_years = {e.get("year") for e in info.get("entry") or [] if "进士" in cbdb.simplified(str(e.get("desc") or "")) and e.get("year")}
+    birth, death = p.get("birth") or 0, p.get("death") or 0
+    for e in o.get("events") or []:
+        if not isinstance(e, dict) or hero.get("name") not in (e.get("people") or []) or type(e.get("year")) is not int:
+            continue
+        text = cbdb.simplified(f"{e.get('name', '')}{e.get('description', '')}")
+        if jinshi_years and "进士" in text and not NEGATED.search(text) and e["year"] not in jinshi_years:
+            out.append(f"事件「{e.get('name')}」把进士及第放在 {e['year']} 年，CBDB 记录为 {'、'.join(map(str, sorted(jinshi_years)))} 年")
+        if death and e["year"] > death and not POSTHUMOUS.search(text):
+            out.append(f"事件「{e.get('name')}」在 {e['year']} 年，主角已于 {death} 年去世（CBDB）")
+        if birth and e["year"] < birth:
+            out.append(f"事件「{e.get('name')}」在 {e['year']} 年，早于主角生年 {birth}（CBDB）")
+    native = [cbdb.simplified(n["name"]) for n in p.get("native") or [] if n.get("name") and n["name"] != "[未詳]"]
+    place = cbdb.simplified(str(hero.get("nativePlace") or ""))
+    if native and place and not any(n in place or place in n for n in native):
+        out.append(f"hero.nativePlace 为「{hero.get('nativePlace')}」，CBDB 籍贯为 {'、'.join(native)}")
+    return out
+
+
 def outline_errors(o):
     """Report small count deviations together for one bounded repair."""
     errors = []
