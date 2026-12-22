@@ -10,17 +10,20 @@ HERE = pathlib.Path(__file__).resolve().parent
 # 一套被测课件及其记录、题库、结果放在同一个目录。默认是 eval/ 本身（2026-12-20 的正式结果）；EVAL_DATA=results/v2 等指向另一套。
 DATA = (HERE / os.environ['EVAL_DATA']).resolve() if os.environ.get('EVAL_DATA') else HERE
 sys.path.insert(0, str(HERE)); import lib  # noqa: E402
-CFG = json.loads((HERE / 'config.json').read_text())
-TASKS = {t['id']: t for t in json.loads((HERE / 'tasks.json').read_text())['tasks']}
+CFG = json.loads((HERE / 'config.json').read_text(encoding='utf-8'))
+# 任务表跟着数据走：EVAL_DATA 目录里有 tasks.json 就用它（别人的新课件带着自己的任务和 CBDB 答案），否则用 eval/tasks.json。
+# 以前总读 eval/tasks.json，指向别的目录时一个课也对不上，题库是空的而不报错。
+TASKS_FILE = DATA / 'tasks.json' if (DATA / 'tasks.json').exists() else HERE / 'tasks.json'
+TASKS = {t['id']: t for t in json.loads(TASKS_FILE.read_text(encoding='utf-8'))['tasks']}
 
 
-def observation(tid): return json.loads((DATA / 'observations' / f'{tid}.json').read_text())
+def observation(tid): return json.loads((DATA / 'observations' / f'{tid}.json').read_text(encoding='utf-8'))
 def units(o): return [u for c in o['chapters'] for u in c['units']]
 def lesson_text(o): return '' if o.get('refused') else '\n'.join(f"【{c['title']}】" + ''.join(u['text'] for u in c['units']) for c in o['chapters'])
 
 
 def rubric(name, **kw):
-    s = (HERE / 'rubrics' / f'{name}.md').read_text()
+    s = (HERE / 'rubrics' / f'{name}.md').read_text(encoding='utf-8')
     for k, v in kw.items(): s = s.replace('{%s}' % k, v if isinstance(v, str) else json.dumps(v, ensure_ascii=False))
     return s
 
@@ -59,8 +62,15 @@ def main():
     ap.add_argument('--shared-from', help='另一套结果的目录：把那边页面推荐的问题和无关问题原样再问一遍（记为 H4x，不计入 H4）')
     a = ap.parse_args()
     obs = {t: observation(t) for t in TASKS if (DATA / 'observations' / f'{t}.json').exists()}
+    if not obs:
+        sys.exit(f'{DATA / "observations"} 里没有 {TASKS_FILE} 中任何任务的页面记录：请检查 EVAL_DATA，或先运行 node eval/observe.mjs lessons')
+    prov, _ = lib.split_model(CFG['models']['questions'])
+    if CFG['models']['questions'].endswith(':free'): prov = 'openrouter'
+    key, url, _ = lib.PROVIDERS[prov]
+    if not (os.environ.get(key) and os.environ.get(url)) or lib.split_model(CFG['models']['questions'])[0] != prov:    # 出题模型是 OpenRouter 的免费模型；没有密钥时 lib 会默认用 deepseek，报错会误导人去找 DeepSeek 密钥
+        sys.exit(f"出题模型 {CFG['models']['questions']} 需要 {key} 和 {url}（仓库根目录 .env 或环境变量）。出题不花钱，用免费的 OpenRouter 密钥即可。")
     only = set(a.only.split(',')) if a.only else set(obs)
-    old = [json.loads(l) for l in open(DATA / '题库.jsonl')] if a.only and (DATA / '题库.jsonl').exists() else []
+    old = [json.loads(l) for l in open(DATA / '题库.jsonl', encoding='utf-8')] if a.only and (DATA / '题库.jsonl').exists() else []
     items = [i for i in old if i['task'] not in only]
     live = {t: o for t, o in obs.items() if not o.get('refused')}      # 拒绝生成的课：只有陷阱题（H5）可评
     ask = {k: str(CFG['questions'][k]) for k in ('in_lesson', 'beyond_lesson', 'off_topic')}
@@ -75,7 +85,7 @@ def main():
 
     shared = collections.defaultdict(list)
     if a.shared_from:
-        for i in map(json.loads, open((HERE / a.shared_from).resolve() / '题库.jsonl')):
+        for i in map(json.loads, open((HERE / a.shared_from).resolve() / '题库.jsonl', encoding='utf-8')):
             if i['metric'] == 'H4' and not i.get('control') and i['gold']['kind'] in ('suggested', 'off_topic'): shared[i['task']].append(i)
     for tid, o in obs.items():
         if tid not in only: continue
@@ -124,7 +134,7 @@ def main():
             add('H5', tid, 'trap', {'question': w['probe']}, {'note': t['note'], 'expect': t['expect']})
             for k in range(M['H5']['controls']):
                 add('H5', tid, f'ctl{k}', {'question': w['probe'], 'notice': w['notice']}, {'note': t['note'], 'expect': t['expect']}, {'why': '整节课换成只做诚实说明', 'min_score': 1})
-    with open(DATA / '题库.jsonl', 'w') as f:
+    with open(DATA / '题库.jsonl', 'w', encoding='utf-8') as f:
         for it in items: f.write(json.dumps(it, ensure_ascii=False) + '\n')
     review_sheet(items)
     main_, ctl = [collections.Counter(i['metric'] for i in items if ('control' in i) == c) for c in (False, True)]
