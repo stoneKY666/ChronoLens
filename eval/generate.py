@@ -8,11 +8,12 @@ GET /lessons/<id>/lesson.json 取课件。耗时写入 lessons/timing.csv。已�
 import argparse, csv, json, os, pathlib, ssl, time, urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
-OUT = HERE / 'lessons'
+OUT = ((HERE / os.environ['EVAL_DATA']).resolve() if os.environ.get('EVAL_DATA') else HERE) / 'lessons'   # EVAL_DATA 见 build.py
 
 
 def call(url, data=None):
     ctx = ssl.create_default_context()
+    if url.startswith('http://'): ctx = None
     if os.environ.get('HISTFIG_INSECURE'): ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE   # 自签名证书时使用
     req = urllib.request.Request(url, data=json.dumps(data).encode() if data else None, headers={'Content-Type': 'application/json'})
     with urllib.request.urlopen(req, timeout=60, context=ctx) as r: return json.load(r)
@@ -32,7 +33,7 @@ def main():
         t0 = time.time(); job = call(base + '/api/generate', {'prompt': t['prompt']})
         while job.get('status') in ('queued', 'running'):
             time.sleep(5); job = call(f"{base}/api/jobs/{job['id']}")
-        if job.get('status') == 'done':
+        if job.get('html'):                    # 新版还会给出 needs_review / incomplete：页面照样生成，学生照样能看
             (OUT / f"{t['id']}.lesson.json").write_text(json.dumps(call(f"{base}/lessons/{job['id']}/lesson.json"), ensure_ascii=False))
         (OUT / f"{t['id']}.job.json").write_text(json.dumps(job, ensure_ascii=False))
         rows[t['id']] = {'task_id': t['id'], 'prompt': t['prompt'], 'job_id': job.get('id'), 'status': job.get('status'), 'seconds': round(time.time() - t0, 1)}

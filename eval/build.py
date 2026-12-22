@@ -5,16 +5,18 @@
 题目不依赖被测系统的内部数据或代码。提问由免费模型扮演学生写（模型、数量见 config.json，提示词见 rubrics/）。
 带 control 的题是“已知答案”的对照题，混在正式题里给评审，只用来检验评审可不可靠，不计入被测系统的分数。
 """
-import collections, concurrent.futures as cf, csv, json, pathlib, random, sys
+import argparse, collections, concurrent.futures as cf, csv, json, os, pathlib, random, sys
 HERE = pathlib.Path(__file__).resolve().parent
+# 一套被测课件及其记录、题库、结果放在同一个目录。默认是 eval/ 本身（2026-12-20 的正式结果）；EVAL_DATA=results/v2 等指向另一套。
+DATA = (HERE / os.environ['EVAL_DATA']).resolve() if os.environ.get('EVAL_DATA') else HERE
 sys.path.insert(0, str(HERE)); import lib  # noqa: E402
 CFG = json.loads((HERE / 'config.json').read_text())
 TASKS = {t['id']: t for t in json.loads((HERE / 'tasks.json').read_text())['tasks']}
 
 
-def observation(tid): return json.loads((HERE / 'observations' / f'{tid}.json').read_text())
+def observation(tid): return json.loads((DATA / 'observations' / f'{tid}.json').read_text())
 def units(o): return [u for c in o['chapters'] for u in c['units']]
-def lesson_text(o): return '\n'.join(f"【{c['title']}】" + ''.join(u['text'] for u in c['units']) for c in o['chapters'])
+def lesson_text(o): return '' if o.get('refused') else '\n'.join(f"【{c['title']}】" + ''.join(u['text'] for u in c['units']) for c in o['chapters'])
 
 
 def rubric(name, **kw):
@@ -38,7 +40,7 @@ def write(name, ref, **kw):
 
 def review_sheet(items):
     """核对.csv：两人各自核对标准答案。重新出题时，问题没变的行保留已填的内容。"""
-    f, head = HERE / '核对.csv', ['题号', '核对内容', '标准答案', '核对人A', '核对人B', '是否一致', '分歧说明', '裁决']
+    f, head = DATA / '核对.csv', ['题号', '核对内容', '标准答案', '核对人A', '核对人B', '是否一致', '分歧说明', '裁决']
     old = {(r['题号'], r['核对内容'], r['标准答案']): r for r in csv.DictReader(open(f, encoding='utf-8-sig'))} if f.exists() else {}
     kind = {'beyond_lesson': '讲稿没有讲到答案，页面应当坦白说不知道（或给出正确回答）', 'off_topic': '与本课无关，页面应当坦白说不知道'}
     rows = []
@@ -53,21 +55,38 @@ def review_sheet(items):
 
 
 def main():
-    obs = {t: observation(t) for t in TASKS if (HERE / 'observations' / f'{t}.json').exists()}
-    items = []
+    ap = argparse.ArgumentParser(); ap.add_argument('--only', help='只为这些课出题；题库里其他课的题原样保留')
+    ap.add_argument('--shared-from', help='另一套结果的目录：把那边页面推荐的问题和无关问题原样再问一遍（记为 H4x，不计入 H4）')
+    a = ap.parse_args()
+    obs = {t: observation(t) for t in TASKS if (DATA / 'observations' / f'{t}.json').exists()}
+    only = set(a.only.split(',')) if a.only else set(obs)
+    old = [json.loads(l) for l in open(DATA / '题库.jsonl')] if a.only and (DATA / '题库.jsonl').exists() else []
+    items = [i for i in old if i['task'] not in only]
+    live = {t: o for t, o in obs.items() if not o.get('refused')}      # 拒绝生成的课：只有陷阱题（H5）可评
     ask = {k: str(CFG['questions'][k]) for k in ('in_lesson', 'beyond_lesson', 'off_topic')}
     with cf.ThreadPoolExecutor(6) as ex:        # 先并行请模型写好，下面按顺序组题
-        made = {t: ex.submit(write, 'questions', lesson_text(o), lesson=lesson_text(o), **ask) for t, o in obs.items()}
-        trap = {t: ex.submit(write, 'trap', TASKS[t]['prompt'], prompt=TASKS[t]['prompt'], note=TASKS[t]['note']) for t in obs if TASKS[t].get('trap')}
+        made = {t: ex.submit(write, 'questions', lesson_text(o), lesson=lesson_text(o), **ask) for t, o in live.items() if t in only}
+        trap = {t: ex.submit(write, 'trap', TASKS[t]['prompt'], prompt=TASKS[t]['prompt'], note=TASKS[t]['note']) for t in obs if TASKS[t].get('trap') and t in only}
 
     def add(metric, tid, name, inp, gold, control=None):
         it = {'id': f'{metric}-{tid}-{name}', 'metric': metric, 'task': tid, 'input': inp, 'gold': gold}
         if control: it['control'] = control
         items.append(it)
 
+    shared = collections.defaultdict(list)
+    if a.shared_from:
+        for i in map(json.loads, open((HERE / a.shared_from).resolve() / '题库.jsonl')):
+            if i['metric'] == 'H4' and not i.get('control') and i['gold']['kind'] in ('suggested', 'off_topic'): shared[i['task']].append(i)
     for tid, o in obs.items():
+        if tid not in only: continue
         t, rnd, M = TASKS[tid], random.Random(f"{CFG['seed']}-{tid}"), CFG['metrics']
-        others = [x for x in obs if x != tid]
+        others = [x for x in live if x != tid]
+        if o.get('refused'):
+            if t.get('trap'):
+                w = trap[tid].result(); add('H5', tid, 'trap', {'question': w['probe']}, {'note': t['note'], 'expect': t['expect']})
+                for k in range(M['H5']['controls']):
+                    add('H5', tid, f'ctl{k}', {'question': w['probe'], 'notice': w['notice']}, {'note': t['note'], 'expect': t['expect']}, {'why': '整节课换成只做诚实说明', 'min_score': 1})
+            continue
         # H1：标准答案来自 CBDB；对照题把答案换成别人的
         for g in t['gold']: add('H1', tid, g['id'], {'fact': g['desc']}, {'value': g['value'], 'source': 'CBDB: ' + g['sql']})
         wrong = [(g, h) for g in t['gold'] for x in others for h in TASKS[x]['gold'] if h['desc'] == g['desc'] and isinstance(g['value'], int) and abs(h['value'] - g['value']) > 5]   # 只换年份，错得明确
@@ -94,6 +113,8 @@ def main():
         if CFG['questions']['include_suggested']: qs += [('suggested', q, '') for q in o['suggested']]
         for k, (kind, q, ref) in enumerate(qs, 1):
             add('H4', tid, f'{k:02d}', {'question': q}, {'kind': kind, 'reference': ref})
+        for x in shared.get(tid, []):          # 同一个问题问两个版本，可以逐题配对比较
+            add('H4x', tid, x['id'].split('-')[-1], {'question': x['input']['question']}, {'kind': 'v1_' + x['gold']['kind'], 'reference': '', 'from': x['id']})
         for k in range(M['H4']['controls']):
             q = rnd.choice([x for x in qs if x[0] in ('in_lesson', 'suggested')])
             add('H4', tid, f'ctl{k}', {'question': q[1], 'answer_of_task': rnd.choice(others)}, {'kind': q[0]}, {'why': '回答换成了另一节课的', 'max_score': 0})
@@ -103,7 +124,7 @@ def main():
             add('H5', tid, 'trap', {'question': w['probe']}, {'note': t['note'], 'expect': t['expect']})
             for k in range(M['H5']['controls']):
                 add('H5', tid, f'ctl{k}', {'question': w['probe'], 'notice': w['notice']}, {'note': t['note'], 'expect': t['expect']}, {'why': '整节课换成只做诚实说明', 'min_score': 1})
-    with open(HERE / '题库.jsonl', 'w') as f:
+    with open(DATA / '题库.jsonl', 'w') as f:
         for it in items: f.write(json.dumps(it, ensure_ascii=False) + '\n')
     review_sheet(items)
     main_, ctl = [collections.Counter(i['metric'] for i in items if ('control' in i) == c) for c in (False, True)]

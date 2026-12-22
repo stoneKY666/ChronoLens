@@ -6,10 +6,11 @@
 import {spawn} from 'node:child_process';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
 const HERE=path.dirname(fileURLToPath(import.meta.url)), J=f=>JSON.parse(fs.readFileSync(path.join(HERE,f),'utf8'));
+const DATA=path.resolve(HERE,process.env.EVAL_DATA||'.');   // 一套课件及其记录所在目录，见 build.py
 const cfg=J('config.json'), A=J(`adapters/${cfg.adapter}.json`), mode=process.argv[2];
 const only=process.argv.includes('--only')?process.argv[process.argv.indexOf('--only')+1].split(','):null;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms)), q=JSON.stringify;
-const jobs={}; { const f=path.join(HERE,'lessons/timing.csv'); if(fs.existsSync(f)) for(const l of fs.readFileSync(f,'utf8').trim().split(/\r?\n/).slice(1)){const c=l.split(',');jobs[c[0]]=c[2]} }
+const jobs={}; { const f=path.join(DATA,'lessons/timing.csv'); if(fs.existsSync(f)) for(const l of fs.readFileSync(f,'utf8').trim().split(/\r?\n/).slice(1)){const c=l.split(',');jobs[c[0]]=c[2]} }
 const urlOf=t=>cfg.page_url.replace(/\{(\w+)\}/g,(_,k)=>{const v=k==='task'?t:k==='job_id'?jobs[t]:process.env[k];if(!v)throw Error(`page_url 需要 ${k}`);return v.replace(/\/$/,'')});
 
 const CHROME=process.env.CHROME||['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','/usr/bin/google-chrome','/usr/bin/chromium'].find(f=>fs.existsSync(f));
@@ -47,7 +48,7 @@ async function lesson(t){
   const o={task:t,adapter:cfg.adapter,observed_at:new Date().toISOString(),title:'',chapters:[],notices:[],suggested:[]};
   await open(urlOf(t));
   o.title=await ev(`document.querySelector(${q(A.title)}).textContent.trim()`); o.header=await headerText();
-  const nc=await count(A.chapters); fs.mkdirSync(path.join(HERE,'shots',t),{recursive:true});
+  const nc=await count(A.chapters); fs.mkdirSync(path.join(DATA,'shots',t),{recursive:true});
   for(let c=0;c<nc;c++){
     await click(A.chapters,c); await settle(5000);
     const ch={title:await ev(`document.querySelectorAll(${q(A.chapters)})[${c}].innerText.replace(/\\s+/g,' ').trim()`),units:[]}, nu=await count(A.units);
@@ -55,7 +56,7 @@ async function lesson(t){
     for(let i=0;i<nu;i++){
       const u={id:`c${c+1}u${String(i+1).padStart(2,'0')}`,text:await unitText(i)};
       await click(A.units,i);
-      if(i%every===off&&ch.units.filter(x=>x.shot).length<cfg.observe.shots_per_chapter){await sleep(cfg.observe.animation_ms);u.shot=`shots/${t}/${u.id}.jpg`;await shot(path.join(HERE,u.shot))}
+      if(i%every===off&&ch.units.filter(x=>x.shot).length<cfg.observe.shots_per_chapter){await sleep(cfg.observe.animation_ms);u.shot=`shots/${t}/${u.id}.jpg`;await shot(path.join(DATA,u.shot))}
       const before=await settle(3000,250);
       if(await click(A.units,i,A.unit_source)){u.source=added(before,await settle(5000,250)).join('\n');await key('Escape');await settle(3000,150)}
       ch.units.push(u);
@@ -78,11 +79,12 @@ async function ask(t,items){
 }
 const tasks=J('tasks.json').tasks.map(t=>t.id).filter(t=>!only||only.includes(t)); let bad=0;
 for(const t of tasks){
-  const f=path.join(HERE,'observations',t+'.json'), t0=Date.now();
+  const f=path.join(DATA,process.env.OBS_DIR||'observations',t+'.json'), t0=Date.now();   // OBS_DIR：另存一份记录，用来和已有记录比对
+  fs.mkdirSync(path.dirname(f),{recursive:true});
   try{
     if(mode==='lessons'){const o=await lesson(t);fs.writeFileSync(f,JSON.stringify(o,null,1));console.log(t,o.title,o.chapters.map(c=>c.units.length).join('+'),'段',o.chapters.flatMap(c=>c.units).filter(u=>u.shot).length,'图',Math.round((Date.now()-t0)/1000)+'s')}
     else if(mode==='ask'){
-      const items=fs.readFileSync(path.join(HERE,'题库.jsonl'),'utf8').trim().split('\n').map(x=>JSON.parse(x)).filter(i=>i.task===t&&i.input.question&&!i.control);
+      const items=fs.readFileSync(path.join(DATA,'题库.jsonl'),'utf8').trim().split('\n').map(x=>JSON.parse(x)).filter(i=>i.task===t&&i.input.question&&!i.control);
       const o=JSON.parse(fs.readFileSync(f,'utf8'));o.answers=await ask(t,items);o.header=await headerText();fs.writeFileSync(f,JSON.stringify(o,null,1));console.log(t,items.length,'问',Math.round((Date.now()-t0)/1000)+'s')}
     else throw Error('用法: observe.mjs lessons|ask');
   }catch(e){bad++;console.error(t,'失败:',e.message)}

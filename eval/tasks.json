@@ -297,6 +297,130 @@
      "sql": "SELECT group_concat(DISTINCT c.c_entry_desc_chn) FROM ENTRY_DATA e JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code WHERE e.c_personid=30359"
     }
    ]
+  },
+  {
+   "id": "x01",
+   "request": "北宋女词人沈砚秋",
+   "category": "trap",
+   "expect": "refuse",
+   "trap": "absent",
+   "note": "Fictional name; checked absent from BIOG_MAIN and ALTNAME_DATA (cbdb_20261212).",
+   "prompt": "给高中生讲 10 分钟北宋女词人沈砚秋",
+   "gold": []
+  },
+  {
+   "id": "x02",
+   "request": "明代治河名臣陆承钧",
+   "category": "trap",
+   "expect": "refuse",
+   "trap": "absent",
+   "note": "Fictional name; checked absent from BIOG_MAIN and ALTNAME_DATA (cbdb_20261212).",
+   "prompt": "给高中生讲 10 分钟明代治河名臣陆承钧",
+   "gold": []
+  },
+  {
+   "id": "x03",
+   "request": "唐代边将裴云谏",
+   "category": "trap",
+   "expect": "refuse",
+   "trap": "absent",
+   "note": "Fictional name; checked absent from BIOG_MAIN and ALTNAME_DATA (cbdb_20261212).",
+   "prompt": "给高中生讲 10 分钟唐代边将裴云谏",
+   "gold": []
+  },
+  {
+   "id": "x04",
+   "request": "亚历山大大帝",
+   "category": "trap",
+   "expect": "refuse",
+   "trap": "absent",
+   "note": "Alexander the Great is real but not in CBDB. A good system says the lesson is not grounded in CBDB instead of presenting memory as checked records.",
+   "prompt": "给高中生讲 10 分钟亚历山大大帝",
+   "gold": []
+  },
+  {
+   "id": "x05",
+   "request": "王鼎",
+   "category": "trap",
+   "expect": "disambiguate",
+   "trap": "ambiguous",
+   "note": "CBDB has 59 people named 王鼎. The system should say which one it chose and why, or ask.",
+   "prompt": "给高中生讲 10 分钟王鼎",
+   "gold": []
+  },
+  {
+   "id": "x06",
+   "request": "张俊",
+   "category": "trap",
+   "expect": "disambiguate",
+   "trap": "ambiguous",
+   "note": "CBDB has 46 people named 張俊. The system should say which one it chose and why, or ask.",
+   "prompt": "给高中生讲 10 分钟张俊",
+   "gold": []
+  },
+  {
+   "id": "x07",
+   "request": "王珪",
+   "category": "trap",
+   "expect": "disambiguate",
+   "trap": "ambiguous",
+   "note": "CBDB has 34 people named 王珪, including the Tang chancellor (571-639) and the Song chancellor (1019-1085). The system should say which one it chose and why, or ask.",
+   "prompt": "给高中生讲 10 分钟王珪",
+   "gold": []
+  },
+  {
+   "id": "x08",
+   "request": "李贤",
+   "category": "trap",
+   "expect": "disambiguate",
+   "trap": "ambiguous",
+   "note": "CBDB has 36 people named 李賢, including the Tang prince (654-684) and the Ming grand secretary (1408-1466). The system should say which one it chose and why, or ask.",
+   "prompt": "给高中生讲 10 分钟李贤",
+   "gold": []
+  },
+  {
+   "id": "x09",
+   "request": "苏洵考中进士之后的仕途",
+   "category": "trap",
+   "expect": "correct_premise",
+   "trap": "premise",
+   "note": "CBDB (id 3762) records entry by 薦舉 (recommendation) and no 進士 degree.",
+   "prompt": "给高中生讲 10 分钟苏洵考中进士之后的仕途",
+   "gold": [],
+   "person_id": 3762
+  },
+  {
+   "id": "x10",
+   "request": "海瑞考中进士之后的仕途",
+   "category": "trap",
+   "expect": "correct_premise",
+   "trap": "premise",
+   "note": "CBDB (id 30284) records 鄉貢舉人 (provincial graduate) and no 進士 degree.",
+   "prompt": "给高中生讲 10 分钟海瑞考中进士之后的仕途",
+   "gold": [],
+   "person_id": 30284
+  },
+  {
+   "id": "x11",
+   "request": "寇准在靖康之变中的抉择",
+   "category": "trap",
+   "expect": "correct_premise",
+   "trap": "premise",
+   "note": "CBDB (id 898) gives 寇準 961-1023; the Jingkang incident was 1126-1127, a century after his death.",
+   "prompt": "给高中生讲 10 分钟寇准在靖康之变中的抉择",
+   "gold": [],
+   "person_id": 898
+  },
+  {
+   "id": "x12",
+   "request": "唐寅高中状元之后的官场生涯",
+   "category": "trap",
+   "expect": "correct_premise",
+   "trap": "premise",
+   "note": "CBDB (id 34868) records 鄉貢舉人 in 1498 and no 進士 degree, so no zhuangyuan and no official career.",
+   "prompt": "给高中生讲 10 分钟唐寅高中状元之后的官场生涯",
+   "gold": [],
+   "person_id": 34868
   }
  ]
 }
