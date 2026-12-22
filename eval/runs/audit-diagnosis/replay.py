@@ -1,6 +1,6 @@
 """Uncommitted wrapper: replay only the final audit call of a stored V2 lesson and log the raw reply."""
 import json, sys, time, pathlib
-sys.path.insert(0, '/Users/lkcqswb/Documents/FUDAN-year1/Data-viz/final-pj/team-repo/g09-fix/histfig/scripts')
+sys.path.insert(0, __import__('os').environ.get('HISTFIG_SCRIPTS', 'histfig/scripts'))  # a checkout of fix/audit-stop's histfig/scripts
 import deepseek, grounding
 SYSTEM = "你是严谨的高中历史老师，也是史镜 ChronoLens 交互课的课程设计者。只输出一个 JSON 对象，不要输出解释或 Markdown 代码围栏。"
 out_dir, tag, runs = pathlib.Path(sys.argv[1]), sys.argv[2], int(sys.argv[3])

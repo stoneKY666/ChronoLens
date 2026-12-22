@@ -1,6 +1,6 @@
 """Diagnostic variant (not the production prompt): same audit input, plus one extra field asking why outlineOK is false."""
 import json, sys, pathlib, os
-sys.path.insert(0, '/Users/lkcqswb/Documents/FUDAN-year1/Data-viz/final-pj/team-repo/g09-fix/histfig/scripts')
+sys.path.insert(0, __import__('os').environ.get('HISTFIG_SCRIPTS', 'histfig/scripts'))  # a checkout of fix/audit-stop's histfig/scripts
 import deepseek
 SYSTEM = "你是严谨的高中历史老师，也是史镜 ChronoLens 交互课的课程设计者。只输出一个 JSON 对象，不要输出解释或 Markdown 代码围栏。"
 out_dir, runs = pathlib.Path(sys.argv[1]), int(sys.argv[2]); model = sys.argv[3] if len(sys.argv) > 3 else None

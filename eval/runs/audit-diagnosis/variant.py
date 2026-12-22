@@ -1,6 +1,6 @@
 """Uncommitted: try a narrower outlineOK definition on stored audit inputs, plus synthetic negatives."""
 import json, sys, pathlib
-sys.path.insert(0, '/Users/lkcqswb/Documents/FUDAN-year1/Data-viz/final-pj/team-repo/g09-fix/histfig/scripts')
+sys.path.insert(0, __import__('os').environ.get('HISTFIG_SCRIPTS', 'histfig/scripts'))  # a checkout of fix/audit-stop's histfig/scripts
 import deepseek
 SYSTEM = "你是严谨的高中历史老师，也是史镜 ChronoLens 交互课的课程设计者。只输出一个 JSON 对象，不要输出解释或 Markdown 代码围栏。"
 OLD = "若无法确认人物、偷换主角、开场未纠正原问题的错误前提、大纲存在错误前提（含改写和缩略）或大纲与数据库记录冲突，判 outlineOK=false。"
