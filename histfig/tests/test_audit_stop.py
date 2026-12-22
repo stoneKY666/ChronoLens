@@ -146,8 +146,44 @@ def test_invented_person_still_stops(self):
                   request="宋代名臣林墨川")
 
 
+def test_long_outline_why_is_cut_in_the_warning(self):
+    def mutate(mock):
+        mock.audit.update(outlineOK=False, outlineWhy="某处与材料不符。" * 80)
+    _, result = _pipeline(self, WANG, mutate)
+    note = [w for w in result["quality"]["warnings"] if w.startswith("依据核对认为大纲可能有误")]
+    self.assertEqual(len(note), 1)
+    self.assertTrue(note[0].endswith("…"))
+    self.assertLessEqual(len(note[0]), len("依据核对认为大纲可能有误，请复核：") + 301)
+
+
+class AuditLengthTest(unittest.TestCase):
+    """s06 巴慰祖 and p06 韩侂胄 stopped with 'Unterminated string ... line 3 column 17': the reply was cut inside an
+    uncapped outlineWhy. The prompt now caps it and asks for supported first; a failed reply is kept for diagnosis."""
+
+    def test_prompt_caps_outline_why_and_puts_supported_first(self):
+        p = histfig.grounding.audit_prompt([{"basis": "C1", "text": "x"}], {"C1": "y"}, {}, {}, "王安石")
+        self.assertIn("不超过 150 字", p)
+        fmt = p.split("格式 JSON", 1)[1]
+        self.assertLess(fmt.index('"supported"'), fmt.index('"outlineWhy"'))
+
+    def test_failed_replies_are_kept(self):
+        cut = '{\n  "outlineOK": false,\n  "outlineWhy": "大纲中事件'
+        with patch.object(histfig.deepseek, "chat", return_value=(cut, {"usage": {}})):
+            with self.assertRaises(RuntimeError) as cm:
+                histfig._ask_json([{"role": "user", "content": "逐段核对"}])
+        failed = cm.exception.failed_calls
+        self.assertEqual([f["attempt"] for f in failed], [1, 2])
+        self.assertTrue(all(f["content"] == cut and "Unterminated" in f["error"] for f in failed))
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            histfig._save_failure(Path(tmp) / "out", {"raw": {}, "prompts": []}, cm.exception)
+            saved = json.loads((Path(tmp) / "out-failed" / "raw-response.json").read_text(encoding="utf-8"))
+        self.assertEqual(saved["failed_calls"][1]["content"], cut)
+
+
 for _f in (test_true_lesson_beyond_excerpt_is_not_stopped, test_cbdb_contradiction_stops_after_one_repair,
-           test_false_premise_still_stops, test_invented_person_still_stops):
+           test_false_premise_still_stops, test_invented_person_still_stops,
+           test_long_outline_why_is_cut_in_the_warning):
     setattr(PipelineStopTest, _f.__name__, _f)
 
 

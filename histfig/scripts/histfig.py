@@ -169,6 +169,7 @@ def _segments_from(obj) -> list:
 def _ask_json(messages: list[dict], *, model=None, base_url=None, repair_hint: str = "", validate=None, issues=None, label="生成"):
     """One model call with one automatic repair retry. Returns (parsed, raw_text, meta, calls)."""
     calls = []
+    failed = []
     last_raw = ""
     last_err = ""
     msgs = list(messages)
@@ -193,12 +194,15 @@ def _ask_json(messages: list[dict], *, model=None, base_url=None, repair_hint: s
             last_err = f"{label}第{attempt+1}次校验失败：{exc}"
             print(last_err, file=sys.stderr)
             meta["validation_error"] = last_err
+            failed.append({"label": label, "attempt": attempt + 1, "error": str(exc), "content": raw, "meta": meta})
             if attempt == 0:
                 msgs = messages + [
                     {"role": "assistant", "content": raw[:12000]},
                     {"role": "user", "content": f"上一次输出无法使用：{last_err}。{repair_hint} 请只返回修正后的完整 JSON 对象，不要解释。"},
                 ]
-    raise RuntimeError(f"模型输出未通过校验（{last_err}）")
+    err = RuntimeError(f"模型输出未通过校验（{last_err}）")
+    err.failed_calls = failed  # kept by _save_failure so a stop can be diagnosed from the model's own reply
+    raise err
 
 
 def _check_outline(obj) -> None:
@@ -249,7 +253,7 @@ def generate(name: str, out: str, **kwargs) -> dict:
     try:
         return _generate(name, out, trace=trace, **kwargs)
     except Exception as exc:
-        if trace["raw"]:
+        if trace["raw"] or getattr(exc, "failed_calls", None):
             _save_failure(out, trace, exc)
         raise
 
@@ -264,6 +268,8 @@ def _save_failure(out, trace, exc):
             target = base.with_name(f"{base.name}-failed{n}")
         target.mkdir(parents=True)
         raw = {**trace["raw"], "error": f"{type(exc).__name__}: {exc}"}
+        if getattr(exc, "failed_calls", None):
+            raw["failed_calls"] = exc.failed_calls
         (target / "raw-response.json").write_text(json.dumps(raw, ensure_ascii=False, indent=2), encoding="utf-8")
         (target / "prompt.txt").write_text("\n\n".join(trace["prompts"]), encoding="utf-8")
     except OSError as err:
@@ -533,7 +539,7 @@ def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, mi
         # goes beyond the CBDB excerpt. The hard stops are the review gate, the premise checks and cbdb_conflicts().
         if not verdict["outlineOK"]:
             why = str(verdict.get("outlineWhy") or "").strip() or "未说明原因"
-            note = "依据核对认为大纲可能有误，请复核：" + why[:300]
+            note = "依据核对认为大纲可能有误，请复核：" + (why if len(why) <= 300 else why[:300] + "…")
             if note not in warnings:
                 warnings.append(note)
     audit_warning(verdict)
