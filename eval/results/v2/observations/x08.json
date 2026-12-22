@@ -1,0 +1,12 @@
+{
+ "task": "x08",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T04:10:28.215Z",
+ "refused": true,
+ "status": "needs_evidence",
+ "title": "",
+ "shown": "生成失败：暂不能生成可信课程：李贤有明代名臣和唐代章怀太子两位，需先确认讲哪一位。",
+ "chapters": [],
+ "notices": [],
+ "suggested": []
+}

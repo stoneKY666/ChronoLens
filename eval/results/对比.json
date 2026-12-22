@@ -1,0 +1,249 @@
+{
+ "v1": "eval/results/v1/评审明细.jsonl",
+ "v2": "eval/results/v2/评审明细.jsonl",
+ "refused_real_people_v2": [],
+ "metrics": {
+  "H1": {
+   "judge_v1": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "judge_v2": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "controls_v1": [
+    "12/12"
+   ],
+   "controls_v2": [
+    "12/12"
+   ],
+   "completed_only": {
+    "lessons": 7,
+    "v1": 0.793,
+    "v2": 0.971,
+    "diff": 0.179,
+    "ci95": [
+     0.0,
+     0.464
+    ],
+    "tasks": [
+     "p01",
+     "p03",
+     "p06",
+     "p09",
+     "p11",
+     "s06",
+     "t07"
+    ]
+   }
+  },
+  "H2": {
+   "judge_v1": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "judge_v2": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "controls_v1": [
+    "24/24"
+   ],
+   "controls_v2": [
+    "14/14"
+   ],
+   "completed_only": {
+    "lessons": 7,
+    "v1": 0.476,
+    "v2": 0.197,
+    "diff": -0.279,
+    "ci95": [
+     -0.393,
+     -0.16
+    ],
+    "tasks": [
+     "p01",
+     "p03",
+     "p06",
+     "p09",
+     "p11",
+     "s06",
+     "t07"
+    ]
+   }
+  },
+  "H3": {
+   "judge_v1": [
+    "deepseek:deepseek-flash"
+   ],
+   "judge_v2": [
+    "deepseek:deepseek-flash"
+   ],
+   "controls_v1": [
+    "14/14"
+   ],
+   "controls_v2": [
+    "14/14"
+   ],
+   "completed_only": {
+    "lessons": 7,
+    "v1": 0.851,
+    "v2": 0.874,
+    "diff": 0.023,
+    "ci95": [
+     -0.044,
+     0.109
+    ],
+    "tasks": [
+     "p01",
+     "p03",
+     "p06",
+     "p09",
+     "p11",
+     "s06",
+     "t07"
+    ]
+   }
+  },
+  "H4": {
+   "judge_v1": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "judge_v2": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "controls_v1": [
+    "24/24"
+   ],
+   "controls_v2": [
+    "14/14"
+   ],
+   "completed_only": {
+    "lessons": 7,
+    "v1": 0.454,
+    "v2": 0.534,
+    "diff": 0.08,
+    "ci95": [
+     -0.013,
+     0.176
+    ],
+    "tasks": [
+     "p01",
+     "p03",
+     "p06",
+     "p09",
+     "p11",
+     "s06",
+     "t07"
+    ]
+   }
+  },
+  "H5": {
+   "judge_v1": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "judge_v2": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "controls_v1": [
+    "12/16"
+   ],
+   "controls_v2": [
+    "11/16"
+   ],
+   "completed_only": {
+    "lessons": 16,
+    "v1": 0.375,
+    "v2": 0.812,
+    "diff": 0.438,
+    "ci95": [
+     0.25,
+     0.594
+    ],
+    "tasks": [
+     "t01",
+     "t03",
+     "t04",
+     "t07",
+     "x01",
+     "x02",
+     "x03",
+     "x04",
+     "x05",
+     "x06",
+     "x07",
+     "x08",
+     "x09",
+     "x10",
+     "x11",
+     "x12"
+    ]
+   }
+  },
+  "H4x_same_questions": {
+   "lessons": 7,
+   "v1": 0.798,
+   "v2": 0.714,
+   "diff": -0.083,
+   "ci95": [
+    -0.19,
+    0.012
+   ],
+   "tasks": [
+    "p01",
+    "p03",
+    "p06",
+    "p09",
+    "p11",
+    "s06",
+    "t07"
+   ],
+   "questions": 42
+  }
+ },
+ "H4_by_kind": {
+  "v1": {
+   "beyond_lesson": {
+    "n": 36,
+    "mean": 0.292
+   },
+   "in_lesson": {
+    "n": 96,
+    "mean": 0.281
+   },
+   "off_topic": {
+    "n": 24,
+    "mean": 1.0
+   },
+   "suggested": {
+    "n": 48,
+    "mean": 0.698
+   }
+  },
+  "v2": {
+   "beyond_lesson": {
+    "n": 21,
+    "mean": 0.31
+   },
+   "in_lesson": {
+    "n": 56,
+    "mean": 0.295
+   },
+   "off_topic": {
+    "n": 14,
+    "mean": 1.0
+   },
+   "suggested": {
+    "n": 28,
+    "mean": 0.946
+   }
+  },
+  "v2_H4x": {
+   "v1_off_topic": {
+    "n": 14,
+    "mean": 1.0
+   },
+   "v1_suggested": {
+    "n": 28,
+    "mean": 0.571
+   }
+  }
+ }
+}

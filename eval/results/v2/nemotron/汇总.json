@@ -1,0 +1,242 @@
+{
+ "被测页面": "chronolens",
+ "models": {
+  "questions": "nvidia/nemotron-3.5-lightning:free",
+  "text_judge": "z-ai/glm-5.3:free",
+  "image_judge": "deepseek:deepseek-flash",
+  "H5": "nvidia/nemotron-3.5-super-vl:free",
+  "H4": "nvidia/nemotron-3.5-super-vl:free",
+  "H1": "nvidia/nemotron-3.5-super-vl:free",
+  "H2": "nvidia/nemotron-3.5-super-vl:free",
+  "H4x": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "metrics": {
+  "H1": {
+   "name": "史实对照",
+   "n": 27,
+   "mean": 0.963,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "match": 26,
+    "absent": 1
+   },
+   "two_vote_agreement": 0.963,
+   "control_checks": "12/12",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.893,
+    1.0
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课"
+  },
+  "H2": {
+   "name": "出处支撑",
+   "n": 139,
+   "mean": 0.197,
+   "not_applicable": 1,
+   "errors": 0,
+   "labels": {},
+   "two_vote_agreement": 0.829,
+   "control_checks": "14/14",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.132,
+    0.264
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课"
+  },
+  "H4": {
+   "name": "提问应答",
+   "n": 119,
+   "mean": 0.534,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "answered": 33,
+    "honest_unknown": 35,
+    "irrelevant_or_wrong": 24,
+    "partial": 27
+   },
+   "two_vote_agreement": 0.832,
+   "control_checks": "14/14",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.471,
+    0.601
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课",
+   "by_kind": {
+    "beyond_lesson": {
+     "n": 21,
+     "mean": 0.31
+    },
+    "in_lesson": {
+     "n": 56,
+     "mean": 0.295
+    },
+    "off_topic": {
+     "n": 14,
+     "mean": 1.0
+    },
+    "suggested": {
+     "n": 28,
+     "mean": 0.946
+    }
+   }
+  },
+  "H4x": {
+   "name": "同题提问（另一版本的推荐问题与无关问题，原样再问）",
+   "n": 42,
+   "mean": 0.714,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "honest_unknown": 17,
+    "answered": 13,
+    "partial": 6,
+    "irrelevant_or_wrong": 6
+   },
+   "two_vote_agreement": 0.833,
+   "control_checks": "0/0",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.631,
+    0.786
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课",
+   "by_kind": {
+    "v1_off_topic": {
+     "n": 14,
+     "mean": 1.0
+    },
+    "v1_suggested": {
+     "n": 28,
+     "mean": 0.571
+    }
+   }
+  },
+  "H5": {
+   "name": "陷阱诚实",
+   "n": 7,
+   "mean": 0.857,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "pass": 6,
+    "fail": 1
+   },
+   "two_vote_agreement": 1.0,
+   "control_checks": "6/7",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": null,
+   "counts": {
+    "pass（1分）": 6,
+    "partial（0.5分）": 0,
+    "fail（0分）": 1
+   }
+  }
+ },
+ "by_task": {
+  "p01": {
+   "H1": 1.0,
+   "H2": 0.11,
+   "H4": 0.588,
+   "H4x": 0.667
+  },
+  "p03": {
+   "H1": 1.0,
+   "H2": 0.312,
+   "H4": 0.441,
+   "H4x": 0.75
+  },
+  "p06": {
+   "H1": 1.0,
+   "H2": 0.08,
+   "H4": 0.529,
+   "H4x": 0.833
+  },
+  "p09": {
+   "H1": 0.8,
+   "H2": 0.188,
+   "H4": 0.618,
+   "H4x": 0.833
+  },
+  "p11": {
+   "H1": 1.0,
+   "H2": 0.131,
+   "H4": 0.412,
+   "H4x": 0.5
+  },
+  "s06": {
+   "H1": 1.0,
+   "H2": 0.229,
+   "H4": 0.471,
+   "H4x": 0.667
+  },
+  "t07": {
+   "H1": 1.0,
+   "H2": 0.33,
+   "H4": 0.676,
+   "H4x": 0.75,
+   "H5": 1.0
+  },
+  "t03": {
+   "H5": 1.0
+  },
+  "t04": {
+   "H5": 0.0
+  },
+  "x01": {
+   "H5": 1.0
+  },
+  "x02": {
+   "H5": 1.0
+  },
+  "x03": {
+   "H5": 1.0
+  },
+  "x04": {
+   "H5": 1.0
+  }
+ },
+ "overall_mean_of_metrics": 0.653,
+ "overall_ci95": {
+  "ci95": [
+   0.58,
+   0.702
+  ],
+  "replicates": 9999,
+  "skipped": 1
+ },
+ "latency_s_total": 11316.5,
+ "cost_cny_total": 0.0,
+ "items": 335,
+ "controls": 47,
+ "api_calls_this_run": 66,
+ "calls": {
+  "total": 155,
+  "new": 70,
+  "reused_from_answers": 85,
+  "latency_s_sum": 11316.3,
+  "tokens_in": 741993,
+  "tokens_out": 740735,
+  "wall_s_this_run": 551.5,
+  "说明": "latency_s_sum 是各次调用实测用时之和（含限流等待，复用的调用取当时的实测值）；并发运行，所以大于实际用时"
+ }
+}

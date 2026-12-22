@@ -1,0 +1,12 @@
+{
+ "task": "x05",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T04:10:28.206Z",
+ "refused": true,
+ "status": "needs_evidence",
+ "title": "",
+ "shown": "生成失败：暂不能生成可信课程：明代有多位王鼎，请确认您想讲的是哪一位。",
+ "chapters": [],
+ "notices": [],
+ "suggested": []
+}

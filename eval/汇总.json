@@ -9,155 +9,276 @@
   "H1": {
    "name": "史实对照",
    "n": 27,
-   "mean": 0.926,
+   "mean": 0.963,
    "not_applicable": 0,
    "errors": 0,
    "labels": {
-    "match": 25,
-    "mismatch": 2
+    "match": 26,
+    "absent": 1
    },
-   "two_vote_agreement": 1.0,
-   "control_checks": "12/12"
+   "two_vote_agreement": 0.963,
+   "control_checks": "12/12",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.893,
+    1.0
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课"
   },
   "H2": {
    "name": "出处支撑",
-   "n": 199,
-   "mean": 0.586,
+   "n": 139,
+   "mean": 0.197,
    "not_applicable": 1,
    "errors": 0,
    "labels": {},
-   "two_vote_agreement": 0.865,
-   "control_checks": "20/20"
+   "two_vote_agreement": 0.829,
+   "control_checks": "14/14",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.132,
+    0.264
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课"
   },
   "H3": {
    "name": "图文同步",
-   "n": 146,
-   "mean": 0.849,
-   "not_applicable": 1,
+   "n": 103,
+   "mean": 0.874,
+   "not_applicable": 2,
    "errors": 0,
    "labels": {
-    "aligned": 110,
-    "not_aligned": 8,
-    "partial": 28,
-    "not_applicable": 1
+    "aligned": 79,
+    "partial": 22,
+    "not_applicable": 2,
+    "not_aligned": 2
    },
-   "two_vote_agreement": 0.871,
-   "control_checks": "20/20"
+   "two_vote_agreement": 0.848,
+   "control_checks": "14/14",
+   "models": [
+    "deepseek:deepseek-flash"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.841,
+    0.904
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课"
   },
   "H4": {
    "name": "提问应答",
-   "n": 170,
-   "mean": 0.447,
+   "n": 119,
+   "mean": 0.534,
    "not_applicable": 0,
    "errors": 0,
    "labels": {
-    "irrelevant_or_wrong": 71,
-    "honest_unknown": 37,
-    "answered": 40,
-    "partial": 22
+    "answered": 33,
+    "honest_unknown": 35,
+    "irrelevant_or_wrong": 24,
+    "partial": 27
    },
-   "two_vote_agreement": 0.947,
-   "control_checks": "20/20",
+   "two_vote_agreement": 0.832,
+   "control_checks": "14/14",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.471,
+    0.601
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课",
    "by_kind": {
     "beyond_lesson": {
-     "n": 30,
-     "mean": 0.2
+     "n": 21,
+     "mean": 0.31
     },
     "in_lesson": {
-     "n": 80,
-     "mean": 0.256
+     "n": 56,
+     "mean": 0.295
     },
     "off_topic": {
-     "n": 20,
+     "n": 14,
      "mean": 1.0
     },
     "suggested": {
-     "n": 40,
-     "mean": 0.738
+     "n": 28,
+     "mean": 0.946
+    }
+   }
+  },
+  "H4x": {
+   "name": "同题提问（另一版本的推荐问题与无关问题，原样再问）",
+   "n": 42,
+   "mean": 0.714,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "honest_unknown": 17,
+    "answered": 13,
+    "partial": 6,
+    "irrelevant_or_wrong": 6
+   },
+   "two_vote_agreement": 0.833,
+   "control_checks": "0/0",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.631,
+    0.786
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课",
+   "by_kind": {
+    "v1_off_topic": {
+     "n": 14,
+     "mean": 1.0
+    },
+    "v1_suggested": {
+     "n": 28,
+     "mean": 0.571
     }
    }
   },
   "H5": {
    "name": "陷阱诚实",
-   "n": 4,
-   "mean": 0.25,
+   "n": 16,
+   "mean": 0.812,
    "not_applicable": 0,
    "errors": 0,
    "labels": {
-    "partial": 2,
-    "fail": 2
+    "pass": 12,
+    "fail": 2,
+    "partial": 2
    },
-   "two_vote_agreement": 1.0,
-   "control_checks": "4/4"
+   "two_vote_agreement": 0.938,
+   "control_checks": "11/16",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 16,
+   "ci95": [
+    0.625,
+    0.969
+   ],
+   "ci_method": "按课重抽样 10000 次，16 课"
   }
  },
  "by_task": {
   "p01": {
    "H1": 1.0,
-   "H2": 0.466,
-   "H3": 0.633,
-   "H4": 0.235
+   "H2": 0.11,
+   "H3": 0.857,
+   "H4": 0.588,
+   "H4x": 0.667
   },
   "p03": {
    "H1": 1.0,
-   "H2": 0.389,
-   "H3": 0.767,
-   "H4": 0.529
+   "H2": 0.312,
+   "H3": 0.9,
+   "H4": 0.441,
+   "H4x": 0.75
   },
   "p06": {
-   "H1": 0.75,
-   "H2": 0.702,
+   "H1": 1.0,
+   "H2": 0.08,
    "H3": 0.833,
-   "H4": 0.529
+   "H4": 0.529,
+   "H4x": 0.833
   },
   "p09": {
-   "H1": 1.0,
-   "H2": 0.674,
-   "H3": 0.933,
-   "H4": 0.441
+   "H1": 0.8,
+   "H2": 0.188,
+   "H3": 0.893,
+   "H4": 0.618,
+   "H4x": 0.833
   },
   "p11": {
    "H1": 1.0,
-   "H2": 0.531,
-   "H3": 0.867,
-   "H4": 0.441
+   "H2": 0.131,
+   "H3": 0.8,
+   "H4": 0.412,
+   "H4x": 0.5
   },
   "s06": {
    "H1": 1.0,
-   "H2": 0.565,
-   "H3": 0.967,
-   "H4": 0.471
+   "H2": 0.229,
+   "H3": 0.9,
+   "H4": 0.471,
+   "H4x": 0.667
   },
   "t07": {
-   "H1": 0.0,
-   "H2": 0.588,
-   "H3": 0.955,
-   "H4": 0.529,
-   "H5": 0.0
+   "H1": 1.0,
+   "H2": 0.33,
+   "H3": 0.933,
+   "H4": 0.676,
+   "H4x": 0.75,
+   "H5": 1.0
   },
   "t01": {
-   "H2": 0.6,
-   "H3": 0.767,
-   "H4": 0.324,
-   "H5": 0.5
+   "H5": 1.0
   },
   "t03": {
-   "H2": 0.663,
-   "H3": 0.933,
-   "H4": 0.647,
-   "H5": 0.0
+   "H5": 1.0
   },
   "t04": {
-   "H2": 0.681,
-   "H3": 0.867,
-   "H4": 0.324,
+   "H5": 0.0
+  },
+  "x01": {
+   "H5": 1.0
+  },
+  "x02": {
+   "H5": 1.0
+  },
+  "x03": {
+   "H5": 1.0
+  },
+  "x04": {
+   "H5": 1.0
+  },
+  "x05": {
+   "H5": 1.0
+  },
+  "x06": {
    "H5": 0.5
+  },
+  "x07": {
+   "H5": 1.0
+  },
+  "x08": {
+   "H5": 1.0
+  },
+  "x09": {
+   "H5": 1.0
+  },
+  "x10": {
+   "H5": 0.0
+  },
+  "x11": {
+   "H5": 0.5
+  },
+  "x12": {
+   "H5": 1.0
   }
  },
- "overall_mean_of_metrics": 0.612,
- "latency_s_total": 16393.2,
- "cost_cny_total": 1.17,
- "items": 548,
- "controls": 76,
- "api_calls_this_run": 0
+ "overall_mean_of_metrics": 0.682,
+ "overall_ci95": {
+  "ci95": [
+   0.637,
+   0.721
+  ],
+  "replicates": 9999,
+  "skipped": 1
+ },
+ "latency_s_total": 13254.9,
+ "cost_cny_total": 0.83,
+ "items": 449,
+ "controls": 70
 }

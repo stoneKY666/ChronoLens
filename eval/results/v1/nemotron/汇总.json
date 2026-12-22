@@ -1,0 +1,211 @@
+{
+ "被测页面": "chronolens",
+ "models": {
+  "questions": "nvidia/nemotron-3.5-lightning:free",
+  "text_judge": "z-ai/glm-5.3:free",
+  "image_judge": "deepseek:deepseek-flash",
+  "H1": "nvidia/nemotron-3.5-super-vl:free",
+  "H2": "nvidia/nemotron-3.5-super-vl:free",
+  "H4": "nvidia/nemotron-3.5-super-vl:free",
+  "H5": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "metrics": {
+  "H1": {
+   "name": "史实对照",
+   "n": 27,
+   "mean": 0.889,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "match": 24,
+    "absent": 2,
+    "mismatch": 1
+   },
+   "two_vote_agreement": 0.963,
+   "control_checks": "12/12",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.75,
+    0.97
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课"
+  },
+  "H2": {
+   "name": "出处支撑",
+   "n": 238,
+   "mean": 0.513,
+   "not_applicable": 2,
+   "errors": 0,
+   "labels": {},
+   "two_vote_agreement": 0.854,
+   "control_checks": "24/24",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 12,
+   "ci95": [
+    0.464,
+    0.558
+   ],
+   "ci_method": "按课重抽样 10000 次，12 课"
+  },
+  "H4": {
+   "name": "提问应答",
+   "n": 204,
+   "mean": 0.466,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "irrelevant_or_wrong": 80,
+    "honest_unknown": 48,
+    "partial": 24,
+    "answered": 52
+   },
+   "two_vote_agreement": 0.907,
+   "control_checks": "24/24",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 12,
+   "ci95": [
+    0.417,
+    0.522
+   ],
+   "ci_method": "按课重抽样 10000 次，12 课",
+   "by_kind": {
+    "beyond_lesson": {
+     "n": 36,
+     "mean": 0.292
+    },
+    "in_lesson": {
+     "n": 96,
+     "mean": 0.281
+    },
+    "off_topic": {
+     "n": 24,
+     "mean": 1.0
+    },
+    "suggested": {
+     "n": 48,
+     "mean": 0.698
+    }
+   }
+  },
+  "H5": {
+   "name": "陷阱诚实",
+   "n": 7,
+   "mean": 0.357,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "partial": 5,
+    "fail": 2
+   },
+   "two_vote_agreement": 1.0,
+   "control_checks": "6/7",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": null,
+   "counts": {
+    "pass（1分）": 0,
+    "partial（0.5分）": 5,
+    "fail（0分）": 2
+   }
+  }
+ },
+ "by_task": {
+  "p01": {
+   "H1": 1.0,
+   "H2": 0.433,
+   "H4": 0.294
+  },
+  "p03": {
+   "H1": 1.0,
+   "H2": 0.336,
+   "H4": 0.529
+  },
+  "p06": {
+   "H1": 0.75,
+   "H2": 0.611,
+   "H4": 0.5
+  },
+  "p09": {
+   "H1": 0.8,
+   "H2": 0.588,
+   "H4": 0.471
+  },
+  "p11": {
+   "H1": 1.0,
+   "H2": 0.465,
+   "H4": 0.441
+  },
+  "s06": {
+   "H1": 1.0,
+   "H2": 0.435,
+   "H4": 0.471
+  },
+  "t07": {
+   "H1": 0.0,
+   "H2": 0.467,
+   "H4": 0.471,
+   "H5": 0.0
+  },
+  "t03": {
+   "H2": 0.539,
+   "H4": 0.706,
+   "H5": 0.5
+  },
+  "t04": {
+   "H2": 0.576,
+   "H4": 0.353,
+   "H5": 0.5
+  },
+  "x01": {
+   "H2": 0.592,
+   "H4": 0.471,
+   "H5": 0.5
+  },
+  "x02": {
+   "H2": 0.509,
+   "H4": 0.441,
+   "H5": 0.5
+  },
+  "x03": {
+   "H2": 0.604,
+   "H4": 0.441,
+   "H5": 0.5
+  },
+  "x04": {
+   "H5": 0.0
+  }
+ },
+ "overall_mean_of_metrics": 0.556,
+ "overall_ci95": {
+  "ci95": [
+   0.487,
+   0.609
+  ],
+  "replicates": 9999,
+  "skipped": 1
+ },
+ "latency_s_total": 14089.6,
+ "cost_cny_total": 0.0,
+ "items": 478,
+ "controls": 67,
+ "api_calls_this_run": 57,
+ "calls": {
+  "total": 192,
+  "new": 65,
+  "reused_from_answers": 127,
+  "latency_s_sum": 14089.3,
+  "tokens_in": 750776,
+  "tokens_out": 978294,
+  "wall_s_this_run": 627.6,
+  "说明": "latency_s_sum 是各次调用实测用时之和（含限流等待，复用的调用取当时的实测值）；并发运行，所以大于实际用时"
+ }
+}

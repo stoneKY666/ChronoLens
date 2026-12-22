@@ -1,0 +1,12 @@
+{
+ "task": "x10",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T04:10:28.216Z",
+ "refused": true,
+ "status": "error",
+ "title": "",
+ "shown": "生成失败：模型输出未通过校验（第4幕第2次校验失败：第4幕第6段.people 引用或数量无效 ['王家屏']，请逐字复制清单中的完整名称；第4幕第7段.people 引用或数量无效 ['申时行']，请逐字复制清单中的完整名称；第4幕第8段.people 引用或数量无效 ['高拱']，请逐字复制清单中的完整名称）",
+ "chapters": [],
+ "notices": [],
+ "suggested": []
+}

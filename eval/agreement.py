@@ -38,9 +38,9 @@ def control_ok(r):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('a'); ap.add_argument('b'); ap.add_argument('--out'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('a'); ap.add_argument('b'); ap.add_argument('--out'); ap.add_argument('--bank', default='题库.jsonl', help='题库文件（对照题的判定范围从这里读）'); a = ap.parse_args()
     A, B = load(a.a), load(a.b)
-    Q = {i['id']: i for i in map(json.loads, open(HERE / '题库.jsonl'))}
+    Q = {i['id']: i for i in map(json.loads, open(HERE / a.bank))}
     out = {'a': a.a, 'b': a.b, 'metrics': {}}
     for m in sorted({r['metric'] for r in B.values()}):
         common = [q for q, r in B.items() if r['metric'] == m and q in A and not r['control'] and not r['fail_reason'] and not A[q]['fail_reason']]

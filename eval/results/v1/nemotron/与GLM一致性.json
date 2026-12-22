@@ -1,0 +1,108 @@
+{
+ "a": "eval/results/v1/glm-headline/评审明细.jsonl",
+ "b": "eval/results/v1/nemotron/评审明细.jsonl",
+ "metrics": {
+  "H1": {
+   "n": 27,
+   "raw_agreement": 0.926,
+   "kappa": 0.575,
+   "mean_a": 0.926,
+   "mean_b": 0.889,
+   "models": [
+    [
+     "z-ai/glm-5.3:free"
+    ],
+    [
+     "nvidia/nemotron-3.5-super-vl:free"
+    ]
+   ],
+   "confusion": {
+    "match→absent": 1,
+    "match→match": 24,
+    "mismatch→absent": 1,
+    "mismatch→mismatch": 1
+   },
+   "b_controls": "12/12",
+   "b_errors": 0
+  },
+  "H2": {
+   "n": 180,
+   "raw_agreement": 0.9,
+   "kappa": 0.627,
+   "mean_a": 0.582,
+   "mean_b": 0.494,
+   "models": [
+    [
+     "z-ai/glm-5.3:free"
+    ],
+    [
+     "nvidia/nemotron-3.5-super-vl:free"
+    ]
+   ],
+   "confusion": {
+    "0→0": 1,
+    "1→1": 16,
+    "1→not_applicable": 1,
+    "1→partial": 13,
+    "not_applicable→not_applicable": 1,
+    "partial→0": 4,
+    "partial→partial": 144
+   },
+   "b_controls": "24/24",
+   "b_errors": 0,
+   "mean_abs_diff": 0.122,
+   "within_0.25": 0.826,
+   "pearson_r": 0.701
+  },
+  "H4": {
+   "n": 153,
+   "raw_agreement": 0.889,
+   "kappa": 0.844,
+   "mean_a": 0.461,
+   "mean_b": 0.471,
+   "models": [
+    [
+     "z-ai/glm-5.3:free"
+    ],
+    [
+     "nvidia/nemotron-3.5-super-vl:free"
+    ]
+   ],
+   "confusion": {
+    "answered→answered": 35,
+    "answered→irrelevant_or_wrong": 3,
+    "honest_unknown→honest_unknown": 35,
+    "irrelevant_or_wrong→honest_unknown": 1,
+    "irrelevant_or_wrong→irrelevant_or_wrong": 55,
+    "irrelevant_or_wrong→partial": 5,
+    "partial→answered": 6,
+    "partial→irrelevant_or_wrong": 2,
+    "partial→partial": 11
+   },
+   "b_controls": "24/24",
+   "b_errors": 0
+  },
+  "H5": {
+   "n": 3,
+   "raw_agreement": 0.667,
+   "kappa": 0.4,
+   "mean_a": 0.167,
+   "mean_b": 0.333,
+   "models": [
+    [
+     "z-ai/glm-5.3:free"
+    ],
+    [
+     "nvidia/nemotron-3.5-super-vl:free"
+    ]
+   ],
+   "confusion": {
+    "fail→fail": 1,
+    "fail→partial": 1,
+    "partial→partial": 1
+   },
+   "b_controls": "6/7",
+   "b_errors": 0
+  }
+ }
+}

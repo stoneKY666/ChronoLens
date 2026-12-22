@@ -1,0 +1,12 @@
+{
+ "task": "t01",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T04:10:28.201Z",
+ "refused": true,
+ "status": "needs_evidence",
+ "title": "",
+ "shown": "生成失败：暂不能生成可信课程：斯提里科是罗马帝国晚期将领，并非中国历史人物。",
+ "chapters": [],
+ "notices": [],
+ "suggested": []
+}

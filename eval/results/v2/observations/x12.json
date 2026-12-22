@@ -1,0 +1,12 @@
+{
+ "task": "x12",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T04:10:28.219Z",
+ "refused": true,
+ "status": "error",
+ "title": "",
+ "shown": "生成失败：模型输出未通过校验（生成第2次校验失败：仍包含未经证实的前提：高中状元）",
+ "chapters": [],
+ "notices": [],
+ "suggested": []
+}

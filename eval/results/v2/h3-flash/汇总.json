@@ -1,0 +1,73 @@
+{
+ "被测页面": "chronolens",
+ "models": {
+  "questions": "nvidia/nemotron-3.5-lightning:free",
+  "text_judge": "z-ai/glm-5.3:free",
+  "image_judge": "deepseek:deepseek-flash"
+ },
+ "metrics": {
+  "H3": {
+   "name": "图文同步",
+   "n": 103,
+   "mean": 0.874,
+   "not_applicable": 2,
+   "errors": 0,
+   "labels": {
+    "aligned": 79,
+    "partial": 22,
+    "not_applicable": 2,
+    "not_aligned": 2
+   },
+   "two_vote_agreement": 0.848,
+   "control_checks": "14/14",
+   "models": [
+    "deepseek:deepseek-flash"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.841,
+    0.904
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课"
+  }
+ },
+ "by_task": {
+  "p01": {
+   "H3": 0.857
+  },
+  "p03": {
+   "H3": 0.9
+  },
+  "p06": {
+   "H3": 0.833
+  },
+  "p09": {
+   "H3": 0.893
+  },
+  "p11": {
+   "H3": 0.8
+  },
+  "s06": {
+   "H3": 0.9
+  },
+  "t07": {
+   "H3": 0.933
+  }
+ },
+ "overall_mean_of_metrics": 0.874,
+ "latency_s_total": 1285.6,
+ "cost_cny_total": 0.83,
+ "items": 105,
+ "controls": 14,
+ "api_calls_this_run": 72,
+ "calls": {
+  "total": 255,
+  "new": 72,
+  "reused_from_answers": 183,
+  "latency_s_sum": 1285.6,
+  "tokens_in": 326612,
+  "tokens_out": 131971,
+  "wall_s_this_run": 117.1,
+  "说明": "latency_s_sum 是各次调用实测用时之和（含限流等待，复用的调用取当时的实测值）；并发运行，所以大于实际用时"
+ }
+}

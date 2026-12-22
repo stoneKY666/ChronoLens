@@ -22,3 +22,12 @@ in outlineWhy; on long outlines the reply ran past max_tokens and was cut inside
     not trigger rewrites. Observed: s06 on e039bec got outlineOK true with an empty outlineWhy.
   Made on e039bec: s06 巴慰祖, p06 韩侂胄 (page, 结构未达标); t04 error at act validation (people not in the list,
     第3幕 twice) - recorded as a result, not fixed.
+
+Spending (DeepSeek, Aster's key; cap ¥15.00 counted from ¥21.04, all attempts and V2 H3 included):
+  generation stopped at balance 7.24 (less than ¥1.30 left under the cap); t01 and x05-x12 were not attempted.
+  V2 H3 judging (deepseek-flash, same settings as V1) was stopped by a balance guard at a shown 6.09; billing lag
+  then took the balance to 5.66 and it settled at 5.62 (read 03:36 and 03:45 UTC). Total ¥15.42: ¥0.42 over the cap.
+  Cause: the guard trusted a lagging balance and a cost estimate that was too low. No DeepSeek calls after 03:26 UTC.
+  The review-gate probe on x05-x12 was not run (no budget).
+V2 H3 coverage: p01, p03, p06, p09, p11 judged in full (h3-flash/); s06 (3 answers, dropped from the score, kept in
+  judge_answers.jsonl) and t07 not judged because the budget ran out.

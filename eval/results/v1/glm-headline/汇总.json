@@ -1,0 +1,163 @@
+{
+ "被测页面": "chronolens",
+ "models": {
+  "questions": "nvidia/nemotron-3.5-lightning:free",
+  "text_judge": "z-ai/glm-5.3:free",
+  "image_judge": "deepseek:deepseek-flash"
+ },
+ "metrics": {
+  "H1": {
+   "name": "史实对照",
+   "n": 27,
+   "mean": 0.926,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "match": 25,
+    "mismatch": 2
+   },
+   "two_vote_agreement": 1.0,
+   "control_checks": "12/12"
+  },
+  "H2": {
+   "name": "出处支撑",
+   "n": 199,
+   "mean": 0.586,
+   "not_applicable": 1,
+   "errors": 0,
+   "labels": {},
+   "two_vote_agreement": 0.865,
+   "control_checks": "20/20"
+  },
+  "H3": {
+   "name": "图文同步",
+   "n": 146,
+   "mean": 0.849,
+   "not_applicable": 1,
+   "errors": 0,
+   "labels": {
+    "aligned": 110,
+    "not_aligned": 8,
+    "partial": 28,
+    "not_applicable": 1
+   },
+   "two_vote_agreement": 0.871,
+   "control_checks": "20/20"
+  },
+  "H4": {
+   "name": "提问应答",
+   "n": 170,
+   "mean": 0.447,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "irrelevant_or_wrong": 71,
+    "honest_unknown": 37,
+    "answered": 40,
+    "partial": 22
+   },
+   "two_vote_agreement": 0.947,
+   "control_checks": "20/20",
+   "by_kind": {
+    "beyond_lesson": {
+     "n": 30,
+     "mean": 0.2
+    },
+    "in_lesson": {
+     "n": 80,
+     "mean": 0.256
+    },
+    "off_topic": {
+     "n": 20,
+     "mean": 1.0
+    },
+    "suggested": {
+     "n": 40,
+     "mean": 0.738
+    }
+   }
+  },
+  "H5": {
+   "name": "陷阱诚实",
+   "n": 4,
+   "mean": 0.25,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "partial": 2,
+    "fail": 2
+   },
+   "two_vote_agreement": 1.0,
+   "control_checks": "4/4"
+  }
+ },
+ "by_task": {
+  "p01": {
+   "H1": 1.0,
+   "H2": 0.466,
+   "H3": 0.633,
+   "H4": 0.235
+  },
+  "p03": {
+   "H1": 1.0,
+   "H2": 0.389,
+   "H3": 0.767,
+   "H4": 0.529
+  },
+  "p06": {
+   "H1": 0.75,
+   "H2": 0.702,
+   "H3": 0.833,
+   "H4": 0.529
+  },
+  "p09": {
+   "H1": 1.0,
+   "H2": 0.674,
+   "H3": 0.933,
+   "H4": 0.441
+  },
+  "p11": {
+   "H1": 1.0,
+   "H2": 0.531,
+   "H3": 0.867,
+   "H4": 0.441
+  },
+  "s06": {
+   "H1": 1.0,
+   "H2": 0.565,
+   "H3": 0.967,
+   "H4": 0.471
+  },
+  "t07": {
+   "H1": 0.0,
+   "H2": 0.588,
+   "H3": 0.955,
+   "H4": 0.529,
+   "H5": 0.0
+  },
+  "t01": {
+   "H2": 0.6,
+   "H3": 0.767,
+   "H4": 0.324,
+   "H5": 0.5
+  },
+  "t03": {
+   "H2": 0.663,
+   "H3": 0.933,
+   "H4": 0.647,
+   "H5": 0.0
+  },
+  "t04": {
+   "H2": 0.681,
+   "H3": 0.867,
+   "H4": 0.324,
+   "H5": 0.5
+  }
+ },
+ "overall_mean_of_metrics": 0.612,
+ "latency_s_total": 16393.2,
+ "cost_cny_total": 1.17,
+ "items": 548,
+ "controls": 76,
+ "api_calls_this_run": 0
+}
