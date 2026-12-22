@@ -444,15 +444,22 @@ class EndToEndTests(unittest.TestCase):
         for bad in ("伪造", "假编号", "宋史", "王安石登基后"):
             self.assertNotIn(bad, json.dumps(lesson,ensure_ascii=False))
 
-    def test_audit_veto_and_invalid_basis_fail_closed(self):
+    def test_audit_veto_is_review_and_invalid_basis_fails_closed(self):
         with MockDeepSeek() as mock:
             self._env(mock.url)
-            mock.audit["outlineOK"] = False
-            with self.assertRaisesRegex(ValueError, "错误前提"):
-                histfig.generate("王安石", self.tmp / "veto", no_cbdb=True)
+            mock.audit.update(outlineOK=False, outlineWhy="大纲称拜相年份与 C3 不符")
+            result = histfig.generate("王安石", self.tmp / "veto", no_cbdb=True)
+            self.assertEqual(result["status"], "needs_review")
+            self.assertTrue(any("大纲称拜相年份与 C3 不符" in w for w in result["quality"]["warnings"]))
             mock.segments[0][0]["basis"] = "C999"
             with self.assertRaisesRegex(RuntimeError, "basis"):
                 histfig.generate("王安石", self.tmp / "unknown", no_cbdb=True)
+            failed = self.tmp / "unknown-failed" / "raw-response.json"
+            self.assertTrue(failed.is_file())                  # the stop is diagnosable afterwards
+            raw = json.loads(failed.read_text())
+            self.assertIn("outline", raw)
+            self.assertIn("basis", raw["error"])
+            self.assertFalse((self.tmp / "unknown").exists())
 
     def test_cbdb_excerpts_and_model_summaries_remain_distinct(self):
         info = {"matched": True, "available": True, "ambiguous": True,
