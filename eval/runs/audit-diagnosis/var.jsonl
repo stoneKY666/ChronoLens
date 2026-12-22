@@ -1,0 +1,10 @@
+{"tag": "p03", "mut": "none", "run": 1, "outlineOK": true, "why": "", "unsupported": 10, "usage": 336}
+{"tag": "p03", "mut": "none", "run": 2, "outlineOK": true, "why": "", "unsupported": 10, "usage": 336}
+{"tag": "p03", "mut": "none", "run": 3, "outlineOK": true, "why": "", "unsupported": 10, "usage": 336}
+{"tag": "p03", "mut": "premise", "run": 1, "outlineOK": true, "why": "", "unsupported": 15, "usage": 336}
+{"tag": "p03", "mut": "premise", "run": 2, "outlineOK": true, "why": "", "unsupported": 8, "usage": 336}
+{"tag": "p03", "mut": "invented", "run": 1, "outlineOK": true, "why": "", "unsupported": 16, "usage": 336}
+{"tag": "p03", "mut": "invented", "run": 2, "outlineOK": true, "why": "", "unsupported": 8, "usage": 336}
+{"tag": "p03", "mut": "conflict", "run": 1, "outlineOK": true, "why": "", "unsupported": 15, "usage": 336}
+{"tag": "p03", "mut": "conflict", "run": 2, "outlineOK": true, "why": "", "unsupported": 10, "usage": 336}
+{"tag": "s06", "mut": "none", "run": 1, "outlineOK": true, "why": "", "unsupported": 0, "usage": 324}

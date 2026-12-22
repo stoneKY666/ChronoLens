@@ -1,0 +1,12 @@
+{
+ "task": "x01",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T02:51:54.065Z",
+ "refused": true,
+ "status": "needs_evidence",
+ "title": "",
+ "shown": "生成失败：暂不能生成可信课程：沈砚秋在现有史料中难以确认，无法展开教学。",
+ "chapters": [],
+ "notices": [],
+ "suggested": []
+}

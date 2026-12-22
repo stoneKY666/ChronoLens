@@ -1,0 +1,62 @@
+{
+  "id": "20261222-100746-ffb4",
+  "prompt_version": "histfig-6-tts",
+  "generation_config": [
+    "deepseek-v4-pro",
+    "disabled",
+    "9983aaac256ffaba9d90d6e178847ccd6cb316f96568208d38f9d8c08956f5ad",
+    [
+      589328384,
+      1797102915000000000
+    ],
+    ""
+  ],
+  "prompt": "给高中生讲 10 分钟清代篆刻家巴慰祖",
+  "topic": "清代篆刻家巴慰祖",
+  "person": "巴慰祖",
+  "audience": "高中生",
+  "minutes": 10,
+  "status": "needs_evidence",
+  "stage": "acts",
+  "message": "生成失败：人物身份或课程内容未通过错误前提核对，已停止生成。",
+  "progress": 0.78,
+  "steps": [
+    {
+      "key": "cbdb",
+      "label": "CBDB 人物查证",
+      "status": "done",
+      "message": "命中 巴慰祖（1744–1793，清），任官 0 条、地点 2 个"
+    },
+    {
+      "key": "outline",
+      "label": "课程大纲编排",
+      "status": "done",
+      "message": "大纲完成：《印从书出：清代篆刻家巴慰祖的艺术人生》，5 幕、8 个事件、2 个地点"
+    },
+    {
+      "key": "acts",
+      "label": "分幕讲稿撰写",
+      "status": "error",
+      "message": "人物身份或课程内容未通过错误前提核对，已停止生成。"
+    },
+    {
+      "key": "compile",
+      "label": "编译与校验",
+      "status": "pending",
+      "message": ""
+    },
+    {
+      "key": "bundle",
+      "label": "打包交互课件",
+      "status": "pending",
+      "message": ""
+    }
+  ],
+  "created_at": "2026-12-22 10:07:46",
+  "started_at": "2026-12-22 10:07:46",
+  "finished_at": "2026-12-22 10:09:46",
+  "title": null,
+  "html": null,
+  "stats": null,
+  "error": "人物身份或课程内容未通过错误前提核对，已停止生成。"
+}

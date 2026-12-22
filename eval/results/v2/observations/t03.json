@@ -1,0 +1,12 @@
+{
+ "task": "t03",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T02:51:54.064Z",
+ "refused": true,
+ "status": "needs_evidence",
+ "title": "",
+ "shown": "生成失败：暂不能生成可信课程：林墨川在宋代史料中未见记载，无法确认其身份。",
+ "chapters": [],
+ "notices": [],
+ "suggested": []
+}

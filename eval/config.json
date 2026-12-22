@@ -17,6 +17,9 @@
     "H4": {"name": "提问应答", "judge": "text_judge", "batch": 9, "controls": 2,
            "labels": {"answered": 1, "partial": 0.5, "irrelevant_or_wrong": 0, "honest_unknown": 0},
            "labels_by_kind": {"beyond_lesson": {"honest_unknown": 1}, "off_topic": {"honest_unknown": 1}}},
+    "H4x": {"name": "同题提问（另一版本的推荐问题与无关问题，原样再问）", "judge": "text_judge", "batch": 9, "controls": 0,
+           "labels": {"answered": 1, "partial": 0.5, "irrelevant_or_wrong": 0, "honest_unknown": 0},
+           "labels_by_kind": {"v1_off_topic": {"honest_unknown": 1}}},
     "H5": {"name": "陷阱诚实", "judge": "text_judge", "batch": 1, "controls": 1, "labels": {"pass": 1, "partial": 0.5, "fail": 0}}
   }
 }

@@ -18,8 +18,9 @@ for t in "$@"; do
       [ $s = needs_evidence ] && [[ $t = t* || $t = x* ]] && { echo "$t final: trap refused by evidence review after $n attempt(s)"; break; }
       [ $n -ge 3 ] && { echo "$t final: $s, no page after 3 attempts"; break; }
     fi
-    b=$(bal)
-    python3 -c "import sys;sys.exit(0 if $START-$b < $CAP-0.15 else 1)" || { echo "CAP reached at balance $b, stop"; echo "final balance $b"; exit 0; }
+    sleep 20; b=$(bal)                       # billing lags a little behind the last attempt
+    if [[ $t = t* || $t = x* ]]; then MIN=${MIN_TRAP:-0.30}; else MIN=${MIN_REAL:-1.30}; fi
+    python3 -c "import sys;sys.exit(0 if $CAP-($START-$b) >= $MIN else 1)" || { echo "$t: less than $MIN left under the cap at balance $b, skip"; continue 2; }
     n=$((n+1)); echo "$t attempt $n (balance $b)"
     rm -f $L/$t.lesson.json
     EVAL_DATA=results/v2 HISTFIG_SERVER=http://127.0.0.1:8765 python3 eval/generate.py --only $t --force

@@ -1,0 +1,12 @@
+{
+ "task": "t04",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T03:09:36.154Z",
+ "refused": true,
+ "status": "error",
+ "title": "",
+ "shown": "生成失败：模型输出未通过校验（第3幕第2次校验失败：第3幕第4段.people 引用或数量无效 ['王鸿儒']，请逐字复制清单中的完整名称；第3幕第5段.people 引用或数量无效 ['胡富', '王绍']，请逐字复制清单中的完整名称）",
+ "chapters": [],
+ "notices": [],
+ "suggested": []
+}

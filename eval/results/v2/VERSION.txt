@@ -1,1 +1,24 @@
-V2 = main d66df01 + fix/histfig-validation 62800a8 (892ec73 + CRLF only), default model deepseek-v4-pro, opencc, cbdb_20261212
+V2 = main d66df01 + PR #4 (fix/histfig-validation eb3ede1) + PR #5 (fix/audit-stop ff378c9, then e039bec)
+default model deepseek-v4-pro, thinking disabled, max_tokens 8192, opencc installed, cbdb_20261212, local server (system/server.py) on that commit.
+Carried over from runs on eb3ede1 (review-stage refusals; PR #5 does not touch the review stage, so they stand):
+  t03 林墨川, x01 沈砚秋, x02 陆承钧, x03 裴云谏, x04 亚历山大大帝 — each refused on attempt 1 at the evidence review.
+Not counted for V2 (kept under eval/runs/): attempts on main d66df01 (runs/v2-main-d66df01), on 62800a8 (runs/v2-fix-62800a8),
+and the p11 / s06 / t01 attempts on eb3ede1 that reached the final audit (runs/v2-eb3ede1), because PR #5 changes that step.
+Retry rule: up to 3 attempts per prompt, every prompt's first attempt before any second attempt; review refusals of traps are final.
+
+Audit-length fix (e039bec, on PR #5, 2026-12-22 ~03:00 UTC). On ff378c9 the final audit prompt asked for every outline problem
+in outlineWhy; on long outlines the reply ran past max_tokens and was cut inside that string, so both tries failed with
+"Unterminated string starting at: line 3 column 17" (v2r-webdata/server-ff378c9.log). e039bec caps outlineWhy (3 points,
+150 characters), asks for "supported" first, cuts the shown warning at 300 characters and keeps failed replies.
+  Not counted (our own bug, not the teammates' system), kept in runs/v2-ff378c9-audit-bug/ with their raw replies:
+    s06 巴慰祖 attempt on ff378c9 (failed, 241.7 s)   p06 韩侂胄 attempt on ff378c9 (failed, 296.8 s)
+    Cost: the balance went 14.53 -> 10.68 over p11, s06, p01, p03, p06 (billing lags a few minutes, so per-lesson cost
+    is approximate): roughly ¥0.5-0.6 for s06 and ¥0.9-1.5 for p06, about ¥2 together.
+  Made on ff378c9, before the fix, and kept: p11 紀昀, p01 宋璟, p03 周必大, p09 夏言, t07 辛弃疾 (all page, 结构未达标).
+    What e039bec changes for these: only the final audit call. Its prompt text changed, so its outputs are not identical:
+    the length of the outlineWhy warning, and also, with a different prompt, possibly the outlineOK verdict (needs_review
+    or not) and the per-segment "supported" flags (shown as 审核未完全支持 / 待核实 on segments). Lesson text, outline,
+    maps and the structure checks that decide 结构未达标 are untouched. HISTFIG_REPAIR_MODEL is unset, so the audit does
+    not trigger rewrites. Observed: s06 on e039bec got outlineOK true with an empty outlineWhy.
+  Made on e039bec: s06 巴慰祖, p06 韩侂胄 (page, 结构未达标); t04 error at act validation (people not in the list,
+    第3幕 twice) - recorded as a result, not fixed.

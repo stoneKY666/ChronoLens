@@ -1,0 +1,168 @@
+{
+  "id": "20261222-101009-2048",
+  "prompt_version": "histfig-6-tts",
+  "generation_config": [
+    "deepseek-v4-pro",
+    "disabled",
+    "9983aaac256ffaba9d90d6e178847ccd6cb316f96568208d38f9d8c08956f5ad",
+    [
+      589328384,
+      1797102915000000000
+    ],
+    ""
+  ],
+  "prompt": "给高中生讲 10 分钟清代篆刻家巴慰祖",
+  "topic": "清代篆刻家巴慰祖",
+  "person": "巴慰祖",
+  "audience": "高中生",
+  "minutes": 10,
+  "status": "incomplete",
+  "stage": "incomplete",
+  "message": "结构未达标，仅供预览",
+  "progress": 1.0,
+  "steps": [
+    {
+      "key": "cbdb",
+      "label": "CBDB 人物查证",
+      "status": "done",
+      "message": "命中 巴慰祖（1744–1793，清），任官 0 条、地点 2 个"
+    },
+    {
+      "key": "outline",
+      "label": "课程大纲编排",
+      "status": "done",
+      "message": "大纲完成：《印从书出：清代篆刻家巴慰祖的艺术人生》，5 幕、21 个事件、10 个地点"
+    },
+    {
+      "key": "acts",
+      "label": "分幕讲稿撰写",
+      "status": "done",
+      "message": "逐段检查旁白与引用依据…"
+    },
+    {
+      "key": "compile",
+      "label": "编译与校验",
+      "status": "done",
+      "message": "课程数据已编译：5 幕、50 段、10 分钟"
+    },
+    {
+      "key": "bundle",
+      "label": "打包交互课件",
+      "status": "done",
+      "message": "打包单文件交互课件…"
+    }
+  ],
+  "created_at": "2026-12-22 10:10:09",
+  "started_at": "2026-12-22 10:10:09",
+  "finished_at": "2026-12-22 10:12:35",
+  "title": "印从书出：清代篆刻家巴慰祖的艺术人生",
+  "html": "/lessons/20261222-101009-2048/ChronoLens.html",
+  "stats": {
+    "acts": 5,
+    "segments": 50,
+    "duration_ms": 600000,
+    "grounding": "cbdb",
+    "coverage": {
+      "rag": 0,
+      "cbdb": 42,
+      "model": 8,
+      "removed": 0
+    },
+    "quality": {
+      "timing": {
+        "spoken": 1702,
+        "display": 1898,
+        "acts": [
+          343,
+          343,
+          341,
+          341,
+          334
+        ],
+        "segments": 50,
+        "minimum": 30,
+        "maximum": 38,
+        "mean": 34.04,
+        "defensive": {},
+        "seconds190": 537.47,
+        "withPauses": [
+          591.22,
+          618.09
+        ],
+        "requiredCpm": 189.11
+      },
+      "status": "incomplete",
+      "issues": [
+        "events 有 21 项，要求 14～18",
+        "routes 有 14 项，要求 8～12",
+        "第5幕净口播334字，要求340～400字"
+      ],
+      "warnings": [
+        "原文可核验 0/2 条，未核实引文不展示",
+        "材料未直接列出的事件年份需确认：1744、1755、1760、1765、1770、1774、1776、1780、1784、1786、1788、1790、1791、1792、1793",
+        "有49段需复核，请查看逐段依据"
+      ],
+      "flagged": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "prompt_tokens": 27912,
+      "completion_tokens": 17265,
+      "calls": 13
+    },
+    "seconds": 146.3,
+    "bytes": 1513242,
+    "audio": "browser-tts"
+  },
+  "error": null
+}

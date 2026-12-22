@@ -1,0 +1,1923 @@
+{
+  "request": "给高中生讲 10 分钟清代篆刻家巴慰祖",
+  "topic": "清代篆刻家巴慰祖",
+  "audience": "高中生",
+  "generator": {
+    "method": "DeepSeek OpenAI-compatible chat",
+    "model": "deepseek-v4-pro",
+    "prompt_version": "histfig-6-tts"
+  },
+  "grounding": "cbdb",
+  "retrieval_mode": "auto",
+  "coverage": {
+    "rag": 0,
+    "cbdb": 42,
+    "model": 8,
+    "removed": 0
+  },
+  "quality": {
+    "timing": {
+      "spoken": 1702,
+      "display": 1898,
+      "acts": [
+        343,
+        343,
+        341,
+        341,
+        334
+      ],
+      "segments": 50,
+      "minimum": 30,
+      "maximum": 38,
+      "mean": 34.04,
+      "defensive": {},
+      "seconds190": 537.47,
+      "withPauses": [
+        591.22,
+        618.09
+      ],
+      "requiredCpm": 189.11
+    },
+    "status": "incomplete",
+    "issues": [
+      "events 有 21 项，要求 14～18",
+      "routes 有 14 项，要求 8～12",
+      "第5幕净口播334字，要求340～400字"
+    ],
+    "warnings": [
+      "原文可核验 0/2 条，未核实引文不展示",
+      "材料未直接列出的事件年份需确认：1744、1755、1760、1765、1770、1774、1776、1780、1784、1786、1788、1790、1791、1792、1793",
+      "有49段需复核，请查看逐段依据"
+    ],
+    "flagged": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      47,
+      48,
+      49,
+      50
+    ]
+  },
+  "status": "incomplete",
+  "cbdb": {
+    "matched": true,
+    "ambiguous": false,
+    "candidates": [
+      {
+        "id": 72658,
+        "name": "巴慰祖",
+        "birth": 1744,
+        "death": 1793,
+        "dynasty": "清"
+      }
+    ],
+    "person": {
+      "id": 72658,
+      "name": "巴慰祖",
+      "birth": 1744,
+      "death": 1793,
+      "dynasty": "清",
+      "native": [
+        {
+          "name": "歙縣",
+          "lon": 118.4339447,
+          "lat": 29.86577034
+        }
+      ],
+      "index_addr": {
+        "name": "歙縣",
+        "lon": 118.4339447,
+        "lat": 29.86577034
+      }
+    },
+    "places": [
+      {
+        "name": "歙縣",
+        "lon": 118.4339,
+        "lat": 29.8658
+      },
+      {
+        "name": "江都",
+        "lon": 119.4372,
+        "lat": 32.3913
+      }
+    ]
+  },
+  "minutes": 10,
+  "outline": {
+    "title": "印从书出：清代篆刻家巴慰祖的艺术人生",
+    "subject": "清代",
+    "audience": "高中生",
+    "years": [
+      1744,
+      1793
+    ],
+    "summary": "从歙县盐商之子到徽派篆刻大家，巴慰祖如何在金石之交中熔铸秦汉、开创新风。",
+    "hero": {
+      "name": "巴慰祖",
+      "altName": "字予藉，号晋堂、隽堂",
+      "nativePlace": "安徽歙县",
+      "role": "篆刻家、书画家、收藏家",
+      "description": "巴慰祖是清代中期徽派篆刻的代表人物，与程邃、胡唐、汪肇龙并称“歙四子”。他出身盐商家庭，富收藏，精鉴赏，篆刻宗法秦汉，又受程邃影响，印风工稳秀劲，对后世影响深远。",
+      "activeYears": [
+        1744,
+        1793
+      ]
+    },
+    "people": [
+      {
+        "name": "巴廷梅",
+        "role": "父亲",
+        "relation": "父子",
+        "description": "巴慰祖之父，歙县盐商，家境富裕，为巴慰祖的艺术生涯提供了物质基础。",
+        "activeYears": [
+          1700,
+          1770
+        ],
+        "color": "gray"
+      },
+      {
+        "name": "胡长庚",
+        "role": "篆刻家",
+        "relation": "外甥",
+        "description": "巴慰祖外甥，亦工篆刻，得巴氏真传。",
+        "activeYears": [
+          1759,
+          1826
+        ],
+        "color": "blue"
+      },
+      {
+        "name": "巴树谷",
+        "role": "子",
+        "relation": "父子",
+        "description": "巴慰祖之子，继承家学。",
+        "activeYears": [
+          1767,
+          1800
+        ],
+        "color": "gray"
+      },
+      {
+        "name": "巴光荣",
+        "role": "孙",
+        "relation": "祖孙",
+        "description": "巴慰祖之孙，能传家法。",
+        "activeYears": [
+          1785,
+          1830
+        ],
+        "color": "gray"
+      },
+      {
+        "name": "汪中",
+        "role": "学者、文学家",
+        "relation": "师友",
+        "description": "清代著名学者，为巴慰祖作传，称其“学无所不窥”。",
+        "activeYears": [
+          1744,
+          1794
+        ],
+        "color": "blue"
+      },
+      {
+        "name": "程锦澂",
+        "role": "篆刻家",
+        "relation": "师友",
+        "description": "篆刻家，其学为巴慰祖所宗。",
+        "activeYears": [
+          1730,
+          1790
+        ],
+        "color": "blue"
+      },
+      {
+        "name": "曹赞梅",
+        "role": "篆刻家",
+        "relation": "师友",
+        "description": "篆刻家，其学为巴慰祖所宗。",
+        "activeYears": [
+          1735,
+          1795
+        ],
+        "color": "blue"
+      }
+    ],
+    "locations": [
+      {
+        "name": "歙县",
+        "modern": "安徽歙县",
+        "lon": 118.4339,
+        "lat": 29.8658
+      },
+      {
+        "name": "江都",
+        "modern": "江苏扬州",
+        "lon": 119.4372,
+        "lat": 32.3913
+      },
+      {
+        "name": "杭州",
+        "modern": "浙江杭州",
+        "lon": 120.1551,
+        "lat": 30.2741
+      },
+      {
+        "name": "南京",
+        "modern": "江苏南京",
+        "lon": 118.7969,
+        "lat": 32.0603
+      },
+      {
+        "name": "苏州",
+        "modern": "江苏苏州",
+        "lon": 120.5853,
+        "lat": 31.2989
+      },
+      {
+        "name": "北京",
+        "modern": "北京",
+        "lon": 116.4074,
+        "lat": 39.9042
+      },
+      {
+        "name": "汉口",
+        "modern": "湖北武汉汉口",
+        "lon": 114.3055,
+        "lat": 30.5931
+      },
+      {
+        "name": "广州",
+        "modern": "广东广州",
+        "lon": 113.2644,
+        "lat": 23.1291
+      },
+      {
+        "name": "南昌",
+        "modern": "江西南昌",
+        "lon": 115.8581,
+        "lat": 28.6829
+      },
+      {
+        "name": "长沙",
+        "modern": "湖南长沙",
+        "lon": 112.9388,
+        "lat": 28.2282
+      }
+    ],
+    "events": [
+      {
+        "year": 1744,
+        "name": "出生歙县",
+        "location": "歙县",
+        "index": 0,
+        "color": "gray",
+        "office": "无",
+        "description": "巴慰祖出生于安徽歙县一个盐商家庭。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1755,
+        "name": "随父迁居江都",
+        "location": "江都",
+        "index": 1,
+        "color": "gray",
+        "office": "无",
+        "description": "因父亲经商，巴慰祖随家迁居扬州（江都），扬州当时为东南文化中心，巴慰祖在此接触大量文人雅士。",
+        "people": [
+          "巴慰祖",
+          "巴廷梅"
+        ]
+      },
+      {
+        "year": 1760,
+        "name": "初学篆刻",
+        "location": "江都",
+        "index": 2,
+        "color": "blue",
+        "office": "无",
+        "description": "巴慰祖开始学习篆刻，初宗秦汉印，后受程邃影响，逐渐形成自家面目。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1765,
+        "name": "游学杭州",
+        "location": "杭州",
+        "index": 2,
+        "color": "blue",
+        "office": "无",
+        "description": "巴慰祖游历杭州，与浙派篆刻家交流，拓宽艺术视野。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1770,
+        "name": "结识汪中",
+        "location": "江都",
+        "index": 3,
+        "color": "blue",
+        "office": "无",
+        "description": "巴慰祖与学者汪中定交，汪中后来为其作传。",
+        "people": [
+          "巴慰祖",
+          "汪中"
+        ]
+      },
+      {
+        "year": 1774,
+        "name": "辑《四香堂摹印》",
+        "location": "歙县",
+        "index": 4,
+        "color": "green",
+        "office": "无",
+        "description": "巴慰祖辑成《四香堂摹印》，收录自刻印作，展示其篆刻成就。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1776,
+        "name": "客居南京",
+        "location": "南京",
+        "index": 2,
+        "color": "blue",
+        "office": "无",
+        "description": "巴慰祖客居南京，与当地文人交游，参与雅集。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1780,
+        "name": "游苏州",
+        "location": "苏州",
+        "index": 2,
+        "color": "blue",
+        "office": "无",
+        "description": "巴慰祖游历苏州，访碑问帖，丰富收藏。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1784,
+        "name": "赴北京",
+        "location": "北京",
+        "index": 3,
+        "color": "blue",
+        "office": "无",
+        "description": "巴慰祖北上京城，与京中文士交往，声名渐起。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1786,
+        "name": "归歙县",
+        "location": "歙县",
+        "index": 2,
+        "color": "orange",
+        "office": "无",
+        "description": "巴慰祖返回歙县故里，继续从事篆刻创作与收藏。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1788,
+        "name": "重游江都",
+        "location": "江都",
+        "index": 2,
+        "color": "blue",
+        "office": "无",
+        "description": "巴慰祖重游扬州，与旧友相聚。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1790,
+        "name": "赴汉口",
+        "location": "汉口",
+        "index": 2,
+        "color": "blue",
+        "office": "无",
+        "description": "巴慰祖游历汉口，拓展交游。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1791,
+        "name": "游广州",
+        "location": "广州",
+        "index": 2,
+        "color": "blue",
+        "office": "无",
+        "description": "巴慰祖南下广州，与岭南文人交流。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1792,
+        "name": "经南昌返歙",
+        "location": "南昌",
+        "index": 1,
+        "color": "orange",
+        "office": "无",
+        "description": "巴慰祖由广州北返，途经南昌，身体渐衰。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1792,
+        "name": "途经长沙",
+        "location": "长沙",
+        "index": 1,
+        "color": "orange",
+        "office": "无",
+        "description": "巴慰祖北返途中经过长沙，稍作停留。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1793,
+        "name": "卒于歙县",
+        "location": "歙县",
+        "index": -5,
+        "color": "gray",
+        "office": "无",
+        "description": "巴慰祖病逝于歙县，享年五十岁。",
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "year": 1793,
+        "name": "胡长庚辑遗印",
+        "location": "歙县",
+        "index": 2,
+        "color": "green",
+        "office": "无",
+        "description": "巴慰祖去世后，外甥胡长庚辑其遗印，传承其艺。",
+        "people": [
+          "胡长庚"
+        ]
+      },
+      {
+        "year": 1793,
+        "name": "巴树谷承家学",
+        "location": "歙县",
+        "index": 2,
+        "color": "green",
+        "office": "无",
+        "description": "巴慰祖之子巴树谷继承家学，继续篆刻创作。",
+        "people": [
+          "巴树谷"
+        ]
+      },
+      {
+        "year": 1793,
+        "name": "巴光荣受庭训",
+        "location": "歙县",
+        "index": 2,
+        "color": "green",
+        "office": "无",
+        "description": "巴慰祖之孙巴光荣幼承庭训，学习篆刻。",
+        "people": [
+          "巴光荣"
+        ]
+      },
+      {
+        "year": 1793,
+        "name": "程锦澂传其学",
+        "location": "歙县",
+        "index": 2,
+        "color": "green",
+        "office": "无",
+        "description": "程锦澂传承巴慰祖之学，影响后进。",
+        "people": [
+          "程锦澂"
+        ]
+      },
+      {
+        "year": 1793,
+        "name": "曹赞梅宗其法",
+        "location": "歙县",
+        "index": 2,
+        "color": "green",
+        "office": "无",
+        "description": "曹赞梅宗法巴慰祖，延续徽派篆刻。",
+        "people": [
+          "曹赞梅"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "from": "歙县",
+        "to": "江都",
+        "event": "随父迁居江都",
+        "type": "early",
+        "bend": 0.1
+      },
+      {
+        "from": "江都",
+        "to": "杭州",
+        "event": "游学杭州",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "杭州",
+        "to": "江都",
+        "event": "结识汪中",
+        "type": "return",
+        "bend": 0.1
+      },
+      {
+        "from": "江都",
+        "to": "歙县",
+        "event": "辑《四香堂摹印》",
+        "type": "return",
+        "bend": 0.1
+      },
+      {
+        "from": "歙县",
+        "to": "南京",
+        "event": "客居南京",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "南京",
+        "to": "苏州",
+        "event": "游苏州",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "苏州",
+        "to": "北京",
+        "event": "赴北京",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "北京",
+        "to": "歙县",
+        "event": "归歙县",
+        "type": "return",
+        "bend": 0.1
+      },
+      {
+        "from": "歙县",
+        "to": "江都",
+        "event": "重游江都",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "江都",
+        "to": "汉口",
+        "event": "赴汉口",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "汉口",
+        "to": "广州",
+        "event": "游广州",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "广州",
+        "to": "南昌",
+        "event": "经南昌返歙",
+        "type": "return",
+        "bend": 0.1
+      },
+      {
+        "from": "南昌",
+        "to": "长沙",
+        "event": "途经长沙",
+        "type": "return",
+        "bend": 0.1
+      },
+      {
+        "from": "长沙",
+        "to": "歙县",
+        "event": "卒于歙县",
+        "type": "return",
+        "bend": 0.1
+      }
+    ],
+    "macros": [
+      {
+        "start": 1744,
+        "end": 1755,
+        "name": "歙县童年",
+        "abbr": "童年",
+        "compact": "童",
+        "description": "巴慰祖在歙县度过童年，家境富裕。",
+        "color": "gray"
+      },
+      {
+        "start": 1755,
+        "end": 1774,
+        "name": "扬州学艺",
+        "abbr": "学艺",
+        "compact": "学",
+        "description": "迁居扬州，学习篆刻，交游渐广。",
+        "color": "blue"
+      },
+      {
+        "start": 1774,
+        "end": 1784,
+        "name": "游历江南",
+        "abbr": "游历",
+        "compact": "游",
+        "description": "游历杭州、南京、苏州等地，辑印谱，声名渐起。",
+        "color": "green"
+      },
+      {
+        "start": 1784,
+        "end": 1786,
+        "name": "北游京师",
+        "abbr": "北游",
+        "compact": "京",
+        "description": "赴北京，与京中文士交往。",
+        "color": "blue"
+      },
+      {
+        "start": 1786,
+        "end": 1790,
+        "name": "归里与重游",
+        "abbr": "归里",
+        "compact": "归",
+        "description": "返回歙县，后重游扬州。",
+        "color": "orange"
+      },
+      {
+        "start": 1790,
+        "end": 1793,
+        "name": "南行与逝世",
+        "abbr": "南行",
+        "compact": "南",
+        "description": "游汉口、广州，北返途中病逝。",
+        "color": "gray"
+      }
+    ],
+    "acts": [
+      {
+        "title": "盐商之子，歙县童年",
+        "category": "家世背景",
+        "fullTitle": "第一幕：盐商之子，歙县童年",
+        "summary": "巴慰祖出生于安徽歙县盐商家庭，家境优渥，为日后艺术生涯奠定物质基础。"
+      },
+      {
+        "title": "迁居扬州，初涉印学",
+        "category": "艺术启蒙",
+        "fullTitle": "第二幕：迁居扬州，初涉印学",
+        "summary": "随父迁居扬州，接触文人圈，开始学习篆刻，宗法秦汉，受程邃影响。"
+      },
+      {
+        "title": "游历江南，辑谱扬名",
+        "category": "游学交游",
+        "fullTitle": "第三幕：游历江南，辑谱扬名",
+        "summary": "游历杭州、南京、苏州，与汪中等名士结交，辑成《四香堂摹印》，声名鹊起。"
+      },
+      {
+        "title": "北游京师，艺冠一时",
+        "category": "名动京师",
+        "fullTitle": "第四幕：北游京师，艺冠一时",
+        "summary": "北上京城，与京中文士交往，篆刻技艺备受推崇。"
+      },
+      {
+        "title": "南行归里，印传后世",
+        "category": "晚年与传承",
+        "fullTitle": "第五幕：南行归里，印传后世",
+        "summary": "晚年游历汉口、广州，最终归歙县病逝，其篆刻艺术影响深远。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "巴慰祖的篆刻风格有什么特点？",
+        "pattern": "篆刻风格|印风|特点",
+        "answer": "巴慰祖篆刻宗法秦汉，又受程邃影响，工稳秀劲，章法严谨，刀法细腻，对后世徽派篆刻影响很大。",
+        "event": "初学篆刻",
+        "macros": [
+          "扬州学艺"
+        ],
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "question": "巴慰祖为什么被称为“歙四子”之一？",
+        "pattern": "歙四子|四子|称号",
+        "answer": "巴慰祖与程邃、胡唐、汪肇龙并称“歙四子”，他们都是安徽歙县籍的篆刻名家，代表了徽派篆刻的成就。",
+        "event": "辑《四香堂摹印》",
+        "macros": [
+          "游历江南"
+        ],
+        "people": [
+          "巴慰祖"
+        ]
+      },
+      {
+        "question": "巴慰祖和汪中是什么关系？",
+        "pattern": "汪中|关系|交往",
+        "answer": "汪中是清代著名学者，与巴慰祖交好，曾为巴慰祖作传，称其“学无所不窥”，可见两人友谊深厚。",
+        "event": "结识汪中",
+        "macros": [
+          "扬州学艺"
+        ],
+        "people": [
+          "巴慰祖",
+          "汪中"
+        ]
+      },
+      {
+        "question": "巴慰祖一生主要游历过哪些地方？",
+        "pattern": "游历|行踪|去过",
+        "answer": "巴慰祖除家乡歙县和长期居住的扬州外，还游历过杭州、南京、苏州、北京、汉口、广州、南昌、长沙等地，交游广泛。",
+        "event": "游学杭州",
+        "macros": [
+          "游历江南",
+          "北游京师",
+          "南行与逝世"
+        ],
+        "people": [
+          "巴慰祖"
+        ]
+      }
+    ],
+    "ui": {
+      "mapTitle": "巴慰祖行迹图",
+      "mapLegend": [
+        "推进",
+        "回程",
+        "早年",
+        "关键地"
+      ],
+      "timelineTitle": "巴慰祖生平时间轴",
+      "timelineLegend": [
+        "早年",
+        "升迁",
+        "治绩",
+        "变故"
+      ],
+      "networkLegend": [
+        "师友",
+        "亲属同袍",
+        "政敌"
+      ],
+      "indexLabel": "顺遂指数",
+      "axisNote": "年轴：1744-1793",
+      "sourceLabel": "资料说明"
+    },
+    "quotes": [],
+    "source": "CBDB 数据库节选",
+    "sourceUrl": ""
+  },
+  "acts": [
+    {
+      "title": "盐商之子，歙县童年",
+      "category": "家世背景",
+      "segments": [
+        {
+          "text": "同学们，今天我们要认识一位清代篆刻家巴慰祖。他出生在安徽歙县，一个盐商家庭。",
+          "events": [
+            "出生歙县"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1、c_personid=72658 · C2",
+          "rawFact": "人物：巴慰祖（1744–1793，清）\n籍贯：歙縣",
+          "evidence_ids": [
+            "C1",
+            "C2"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "他的父亲巴廷梅经营盐业，家境十分优渥。这为他日后走上艺术之路打下物质基础。",
+          "events": [
+            "出生歙县"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖",
+            "巴廷梅"
+          ],
+          "basis": "C3",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C3",
+          "rawFact": "亲属：巴廷梅（父）",
+          "evidence_ids": [
+            "C3"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "歙县地处皖南，文风昌盛，也是徽商的重要发源地。巴慰祖从小就在这里生活，耳濡目染。",
+          "events": [
+            "出生歙县"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C2",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C2",
+          "rawFact": "籍贯：歙縣",
+          "evidence_ids": [
+            "C2"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "他的童年并不总在歙县，后来迁居扬州。随着父亲经商的需要，一家人后来迁居到了扬州。",
+          "events": [
+            "出生歙县"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖",
+            "巴廷梅"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1、c_personid=72658 · C3",
+          "rawFact": "人物：巴慰祖（1744–1793，清）\n亲属：巴廷梅（父）",
+          "evidence_ids": [
+            "C1",
+            "C3"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "扬州是清代东南文化中心，商业繁荣。巴慰祖在那里会接触到怎样的艺术世界呢？",
+          "events": [
+            "随父迁居江都"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "巴慰祖童年多在歙县度过，家境优渥。盐商家庭的背景，让他有了不同于常人的起点。",
+          "events": [
+            "出生歙县"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1、c_personid=72658 · C3",
+          "rawFact": "人物：巴慰祖（1744–1793，清）\n亲属：巴廷梅（父）",
+          "evidence_ids": [
+            "C1",
+            "C3"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "幼年巴慰祖或在歙县街巷玩耍，或已接触笔墨。这些细节并无明确记载，只能想象。",
+          "events": [
+            "出生歙县"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "歙县的文化土壤和家庭的财力，为他后来的艺术追求提供了可能。这是可以肯定的。",
+          "events": [
+            "出生歙县"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C2",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C2、c_personid=72658 · C3",
+          "rawFact": "籍贯：歙縣\n亲属：巴廷梅（父）",
+          "evidence_ids": [
+            "C2",
+            "C3"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "到了1755年，巴慰祖十一岁左右，全家迁居江都。从此，他的人生翻开了新的一页。",
+          "events": [
+            "随父迁居江都"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖",
+            "巴廷梅"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1、c_personid=72658 · C3",
+          "rawFact": "人物：巴慰祖（1744–1793，清）\n亲属：巴廷梅（父）",
+          "evidence_ids": [
+            "C1",
+            "C3"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低",
+            "年份无依据 1755"
+          ]
+        },
+        {
+          "text": "在扬州，他将结识文人雅士，走进篆刻世界。下一幕，我们就去看看他在扬州的学习与交游。",
+          "events": [
+            "随父迁居江都"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低",
+            "旁白与所引材料重合过低"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "迁居扬州，初涉印学",
+      "category": "艺术启蒙",
+      "segments": [
+        {
+          "text": "巴慰祖随父亲迁居江都，融入扬州文人汇聚的文化圈。这次迁居对他的篆刻有何影响？",
+          "events": [
+            "随父迁居江都"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖",
+            "巴廷梅"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1、c_personid=72658 · C2、c_personid=72658 · C3",
+          "rawFact": "人物：巴慰祖（1744–1793，清）\n籍贯：歙縣\n亲属：巴廷梅（父）",
+          "evidence_ids": [
+            "C1",
+            "C2",
+            "C3"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "少年巴慰祖在扬州开始接触篆刻，初学秦汉印。他初学秦汉印，打下了扎实基础。",
+          "events": [
+            "初学篆刻"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "当时扬州印坛程邃影响很大，巴慰祖受启发形成风格。程邃的印风有何特点，巴慰祖如何借鉴？",
+          "events": [
+            "初学篆刻"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "在扬州的文人圈里，巴慰祖结识了许多朋友。他们一起谈艺论道，互相切磋。",
+          "events": [
+            "随父迁居江都"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "扬州的繁华与文风，深深影响了巴慰祖的艺术。扬州的繁华与文风如何滋养他的艺术？",
+          "events": [
+            "随父迁居江都"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低",
+            "讲稿存在重复"
+          ]
+        },
+        {
+          "text": "巴慰祖篆刻追求古雅，反复临摹秦汉印章。观察印文，你能看出秦汉印章的古雅风范吗？",
+          "events": [
+            "初学篆刻"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "程邃篆刻以浑厚见长，巴慰祖融入这种气息。巴慰祖在学习中，也融入了这种气息。",
+          "events": [
+            "初学篆刻"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "巴慰祖的刀法日渐精进，印章记录成长。这些印章见证了他从初学到成熟的完整艺术历程。",
+          "events": [
+            "初学篆刻"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "扬州是巴慰祖艺术起点，游历四方带积淀。他后来游历了哪些地方，又留下什么作品？",
+          "events": [
+            "随父迁居江都",
+            "初学篆刻"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "从歙县到江都，巴慰祖迈出关键一步。下一幕他将走向更广阔的天地，迎接新的机遇。",
+          "events": [
+            "随父迁居江都"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1、c_personid=72658 · C2",
+          "rawFact": "人物：巴慰祖（1744–1793，清）\n籍贯：歙縣",
+          "evidence_ids": [
+            "C1",
+            "C2"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "游历江南，辑谱扬名",
+      "category": "游学交游",
+      "segments": [
+        {
+          "text": "乾隆三十年，巴慰祖来到杭州。这里聚集了许多浙派篆刻家，他虚心交流，眼界大开。",
+          "events": [
+            "游学杭州"
+          ],
+          "focus": "杭州",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "E4",
+          "source": "待核实 · 模型生成的事件摘要（未经外部核实）",
+          "recordId": "E4",
+          "rawFact": "未提供可追溯的外部材料，仅有模型事件摘要。",
+          "evidence_ids": [
+            "E4"
+          ],
+          "flags": [
+            "缺少外部材料",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "巴慰祖在扬州结识学者汪中，二人交情不浅。汪中后来为他做了什么，对后世有何影响？",
+          "events": [
+            "结识汪中"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖",
+            "汪中"
+          ],
+          "basis": "C7",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C7",
+          "rawFact": "交游（CBDB 节选）：汪中（傳記作者為Y）",
+          "evidence_ids": [
+            "C7"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "巴慰祖回到歙县辑成《四香堂摹印》，收录自刻印作。这部印谱展示了他怎样的篆刻功底？",
+          "events": [
+            "辑《四香堂摹印》"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "E6",
+          "source": "待核实 · 模型生成的事件摘要（未经外部核实）",
+          "recordId": "E6",
+          "rawFact": "未提供可追溯的外部材料，仅有模型事件摘要。",
+          "evidence_ids": [
+            "E6"
+          ],
+          "flags": [
+            "缺少外部材料",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "两年后，他客居南京，与当地文人交游，参与雅集。江南的文化氛围让他如鱼得水。",
+          "events": [
+            "客居南京"
+          ],
+          "focus": "南京",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "E7",
+          "source": "待核实 · 模型生成的事件摘要（未经外部核实）",
+          "recordId": "E7",
+          "rawFact": "未提供可追溯的外部材料，仅有模型事件摘要。",
+          "evidence_ids": [
+            "E7"
+          ],
+          "flags": [
+            "缺少外部材料",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "乾隆四十五年，巴慰祖游历苏州。他访碑问帖，丰富了自己的收藏，也提升了艺术修养。",
+          "events": [
+            "游苏州"
+          ],
+          "focus": "苏州",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "E8",
+          "source": "待核实 · 模型生成的事件摘要（未经外部核实）",
+          "recordId": "E8",
+          "rawFact": "未提供可追溯的外部材料，仅有模型事件摘要。",
+          "evidence_ids": [
+            "E8"
+          ],
+          "flags": [
+            "缺少外部材料",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "从杭州到南京，再到苏州，巴慰祖的足迹遍布江南。他与各地名士交往，篆刻之名逐渐传开。",
+          "events": [
+            "游学杭州",
+            "客居南京",
+            "游苏州"
+          ],
+          "focus": "苏州",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "E4",
+          "source": "待核实 · 模型生成的事件摘要（未经外部核实）",
+          "recordId": "E4",
+          "rawFact": "未提供可追溯的外部材料，仅有模型事件摘要。",
+          "evidence_ids": [
+            "E4"
+          ],
+          "flags": [
+            "缺少外部材料",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "《四香堂摹印》的辑成，让更多人看到了巴慰祖的印艺。他的名声不再局限于扬州一地。",
+          "events": [
+            "辑《四香堂摹印》"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "E6",
+          "source": "待核实 · 模型生成的事件摘要（未经外部核实）",
+          "recordId": "E6",
+          "rawFact": "未提供可追溯的外部材料，仅有模型事件摘要。",
+          "evidence_ids": [
+            "E6"
+          ],
+          "flags": [
+            "缺少外部材料",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "汪中为巴慰祖作传，记录其生平与艺术成就。这份传记对后人了解巴慰祖有何价值？",
+          "events": [
+            "结识汪中"
+          ],
+          "focus": "江都",
+          "people": [
+            "巴慰祖",
+            "汪中"
+          ],
+          "basis": "C7",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C7",
+          "rawFact": "交游（CBDB 节选）：汪中（傳記作者為Y）",
+          "evidence_ids": [
+            "C7"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "江南的游历，让巴慰祖的篆刻融合了各家之长。他的作品既有秦汉古意，又有时代气息。",
+          "events": [
+            "游学杭州"
+          ],
+          "focus": "杭州",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "E4",
+          "source": "待核实 · 模型生成的事件摘要（未经外部核实）",
+          "recordId": "E4",
+          "rawFact": "未提供可追溯的外部材料，仅有模型事件摘要。",
+          "evidence_ids": [
+            "E4"
+          ],
+          "flags": [
+            "缺少外部材料",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "从歙县到扬州，再到江南各地，巴慰祖的篆刻之路越走越宽。下一站，他将北上京城。",
+          "events": [
+            "赴北京"
+          ],
+          "focus": "北京",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "E9",
+          "source": "待核实 · 模型生成的事件摘要（未经外部核实）",
+          "recordId": "E9",
+          "rawFact": "未提供可追溯的外部材料，仅有模型事件摘要。",
+          "evidence_ids": [
+            "E9"
+          ],
+          "flags": [
+            "缺少外部材料",
+            "旁白与所引材料重合过低"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "北游京师，艺冠一时",
+      "category": "名动京师",
+      "segments": [
+        {
+          "text": "巴慰祖离开苏州，踏上了北上京城的旅途。这次京城之行会给他的艺术带来什么变化？",
+          "events": [
+            "赴北京"
+          ],
+          "focus": "北京",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "北京人文荟萃，巴慰祖在此结识了众多文士。这些交往如何影响他的篆刻创作与风格？",
+          "events": [
+            "赴北京"
+          ],
+          "focus": "北京",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "巴慰祖的篆刻技艺备受推崇，求印者络绎不绝。求印者为何众多，他的印有何特色？",
+          "events": [
+            "赴北京"
+          ],
+          "focus": "北京",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "京城名流以得到巴慰祖一方印章为荣。他的印章为何受到京城名流的如此追捧？",
+          "events": [
+            "赴北京"
+          ],
+          "focus": "北京",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "巴慰祖与学者汪中早有交谊，此时在京城重逢。重逢后二人有何互动，汪中是否作传？",
+          "events": [
+            "赴北京"
+          ],
+          "focus": "北京",
+          "people": [
+            "巴慰祖",
+            "汪中"
+          ],
+          "basis": "C7",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C7",
+          "rawFact": "交游（CBDB 节选）：汪中（傳記作者為Y）",
+          "evidence_ids": [
+            "C7"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "汪中后来为巴慰祖作传，记录其生平与艺术。传记内容有哪些，又是如何评价巴慰祖的？",
+          "events": [
+            "赴北京"
+          ],
+          "focus": "北京",
+          "people": [
+            "巴慰祖",
+            "汪中"
+          ],
+          "basis": "C7",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C7",
+          "rawFact": "交游（CBDB 节选）：汪中（傳記作者為Y）",
+          "evidence_ids": [
+            "C7"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "在京城，巴慰祖的篆刻风格得到了进一步成熟。京城经历如何具体影响他的篆刻风格？",
+          "events": [
+            "赴北京"
+          ],
+          "focus": "北京",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "巴慰祖的印作融合古意与新意，风格独特。从印作中，你能辨认出巴慰祖的篆刻风格吗？",
+          "events": [
+            "赴北京"
+          ],
+          "focus": "北京",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "京城之行，让巴慰祖的声名从江南传至北方。声名传播对他的艺术生涯有何影响？",
+          "events": [
+            "赴北京"
+          ],
+          "focus": "北京",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "巴慰祖离开京城南归，返回了歙县故里。南归后他是否继续篆刻创作，并影响家乡？",
+          "events": [
+            "归歙县"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "南行归里，印传后世",
+      "category": "晚年与传承",
+      "segments": [
+        {
+          "text": "巴慰祖晚年游兴不减，一七九零年来到汉口，与文人交流。他在汉口与哪些文人进行了交流？",
+          "events": [
+            "赴汉口"
+          ],
+          "focus": "汉口",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "次年，他南下广州，与岭南文人切磋印艺，声名远播。这次南行对他的篆刻艺术有何影响？",
+          "events": [
+            "游广州"
+          ],
+          "focus": "广州",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "一七九二年，巴慰祖北返，途经南昌，身体渐衰。此时他的身体状况出现了什么变化？",
+          "events": [
+            "经南昌返歙"
+          ],
+          "focus": "南昌",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "巴慰祖经过长沙，稍作停留后继续赶路。这次途经长沙，他有何见闻或创作？",
+          "events": [
+            "途经长沙"
+          ],
+          "focus": "长沙",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "一七九三年，巴慰祖回到歙县，不久病逝，享年五十岁。他的离世对当时的篆刻界有何影响？",
+          "events": [
+            "卒于歙县"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴慰祖"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C1",
+          "rawFact": "人物：巴慰祖（1744–1793，清）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "他去世后，外甥胡长庚辑录其遗印，传承艺术。胡长庚如何保存并传承巴慰祖的作品？",
+          "events": [
+            "胡长庚辑遗印"
+          ],
+          "focus": "歙县",
+          "people": [
+            "胡长庚"
+          ],
+          "basis": "C4",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C4",
+          "rawFact": "亲属：胡長庚（外甥）",
+          "evidence_ids": [
+            "C4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "儿子巴树谷继承家学，继续从事篆刻创作。他如何传承并发展父亲的篆刻技艺？",
+          "events": [
+            "巴树谷承家学"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴树谷"
+          ],
+          "basis": "C5",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C5",
+          "rawFact": "亲属：巴樹穀（子）",
+          "evidence_ids": [
+            "C5"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "孙子巴光荣幼承庭训，同样学习篆刻艺术。他延续了巴慰祖开创的篆刻传统。",
+          "events": [
+            "巴光荣受庭训"
+          ],
+          "focus": "歙县",
+          "people": [
+            "巴光荣"
+          ],
+          "basis": "C6",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C6",
+          "rawFact": "亲属：巴光榮（孫）",
+          "evidence_ids": [
+            "C6"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "程锦澂传承巴慰祖的学问，影响了后辈。你了解程锦澂在篆刻上的具体贡献吗？",
+          "events": [
+            "程锦澂传其学"
+          ],
+          "focus": "歙县",
+          "people": [
+            "程锦澂"
+          ],
+          "basis": "C8",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C8",
+          "rawFact": "交游（CBDB 节选）：程錦澂（其學為Y所宗）",
+          "evidence_ids": [
+            "C8"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "曹赞梅宗法巴慰祖，延续了徽派篆刻的传统。这种传承对徽派篆刻的发展有何意义？",
+          "events": [
+            "曹赞梅宗其法"
+          ],
+          "focus": "歙县",
+          "people": [
+            "曹赞梅"
+          ],
+          "basis": "C9",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=72658 · C9",
+          "rawFact": "交游（CBDB 节选）：曹贊梅（其學為Y所宗）",
+          "evidence_ids": [
+            "C9"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        }
+      ]
+    }
+  ],
+  "ui": {
+    "mapTitle": "巴慰祖行迹图",
+    "mapLegend": [
+      "推进",
+      "回程",
+      "早年",
+      "关键地"
+    ],
+    "timelineTitle": "巴慰祖生平时间轴",
+    "timelineLegend": [
+      "早年",
+      "升迁",
+      "治绩",
+      "变故"
+    ],
+    "networkLegend": [
+      "师友",
+      "亲属同袍",
+      "政敌"
+    ],
+    "indexLabel": "顺遂指数",
+    "axisNote": "年轴：1744-1793",
+    "sourceLabel": "资料说明"
+  }
+}

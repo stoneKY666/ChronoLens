@@ -1,0 +1,12 @@
+{
+ "task": "x02",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T02:51:54.066Z",
+ "refused": true,
+ "status": "needs_evidence",
+ "title": "",
+ "shown": "生成失败：暂不能生成可信课程：陆承钧在明代治河名臣中未见记载，可能为虚构人物。",
+ "chapters": [],
+ "notices": [],
+ "suggested": []
+}

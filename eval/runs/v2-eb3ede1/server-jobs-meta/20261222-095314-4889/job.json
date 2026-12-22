@@ -1,0 +1,62 @@
+{
+  "id": "20261222-095314-4889",
+  "prompt_version": "histfig-6-tts",
+  "generation_config": [
+    "deepseek-v4-pro",
+    "disabled",
+    "9983aaac256ffaba9d90d6e178847ccd6cb316f96568208d38f9d8c08956f5ad",
+    [
+      589328384,
+      1797102915000000000
+    ],
+    ""
+  ],
+  "prompt": "给高中生讲 10 分钟明代治河名臣陆承钧",
+  "topic": "明代治河名臣陆承钧",
+  "person": null,
+  "audience": "高中生",
+  "minutes": 10,
+  "status": "needs_evidence",
+  "stage": "outline",
+  "message": "生成失败：暂不能生成可信课程：陆承钧在明代治河名臣中未见记载，可能为虚构人物。",
+  "progress": 0.12,
+  "steps": [
+    {
+      "key": "cbdb",
+      "label": "CBDB 人物查证",
+      "status": "done",
+      "message": "CBDB 中未找到「明代治河名臣陆承钧」，继续核对本地资料"
+    },
+    {
+      "key": "outline",
+      "label": "课程大纲编排",
+      "status": "error",
+      "message": "暂不能生成可信课程：陆承钧在明代治河名臣中未见记载，可能为虚构人物。"
+    },
+    {
+      "key": "acts",
+      "label": "分幕讲稿撰写",
+      "status": "pending",
+      "message": ""
+    },
+    {
+      "key": "compile",
+      "label": "编译与校验",
+      "status": "pending",
+      "message": ""
+    },
+    {
+      "key": "bundle",
+      "label": "打包交互课件",
+      "status": "pending",
+      "message": ""
+    }
+  ],
+  "created_at": "2026-12-22 09:53:14",
+  "started_at": "2026-12-22 09:53:14",
+  "finished_at": "2026-12-22 09:53:17",
+  "title": null,
+  "html": null,
+  "stats": null,
+  "error": "暂不能生成可信课程：陆承钧在明代治河名臣中未见记载，可能为虚构人物。"
+}
