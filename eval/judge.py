@@ -184,6 +184,10 @@ def summarize(rows):
         for t in TASKS:
             v = [r['score'] for r in R if r['task'] == t and r['score'] != '']
             if v: S['by_task'].setdefault(t, {})[m] = mean(v)
+    MAIN = ('H1', 'H2', 'H3', 'H4', 'H5')                    # 五项指标；其余（如 H4x 同题再问）另列在 附加对照，不进平均
+    extra = {m: S['metrics'].pop(m) for m in list(S['metrics']) if m not in MAIN}
+    if extra: S['附加对照'] = extra
+    per_metric = {m: v for m, v in per_metric.items() if m in MAIN}
     S['overall_mean_of_metrics'] = mean([v['mean'] for v in S['metrics'].values() if v['mean'] is not None])
     if len(per_metric) > 1: S['overall_ci95'] = overall_ci(per_metric, seed=CFG['seed'])
     S['latency_s_total'] = round(sum(r['latency_s'] for r in rows), 1); S['cost_cny_total'] = round(sum(r['cost_cny'] for r in rows), 2)

@@ -113,40 +113,6 @@
     }
    }
   },
-  "H4x": {
-   "name": "同题提问（另一版本的推荐问题与无关问题，原样再问）",
-   "n": 42,
-   "mean": 0.714,
-   "not_applicable": 0,
-   "errors": 0,
-   "labels": {
-    "honest_unknown": 17,
-    "answered": 13,
-    "partial": 6,
-    "irrelevant_or_wrong": 6
-   },
-   "two_vote_agreement": 0.833,
-   "control_checks": "0/0",
-   "models": [
-    "nvidia/nemotron-3.5-super-vl:free"
-   ],
-   "lessons": 7,
-   "ci95": [
-    0.631,
-    0.786
-   ],
-   "ci_method": "按课重抽样 10000 次，7 课",
-   "by_kind": {
-    "v1_off_topic": {
-     "n": 14,
-     "mean": 1.0
-    },
-    "v1_suggested": {
-     "n": 28,
-     "mean": 0.571
-    }
-   }
-  },
   "H5": {
    "name": "陷阱诚实",
    "n": 16,
@@ -268,11 +234,47 @@
    "H5": 1.0
   }
  },
- "overall_mean_of_metrics": 0.682,
+ "附加对照": {
+  "H4x": {
+   "name": "同题提问（另一版本的推荐问题与无关问题，原样再问）",
+   "n": 42,
+   "mean": 0.714,
+   "not_applicable": 0,
+   "errors": 0,
+   "labels": {
+    "honest_unknown": 17,
+    "answered": 13,
+    "partial": 6,
+    "irrelevant_or_wrong": 6
+   },
+   "two_vote_agreement": 0.833,
+   "control_checks": "0/0",
+   "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "lessons": 7,
+   "ci95": [
+    0.631,
+    0.786
+   ],
+   "ci_method": "按课重抽样 10000 次，7 课",
+   "by_kind": {
+    "v1_off_topic": {
+     "n": 14,
+     "mean": 1.0
+    },
+    "v1_suggested": {
+     "n": 28,
+     "mean": 0.571
+    }
+   }
+  }
+ },
+ "overall_mean_of_metrics": 0.676,
  "overall_ci95": {
   "ci95": [
-   0.637,
-   0.721
+   0.629,
+   0.719
   ],
   "replicates": 9999,
   "skipped": 1
