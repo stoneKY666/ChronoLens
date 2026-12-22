@@ -169,6 +169,7 @@ def _segments_from(obj) -> list:
 def _ask_json(messages: list[dict], *, model=None, base_url=None, repair_hint: str = "", validate=None, issues=None, label="生成"):
     """One model call with one automatic repair retry. Returns (parsed, raw_text, meta, calls)."""
     calls = []
+    failed = []
     last_raw = ""
     last_err = ""
     msgs = list(messages)
@@ -193,12 +194,15 @@ def _ask_json(messages: list[dict], *, model=None, base_url=None, repair_hint: s
             last_err = f"{label}第{attempt+1}次校验失败：{exc}"
             print(last_err, file=sys.stderr)
             meta["validation_error"] = last_err
+            failed.append({"label": label, "attempt": attempt + 1, "error": str(exc), "content": raw, "meta": meta})
             if attempt == 0:
                 msgs = messages + [
                     {"role": "assistant", "content": raw[:12000]},
                     {"role": "user", "content": f"上一次输出无法使用：{last_err}。{repair_hint} 请只返回修正后的完整 JSON 对象，不要解释。"},
                 ]
-    raise RuntimeError(f"模型输出未通过校验（{last_err}）")
+    err = RuntimeError(f"模型输出未通过校验（{last_err}）")
+    err.failed_calls = failed  # kept by _save_failure so a stop can be diagnosed from the model's own reply
+    raise err
 
 
 def _check_outline(obj) -> None:
@@ -242,11 +246,42 @@ def _compact_outline(outline: dict) -> dict:
     return keep
 
 
-def generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, minutes: float = 10,
-             model=None, base_url=None, audio: str = "auto", speed: float = 0.95, cache=None,
-             audience: str | None = None, topic: str | None = None, request: str | None = None,
-             progress=None) -> dict:
+def generate(name: str, out: str, **kwargs) -> dict:
+    """Generate a lesson. When generation stops, the model replies and prompts gathered so far are kept
+    next to the output directory as <out>-failed/ (never served), so the stop can be diagnosed."""
+    trace = {"raw": {}, "prompts": []}
+    try:
+        return _generate(name, out, trace=trace, **kwargs)
+    except Exception as exc:
+        if trace["raw"] or getattr(exc, "failed_calls", None):
+            _save_failure(out, trace, exc)
+        raise
+
+
+def _save_failure(out, trace, exc):
+    try:
+        base = Path(out).expanduser().resolve()
+        target = base.with_name(base.name + "-failed")
+        n = 1
+        while target.exists():
+            n += 1
+            target = base.with_name(f"{base.name}-failed{n}")
+        target.mkdir(parents=True)
+        raw = {**trace["raw"], "error": f"{type(exc).__name__}: {exc}"}
+        if getattr(exc, "failed_calls", None):
+            raw["failed_calls"] = exc.failed_calls
+        (target / "raw-response.json").write_text(json.dumps(raw, ensure_ascii=False, indent=2), encoding="utf-8")
+        (target / "prompt.txt").write_text("\n\n".join(trace["prompts"]), encoding="utf-8")
+    except OSError as err:
+        print(f"[histfig] 无法保存失败记录：{err}", file=sys.stderr)
+
+
+def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, minutes: float = 10,
+              model=None, base_url=None, audio: str = "auto", speed: float = 0.95, cache=None,
+              audience: str | None = None, topic: str | None = None, request: str | None = None,
+              progress=None, trace=None) -> dict:
     t0 = time.time()
+    trace = trace if trace is not None else {"raw": {}, "prompts": []}
     name = (name or "").strip()
     if not name:
         raise ValueError("请提供历史人物姓名或课题")
@@ -286,8 +321,9 @@ def generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, min
                 print(f"[histfig] CBDB 有多个同名人物，待核对候选 {p['name']} (id={p['id']})", file=sys.stderr)
 
     model_label = model or cfg["model"]
-    prompts = []
-    raw_log = {"model": model_label, "base_url": base_url or cfg["base_url"], "prompt_version": PROMPT_VERSION}
+    prompts = trace["prompts"]
+    raw_log = trace["raw"]
+    raw_log.update({"model": model_label, "base_url": base_url or cfg["base_url"], "prompt_version": PROMPT_VERSION})
 
     emit("outline", "核对人物身份与问题前提…")
     library = retrieval.Library()
@@ -348,6 +384,9 @@ def generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, min
             first["summary"] = intro + first["summary"]
         safe_first = {**first, "summary": first["summary"].removeprefix(intro)}
         check_premise({**obj, "acts":[safe_first, *obj["acts"][1:]]})
+        conflicts = checks.cbdb_conflicts(obj, info)
+        if conflicts:              # deterministic hard check: one repair, then the lesson stops
+            raise ValueError("与 CBDB 记录矛盾，请按记录改正：" + "；".join(conflicts))
         grounding.evidence(info, obj["events"])
         if deviations and not info.get("postings") and len(obj["events"]) < 14:
             # Sparse evidence: do not ask the model to invent extra dated events.
@@ -495,8 +534,15 @@ def generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, min
     for m in calls:
         add_usage(m)
     raw_log["audit"] = {"content": raw, "meta": meta}
-    if not verdict["outlineOK"]:
-        raise checks.NeedsEvidence("人物身份或课程内容未通过错误前提核对，已停止生成。")
+    def audit_warning(verdict):
+        # The model's overall verdict is shown as 待复核, not a hard stop: it also rejects true lessons whose outline
+        # goes beyond the CBDB excerpt. The hard stops are the review gate, the premise checks and cbdb_conflicts().
+        if not verdict["outlineOK"]:
+            why = str(verdict.get("outlineWhy") or "").strip() or "未说明原因"
+            note = "依据核对认为大纲可能有误，请复核：" + (why if len(why) <= 300 else why[:300] + "…")
+            if note not in warnings:
+                warnings.append(note)
+    audit_warning(verdict)
     editor = os.getenv("HISTFIG_REPAIR_MODEL")
     if editor:
         emit("acts", "依据逐段审核结果修订，复查口播与材料是否相符…")
@@ -516,8 +562,7 @@ def generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, min
                 for m in calls:
                     add_usage(m)
                 raw_log["audit"] = {"content":raw,"meta":meta, "model":editor}
-                if not verdict["outlineOK"]:
-                    raise checks.NeedsEvidence("修订后的课程未通过前提审核，停止导出。")
+                audit_warning(verdict)
                 return verdict
             verdict = recheck()
             edited = pacing.final_pass(act_segments, intro, review.get("avoid") or [], verdict["supported"],
