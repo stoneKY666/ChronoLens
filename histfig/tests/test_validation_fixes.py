@@ -10,6 +10,7 @@ Run: python -m unittest tests.test_validation_fixes (CBDB tests need HISTFIG_DB 
 from __future__ import annotations
 
 import copy
+import json
 import random
 import sqlite3
 import sys
@@ -153,6 +154,46 @@ class RefsTest(unittest.TestCase):
         self.assertEqual(group[0]["events"], [event])
         group[1]["people"] = ["宋光宗"]
         with self.assertRaisesRegex(ValueError, "宋光宗"):
+            checks.act_errors(group, OUTLINE, 0, check_text=False)
+
+
+class MissingEntryRepairTest(unittest.TestCase):
+    """A place or person used in an event but never listed: the repair message must say to add it, and
+    the name is still never accepted (宋璟, 2026-12-22: events used 余杭 while locations lacked it)."""
+
+    def bad_outline(self):
+        o = copy.deepcopy(OUTLINE)
+        o["events"][1]["location"] = "余杭"                    # listed nowhere, in any script (汴京 stays covered)
+        o["events"][3]["people"] = ["王安石", "宋光宗"]
+        o["routes"][0]["to"] = "余杭"
+        return o
+
+    def test_messages_say_add_to_the_list(self):
+        with self.assertRaises(ValueError) as cm:
+            checks.outline_errors(self.bad_outline())
+        msg = str(cm.exception)
+        self.assertIn("地点「余杭」不在 locations 中", msg)
+        self.assertIn("加入 locations", msg)
+        self.assertIn("人物「宋光宗」不在 people 中", msg)
+        self.assertEqual(msg.count("余杭"), 2)                 # the event and the route, both reported at once
+
+    def test_listed_after_repair_is_accepted(self):
+        o = self.bad_outline()
+        o["locations"].append({"name": "餘杭", "modern": "今浙江杭州余杭区", "lon": 119.9, "lat": 30.4})
+        o["people"].append({"name": "宋光宗", "role": "皇帝", "relation": "君臣", "description": "测试", "activeYears": [1147, 1200], "color": "orange"})
+        self.assertEqual(checks.outline_errors(o), [])
+        self.assertEqual(o["events"][1]["location"], "餘杭")    # mapped to the listed spelling
+
+    def test_same_wrong_answer_twice_is_fatal(self):
+        bad = self.bad_outline()
+        with patch.object(histfig.deepseek, "chat", return_value=(json.dumps(bad, ensure_ascii=False), {})):
+            with self.assertRaisesRegex(RuntimeError, "大纲第2次校验失败.*余杭"):
+                histfig._ask_json([{"role": "user", "content": "x"}], validate=checks.outline_errors, issues=[], label="大纲")
+
+    def test_act_level_misses_keep_the_copy_message(self):
+        group = copy.deepcopy(make_segments()[0])
+        group[0]["focus"] = "余杭"
+        with self.assertRaisesRegex(ValueError, "请逐字复制清单中的完整名称"):
             checks.act_errors(group, OUTLINE, 0, check_text=False)
 
 

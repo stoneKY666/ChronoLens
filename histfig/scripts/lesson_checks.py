@@ -41,9 +41,17 @@ def ref_key(value):
     return cbdb.simplified(TAIL.sub("", value).strip())
 
 
-def refs(values, allowed, label, lo=0, hi=None):
+MISSING = {
+    "location": "{label}：地点「{v}」不在 locations 中。把它加入 locations（含今地近似经纬度），或改用 locations 里已有的地点",
+    "person": "{label}：人物「{v}」不在 people 中。把他加入 people（含 role、relation），或从这里删去",
+}
+
+
+def refs(values, allowed, label, lo=0, hi=None, kind=None):
     """Return `values` spelled exactly as in `allowed`. A value counts only if it is in `allowed`
-    up to script and a trailing note; anything else raises RefError (never accepted silently)."""
+    up to script and a trailing note; anything else raises RefError (never accepted silently).
+    `kind` (location/person) makes the message say what to do: add the missing entry to its list or drop it,
+    since "copy the name from the list" cannot help when the name was never listed."""
     if (not isinstance(values, list) or len(values) < lo or (hi is not None and len(values)>hi)
             or any(not isinstance(v, str) for v in values)):
         raise RefError(f"{label} 引用或数量无效 {values}，请逐字复制清单中的完整名称")
@@ -55,6 +63,8 @@ def refs(values, allowed, label, lo=0, hi=None):
     for v in values:
         c = v if v in allowed else canon.get(ref_key(v))
         (out if c else bad).append(c or v)
+    if bad and kind in MISSING:
+        raise RefError("；".join(MISSING[kind].format(label=label, v=v) for v in bad))
     if bad:
         raise RefError(f"{label} 引用或数量无效 {bad}，请逐字复制清单中的完整名称")
     return out
@@ -65,9 +75,9 @@ class _Refs:
     def __init__(self):
         self.errors = []
 
-    def __call__(self, values, allowed, label, lo=0, hi=None):
+    def __call__(self, values, allowed, label, lo=0, hi=None, kind=None):
         try:
-            return refs(values, allowed, label, lo, hi)
+            return refs(values, allowed, label, lo, hi, kind)
         except RefError as exc:
             self.errors.append(str(exc))
             return values
@@ -116,16 +126,16 @@ def outline_errors(o):
     for e in o["events"]:
         if type(e.get("index")) is not int or abs(e["index"])>5 or e.get("color") not in ("blue","orange","gray","green"):
             raise ValueError(f"{e['name']} 事件指数或颜色无效")
-        e["location"] = ref([e["location"]],locations,e["name"])[0]
-        e["people"] = ref(e.get("people"),people,e["name"])
+        e["location"] = ref([e["location"]],locations,e["name"],kind="location")[0]
+        e["people"] = ref(e.get("people"),people,e["name"],kind="person")
     for r in o["routes"]:
-        r["from"], r["to"] = ref([r["from"],r["to"]],locations,"routes")
+        r["from"], r["to"] = ref([r["from"],r["to"]],locations,"routes",kind="location")
         r["event"] = ref([r["event"]],events,"routes.event")[0]
         if r["type"] not in ("advance","return","early","transfer"):
             errors.append("路线类型无效")
     for q in o["questions"]:
         q["event"] = ref([q["event"]],events,"questions.event")[0]
-        q["people"] = ref(q.get("people"),people,"questions.people")
+        q["people"] = ref(q.get("people"),people,"questions.people",kind="person")
         q["macros"] = ref(q.get("macros"),macros,"questions.macros")
     for m in o["macros"]:
         if type(m.get("start")) is not int or type(m.get("end")) is not int or m["start"]>m["end"]:
