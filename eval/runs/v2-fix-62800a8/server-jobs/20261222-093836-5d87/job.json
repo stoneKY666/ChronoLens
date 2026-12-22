@@ -1,0 +1,153 @@
+{
+  "id": "20261222-093836-5d87",
+  "prompt_version": "histfig-6-tts",
+  "generation_config": [
+    "deepseek-v4-pro",
+    "disabled",
+    "9983aaac256ffaba9d90d6e178847ccd6cb316f96568208d38f9d8c08956f5ad",
+    [
+      589328384,
+      1797102915000000000
+    ],
+    ""
+  ],
+  "prompt": "给高中生讲 10 分钟周必大",
+  "topic": "周必大",
+  "person": "周必大",
+  "audience": "高中生",
+  "minutes": 10,
+  "status": "incomplete",
+  "stage": "incomplete",
+  "message": "结构未达标，仅供预览",
+  "progress": 1.0,
+  "steps": [
+    {
+      "key": "cbdb",
+      "label": "CBDB 人物查证",
+      "status": "done",
+      "message": "命中 周必大（1126–1204，宋），任官 30 条、地点 10 个"
+    },
+    {
+      "key": "outline",
+      "label": "课程大纲编排",
+      "status": "done",
+      "message": "大纲完成：《周必大：南宋中兴的儒臣典范》，5 幕、17 个事件、9 个地点"
+    },
+    {
+      "key": "acts",
+      "label": "分幕讲稿撰写",
+      "status": "done",
+      "message": "逐段检查旁白与引用依据…"
+    },
+    {
+      "key": "compile",
+      "label": "编译与校验",
+      "status": "done",
+      "message": "课程数据已编译：5 幕、52 段、10 分钟"
+    },
+    {
+      "key": "bundle",
+      "label": "打包交互课件",
+      "status": "done",
+      "message": "打包单文件交互课件…"
+    }
+  ],
+  "created_at": "2026-12-22 09:38:36",
+  "started_at": "2026-12-22 09:38:36",
+  "finished_at": "2026-12-22 09:40:57",
+  "title": "周必大：南宋中兴的儒臣典范",
+  "html": "/lessons/20261222-093836-5d87/ChronoLens.html",
+  "stats": {
+    "acts": 5,
+    "segments": 52,
+    "duration_ms": 600000,
+    "grounding": "cbdb",
+    "coverage": {
+      "rag": 0,
+      "cbdb": 52,
+      "model": 0,
+      "removed": 0
+    },
+    "quality": {
+      "timing": {
+        "spoken": 1730,
+        "display": 1960,
+        "acts": [
+          347,
+          343,
+          354,
+          343,
+          343
+        ],
+        "segments": 52,
+        "minimum": 30,
+        "maximum": 38,
+        "mean": 33.27,
+        "defensive": {},
+        "seconds190": 546.32,
+        "withPauses": [
+          600.95,
+          628.26
+        ],
+        "requiredCpm": 192.22
+      },
+      "status": "incomplete",
+      "issues": [
+        "事件未覆盖人物周必正、沈该、王庭珪、王葆、赵彦博",
+        "事件未覆盖地点平江府"
+      ],
+      "warnings": [
+        "原文可核验 0/2 条，未核实引文不展示",
+        "有36段需复核，请查看逐段依据"
+      ],
+      "flagged": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        12,
+        13,
+        19,
+        21,
+        22,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        45,
+        46,
+        47,
+        48,
+        49,
+        51,
+        52
+      ]
+    },
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "prompt_tokens": 40537,
+      "completion_tokens": 18585,
+      "calls": 15
+    },
+    "seconds": 141.1,
+    "bytes": 1511855,
+    "audio": "browser-tts"
+  },
+  "error": null
+}

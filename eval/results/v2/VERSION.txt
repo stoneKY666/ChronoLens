@@ -1,0 +1,1 @@
+V2 = main d66df01 + fix/histfig-validation 62800a8 (892ec73 + CRLF only), default model deepseek-v4-pro, opencc, cbdb_20261212

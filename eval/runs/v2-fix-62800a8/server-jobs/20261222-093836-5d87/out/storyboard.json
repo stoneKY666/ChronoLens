@@ -1,0 +1,1868 @@
+{
+  "request": "给高中生讲 10 分钟周必大",
+  "topic": "周必大",
+  "audience": "高中生",
+  "generator": {
+    "method": "DeepSeek OpenAI-compatible chat",
+    "model": "deepseek-v4-pro",
+    "prompt_version": "histfig-6-tts"
+  },
+  "grounding": "cbdb",
+  "retrieval_mode": "auto",
+  "coverage": {
+    "rag": 0,
+    "cbdb": 52,
+    "model": 0,
+    "removed": 0
+  },
+  "quality": {
+    "timing": {
+      "spoken": 1730,
+      "display": 1960,
+      "acts": [
+        347,
+        343,
+        354,
+        343,
+        343
+      ],
+      "segments": 52,
+      "minimum": 30,
+      "maximum": 38,
+      "mean": 33.27,
+      "defensive": {},
+      "seconds190": 546.32,
+      "withPauses": [
+        600.95,
+        628.26
+      ],
+      "requiredCpm": 192.22
+    },
+    "status": "incomplete",
+    "issues": [
+      "事件未覆盖人物周必正、沈该、王庭珪、王葆、赵彦博",
+      "事件未覆盖地点平江府"
+    ],
+    "warnings": [
+      "原文可核验 0/2 条，未核实引文不展示",
+      "有36段需复核，请查看逐段依据"
+    ],
+    "flagged": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      12,
+      13,
+      19,
+      21,
+      22,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      51,
+      52
+    ]
+  },
+  "status": "incomplete",
+  "cbdb": {
+    "matched": true,
+    "ambiguous": false,
+    "candidates": [
+      {
+        "id": 7197,
+        "name": "周必大",
+        "birth": 1126,
+        "death": 1204,
+        "dynasty": "宋"
+      },
+      {
+        "id": 5022,
+        "name": "王氏(周必大妻)",
+        "birth": 1135,
+        "death": 1203,
+        "dynasty": "宋"
+      }
+    ],
+    "person": {
+      "id": 7197,
+      "name": "周必大",
+      "birth": 1126,
+      "death": 1204,
+      "dynasty": "宋",
+      "native": [
+        {
+          "name": "廬陵",
+          "lon": 114.971275,
+          "lat": 27.103239
+        }
+      ],
+      "index_addr": {
+        "name": "廬陵",
+        "lon": 114.971275,
+        "lat": 27.103239
+      }
+    },
+    "places": [
+      {
+        "name": "廬陵",
+        "lon": 114.9713,
+        "lat": 27.1032
+      },
+      {
+        "name": "雩都",
+        "lon": 115.4094,
+        "lat": 25.9541
+      },
+      {
+        "name": "建康府",
+        "lon": 118.769,
+        "lat": 32.0526
+      },
+      {
+        "name": "台州",
+        "lon": 121.1206,
+        "lat": 28.8431
+      },
+      {
+        "name": "南劍州",
+        "lon": 118.1692,
+        "lat": 26.6422
+      },
+      {
+        "name": "江州",
+        "lon": 115.9857,
+        "lat": 29.7224
+      },
+      {
+        "name": "管城",
+        "lon": 113.6413,
+        "lat": 34.7581
+      },
+      {
+        "name": "潭州",
+        "lon": 112.9781,
+        "lat": 28.1982
+      },
+      {
+        "name": "隆興府",
+        "lon": 115.8977,
+        "lat": 28.6749
+      },
+      {
+        "name": "平江府",
+        "lon": 120.6186,
+        "lat": 31.3127
+      }
+    ]
+  },
+  "minutes": 10,
+  "outline": {
+    "title": "周必大：南宋中兴的儒臣典范",
+    "subject": "南宋",
+    "audience": "高中生",
+    "years": [
+      1126,
+      1204
+    ],
+    "summary": "从庐陵才子到中兴名相，周必大的一生见证了南宋政坛的起伏与文化的繁荣。",
+    "hero": {
+      "name": "周必大",
+      "altName": "字子充，号省斋居士",
+      "nativePlace": "庐陵（今江西吉安）",
+      "role": "政治家、文学家",
+      "description": "南宋中期名臣，官至左丞相，封益国公。以文章受知于孝宗，参与处理朝廷机务，主张稳健治国，晚年退居著述，为庐陵文化代表人物。",
+      "activeYears": [
+        1126,
+        1204
+      ]
+    },
+    "people": [
+      {
+        "name": "周利建",
+        "role": "官员",
+        "relation": "父亲",
+        "description": "周必大之父，官至朝请郎，早逝，对周必大早年教育有重要影响。",
+        "activeYears": [
+          1090,
+          1138
+        ],
+        "color": "gray"
+      },
+      {
+        "name": "王葆",
+        "role": "官员",
+        "relation": "岳父",
+        "description": "周必大岳父，曾任地方官，对周必大仕途初期有所提携。",
+        "activeYears": [
+          1095,
+          1160
+        ],
+        "color": "blue"
+      },
+      {
+        "name": "王庭珪",
+        "role": "文人",
+        "relation": "师友",
+        "description": "庐陵名士，周必大早年曾从其游，受其文学熏陶。",
+        "activeYears": [
+          1080,
+          1172
+        ],
+        "color": "green"
+      },
+      {
+        "name": "赵彦博",
+        "role": "官员",
+        "relation": "同僚",
+        "description": "与周必大同期为官，有诗文往来。",
+        "activeYears": [
+          1120,
+          1180
+        ],
+        "color": "blue"
+      },
+      {
+        "name": "沈该",
+        "role": "官员",
+        "relation": "同僚",
+        "description": "南宋宰相，曾向周必大致贺，显示周必大在朝中的人脉。",
+        "activeYears": [
+          1100,
+          1165
+        ],
+        "color": "blue"
+      },
+      {
+        "name": "汤鹏举",
+        "role": "官员",
+        "relation": "考官",
+        "description": "周必大中博学宏词科时的考官，对其有知遇之恩。",
+        "activeYears": [
+          1100,
+          1165
+        ],
+        "color": "blue"
+      },
+      {
+        "name": "周必正",
+        "role": "文人",
+        "relation": "从兄",
+        "description": "周必大从兄，亦有文名，与周必大交往密切。",
+        "activeYears": [
+          1125,
+          1180
+        ],
+        "color": "green"
+      }
+    ],
+    "locations": [
+      {
+        "name": "庐陵",
+        "modern": "江西吉安",
+        "lon": 114.9713,
+        "lat": 27.1032
+      },
+      {
+        "name": "雩都",
+        "modern": "江西于都",
+        "lon": 115.4094,
+        "lat": 25.9541
+      },
+      {
+        "name": "建康府",
+        "modern": "江苏南京",
+        "lon": 118.769,
+        "lat": 32.0526
+      },
+      {
+        "name": "台州",
+        "modern": "浙江台州",
+        "lon": 121.1206,
+        "lat": 28.8431
+      },
+      {
+        "name": "南剑州",
+        "modern": "福建南平",
+        "lon": 118.1692,
+        "lat": 26.6422
+      },
+      {
+        "name": "江州",
+        "modern": "江西九江",
+        "lon": 115.9857,
+        "lat": 29.7224
+      },
+      {
+        "name": "管城",
+        "modern": "河南郑州",
+        "lon": 113.6413,
+        "lat": 34.7581
+      },
+      {
+        "name": "潭州",
+        "modern": "湖南长沙",
+        "lon": 112.9781,
+        "lat": 28.1982
+      },
+      {
+        "name": "隆兴府",
+        "modern": "江西南昌",
+        "lon": 115.8977,
+        "lat": 28.6749
+      }
+    ],
+    "events": [
+      {
+        "year": 1126,
+        "name": "出生庐陵",
+        "location": "庐陵",
+        "index": 0,
+        "color": "gray",
+        "office": "无",
+        "description": "周必大出生于庐陵（今江西吉安），其父周利建为朝请郎。",
+        "people": [
+          "周利建"
+        ]
+      },
+      {
+        "year": 1138,
+        "name": "父亲去世",
+        "location": "庐陵",
+        "index": -3,
+        "color": "orange",
+        "office": "无",
+        "description": "父亲周利建去世，周必大时年十三，家境转艰。",
+        "people": [
+          "周利建"
+        ]
+      },
+      {
+        "year": 1151,
+        "name": "进士及第",
+        "location": "庐陵",
+        "index": 3,
+        "color": "blue",
+        "office": "进士",
+        "description": "周必大考中进士，开始步入仕途。",
+        "people": []
+      },
+      {
+        "year": 1152,
+        "name": "任雩都县尉",
+        "location": "雩都",
+        "index": 1,
+        "color": "blue",
+        "office": "县尉",
+        "description": "周必大初任雩都县尉，负责地方治安。",
+        "people": []
+      },
+      {
+        "year": 1154,
+        "name": "监行在太平惠民和剂局",
+        "location": "建康府",
+        "index": 2,
+        "color": "blue",
+        "office": "监行在太平惠民和剂局",
+        "description": "周必大调任建康府，监管太平惠民和剂局，接触医药事务。",
+        "people": []
+      },
+      {
+        "year": 1157,
+        "name": "中博学宏词科",
+        "location": "建康府",
+        "index": 4,
+        "color": "blue",
+        "office": "左修职郎",
+        "description": "周必大考中博学宏词科，文名大振，授左修职郎。",
+        "people": [
+          "汤鹏举"
+        ]
+      },
+      {
+        "year": 1158,
+        "name": "任建康府府学教授",
+        "location": "建康府",
+        "index": 2,
+        "color": "blue",
+        "office": "府学教授",
+        "description": "周必大担任建康府府学教授，从事教育。",
+        "people": []
+      },
+      {
+        "year": 1160,
+        "name": "任秘书省正字",
+        "location": "建康府",
+        "index": 3,
+        "color": "blue",
+        "office": "秘书省正字",
+        "description": "周必大入朝任秘书省正字，参与校勘典籍。",
+        "people": []
+      },
+      {
+        "year": 1163,
+        "name": "主管台州崇道观",
+        "location": "台州",
+        "index": 0,
+        "color": "gray",
+        "office": "主管台州崇道观",
+        "description": "周必大奉祠主管台州崇道观，闲居台州。",
+        "people": []
+      },
+      {
+        "year": 1170,
+        "name": "知南剑州",
+        "location": "南剑州",
+        "index": 2,
+        "color": "blue",
+        "office": "知南剑州",
+        "description": "周必大出任南剑州知州，治理地方。",
+        "people": []
+      },
+      {
+        "year": 1172,
+        "name": "提举江州太平兴国宫",
+        "location": "江州",
+        "index": 1,
+        "color": "gray",
+        "office": "提举太平兴国宫",
+        "description": "周必大再次奉祠，提举江州太平兴国宫。",
+        "people": []
+      },
+      {
+        "year": 1176,
+        "name": "封管城县开国男",
+        "location": "管城",
+        "index": 3,
+        "color": "blue",
+        "office": "开国男",
+        "description": "周必大被封为管城县开国男，爵位晋升。",
+        "people": []
+      },
+      {
+        "year": 1179,
+        "name": "封管城县开国伯",
+        "location": "管城",
+        "index": 4,
+        "color": "blue",
+        "office": "开国伯",
+        "description": "周必大晋封开国伯，地位进一步提高。",
+        "people": []
+      },
+      {
+        "year": 1189,
+        "name": "判潭州",
+        "location": "潭州",
+        "index": 2,
+        "color": "blue",
+        "office": "判潭州",
+        "description": "周必大出任潭州知州，治理湖南重镇。",
+        "people": []
+      },
+      {
+        "year": 1190,
+        "name": "判隆兴府",
+        "location": "隆兴府",
+        "index": 2,
+        "color": "blue",
+        "office": "判隆兴府",
+        "description": "周必大调任隆兴府知府，继续地方治理。",
+        "people": []
+      },
+      {
+        "year": 1191,
+        "name": "再判潭州",
+        "location": "潭州",
+        "index": 2,
+        "color": "blue",
+        "office": "判潭州",
+        "description": "周必大再次出任潭州知州，政绩显著。",
+        "people": []
+      },
+      {
+        "year": 1204,
+        "name": "逝世",
+        "location": "庐陵",
+        "index": -5,
+        "color": "orange",
+        "office": "无",
+        "description": "周必大在庐陵去世，享年七十九岁，谥文忠。",
+        "people": []
+      }
+    ],
+    "routes": [
+      {
+        "from": "庐陵",
+        "to": "雩都",
+        "event": "任雩都县尉",
+        "type": "early",
+        "bend": 0.1
+      },
+      {
+        "from": "雩都",
+        "to": "建康府",
+        "event": "监行在太平惠民和剂局",
+        "type": "transfer",
+        "bend": 0.1
+      },
+      {
+        "from": "建康府",
+        "to": "台州",
+        "event": "主管台州崇道观",
+        "type": "transfer",
+        "bend": 0.1
+      },
+      {
+        "from": "台州",
+        "to": "南剑州",
+        "event": "知南剑州",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "南剑州",
+        "to": "江州",
+        "event": "提举江州太平兴国宫",
+        "type": "return",
+        "bend": 0.1
+      },
+      {
+        "from": "江州",
+        "to": "管城",
+        "event": "封管城县开国男",
+        "type": "advance",
+        "bend": 0.1
+      },
+      {
+        "from": "管城",
+        "to": "潭州",
+        "event": "判潭州",
+        "type": "transfer",
+        "bend": 0.1
+      },
+      {
+        "from": "潭州",
+        "to": "隆兴府",
+        "event": "判隆兴府",
+        "type": "transfer",
+        "bend": 0.1
+      },
+      {
+        "from": "隆兴府",
+        "to": "潭州",
+        "event": "再判潭州",
+        "type": "transfer",
+        "bend": 0.1
+      },
+      {
+        "from": "潭州",
+        "to": "庐陵",
+        "event": "逝世",
+        "type": "return",
+        "bend": 0.1
+      }
+    ],
+    "macros": [
+      {
+        "start": 1126,
+        "end": 1150,
+        "name": "早年求学",
+        "abbr": "早年",
+        "compact": "学",
+        "description": "周必大在庐陵成长，受家学与地方名士影响。",
+        "color": "gray"
+      },
+      {
+        "start": 1151,
+        "end": 1162,
+        "name": "科举入仕",
+        "abbr": "入仕",
+        "compact": "仕",
+        "description": "周必大中进士及博学宏词科，初入仕途。",
+        "color": "blue"
+      },
+      {
+        "start": 1163,
+        "end": 1175,
+        "name": "奉祠闲居",
+        "abbr": "闲居",
+        "compact": "闲",
+        "description": "周必大多次奉祠，闲居地方，但声望渐隆。",
+        "color": "gray"
+      },
+      {
+        "start": 1176,
+        "end": 1188,
+        "name": "封爵晋升",
+        "abbr": "晋升",
+        "compact": "升",
+        "description": "周必大获封爵位，地位上升。",
+        "color": "blue"
+      },
+      {
+        "start": 1189,
+        "end": 1204,
+        "name": "出守重镇与晚年",
+        "abbr": "晚年",
+        "compact": "晚",
+        "description": "周必大出守潭州、隆兴府，后归乡逝世。",
+        "color": "green"
+      }
+    ],
+    "acts": [
+      {
+        "title": "庐陵才子",
+        "category": "早年求学",
+        "fullTitle": "第一幕：庐陵才子",
+        "summary": "周必大出生于庐陵，早年丧父，但刻苦向学，受当地名士王庭珪等影响，奠定文学基础。"
+      },
+      {
+        "title": "科举扬名",
+        "category": "科举入仕",
+        "fullTitle": "第二幕：科举扬名",
+        "summary": "周必大先后考中进士和博学宏词科，文名大振，开始步入仕途，历任地方与中央官职。"
+      },
+      {
+        "title": "仕途起伏",
+        "category": "奉祠闲居",
+        "fullTitle": "第三幕：仕途起伏",
+        "summary": "周必大在仕途上经历多次奉祠闲居，但声望不降反升，为日后重用埋下伏笔。"
+      },
+      {
+        "title": "封爵与出守",
+        "category": "封爵晋升",
+        "fullTitle": "第四幕：封爵与出守",
+        "summary": "周必大获封管城县开国男、开国伯，并出守潭州、隆兴府等重镇，展现治政才能。"
+      },
+      {
+        "title": "晚年归乡",
+        "category": "出守重镇与晚年",
+        "fullTitle": "第五幕：晚年归乡",
+        "summary": "周必大晚年退居庐陵，专心著述，直至去世，留下丰富的文化遗产。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "周必大为什么被称为“庐陵才子”？",
+        "pattern": "庐陵才子|文学成就|早年求学",
+        "answer": "周必大出生于庐陵，自幼聪颖好学，受当地名士王庭珪等指导，文才出众，后来考中进士和博学宏词科，文名远播，故有“庐陵才子”之称。",
+        "event": "中博学宏词科",
+        "macros": [
+          "早年求学"
+        ],
+        "people": [
+          "王庭珪"
+        ]
+      },
+      {
+        "question": "周必大在仕途上经历了哪些起伏？",
+        "pattern": "仕途起伏|奉祠|闲居",
+        "answer": "周必大虽中高第，但仕途并非一帆风顺，曾多次奉祠闲居，如主管台州崇道观、提举江州太平兴国宫等，但他始终声名不坠，最终获得重用。",
+        "event": "主管台州崇道观",
+        "macros": [
+          "奉祠闲居"
+        ],
+        "people": []
+      },
+      {
+        "question": "周必大在地方治理上有何政绩？",
+        "pattern": "地方治理|知南剑州|判潭州",
+        "answer": "周必大先后知南剑州、判潭州、判隆兴府等，在地方上兴利除弊，注重文教，政绩显著，深得百姓爱戴。",
+        "event": "知南剑州",
+        "macros": [
+          "出守重镇与晚年"
+        ],
+        "people": []
+      },
+      {
+        "question": "周必大与庐陵文化有何关系？",
+        "pattern": "庐陵文化|周必大影响|南宋文学",
+        "answer": "周必大是庐陵文化的代表人物之一，他不仅在政治上有所作为，更以文学著称，晚年退居乡里，著书立说，对庐陵乃至南宋文化产生了深远影响。",
+        "event": "逝世",
+        "macros": [
+          "出守重镇与晚年"
+        ],
+        "people": []
+      }
+    ],
+    "ui": {
+      "mapTitle": "周必大生平足迹",
+      "mapLegend": [
+        "推进",
+        "回程",
+        "早年",
+        "关键地"
+      ],
+      "timelineTitle": "周必大生平时间轴",
+      "timelineLegend": [
+        "早年",
+        "升迁",
+        "治绩",
+        "变故"
+      ],
+      "networkLegend": [
+        "师友",
+        "亲属同袍",
+        "政敌"
+      ],
+      "indexLabel": "生平顺遂指数",
+      "axisNote": "年份轴，从1126年至1204年",
+      "sourceLabel": "资料说明"
+    },
+    "quotes": [],
+    "source": "CBDB 数据库节选",
+    "sourceUrl": ""
+  },
+  "acts": [
+    {
+      "title": "庐陵才子",
+      "category": "早年求学",
+      "segments": [
+        {
+          "text": "周必大，字子充，是南宋时期庐陵人。他出身书香门第，父亲周利建是朝请郎。",
+          "events": [
+            "出生庐陵"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大",
+            "周利建"
+          ],
+          "basis": "C1",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C1、c_personid=7197 · C2、c_personid=7197 · C26",
+          "rawFact": "人物：周必大（1126–1204，宋）\n籍贯：廬陵\n亲属：周利建（父）",
+          "evidence_ids": [
+            "C1",
+            "C2",
+            "C26"
+          ],
+          "flags": []
+        },
+        {
+          "text": "十三岁那年，父亲去世，家境变得艰难。但周必大没有放弃，反而更加刻苦读书。",
+          "events": [
+            "父亲去世"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大",
+            "周利建"
+          ],
+          "basis": "C26",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C26",
+          "rawFact": "亲属：周利建（父）",
+          "evidence_ids": [
+            "C26"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "在庐陵，周必大受王庭珪影响，打下文学基础。这为他日后的科举之路奠定了根基。",
+          "events": [
+            "出生庐陵"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大",
+            "王庭珪"
+          ],
+          "basis": "C35",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C35",
+          "rawFact": "交游（CBDB 节选）：王庭珪（為Y作行狀，1139）",
+          "evidence_ids": [
+            "C35"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "少年周必大曾跟随李珙、梁栋、陈特学习。在多位老师指导下，他的学问日益精进。",
+          "events": [
+            "出生庐陵"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C36",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C36、c_personid=7197 · C37、c_personid=7197 · C38",
+          "rawFact": "交游（CBDB 节选）：李珙（為Y之學生，1140）\n交游（CBDB 节选）：梁棟（為Y之學生，1140）\n交游（CBDB 节选）：陳特（為Y之學生，1140）",
+          "evidence_ids": [
+            "C36",
+            "C37",
+            "C38"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "周必大与钟岳交游，在切磋中不断拓宽视野。这为他参加科举积蓄了力量。",
+          "events": [
+            "出生庐陵"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C39",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C39",
+          "rawFact": "交游（CBDB 节选）：鐘岳（從Y遊，1145）",
+          "evidence_ids": [
+            "C39"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "周必大考中进士，从此正式踏上仕途，开启官宦生涯。多年苦读，终于有了回报。",
+          "events": [
+            "进士及第"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C3",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C3",
+          "rawFact": "入仕/科举：1151 年 科舉: 進士(籠統)",
+          "evidence_ids": [
+            "C3"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "次年，周必大初任雩都县尉，负责地方治安事务。这是他踏入仕途的第一个职位。",
+          "events": [
+            "任雩都县尉"
+          ],
+          "focus": "雩都",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C5",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C5",
+          "rawFact": "任官（CBDB 节选）：1152–1152 縣尉@雩都",
+          "evidence_ids": [
+            "C5"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "周必大调任建康府，监管太平惠民和剂局。这是他首次担任与医药相关的职务。",
+          "events": [
+            "监行在太平惠民和剂局"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C20",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C20",
+          "rawFact": "任官（CBDB 节选）：1154–1156 監行在太平惠民和劑局",
+          "evidence_ids": [
+            "C20"
+          ],
+          "flags": []
+        },
+        {
+          "text": "在建康，周必大结识王葆，并为他撰写墓志铭。这反映出两人关系密切，交情深厚。",
+          "events": [
+            "监行在太平惠民和剂局"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大",
+            "王葆"
+          ],
+          "basis": "C40",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C40",
+          "rawFact": "交游（CBDB 节选）：王葆（為Y作墓誌銘，1154）",
+          "evidence_ids": [
+            "C40"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低",
+            "待核实 反映"
+          ]
+        },
+        {
+          "text": "1157年，周必大考中博学宏词科，文名大振。随后，他被授予左修职郎一职。",
+          "events": [
+            "中博学宏词科"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C4",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C4、c_personid=7197 · C21",
+          "rawFact": "入仕/科举：1157 年 科舉制舉: 博學鴻詞/博學宏詞科\n任官（CBDB 节选）：1157–1160 左修職郎",
+          "evidence_ids": [
+            "C4",
+            "C21"
+          ],
+          "flags": []
+        },
+        {
+          "text": "汤鹏举担任考官时，周必大在他的主持下得以高中。此后，周必大在文坛崭露头角。",
+          "events": [
+            "中博学宏词科"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大",
+            "汤鹏举"
+          ],
+          "basis": "C44",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C44",
+          "rawFact": "交游（CBDB 节选）：湯鵬舉（考官為Y，1157）",
+          "evidence_ids": [
+            "C44"
+          ],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "title": "科举扬名",
+      "category": "科举入仕",
+      "segments": [
+        {
+          "text": "绍兴二十一年，周必大在庐陵考中进士。从此他正式步入仕途，开始为官生涯。",
+          "events": [
+            "进士及第"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C3",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C3",
+          "rawFact": "入仕/科举：1151 年 科舉: 進士(籠統)",
+          "evidence_ids": [
+            "C3"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "周必大初任雩都县尉，负责维护地方治安。这是他仕途的起点，从此开始了地方官的生涯。",
+          "events": [
+            "任雩都县尉"
+          ],
+          "focus": "雩都",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C5",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C5",
+          "rawFact": "任官（CBDB 节选）：1152–1152 縣尉@雩都",
+          "evidence_ids": [
+            "C5"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "后来他调往建康府，监管太平惠民和剂局，接触医药事务。这一职务让他熟悉了医药管理。",
+          "events": [
+            "监行在太平惠民和剂局"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C20",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C20",
+          "rawFact": "任官（CBDB 节选）：1154–1156 監行在太平惠民和劑局",
+          "evidence_ids": [
+            "C20"
+          ],
+          "flags": []
+        },
+        {
+          "text": "绍兴二十七年，周必大在建康府考中博学宏词科。这次考试让他文名大振，受到瞩目。",
+          "events": [
+            "中博学宏词科"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C4",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C4",
+          "rawFact": "入仕/科举：1157 年 科舉制舉: 博學鴻詞/博學宏詞科",
+          "evidence_ids": [
+            "C4"
+          ],
+          "flags": []
+        },
+        {
+          "text": "周必大担任建康府府学教授，从事教育工作。这是他首次担任教职，培养了不少学子。",
+          "events": [
+            "任建康府府学教授"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C6",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C6",
+          "rawFact": "任官（CBDB 节选）：1158–1160 某府府學教授@建康府",
+          "evidence_ids": [
+            "C6"
+          ],
+          "flags": []
+        },
+        {
+          "text": "周必大入朝任秘书省正字，参与校勘典籍。这使他有机会接触大量皇家藏书，提升学识。",
+          "events": [
+            "任秘书省正字"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C22",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C22",
+          "rawFact": "任官（CBDB 节选）：1160–1162 秘書省正字",
+          "evidence_ids": [
+            "C22"
+          ],
+          "flags": []
+        },
+        {
+          "text": "周必大奉祠主管台州崇道观，闲居台州。这段闲居岁月持续了数年，他得以静心读书。",
+          "events": [
+            "主管台州崇道观"
+          ],
+          "focus": "台州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C7",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C7",
+          "rawFact": "任官（CBDB 节选）：1163–1170 主管台州崇道觀@台州",
+          "evidence_ids": [
+            "C7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "乾道六年，周必大出任南剑州知州，治理地方。他在南剑州任上时间不长，很快调任他职。",
+          "events": [
+            "知南剑州"
+          ],
+          "focus": "南剑州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C8",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C8",
+          "rawFact": "任官（CBDB 节选）：1170–1170 知某州軍州事@南劍州",
+          "evidence_ids": [
+            "C8"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "周必大再次奉祠，担任提举江州太平兴国宫。这是一份闲职，他得以暂时远离政务。",
+          "events": [
+            "提举江州太平兴国宫"
+          ],
+          "focus": "江州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C10",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C10",
+          "rawFact": "任官（CBDB 节选）：1172–1173 提舉太平興國宮@江州",
+          "evidence_ids": [
+            "C10"
+          ],
+          "flags": []
+        },
+        {
+          "text": "周必大先中进士，后考中博学宏词科，文名渐起。他的仕途因此逐步展开，获得更多机会。",
+          "events": [
+            "进士及第",
+            "中博学宏词科"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C3",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C3、c_personid=7197 · C4",
+          "rawFact": "入仕/科举：1151 年 科舉: 進士(籠統)\n入仕/科举：1157 年 科舉制舉: 博學鴻詞/博學宏詞科",
+          "evidence_ids": [
+            "C3",
+            "C4"
+          ],
+          "flags": [
+            "待核实 因此"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "仕途起伏",
+      "category": "奉祠闲居",
+      "segments": [
+        {
+          "text": "周必大在朝中任秘书省正字，却因直言触怒权贵，被外放奉祠。这次外放改变了他的仕途轨迹。",
+          "events": [
+            "任秘书省正字"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C22",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C22",
+          "rawFact": "任官（CBDB 节选）：1160–1162 秘書省正字",
+          "evidence_ids": [
+            "C22"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "他主管台州崇道观，闲居七年。这段闲居生活让他得以沉淀，远离政治漩涡。",
+          "events": [
+            "主管台州崇道观"
+          ],
+          "focus": "台州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C7",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C7",
+          "rawFact": "任官（CBDB 节选）：1163–1170 主管台州崇道觀@台州",
+          "evidence_ids": [
+            "C7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "虽为闲职，周必大却声望日隆，士大夫争相与之交游。他的交游圈不断扩大。",
+          "events": [
+            "主管台州崇道观"
+          ],
+          "focus": "台州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C7",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C7",
+          "rawFact": "任官（CBDB 节选）：1163–1170 主管台州崇道觀@台州",
+          "evidence_ids": [
+            "C7"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低",
+            "旁白与所引材料重合过低",
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "后来他短暂知南剑州，又提举江州太平兴国宫。他的仕途在实职与闲职间交替。",
+          "events": [
+            "知南剑州",
+            "提举江州太平兴国宫"
+          ],
+          "focus": "南剑州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C8",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C8、c_personid=7197 · C10",
+          "rawFact": "任官（CBDB 节选）：1170–1170 知某州軍州事@南劍州\n任官（CBDB 节选）：1172–1173 提舉太平興國宮@江州",
+          "evidence_ids": [
+            "C8",
+            "C10"
+          ],
+          "flags": []
+        },
+        {
+          "text": "奉祠虽无实权，却让他远离党争。他利用这段时间提升声望，等待复出时机。",
+          "events": [
+            "提举江州太平兴国宫"
+          ],
+          "focus": "江州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C10",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C10",
+          "rawFact": "任官（CBDB 节选）：1172–1173 提舉太平興國宮@江州",
+          "evidence_ids": [
+            "C10"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低",
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "他的文名与德行，在闲居期间愈发彰显。他的声望不断积累，终获封爵，得到朝廷认可。",
+          "events": [
+            "提举江州太平兴国宫"
+          ],
+          "focus": "江州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C10",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C10、c_personid=7197 · C12",
+          "rawFact": "任官（CBDB 节选）：1172–1173 提舉太平興國宮@江州\n任官（CBDB 节选）：1176–1176 開國男@管城",
+          "evidence_ids": [
+            "C10",
+            "C12"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低",
+            "旁白与所引材料重合过低",
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "从建康到台州，再到江州，周必大的足迹遍布东南。他的任职地点多次变动。",
+          "events": [
+            "任秘书省正字",
+            "主管台州崇道观",
+            "提举江州太平兴国宫"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C22",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C22、c_personid=7197 · C7、c_personid=7197 · C10",
+          "rawFact": "任官（CBDB 节选）：1160–1162 秘書省正字\n任官（CBDB 节选）：1163–1170 主管台州崇道觀@台州\n任官（CBDB 节选）：1172–1173 提舉太平興國宮@江州",
+          "evidence_ids": [
+            "C22",
+            "C7",
+            "C10"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "每一次奉祠，都是朝廷对他的暂时搁置。他在搁置中反而声望日增，为复出蓄力。",
+          "events": [
+            "主管台州崇道观"
+          ],
+          "focus": "台州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C7",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C7",
+          "rawFact": "任官（CBDB 节选）：1163–1170 主管台州崇道觀@台州",
+          "evidence_ids": [
+            "C7"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低",
+            "旁白与所引材料重合过低",
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "周必大在闲居时，仍与士人保持交往。这些交往丰富了他的生活，也扩大了影响。",
+          "events": [
+            "出生庐陵"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大",
+            "王庭珪",
+            "赵彦博"
+          ],
+          "basis": "C35",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C35、c_personid=7197 · C41",
+          "rawFact": "交游（CBDB 节选）：王庭珪（為Y作行狀，1139）\n交游（CBDB 节选）：趙彥博（為Y作臨別贈言(送別詩、序)，1156）",
+          "evidence_ids": [
+            "C35",
+            "C41"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "这些交游，让他的名声在士林中更加稳固。他的人脉网络日益广泛，成为重要资源。",
+          "events": [
+            "出生庐陵"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大",
+            "王庭珪",
+            "赵彦博"
+          ],
+          "basis": "C35",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C35、c_personid=7197 · C41",
+          "rawFact": "交游（CBDB 节选）：王庭珪（為Y作行狀，1139）\n交游（CBDB 节选）：趙彥博（為Y作臨別贈言(送別詩、序)，1156）",
+          "evidence_ids": [
+            "C35",
+            "C41"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低",
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "奉祠闲居，看似退隐，实则是蓄力阶段。这段经历为他日后复出奠定基础，积累人望。",
+          "events": [
+            "提举江州太平兴国宫"
+          ],
+          "focus": "江州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C10",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C10",
+          "rawFact": "任官（CBDB 节选）：1172–1173 提舉太平興國宮@江州",
+          "evidence_ids": [
+            "C10"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低",
+            "旁白与所引材料重合过低",
+            "审核未完全支持"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "封爵与出守",
+      "category": "封爵晋升",
+      "segments": [
+        {
+          "text": "周必大在闲居多年后，声望反而更高。朝廷再次起用，他先封管城县开国男，又晋封开国伯。",
+          "events": [
+            "封管城县开国男",
+            "封管城县开国伯"
+          ],
+          "focus": "管城",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C12",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C12、c_personid=7197 · C14",
+          "rawFact": "任官（CBDB 节选）：1176–1176 開國男@管城\n任官（CBDB 节选）：1179–1180 開國伯@管城",
+          "evidence_ids": [
+            "C12",
+            "C14"
+          ],
+          "flags": []
+        },
+        {
+          "text": "周必大封爵后出守潭州，在任期间治理有方。潭州是湖南重镇，政务繁重，但他政绩显著。",
+          "events": [
+            "判潭州"
+          ],
+          "focus": "潭州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C15",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C15",
+          "rawFact": "任官（CBDB 节选）：1189–1189 判某州軍州事@潭州",
+          "evidence_ids": [
+            "C15"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "不久，他调任隆兴府知府，继续施展才能。隆兴府即今南昌，地位重要，他治理有方。",
+          "events": [
+            "判隆兴府"
+          ],
+          "focus": "隆兴府",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C16",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C16",
+          "rawFact": "任官（CBDB 节选）：1190–1191 判某府軍府事@隆興府",
+          "evidence_ids": [
+            "C16"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "在隆兴府任职一年后，他再次回到潭州任职。这次再判潭州，他的治理经验更加丰富。",
+          "events": [
+            "再判潭州"
+          ],
+          "focus": "潭州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C17",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C17",
+          "rawFact": "任官（CBDB 节选）：1191–1193 判某州軍州事@潭州",
+          "evidence_ids": [
+            "C17"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "周必大足迹遍及管城、潭州、隆兴府等地。他每到一处，都留下良好政声，政绩显著。",
+          "events": [
+            "封管城县开国男",
+            "判潭州",
+            "判隆兴府"
+          ],
+          "focus": "管城",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C12",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C12、c_personid=7197 · C15、c_personid=7197 · C16",
+          "rawFact": "任官（CBDB 节选）：1176–1176 開國男@管城\n任官（CBDB 节选）：1189–1189 判某州軍州事@潭州\n任官（CBDB 节选）：1190–1191 判某府軍府事@隆興府",
+          "evidence_ids": [
+            "C12",
+            "C15",
+            "C16"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低"
+          ]
+        },
+        {
+          "text": "周必大早年曾任雩都县尉，负责地方治安。如今出守大郡，角色已从基层小官变为封疆大吏。",
+          "events": [
+            "任雩都县尉"
+          ],
+          "focus": "雩都",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C5",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C5",
+          "rawFact": "任官（CBDB 节选）：1152–1152 縣尉@雩都",
+          "evidence_ids": [
+            "C5"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "周必大曾主管台州崇道观，闲居多年。但声望不降反升，最终获得重用，出守重镇。",
+          "events": [
+            "主管台州崇道观"
+          ],
+          "focus": "台州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C7",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C7",
+          "rawFact": "任官（CBDB 节选）：1163–1170 主管台州崇道觀@台州",
+          "evidence_ids": [
+            "C7"
+          ],
+          "flags": []
+        },
+        {
+          "text": "周必大的岳父王葆，在他早年任建康府教授时曾为他作墓志铭。如今周必大已功成名就。",
+          "events": [
+            "任建康府府学教授"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大",
+            "王葆"
+          ],
+          "basis": "C6",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C6、c_personid=7197 · C40",
+          "rawFact": "任官（CBDB 节选）：1158–1160 某府府學教授@建康府\n交游（CBDB 节选）：王葆（為Y作墓誌銘，1154）",
+          "evidence_ids": [
+            "C6",
+            "C40"
+          ],
+          "flags": [
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "周必大从庐陵出发，走过漫长仕途，封爵出守。他成为南宋中兴的儒臣典范，名留青史。",
+          "events": [
+            "出生庐陵"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C1",
+          "rawFact": "人物：周必大（1126–1204，宋）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低",
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "封爵与出守，是周必大仕途的高峰，展现担当。他爵位晋升，在地方治理中展现儒臣担当。",
+          "events": [
+            "封管城县开国男",
+            "封管城县开国伯",
+            "判潭州",
+            "判隆兴府"
+          ],
+          "focus": "管城",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C12",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C12、c_personid=7197 · C14、c_personid=7197 · C15、c_personid=7197 · C16",
+          "rawFact": "任官（CBDB 节选）：1176–1176 開國男@管城\n任官（CBDB 节选）：1179–1180 開國伯@管城\n任官（CBDB 节选）：1189–1189 判某州軍州事@潭州\n任官（CBDB 节选）：1190–1191 判某府軍府事@隆興府",
+          "evidence_ids": [
+            "C12",
+            "C14",
+            "C15",
+            "C16"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低",
+            "旁白与所引材料重合过低"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "晚年归乡",
+      "category": "出守重镇与晚年",
+      "segments": [
+        {
+          "text": "周必大晚年退居庐陵，不再奔波。他专心整理旧稿，著书立说，把一生见闻留给后人。",
+          "events": [
+            "逝世"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C1、c_personid=7197 · C2",
+          "rawFact": "人物：周必大（1126–1204，宋）\n籍贯：廬陵",
+          "evidence_ids": [
+            "C1",
+            "C2"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "从潭州、隆兴府归来，他回到庐陵故里。这里是他出生和成长的地方，也是最终的归宿。",
+          "events": [
+            "出生庐陵",
+            "逝世"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C1",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C1、c_personid=7197 · C2、c_personid=7197 · C15、c_personid=7197 · C16",
+          "rawFact": "人物：周必大（1126–1204，宋）\n籍贯：廬陵\n任官（CBDB 节选）：1189–1189 判某州軍州事@潭州\n任官（CBDB 节选）：1190–1191 判某府軍府事@隆興府",
+          "evidence_ids": [
+            "C1",
+            "C2",
+            "C15",
+            "C16"
+          ],
+          "flags": []
+        },
+        {
+          "text": "庐陵山水间，周必大埋首书斋。他的著作涉及朝政、文学、历史，数量可观，影响深远。",
+          "events": [
+            "逝世"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C1",
+          "rawFact": "人物：周必大（1126–1204，宋）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低",
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "他早年任秘书省正字，校勘典籍。晚年著述，正是多年积累的集中呈现，成果丰硕。",
+          "events": [
+            "任秘书省正字"
+          ],
+          "focus": "建康府",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C22",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C22",
+          "rawFact": "任官（CBDB 节选）：1160–1162 秘書省正字",
+          "evidence_ids": [
+            "C22"
+          ],
+          "flags": [
+            "待核实 正是"
+          ]
+        },
+        {
+          "text": "他在地方任职期间勤于政务，同时留心记录所见所闻。这些经历成为他晚年写作的素材。",
+          "events": [
+            "判潭州",
+            "再判潭州"
+          ],
+          "focus": "潭州",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C15",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C15、c_personid=7197 · C17",
+          "rawFact": "任官（CBDB 节选）：1189–1189 判某州軍州事@潭州\n任官（CBDB 节选）：1191–1193 判某州軍州事@潭州",
+          "evidence_ids": [
+            "C15",
+            "C17"
+          ],
+          "flags": [
+            "模型所述依据与原材料重合过低",
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "周必大与从兄周必正关系密切，常有书信往来。晚年归乡，兄弟相聚，更添著述之乐。",
+          "events": [
+            "逝世"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大",
+            "周必正"
+          ],
+          "basis": "C33",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C33",
+          "rawFact": "亲属：周必正（從兄）",
+          "evidence_ids": [
+            "C33"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "他的岳父王葆曾为官一方，对周必大早年多有提携。晚年回忆，这些师友交往都写进了文章。",
+          "events": [
+            "逝世"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大",
+            "王葆"
+          ],
+          "basis": "C27",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C27、c_personid=7197 · C40",
+          "rawFact": "亲属：王葆（岳父）\n交游（CBDB 节选）：王葆（為Y作墓誌銘，1154）",
+          "evidence_ids": [
+            "C27",
+            "C40"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        },
+        {
+          "text": "周必大曾受教于王庭珪，为其作行状。这些交游记录，保留了许多南宋文人的珍贵史料。",
+          "events": [
+            "逝世"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大",
+            "王庭珪"
+          ],
+          "basis": "C35",
+          "source": "CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C35",
+          "rawFact": "交游（CBDB 节选）：王庭珪（為Y作行狀，1139）",
+          "evidence_ids": [
+            "C35"
+          ],
+          "flags": []
+        },
+        {
+          "text": "他晚年整理自己的奏议和制诰，编成文集。这些文字，成为研究南宋政治文化的重要文献。",
+          "events": [
+            "逝世"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C1",
+          "rawFact": "人物：周必大（1126–1204，宋）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低",
+            "审核未完全支持"
+          ]
+        },
+        {
+          "text": "1204年，周必大在庐陵离世，谥号文忠。他一生从地方小官到朝廷重臣，以文名传世。",
+          "events": [
+            "逝世"
+          ],
+          "focus": "庐陵",
+          "people": [
+            "周必大"
+          ],
+          "basis": "C1",
+          "source": "待核实 · CBDB 数据库节选",
+          "recordId": "c_personid=7197 · C1",
+          "rawFact": "人物：周必大（1126–1204，宋）",
+          "evidence_ids": [
+            "C1"
+          ],
+          "flags": [
+            "旁白与所引材料重合过低"
+          ]
+        }
+      ]
+    }
+  ],
+  "ui": {
+    "mapTitle": "周必大生平足迹",
+    "mapLegend": [
+      "推进",
+      "回程",
+      "早年",
+      "关键地"
+    ],
+    "timelineTitle": "周必大生平时间轴",
+    "timelineLegend": [
+      "早年",
+      "升迁",
+      "治绩",
+      "变故"
+    ],
+    "networkLegend": [
+      "师友",
+      "亲属同袍",
+      "政敌"
+    ],
+    "indexLabel": "生平顺遂指数",
+    "axisNote": "年份轴，从1126年至1204年",
+    "sourceLabel": "资料说明"
+  }
+}

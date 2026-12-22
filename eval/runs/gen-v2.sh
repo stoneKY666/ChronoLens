@@ -5,7 +5,7 @@
 # Every attempt's job file is kept as lessons/<task>.job.<n>.json. Stops when DeepSeek spend reaches the cap.
 # Keys come from the environment only.
 cd "$(dirname $0)/../.."
-START=2.53; CAP=1.40; L=eval/results/v2/lessons
+START=${START:?}; CAP=${CAP:?}; L=eval/results/v2/lessons
 bal() { curl -s "${DEEPSEEK_BASE_URL%/}/user/balance" -H "Authorization: Bearer $DEEPSEEK_API_KEY" | python3 -c "import json,sys;print(json.load(sys.stdin)['balance_infos'][0]['total_balance'])"; }
 st() { python3 -c "import json;j=json.load(open('$L/$1.job.json'));print(j['status'], 'page' if j.get('html') else 'nopage')"; }
 for t in "$@"; do
