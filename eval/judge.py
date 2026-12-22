@@ -7,11 +7,11 @@
 每题两票独立判定，不一致时加第三票。标签与分值、模型、抽样数都在 config.json，评审标准在 rubrics/，这里没有任何针对某个页面的规则。
 每次调用评审的原始答复、实际用时和 token 追加写入 judge_answers.jsonl（入库，不含密钥）；再次运行时同一批题直接复用，不再调用模型。
 """
-import argparse, base64, collections, concurrent.futures as cf, csv, hashlib, json, pathlib, random, statistics, sys, threading, time
+import argparse, base64, collections, concurrent.futures as cf, csv, hashlib, json, os, pathlib, random, statistics, sys, threading, time
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE)); import lib  # noqa: E402
 from build import CFG, DATA, TASKS, lesson_text, observation, rubric  # noqa: E402
-RUN = '.' if DATA == HERE else str(DATA.relative_to(HERE))
+RUN = '.' if DATA == HERE else os.path.relpath(DATA, HERE)     # 数据目录可以在 eval/ 之外（以前用 relative_to，会直接报错）
 FIELDS = ['qid', 'metric', 'task', 'control', 'model', 'score', 'label', 'votes', 'latency_s', 'tokens_in', 'tokens_out', 'cost_cny', 'why', 'fail_reason']
 OBS = {}
 USE, LOCK = collections.defaultdict(collections.Counter), threading.Lock()

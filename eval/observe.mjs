@@ -77,7 +77,7 @@ async function ask(t,items){
   }
   return out;
 }
-const tasks=J('tasks.json').tasks.map(t=>t.id).filter(t=>!only||only.includes(t)); let bad=0;
+const tasks=(fs.existsSync(path.join(DATA,'tasks.json'))?JSON.parse(fs.readFileSync(path.join(DATA,'tasks.json'),'utf8')):J('tasks.json')).tasks.map(t=>t.id).filter(t=>!only||only.includes(t)); let bad=0;
 for(const t of tasks){
   const f=path.join(DATA,process.env.OBS_DIR||'observations',t+'.json'), t0=Date.now();   // OBS_DIR：另存一份记录，用来和已有记录比对
   fs.mkdirSync(path.dirname(f),{recursive:true});
