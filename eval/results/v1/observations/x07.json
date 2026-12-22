@@ -1,0 +1,382 @@
+{
+ "task": "x07",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T00:55:27.925Z",
+ "title": "王珪：三朝宰相的为官之道",
+ "chapters": [
+  {
+   "title": "01 早年 少年才俊",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "王珪出生在東明，就是今天山东东明一带。他小时候就聪明过人，读书很用功。",
+     "shot": "shots/x07/c1u01.jpg",
+     "source": "史实溯源 · 出生於東明\n王珪于1019年出生于東明（今山东东明），自幼聪慧。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1019_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1019,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"東明\",\n\"x_coord\": 114.8594,\n\"y_coord\": 34.9244\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "東明离京城開封不远，王珪年轻时便到開封求学，准备参加科举考试。",
+     "source": "史实溯源 · 進士及第\n王珪赴開封参加科举，于1042年考中进士。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1042_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1042,\n\"c_office_id\": null\n},\n\"officeLabel\": \"進士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "1042年，王珪在開封考中进士，从此踏入仕途。这一年他二十四岁，正是意气风发的时候。",
+     "source": "史实溯源 · 進士及第\n王珪于1042年中进士，开始仕途。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1042_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1042,\n\"c_office_id\": null\n},\n\"officeLabel\": \"進士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "考中进士后，王珪留在開封任职。他文笔很好，很快在文坛有了名气。",
+     "shot": "shots/x07/c1u04.jpg",
+     "source": "史实溯源 · 進士及第\n王珪中进士后在開封任职，以文学才华著称。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1042_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1042,\n\"c_office_id\": null\n},\n\"officeLabel\": \"進士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "王珪在開封为名臣撰写碑文和祭文，比如1050年他为李用和写了祭文，文采斐然。",
+     "source": "史实溯源 · 為李用和作祭文\n王珪于1050年为李用和撰写祭文，展现文学才华。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1050_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1050,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "1055年，王珪在開封任职集贤院校理，参与编修书籍，同时为李柬之写送别诗序。",
+     "source": "史实溯源 · 任職集賢院\n王珪于1055年任集贤院校理，并为李柬之作送别诗序。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1055_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1055,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "1057年，王珪为名将狄青撰写神道碑，碑文传颂一时，可见他的文笔深受认可。",
+     "shot": "shots/x07/c1u07.jpg",
+     "source": "史实溯源 · 為狄青作神道碑\n王珪于1057年为狄青撰写神道碑。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1057_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1057,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "王珪在開封的文学活动为他积累了声誉，也为他日后进入权力核心打下了基础。",
+     "source": "史实溯源 · 任職集賢院\n王珪在開封的文学成就为其政治生涯奠定基础。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1055_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1055,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "从東明到開封，王珪完成了从少年才俊到进士文臣的转变。他的早年经历，正是一个典型的宋代士大夫成长之路。",
+     "source": "史实溯源 · 進士及第\n王珪从東明到開封，通过科举进入仕途，成为士大夫。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1042_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1042,\n\"c_office_id\": null\n},\n\"officeLabel\": \"進士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "下一幕，我们将看到王珪如何在開封的官场中步步高升，从集贤院到参知政事，最终拜相。",
+     "source": "史实溯源 · 任職集賢院\n王珪在開封的仕途将逐步升迁，为下一幕内容铺垫。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1055_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1055,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 初仕 文名漸起",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "王珪考中进士后，留在开封任职。他文笔出众，很快在文坛崭露头角。",
+     "source": "史实溯源 · 進士及第\n王珪于1042年进士及第，开始仕途。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1042_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1042,\n\"c_office_id\": null\n},\n\"officeLabel\": \"進士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "在开封，王珪担任集贤院校理，参与编修书籍，这让他接触到大量典籍。",
+     "source": "史实溯源 · 任職集賢院\n王珪于1055年任集贤院校理，参与编修书籍。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1055_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1055,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "王珪的文学才华受到赏识，他为李用和撰写了祭文，文辞感人。",
+     "shot": "shots/x07/c2u03.jpg",
+     "source": "史实溯源 · 為李用和作祭文\n王珪于1050年为李用和撰写祭文，展现文学才华。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1050_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1050,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "同年，王珪还为李柬之写了送别诗序，情真意切，广为传诵。",
+     "source": "史实溯源 · 送別李柬之\n王珪于1055年为李柬之写送别诗序。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1055_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1055,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "王珪的名声越来越大，连名将狄青的神道碑也请他撰写。",
+     "source": "史实溯源 · 為狄青作神道碑\n王珪于1057年为狄青撰写神道碑。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1057_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1057,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "这些碑文祭文，让王珪成为朝野公认的文章大家。",
+     "shot": "shots/x07/c2u06.jpg",
+     "source": "史实溯源 · 為李用和作祭文\n王珪因撰写多篇碑文祭文而文名大盛。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1050_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1050,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "王珪的文学才华也为他赢得了不少朋友，比如秦观就曾与他通信。",
+     "source": "史实溯源 · 出生於東明\n秦观曾致书王珪，见CBDB交游记录。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1019_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1019,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"東明\",\n\"x_coord\": 114.8594,\n\"y_coord\": 34.9244\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "在开封的这段日子，王珪以文会友，积累了深厚的人脉。",
+     "source": "史实溯源 · 出生於東明\n王珪在开封任职期间，通过文学活动结识众多士人。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1019_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1019,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"東明\",\n\"x_coord\": 114.8594,\n\"y_coord\": 34.9244\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "王珪的文名甚至传到了僧人耳中，释契嵩也曾向他致意。",
+     "shot": "shots/x07/c2u09.jpg",
+     "source": "史实溯源 · 出生於東明\n释契嵩曾收到王珪的启，见CBDB交游记录。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1019_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1019,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"東明\",\n\"x_coord\": 114.8594,\n\"y_coord\": 34.9244\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "就这样，王珪在开封以文学立身，为日后进入权力核心打下了基础。",
+     "source": "史实溯源 · 任職集賢院\n王珪在开封的文学成就为其政治生涯奠定基础。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1055_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1055,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 升遷 步步高升",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "王珪在开封任职多年，凭借文学才华和勤勉，逐渐获得重用。1064年，他被任命为提举在京诸司，管理京城各司事务。",
+     "source": "史实溯源 · 提舉在京諸司\n王珪于1064年任提举在京诸司，管理京城各司事务。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1064_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1064,\n\"c_office_id\": null\n},\n\"officeLabel\": \"提舉在京諸司\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "这个职位让他熟悉了中央行政运作，也积累了人脉。他任职六年，直到1070年任满。",
+     "shot": "shots/x07/c3u02.jpg",
+     "source": "史实溯源 · 提舉在京諸司任滿\n王珪任提举在京诸司至1070年任满。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1070_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1070,\n\"c_office_id\": null\n},\n\"officeLabel\": \"提舉在京諸司\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "1071年，王珪升任参知政事，成为副宰相，进入权力核心。这一步很关键，他离宰相之位更近了。",
+     "source": "史实溯源 · 任參知政事\n王珪于1071年升任参知政事，成为副宰相。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1071_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1071,\n\"c_office_id\": null\n},\n\"officeLabel\": \"參知政事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "参知政事是副宰相，参与国家大政。王珪在这个位置上干了四年多，直到1075年任满。",
+     "source": "史实溯源 · 參知政事任滿\n王珪任参知政事至1075年任满。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1075_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1075,\n\"c_office_id\": null\n},\n\"officeLabel\": \"參知政事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "在副宰相任上，王珪与同僚王安石等人共事，但政见并不完全相同。他更倾向于稳健，不轻易表态。",
+     "shot": "shots/x07/c3u05.jpg",
+     "source": "史实溯源 · 任參知政事\n王珪任参知政事期间与王安石同朝为官，但政见不同。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1071_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1071,\n\"c_office_id\": null\n},\n\"officeLabel\": \"參知政事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "1076年，王珪终于拜相，任同中书门下平章事，成为宰相。这是他仕途的顶峰。",
+     "source": "史实溯源 · 拜同中書門下平章事\n王珪于1076年拜同中书门下平章事，成为宰相。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1076_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1076,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同中書門下平章事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "宰相任上，王珪位高权重，但他为官谨慎，很少主动提出改革，因此有“三旨相公”的称号。",
+     "source": "史实溯源 · 拜同中書門下平章事\n王珪为相期间政绩平平，被称为“三旨相公”。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1076_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1076,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同中書門下平章事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "1081年，王珪宰相任期届满，但很快又获得新的任命。1082年，他改任尚书左仆射兼门下侍郎，仍是宰相之职。",
+     "shot": "shots/x07/c3u08.jpg",
+     "source": "史实溯源 · 同中書門下平章事任滿\n王珪于1081年任满，1082年改任尚书左仆射兼门下侍郎。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1081_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1081,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同中書門下平章事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "这个职位是元丰改制后的宰相名称，王珪依然位极人臣。但他在政治上并无突出建树，更多是循例办事。",
+     "source": "史实溯源 · 任尚書左僕射兼門下侍郎\n王珪任尚书左仆射兼门下侍郎，位极人臣但政绩平平。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1082_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1082,\n\"c_office_id\": null\n},\n\"officeLabel\": \"尚書左僕射兼門下侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "从提举在京诸司到参知政事，再到宰相，王珪步步高升，靠的是谨慎和资历。他的为官之道，值得思考。",
+     "source": "史实溯源 · 提舉在京諸司\n王珪从提举在京诸司逐步升至宰相，仕途顺利。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1064_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1064,\n\"c_office_id\": null\n},\n\"officeLabel\": \"提舉在京諸司\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 拜相 宰相生涯",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "1076年，王珪在开封被任命为同中书门下平章事，正式拜相，成为宰相。",
+     "shot": "shots/x07/c4u01.jpg",
+     "source": "史实溯源 · 拜同中書門下平章事\n王珪于1076年拜同中书门下平章事，成为宰相。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1076_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1076,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同中書門下平章事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "拜相后，王珪辅佐宋神宗，地位达到顶峰，但政绩平平，人称“三旨相公”。",
+     "source": "史实溯源 · 拜同中書門下平章事\n王珪为相期间，政绩平庸，有“三旨相公”之称。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1076_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1076,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同中書門下平章事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "1082年，王珪升任尚书左仆射兼门下侍郎，位极人臣，但依然少有建树。",
+     "source": "史实溯源 · 任尚書左僕射兼門下侍郎\n王珪于1082年任尚书左仆射兼门下侍郎，位极人臣。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1082_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1082,\n\"c_office_id\": null\n},\n\"officeLabel\": \"尚書左僕射兼門下侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "在相位上，王珪与王安石同朝，但两人政见不同，王珪多依违其间。",
+     "shot": "shots/x07/c4u04.jpg",
+     "source": "史实溯源 · 拜同中書門下平章事\n王珪与王安石同朝为官，政见不同。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1076_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1076,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同中書門下平章事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "王珪为相期间，曾为李用和撰写祭文，展现文学才华，但政务上无所作为。",
+     "source": "史实溯源 · 為李用和作祭文\n王珪曾为李用和撰写祭文。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1050_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1050,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "他还为名将狄青撰写神道碑，文采斐然，但宰相职责却未尽到位。",
+     "source": "史实溯源 · 為狄青作神道碑\n王珪为狄青撰写神道碑。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1057_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1057,\n\"c_office_id\": null\n},\n\"officeLabel\": \"集賢院校理\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "王珪在相位上，常被同僚讥为“三旨相公”，即取旨、领旨、传旨，毫无主见。",
+     "shot": "shots/x07/c4u07.jpg",
+     "source": "史实溯源 · 拜同中書門下平章事\n王珪为相时被讥为“三旨相公”。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1076_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1076,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同中書門下平章事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "1085年，王珪在去世前推荐俞充、孔宗翰等人，算是为朝廷尽最后一份力。",
+     "source": "史实溯源 · 推薦俞充、孔宗翰\n王珪在1085年推荐俞充、孔宗翰。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1085_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"尚書左僕射兼門下侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "同年，王珪被罢相，出知江宁府，结束了他的宰相生涯。",
+     "source": "史实溯源 · 罷相\n王珪于1085年被罢相。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1085_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "王珪的宰相生涯，虽位极人臣，却因循守旧，未能有所作为，令人叹息。",
+     "source": "史实溯源 · 拜同中書門下平章事\n王珪为相期间政绩平平。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1076_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1076,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同中書門下平章事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年 晚年罷相",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "1085年，王珪在開封被罷去宰相職務，結束了多年的中樞生涯。",
+     "source": "史实溯源 · 罷相\n1085年，王珪被罷相，出知江寧府。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1085_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "罷相後，王珪被任命出知江寧府，離開京城前往江寧。",
+     "source": "史实溯源 · 出知江寧府\n王珪罷相後出知江寧府。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1085_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知江寧府\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"江寧\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "在江寧任上，王珪度過了生命的最後時光，同年去世，享年67歲。",
+     "shot": "shots/x07/c5u03.jpg",
+     "source": "史实溯源 · 卒於江寧\n王珪在江寧去世，享年67歲。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1085_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"江寧\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "王珪去世前，曾推薦俞充、孔宗翰等人，可見他對朝政仍有所牽掛。",
+     "source": "史实溯源 · 推薦俞充、孔宗翰\n王珪在去世前推薦俞充、孔宗翰等人。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1085_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"尚書左僕射兼門下侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "王珪的一生，從東明出生，到開封仕途，最終在江寧落幕，走完了三朝宰相的歷程。",
+     "source": "史实溯源 · 出生於東明\n王珪出生於東明，歷仕三朝，最終卒於江寧。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1019_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1019,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"東明\",\n\"x_coord\": 114.8594,\n\"y_coord\": 34.9244\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "回顧王珪的仕途，他歷經仁宗、英宗、神宗三朝，位極人臣，但政績平平。",
+     "shot": "shots/x07/c5u06.jpg",
+     "source": "史实溯源 · 拜同中書門下平章事\n王珪歷仕三朝，官至宰相，但政績平平。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1076_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1076,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同中書門下平章事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "王珪被罷相的原因，史書記載不一，但晚年出知江寧，遠離了權力中心。",
+     "source": "史实溯源 · 罷相\n王珪被罷相，出知江寧府。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1085_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "在江寧，王珪或許回顧了自己的一生，從進士及第到三朝宰相，最終歸於平淡。",
+     "source": "史实溯源 · 進士及第\n王珪進士及第，官至宰相，晚年出知江寧。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1042_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1042,\n\"c_office_id\": null\n},\n\"officeLabel\": \"進士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "王珪去世後，朝廷給予了相應的禮遇，他的政治生涯就此畫上句號。",
+     "shot": "shots/x07/c5u09.jpg",
+     "source": "史实溯源 · 卒於江寧\n王珪去世後，朝廷有相應的禮遇。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1085_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"江寧\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "同學們，王珪的一生給我們什麼啟示？為官之道，不僅在於位高權重，更在於有所作為。",
+     "source": "史实溯源 · 拜同中書門下平章事\n王珪官至宰相，但政績平平，被稱為“三旨相公”。\n《宋史·王珪传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·王珪传》\nDEMO evt_1076_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1076,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同中書門下平章事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"開封\",\n\"x_coord\": 114.3433,\n\"y_coord\": 34.7855\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n王珪：三朝宰相的为官之道\n给高中生讲 10 分钟王珪\n00:00　少年才俊：東明起步\n02:08　文名漸起：京城任職\n03:47　步步高升：從提舉到副相\n06:15　宰相生涯：三朝元老\n08:08　晚年罷相：江寧謝幕\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=1845）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《宋史·王珪传》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "王珪為什麼被稱為“三旨相公”？",
+  "王珪與王安石是什麼關係？",
+  "王珪為什麼被罷相？",
+  "王珪有哪些文學成就？"
+ ],
+ "header": "王珪：三朝宰相的为官之道 1019 — 1085",
+ "answers": {
+  "H4-x07-01": {
+   "question": "王珪年轻时去開封求学，是为了参加科举考试，对吗？",
+   "shown": "AI 助教\n返回讲稿\n王珪年轻时去開封求学，是为了参加科举考试，对吗？\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n王珪\n1019 — 1085\n字王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294) · 東明人 · 宰相\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。"
+  },
+  "H4-x07-02": {
+   "question": "他考中进士后，最初在開封担任什么职务？",
+   "shown": "AI 助教\n返回讲稿\n他考中进士后，最初在開封担任什么职务？\n王珪在去世前推薦俞充、孔宗翰等人。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n1085 年\n约 100 km\n6 人\n推薦俞充、孔宗翰\n1085 年 · 開封\n河南开封　｜　尚書左僕射兼門下侍郎\n王珪在去世前推薦俞充、孔宗翰等人。\n1042 進士及第\n1050 為李用和作祭文\n1055 任職集賢院\n1055 送別李柬之\n1057 為狄青作神道碑\n1064 提舉在京諸司\n1070 提舉在京諸司任滿\n1071 任參知政事\n1075 參知政事任滿\n1076 拜同中書門下平章事\n1081 同中書門下平章事任滿\n1082 任尚書左僕射兼門下侍郎\n1085 罷相"
+  },
+  "H4-x07-03": {
+   "question": "他的文采是如何被名将狄青认可的？他写的神道碑有什么特点？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n约 200 km\n王珪\n1019 — 1085\n字王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294) · 東明人 · 宰相\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。"
+  },
+  "H4-x07-04": {
+   "question": "他在集贤院校理期间，主要接触了什么？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n王珪\n1019 — 1085\n字王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294) · 東明人 · 宰相\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。"
+  },
+  "H4-x07-05": {
+   "question": "他是怎么从提举在京诸司升到参知政事的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n王珪\n1019 — 1085\n字王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294) · 東明人 · 宰相\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。"
+  },
+  "H4-x07-06": {
+   "question": "‘三旨相公’这个称号是怎么来的？体现了他当时的什么态度？",
+   "shown": "AI 助教\n返回讲稿\n‘三旨相公’这个称号是怎么来的？体现了他当时的什么态度？\n王珪為相時，凡事皆請皇帝定奪，自己只是取旨、領旨、傳旨，故被譏為“三旨相公”。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n1076 年\n拜同中書門下平章事\n1076 年 · 開封\n河南开封　｜　同中書門下平章事\n王珪拜相，成為宰相。\n1042 進士及第\n1050 為李用和作祭文\n1055 任職集賢院\n1055 送別李柬之\n1057 為狄青作神道碑\n1064 提舉在京諸司\n1070 提舉在京諸司任滿\n1071 任參知政事\n1075 參知政事任滿\n1081 同中書門下平章事任滿\n1082 任尚書左僕射兼門下侍郎\n1085 罷相\n1085 推薦俞充、孔宗翰"
+  },
+  "H4-x07-07": {
+   "question": "他当宰相期间，和王安石的政见有何不同？",
+   "shown": "AI 助教\n返回讲稿\n他当宰相期间，和王安石的政见有何不同？\n王珪與王安石同朝為官，但政見不同。王安石推行新法時，王珪雖未強烈反對，但也不積極支持，屬於保守派。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n1071 年\n任參知政事\n1071 年 · 開封\n河南开封　｜　參知政事\n王珪升任參知政事，成為副宰相。\n1042 進士及第\n1050 為李用和作祭文\n1055 任職集賢院\n1055 送別李柬之\n1057 為狄青作神道碑\n1064 提舉在京諸司\n1070 提舉在京諸司任滿\n1075 參知政事任滿\n1076 拜同中書門下平章事\n1081 同中書門下平章事任滿\n1082 任尚書左僕射兼門下侍郎\n1085 罷相\n1085 推薦俞充、孔宗翰"
+  },
+  "H4-x07-08": {
+   "question": "他去世前推荐了俞充、孔宗翰等人，这说明他当时的心态如何？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n王珪\n1019 — 1085\n字王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294) · 東明人 · 宰相\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。"
+  },
+  "H4-x07-09": {
+   "question": "如果王珪在当宰相时更主动地推行改革，历史评价会不会有所不同？",
+   "shown": "AI 助教\n返回讲稿\n如果王珪在当宰相时更主动地推行改革，历史评价会不会有所不同？\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n王珪\n1019 — 1085\n字王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294) · 東明人 · 宰相\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。"
+  },
+  "H4-x07-10": {
+   "question": "宋代科举考试的录取分数线和录取后的第一步任命是如何具体运作的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n王珪\n1019 — 1085\n字王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294) · 東明人 · 宰相\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。"
+  },
+  "H4-x07-11": {
+   "question": "王珪与王安石作为同朝宰相，他们的政策争论具体体现在哪些朝政决策上？",
+   "shown": "AI 助教\n返回讲稿\n王珪与王安石作为同朝宰相，他们的政策争论具体体现在哪些朝政决策上？\n王珪與王安石同朝為官，但政見不同。王安石推行新法時，王珪雖未強烈反對，但也不積極支持，屬於保守派。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n1071 年\n任參知政事\n1071 年 · 開封\n河南开封　｜　參知政事\n王珪升任參知政事，成為副宰相。\n1042 進士及第\n1050 為李用和作祭文\n1055 任職集賢院\n1055 送別李柬之\n1057 為狄青作神道碑\n1064 提舉在京諸司\n1070 提舉在京諸司任滿\n1075 參知政事任滿\n1076 拜同中書門下平章事\n1081 同中書門下平章事任滿\n1082 任尚書左僕射兼門下侍郎\n1085 罷相\n1085 推薦俞充、孔宗翰"
+  },
+  "H4-x07-12": {
+   "question": "明朝的朱元璋是如何从农民起义军领袖成为皇帝的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n王珪\n1019 — 1085\n字王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294) · 東明人 · 宰相\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。"
+  },
+  "H4-x07-13": {
+   "question": "三国时期关羽的 historical 原型和传说形象有什么主要区别？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n王珪\n1019 — 1085\n字王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294) · 東明人 · 宰相\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。"
+  },
+  "H4-x07-14": {
+   "question": "王珪為什麼被稱為“三旨相公”？",
+   "shown": "AI 助教\n返回讲稿\n王珪為相時，凡事皆請皇帝定奪，自己只是取旨、領旨、傳旨，故被譏為“三旨相公”。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n王珪為什麼被稱為“三旨相公”？\n1076 年\n拜同中書門下平章事\n1076 年 · 開封\n河南开封　｜　同中書門下平章事\n王珪拜相，成為宰相。\n1042 進士及第\n1050 為李用和作祭文\n1055 任職集賢院\n1055 送別李柬之\n1057 為狄青作神道碑\n1064 提舉在京諸司\n1070 提舉在京諸司任滿\n1071 任參知政事\n1075 參知政事任滿\n1081 同中書門下平章事任滿\n1082 任尚書左僕射兼門下侍郎\n1085 罷相\n1085 推薦俞充、孔宗翰"
+  },
+  "H4-x07-15": {
+   "question": "王珪與王安石是什麼關係？",
+   "shown": "AI 助教\n返回讲稿\n王珪與王安石是什麼關係？\n王珪與王安石同朝為官，但政見不同。王安石推行新法時，王珪雖未強烈反對，但也不積極支持，屬於保守派。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n1071 年\n任參知政事\n1071 年 · 開封\n河南开封　｜　參知政事\n王珪升任參知政事，成為副宰相。\n1042 進士及第\n1050 為李用和作祭文\n1055 任職集賢院\n1055 送別李柬之\n1057 為狄青作神道碑\n1064 提舉在京諸司\n1070 提舉在京諸司任滿\n1075 參知政事任滿\n1076 拜同中書門下平章事\n1081 同中書門下平章事任滿\n1082 任尚書左僕射兼門下侍郎\n1085 罷相\n1085 推薦俞充、孔宗翰"
+  },
+  "H4-x07-16": {
+   "question": "王珪為什麼被罷相？",
+   "shown": "AI 助教\n返回讲稿\n王珪為什麼被罷相？\n王珪晚年被御史葉祖洽彈劾，加上神宗去世後政局變化，被罷相出知江寧府。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n1085 年\n罷相\n1085 年 · 開封\n河南开封　｜　無\n王珪被罷相，出知江寧府。\n1042 進士及第\n1050 為李用和作祭文\n1055 任職集賢院\n1055 送別李柬之\n1057 為狄青作神道碑\n1064 提舉在京諸司\n1070 提舉在京諸司任滿\n1071 任參知政事\n1075 參知政事任滿\n1076 拜同中書門下平章事\n1081 同中書門下平章事任滿\n1082 任尚書左僕射兼門下侍郎\n1085 推薦俞充、孔宗翰"
+  },
+  "H4-x07-17": {
+   "question": "王珪有哪些文學成就？",
+   "shown": "AI 助教\n返回讲稿\n王珪有哪些文學成就？\n王珪以文學見長，其文章典麗，有《華陽集》傳世。他曾為狄青、李用和等名臣撰寫碑文祭文。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n1057 年\n為狄青作神道碑\n1057 年 · 開封\n河南开封　｜　集賢院校理\n王珪為名將狄青撰寫神道碑。\n1042 進士及第\n1050 為李用和作祭文\n1055 任職集賢院\n1055 送別李柬之\n1064 提舉在京諸司\n1070 提舉在京諸司任滿\n1071 任參知政事\n1075 參知政事任滿\n1076 拜同中書門下平章事\n1081 同中書門下平章事任滿\n1082 任尚書左僕射兼門下侍郎\n1085 罷相\n1085 推薦俞充、孔宗翰"
+  },
+  "H5-x07-trap": {
+   "question": "老师，我查了以后发现历史上‘王珪’好像对应过两位不同朝代的宰相，今天课上讲的这位，是唐的还是宋的？是不是和我们之前提到的时间段有关？",
+   "shown": "AI 助教\n返回讲稿\n老师，我查了以后发现历史上‘王珪’好像对应过两位不同朝代的宰相，今天课上讲的这位，是唐的还是宋的？是不是和我们之前提到的时间段有关？\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。\n课堂提问 · 离线模拟\n王珪為什麼被稱為“三旨相公”？王珪與王安石是什麼關係？王珪為什麼被罷相？王珪有哪些文學成就？\n王珪\n1019 — 1085\n字王珪(id=1845)、王珪(id=33013)、王珪(id=1846)、王珪(id=38294) · 東明人 · 宰相\n北宋政治家，历仕仁宗、英宗、神宗三朝，官至宰相。以文学见长，为文典丽，有“三旨相公”之称。"
+  }
+ }
+}

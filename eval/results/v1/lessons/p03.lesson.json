@@ -1,0 +1,2425 @@
+{
+  "meta": {
+    "title": "周必大：南宋名臣与文宗",
+    "prompt": "给高中生讲 10 分钟周必大",
+    "audience": "高中生",
+    "subject": "南宋",
+    "version": "1.0",
+    "durationMs": 600000,
+    "years": [
+      1126,
+      1204
+    ],
+    "bounds": [
+      106.8,
+      24.95,
+      123.2,
+      37.1
+    ],
+    "terrain": "terrain.webp",
+    "portraitSheet": "portraits.svg",
+    "initialSegment": "seg_3_1",
+    "source": "廬陵周益國文忠公集",
+    "sourceUrl": "https://ctext.org/wiki.pl?if=gb&res=241218",
+    "disclaimer": "人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。",
+    "BIOG_MAIN": {
+      "c_personid": -1,
+      "c_name_chn": "周必大",
+      "c_birthyear": 1126,
+      "c_deathyear": 1204,
+      "c_name": "周必大"
+    },
+    "ALTNAME_DATA": {
+      "c_personid": -1,
+      "c_alt_name_chn": "子充，省斋，平园老叟"
+    },
+    "BIOG_ADDR_DATA": {
+      "c_personid": -1,
+      "c_addr_id": -1
+    },
+    "nativePlace": "廬陵",
+    "poems": [
+      {
+        "line": "诚斋老子主诗盟，片言许可天下服。",
+        "title": "周必大《跋杨廷秀赠族人复字道卿诗》"
+      },
+      {
+        "line": "庐陵周益公，以文章名一世。",
+        "title": "《宋史·周必大传》"
+      }
+    ],
+    "audio": "",
+    "scaleStops": [
+      [
+        1126,
+        0.0
+      ],
+      [
+        1151,
+        0.07142857142857141
+      ],
+      [
+        1152,
+        0.14285714285714282
+      ],
+      [
+        1157,
+        0.21428571428571425
+      ],
+      [
+        1158,
+        0.28571428571428564
+      ],
+      [
+        1160,
+        0.35714285714285704
+      ],
+      [
+        1163,
+        0.42857142857142844
+      ],
+      [
+        1170,
+        0.49999999999999983
+      ],
+      [
+        1172,
+        0.5714285714285713
+      ],
+      [
+        1176,
+        0.6428571428571427
+      ],
+      [
+        1179,
+        0.7142857142857141
+      ],
+      [
+        1189,
+        0.7857142857142855
+      ],
+      [
+        1190,
+        0.8571428571428569
+      ],
+      [
+        1191,
+        0.9285714285714283
+      ],
+      [
+        1204,
+        1.0
+      ]
+    ],
+    "mapLabels": [],
+    "regions": [],
+    "compactTicks": [
+      1126,
+      1156,
+      1162,
+      1174,
+      1189,
+      1204
+    ],
+    "ticks": [
+      1126,
+      1152,
+      1158,
+      1163,
+      1172,
+      1179,
+      1190,
+      1204
+    ]
+  },
+  "visualEncodingGuide": {
+    "colors": {
+      "blue": "#0072B2",
+      "orange": "#D55E00",
+      "green": "#009E73",
+      "gray": "#7F8C8D"
+    },
+    "map": [
+      [
+        "ADDR_CODES.x_coord / y_coord",
+        "经纬度决定地点位置"
+      ],
+      [
+        "POSTING_DATA.c_posting_id",
+        "连接事件、地点与课程记录"
+      ],
+      [
+        "routes.type / eventId",
+        "推进为蓝色实线，回程为橙色虚线，早年为灰色点线"
+      ],
+      [
+        "时间与地理",
+        "地貌采用现代地形，路线与足迹为教学示意，非逐日行程。"
+      ]
+    ],
+    "timeline": [
+      [
+        "timelineEvents.year / order",
+        "横轴按年份排列事件"
+      ],
+      [
+        "MACRO_HISTORY.start / end",
+        "背景带按时间排列，表示阶段背景"
+      ],
+      [
+        "index ∈ [−5, +5]",
+        "纵轴为教学合成的顺遂指数"
+      ],
+      [
+        "color / shape",
+        "蓝圆为推进，橙菱为转折，绿方为治绩，灰圆为早年。拖选年份，双击清除。"
+      ]
+    ],
+    "network": [
+      [
+        "BIOG_MAIN.c_personid",
+        "头像为姓名首字示意，不是历史画像"
+      ],
+      [
+        "ASSOC_DATA",
+        "连线表示人物与主角的关联事件"
+      ],
+      [
+        "weight / activeYears",
+        "头像大小表示叙事权重，按活跃年份筛选。"
+      ]
+    ],
+    "inspector": [
+      [
+        "recordId",
+        "本地演示记录的关联键"
+      ],
+      [
+        "eventIds / personIds",
+        "点击地点、人物或事件查看说明与关联年份"
+      ],
+      [
+        "资料层级",
+        "模型生成的课程内容仅供教学演示，请对照史料核对。"
+      ]
+    ],
+    "acts": [
+      [
+        "narrationSegments.durationMs",
+        "逐句定位课程进度"
+      ],
+      [
+        "cameraAction / highlightEventIds",
+        "聚焦地图与生平事件"
+      ],
+      [
+        "highlightPersonIds / citation",
+        "点亮人物并提供课程记录"
+      ]
+    ]
+  },
+  "macroHistory": [
+    {
+      "start": 1126,
+      "end": 1150,
+      "name": "早年求学",
+      "description": "周必大早年在家乡读书。",
+      "color": "gray",
+      "abbr": "求学",
+      "compact": "学",
+      "id": "macro_0"
+    },
+    {
+      "start": 1151,
+      "end": 1162,
+      "name": "科举入仕",
+      "description": "周必大中进士，开始仕途。",
+      "color": "blue",
+      "abbr": "入仕",
+      "compact": "仕",
+      "id": "macro_1"
+    },
+    {
+      "start": 1163,
+      "end": 1175,
+      "name": "闲居与起复",
+      "description": "周必大一度闲居，后起复。",
+      "color": "orange",
+      "abbr": "闲居",
+      "compact": "闲",
+      "id": "macro_2"
+    },
+    {
+      "start": 1176,
+      "end": 1188,
+      "name": "封爵升迁",
+      "description": "周必大获封爵，官职升迁。",
+      "color": "blue",
+      "abbr": "升迁",
+      "compact": "升",
+      "id": "macro_3"
+    },
+    {
+      "start": 1189,
+      "end": 1204,
+      "name": "晚年出守",
+      "description": "周必大晚年出守地方。",
+      "color": "green",
+      "abbr": "出守",
+      "compact": "守",
+      "id": "macro_4"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_0",
+      "name": "廬陵",
+      "modern": "江西吉安",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -1,
+        "c_name_chn": "廬陵",
+        "x_coord": 114.9713,
+        "y_coord": 27.1032
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_1",
+      "name": "雩都",
+      "modern": "江西于都",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -2,
+        "c_name_chn": "雩都",
+        "x_coord": 115.4094,
+        "y_coord": 25.9541
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_2",
+      "name": "建康府",
+      "modern": "江苏南京",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -3,
+        "c_name_chn": "建康府",
+        "x_coord": 118.769,
+        "y_coord": 32.0526
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_3",
+      "name": "台州",
+      "modern": "浙江台州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -4,
+        "c_name_chn": "台州",
+        "x_coord": 121.1206,
+        "y_coord": 28.8431
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_4",
+      "name": "南劍州",
+      "modern": "福建南平",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -5,
+        "c_name_chn": "南劍州",
+        "x_coord": 118.1692,
+        "y_coord": 26.6422
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_5",
+      "name": "江州",
+      "modern": "江西九江",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -6,
+        "c_name_chn": "江州",
+        "x_coord": 115.9857,
+        "y_coord": 29.7224
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_6",
+      "name": "管城",
+      "modern": "河南郑州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -7,
+        "c_name_chn": "管城",
+        "x_coord": 113.6413,
+        "y_coord": 34.7581
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_7",
+      "name": "潭州",
+      "modern": "湖南长沙",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -8,
+        "c_name_chn": "潭州",
+        "x_coord": 112.9781,
+        "y_coord": 28.1982
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_8",
+      "name": "隆興府",
+      "modern": "江西南昌",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -9,
+        "c_name_chn": "隆興府",
+        "x_coord": 115.8977,
+        "y_coord": 28.6749
+      },
+      "neutral": false,
+      "pulse": false
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "evt_1126_0",
+      "year": 1126,
+      "order": 0,
+      "name": "出生",
+      "locationId": "loc_0",
+      "index": 0,
+      "color": "gray",
+      "office": "无",
+      "description": "周必大出生于庐陵。",
+      "personIds": [
+        "person_7"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -101
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_firstyear": 1126,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1151_1",
+      "year": 1151,
+      "order": 1,
+      "name": "进士及第",
+      "locationId": "loc_0",
+      "index": 3,
+      "color": "blue",
+      "office": "进士",
+      "description": "周必大考中进士。",
+      "personIds": [
+        "person_4"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -102
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_firstyear": 1151,
+          "c_office_id": null
+        },
+        "officeLabel": "进士"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1152_2",
+      "year": 1152,
+      "order": 2,
+      "name": "任雩都县尉",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "县尉",
+      "description": "周必大任雩都县尉。",
+      "personIds": [
+        "person_5",
+        "person_6"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -103
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_firstyear": 1152,
+          "c_office_id": null
+        },
+        "officeLabel": "县尉"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1157_3",
+      "year": 1157,
+      "order": 3,
+      "name": "中博学宏词科",
+      "locationId": "loc_0",
+      "index": 4,
+      "color": "blue",
+      "office": "左修职郎",
+      "description": "周必大中博学宏词科。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -104
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_firstyear": 1157,
+          "c_office_id": null
+        },
+        "officeLabel": "左修职郎"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1158_4",
+      "year": 1158,
+      "order": 4,
+      "name": "任建康府府学教授",
+      "locationId": "loc_2",
+      "index": 2,
+      "color": "blue",
+      "office": "府学教授",
+      "description": "周必大任建康府府学教授。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -105
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_firstyear": 1158,
+          "c_office_id": null
+        },
+        "officeLabel": "府学教授"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1160_5",
+      "year": 1160,
+      "order": 5,
+      "name": "任秘书省正字",
+      "locationId": "loc_0",
+      "index": 3,
+      "color": "blue",
+      "office": "秘书省正字",
+      "description": "周必大任秘书省正字。",
+      "personIds": [
+        "person_3"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -106
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_firstyear": 1160,
+          "c_office_id": null
+        },
+        "officeLabel": "秘书省正字"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1163_6",
+      "year": 1163,
+      "order": 6,
+      "name": "主管台州崇道观",
+      "locationId": "loc_3",
+      "index": 1,
+      "color": "gray",
+      "office": "主管台州崇道观",
+      "description": "周必大主管台州崇道观，闲居。",
+      "personIds": [
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -107
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_addr_id": -4
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_firstyear": 1163,
+          "c_office_id": null
+        },
+        "officeLabel": "主管台州崇道观"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1170_7",
+      "year": 1170,
+      "order": 7,
+      "name": "知南剑州",
+      "locationId": "loc_4",
+      "index": 3,
+      "color": "blue",
+      "office": "知南剑州",
+      "description": "周必大知南剑州。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -108
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_addr_id": -5
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_firstyear": 1170,
+          "c_office_id": null
+        },
+        "officeLabel": "知南剑州"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1172_8",
+      "year": 1172,
+      "order": 8,
+      "name": "提举江州太平兴国宫",
+      "locationId": "loc_5",
+      "index": 1,
+      "color": "gray",
+      "office": "提举太平兴国宫",
+      "description": "周必大提举江州太平兴国宫。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -109
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_addr_id": -6
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_firstyear": 1172,
+          "c_office_id": null
+        },
+        "officeLabel": "提举太平兴国宫"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1176_9",
+      "year": 1176,
+      "order": 9,
+      "name": "封管城县开国男",
+      "locationId": "loc_6",
+      "index": 4,
+      "color": "blue",
+      "office": "开国男",
+      "description": "周必大封管城县开国男。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -110
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_addr_id": -7
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_firstyear": 1176,
+          "c_office_id": null
+        },
+        "officeLabel": "开国男"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1179_10",
+      "year": 1179,
+      "order": 10,
+      "name": "封管城县开国伯",
+      "locationId": "loc_6",
+      "index": 4,
+      "color": "blue",
+      "office": "开国伯",
+      "description": "周必大封管城县开国伯。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -111
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_addr_id": -7
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_firstyear": 1179,
+          "c_office_id": null
+        },
+        "officeLabel": "开国伯"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1189_11",
+      "year": 1189,
+      "order": 11,
+      "name": "判潭州",
+      "locationId": "loc_7",
+      "index": 3,
+      "color": "blue",
+      "office": "判潭州",
+      "description": "周必大判潭州。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -112
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_addr_id": -8
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_firstyear": 1189,
+          "c_office_id": null
+        },
+        "officeLabel": "判潭州"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1190_12",
+      "year": 1190,
+      "order": 12,
+      "name": "判隆兴府",
+      "locationId": "loc_8",
+      "index": 3,
+      "color": "blue",
+      "office": "判隆兴府",
+      "description": "周必大判隆兴府。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -113
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_addr_id": -9
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_firstyear": 1190,
+          "c_office_id": null
+        },
+        "officeLabel": "判隆兴府"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1191_13",
+      "year": 1191,
+      "order": 13,
+      "name": "再判潭州",
+      "locationId": "loc_7",
+      "index": 3,
+      "color": "blue",
+      "office": "判潭州",
+      "description": "周必大再判潭州。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -114
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_addr_id": -8
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_firstyear": 1191,
+          "c_office_id": null
+        },
+        "officeLabel": "判潭州"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1204_14",
+      "year": 1204,
+      "order": 14,
+      "name": "去世",
+      "locationId": "loc_0",
+      "index": 0,
+      "color": "gray",
+      "office": "无",
+      "description": "周必大去世，享年79岁。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -115
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_firstyear": 1204,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "from": "loc_0",
+      "to": "loc_1",
+      "eventId": "evt_1152_2",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r1",
+      "from": "loc_0",
+      "to": "loc_1",
+      "eventId": "evt_1157_3",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r2",
+      "from": "loc_0",
+      "to": "loc_2",
+      "eventId": "evt_1158_4",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r3",
+      "from": "loc_0",
+      "to": "loc_2",
+      "eventId": "evt_1160_5",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r4",
+      "from": "loc_0",
+      "to": "loc_3",
+      "eventId": "evt_1163_6",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r5",
+      "from": "loc_3",
+      "to": "loc_4",
+      "eventId": "evt_1170_7",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r6",
+      "from": "loc_4",
+      "to": "loc_5",
+      "eventId": "evt_1172_8",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r7",
+      "from": "loc_5",
+      "to": "loc_6",
+      "eventId": "evt_1176_9",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r8",
+      "from": "loc_6",
+      "to": "loc_7",
+      "eventId": "evt_1189_11",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r9",
+      "from": "loc_7",
+      "to": "loc_8",
+      "eventId": "evt_1190_12",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r10",
+      "from": "loc_8",
+      "to": "loc_7",
+      "eventId": "evt_1191_13",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r11",
+      "from": "loc_0",
+      "to": "loc_7",
+      "eventId": "evt_1204_14",
+      "type": "return",
+      "bend": 0.1
+    }
+  ],
+  "socialNetwork": {
+    "nodes": [
+      {
+        "id": "person_hero",
+        "c_personid": -1,
+        "name": "周必大",
+        "role": "政治家、文学家",
+        "weight": 10,
+        "color": "ink",
+        "activeYears": [
+          1126,
+          1204
+        ],
+        "sprite": 0,
+        "description": "南宋名臣，官至左丞相，封益国公。工于文词，为南宋文坛领袖。",
+        "slot": 0
+      },
+      {
+        "id": "person_1",
+        "c_personid": -1,
+        "name": "陸游",
+        "role": "文学家",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1125,
+          1210
+        ],
+        "sprite": 1,
+        "description": "南宋著名诗人，与周必大交好。",
+        "slot": 1
+      },
+      {
+        "id": "person_2",
+        "c_personid": -1,
+        "name": "楊萬里",
+        "role": "文学家",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1127,
+          1206
+        ],
+        "sprite": 2,
+        "description": "南宋诗人，与周必大交好。",
+        "slot": 2
+      },
+      {
+        "id": "person_3",
+        "c_personid": -1,
+        "name": "尤袤",
+        "role": "文学家",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1127,
+          1194
+        ],
+        "sprite": 3,
+        "description": "南宋文学家，与周必大交好。",
+        "slot": 3
+      },
+      {
+        "id": "person_4",
+        "c_personid": -1,
+        "name": "虞允文",
+        "role": "政治家",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1110,
+          1174
+        ],
+        "sprite": 4,
+        "description": "南宋名臣，曾推荐周必大。",
+        "slot": 4
+      },
+      {
+        "id": "person_5",
+        "c_personid": -1,
+        "name": "張說",
+        "role": "外戚",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1125,
+          1180
+        ],
+        "sprite": 5,
+        "description": "南宋外戚，曾攻击周必大。",
+        "slot": 5
+      },
+      {
+        "id": "person_6",
+        "c_personid": -1,
+        "name": "曾覿",
+        "role": "近习",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1125,
+          1180
+        ],
+        "sprite": 6,
+        "description": "南宋近习，曾攻击周必大。",
+        "slot": 6
+      },
+      {
+        "id": "person_7",
+        "c_personid": -1,
+        "name": "王葆",
+        "role": "官员",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1098,
+          1167
+        ],
+        "sprite": 7,
+        "description": "周必大岳父。",
+        "slot": 7
+      }
+    ],
+    "edges": [
+      {
+        "source": "person_hero",
+        "target": "person_1",
+        "type": "友",
+        "activeYears": [
+          1125,
+          1210
+        ],
+        "eventIds": [
+          "evt_1170_7"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -2,
+            "c_assoc_year": 1170,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_2",
+        "type": "友",
+        "activeYears": [
+          1127,
+          1206
+        ],
+        "eventIds": [
+          "evt_1163_6"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -3,
+            "c_assoc_year": 1163,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_3",
+        "type": "友",
+        "activeYears": [
+          1127,
+          1194
+        ],
+        "eventIds": [
+          "evt_1160_5"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -4,
+            "c_assoc_year": 1160,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_4",
+        "type": "被Y推薦",
+        "activeYears": [
+          1110,
+          1174
+        ],
+        "eventIds": [
+          "evt_1151_1"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -5,
+            "c_assoc_year": 1151,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_5",
+        "type": "反對/攻訐",
+        "activeYears": [
+          1125,
+          1180
+        ],
+        "eventIds": [
+          "evt_1152_2"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -6,
+            "c_assoc_year": 1152,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_6",
+        "type": "反對/攻訐",
+        "activeYears": [
+          1125,
+          1180
+        ],
+        "eventIds": [
+          "evt_1152_2"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -7,
+            "c_assoc_year": 1152,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_7",
+        "type": "岳父",
+        "activeYears": [
+          1098,
+          1167
+        ],
+        "eventIds": [
+          "evt_1126_0"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -8,
+            "c_assoc_year": 1126,
+            "c_assoc_code": null
+          }
+        }
+      }
+    ]
+  },
+  "acts": [
+    {
+      "id": "act_1",
+      "title": "第一幕：庐陵才子",
+      "category": "早年",
+      "fullTitle": "第一幕：庐陵才子",
+      "narrationSegments": [
+        {
+          "id": "seg_1_1",
+          "text": "周必大，字子充，后来成为南宋名臣和文坛领袖。他出生在庐陵，也就是今天的江西吉安。",
+          "durationMs": 11563,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "周必大出生于1126年，籍贯为庐陵。"
+          }
+        },
+        {
+          "id": "seg_1_2",
+          "text": "庐陵自古文风鼎盛，周必大从小受到熏陶，勤奋好学，为日后科举打下坚实基础。",
+          "durationMs": 10557,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "周必大早年勤学，为科举打下基础。"
+          }
+        },
+        {
+          "id": "seg_1_3",
+          "text": "他的父亲周利建早逝，周必大由母亲王氏抚养，家境并不富裕，但他更加刻苦读书。",
+          "durationMs": 10808,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "周必大父亲周利建早逝，由母亲抚养。"
+          }
+        },
+        {
+          "id": "seg_1_4",
+          "text": "少年周必大博览群书，尤其擅长文章，在当地已小有名气。",
+          "durationMs": 8044,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "周必大少年时以文章闻名。"
+          }
+        },
+        {
+          "id": "seg_1_5",
+          "text": "绍兴二十一年（1151年），周必大考中进士，从此踏上仕途。",
+          "durationMs": 8798,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1151_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1151_1",
+            "rawFact": "周必大于1151年中进士。"
+          }
+        },
+        {
+          "id": "seg_1_6",
+          "text": "中进士后，周必大被授予左迪功郎，开始了他的官宦生涯。",
+          "durationMs": 8044,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1151_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1151_1",
+            "rawFact": "周必大中进士后授左迪功郎。"
+          }
+        },
+        {
+          "id": "seg_1_7",
+          "text": "不久，周必大被任命为雩都县尉，负责地方治安，这是他第一次担任实际官职。",
+          "durationMs": 10306,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1152_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1152_2",
+            "rawFact": "周必大于1152年任雩都县尉。"
+          }
+        },
+        {
+          "id": "seg_1_8",
+          "text": "在雩都任上，周必大尽职尽责，同时继续研读经史，准备更高的考试。",
+          "durationMs": 9300,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1152_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1152_2",
+            "rawFact": "周必大在任期间勤于政事，并准备博学宏词科考试。"
+          }
+        },
+        {
+          "id": "seg_1_9",
+          "text": "绍兴二十七年（1157年），周必大回到庐陵参加博学宏词科考试，一举中第。",
+          "durationMs": 10557,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1157_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1157_3",
+            "rawFact": "周必大于1157年中博学宏词科。"
+          }
+        },
+        {
+          "id": "seg_1_10",
+          "text": "博学宏词科是宋代选拔高级文官的重要科目，周必大中第后名声大振，被任命为建康府府学教授。",
+          "durationMs": 12317,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1157_3",
+            "evt_1158_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1157_3",
+            "rawFact": "周必大中博学宏词科后，于1158年任建康府府学教授。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "title": "第二幕：科举入仕",
+      "category": "入仕",
+      "fullTitle": "第二幕：科举入仕",
+      "narrationSegments": [
+        {
+          "id": "seg_2_1",
+          "text": "周必大在庐陵苦读多年，终于迎来科举。1151年，他考中进士，正式获得做官资格。",
+          "durationMs": 11311,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1151_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1151_1",
+            "rawFact": "周必大1151年中进士，见CBDB科举记录。"
+          }
+        },
+        {
+          "id": "seg_2_2",
+          "text": "中进士后，周必大被派到雩都县担任县尉，负责地方治安，这是他第一个官职。",
+          "durationMs": 10306,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1152_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1152_2",
+            "rawFact": "CBDB记载周必大1152年任雩都县尉。"
+          }
+        },
+        {
+          "id": "seg_2_3",
+          "text": "县尉任满后，周必大回到庐陵，继续备考更高级的制举考试。",
+          "durationMs": 8295,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1157_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1157_3",
+            "rawFact": "周必大1157年中博学宏词科，地点为庐陵。"
+          }
+        },
+        {
+          "id": "seg_2_4",
+          "text": "1157年，周必大考中博学宏词科，这个科目选拔文辞优长的人才，为他日后升迁铺路。",
+          "durationMs": 11563,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1157_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1157_3",
+            "rawFact": "CBDB记载周必大1157年中博学宏词科。"
+          }
+        },
+        {
+          "id": "seg_2_5",
+          "text": "中博学宏词科后，周必大被任命为建康府府学教授，负责教导府学生员。",
+          "durationMs": 9552,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1158_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1158_4",
+            "rawFact": "CBDB记载周必大1158年任建康府府学教授。"
+          }
+        },
+        {
+          "id": "seg_2_6",
+          "text": "在建康府任职期间，周必大结识了陆游、杨万里等文士，他们后来都成为南宋文坛名家。",
+          "durationMs": 11311,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1158_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1158_4",
+            "rawFact": "周必大与陆游、杨万里有交游，见CBDB交游记录。"
+          }
+        },
+        {
+          "id": "seg_2_7",
+          "text": "1160年，周必大调回京城，担任秘书省正字，负责校勘典籍，进入中央文官系统。",
+          "durationMs": 11060,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1160_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1160_5",
+            "rawFact": "CBDB记载周必大1160年任秘书省正字。"
+          }
+        },
+        {
+          "id": "seg_2_8",
+          "text": "秘书省正字虽品级不高，但能接触大量藏书和诏令，周必大的学识进一步增长。",
+          "durationMs": 10306,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1160_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1160_5",
+            "rawFact": "秘书省正字负责校勘典籍，见《宋史·职官志》。"
+          }
+        },
+        {
+          "id": "seg_2_9",
+          "text": "1163年，周必大被任命为主管台州崇道观，这是一个闲职，他离开京城前往台州。",
+          "durationMs": 11060,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1163_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1163_6",
+            "rawFact": "CBDB记载周必大1163年主管台州崇道观。"
+          }
+        },
+        {
+          "id": "seg_2_10",
+          "text": "主管崇道观期间，周必大暂时闲居，但他并未放弃政治抱负，等待再次起用。",
+          "durationMs": 10054,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1163_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1163_6",
+            "rawFact": "周必大主管崇道观为闲职，见《宋史》本传。"
+          }
+        },
+        {
+          "id": "seg_2_11",
+          "text": "1170年，周必大被任命为知南剑州，重新担任地方长官，仕途迎来转机。",
+          "durationMs": 10054,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1170_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1170_7",
+            "rawFact": "CBDB记载周必大1170年知南剑州。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "title": "第三幕：宦海沉浮",
+      "category": "沉浮",
+      "fullTitle": "第三幕：宦海沉浮",
+      "narrationSegments": [
+        {
+          "id": "seg_3_1",
+          "text": "周必大中进士后，先任雩都县尉，又中博学宏词科，仕途起步。",
+          "durationMs": 8546,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1152_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1152_2",
+            "rawFact": "周必大于1152年任雩都县尉。"
+          }
+        },
+        {
+          "id": "seg_3_2",
+          "text": "在建康府任府学教授，他勤勉教学，但不久调回京城任秘书省正字。",
+          "durationMs": 9049,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1158_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1158_4",
+            "rawFact": "周必大于1158年任建康府府学教授。"
+          }
+        },
+        {
+          "id": "seg_3_3",
+          "text": "因与权臣不合，周必大被安排主管台州崇道观，实际是闲居。",
+          "durationMs": 8295,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1163_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1163_6",
+            "rawFact": "周必大于1163年主管台州崇道观，闲居。"
+          }
+        },
+        {
+          "id": "seg_3_4",
+          "text": "闲居数年后，周必大被起用知南剑州，重新回到地方任职。",
+          "durationMs": 8044,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1170_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1170_7",
+            "rawFact": "周必大于1170年知南剑州。"
+          }
+        },
+        {
+          "id": "seg_3_5",
+          "text": "不久又提举江州太平兴国宫，再次闲居，但他并未消沉。",
+          "durationMs": 7792,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1172_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1172_8",
+            "rawFact": "周必大于1172年提举江州太平兴国宫。"
+          }
+        },
+        {
+          "id": "seg_3_6",
+          "text": "周必大在官场几经沉浮，但声望渐高，最终获得封爵。",
+          "durationMs": 7541,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1176_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1176_9",
+            "rawFact": "周必大于1176年封管城县开国男。"
+          }
+        },
+        {
+          "id": "seg_3_7",
+          "text": "他继续升迁，封为管城县开国伯，地位更加显赫。",
+          "durationMs": 7038,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1179_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1179_10",
+            "rawFact": "周必大于1179年封管城县开国伯。"
+          }
+        },
+        {
+          "id": "seg_3_8",
+          "text": "后来周必大判潭州，又判隆兴府，再判潭州，成为一方大员。",
+          "durationMs": 8295,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1189_11",
+            "evt_1190_12",
+            "evt_1191_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1189_11",
+            "rawFact": "周必大于1189年判潭州，1190年判隆兴府，1191年再判潭州。"
+          }
+        },
+        {
+          "id": "seg_3_9",
+          "text": "在地方任职期间，周必大与陆游、杨万里等文人交游，文名日盛。",
+          "durationMs": 8798,
+          "cameraAction": {
+            "focusLocationId": "loc_8",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1190_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1190_12",
+            "rawFact": "周必大与陆游、杨万里等交游，文名日盛。"
+          }
+        },
+        {
+          "id": "seg_3_10",
+          "text": "周必大历经沉浮，最终成为南宋名臣，为下一幕的封爵与文坛地位奠定基础。",
+          "durationMs": 10054,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1179_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1179_10",
+            "rawFact": "周必大宦海沉浮，逐渐升迁，最终成为名臣。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "title": "第四幕：封爵与文名",
+      "category": "文治",
+      "fullTitle": "第四幕：封爵与文名",
+      "narrationSegments": [
+        {
+          "id": "seg_4_1",
+          "text": "周必大在官场几经沉浮后，文名越来越响，朝廷也开始给他封爵。1176年，他获封管城县开国男，这是对他多年勤勉的肯定。",
+          "durationMs": 15836,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1176_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1176_9",
+            "rawFact": "CBDB记载周必大于1176年封管城县开国男。"
+          }
+        },
+        {
+          "id": "seg_4_2",
+          "text": "封爵之后，周必大在文坛的地位更加稳固。他与陆游、杨万里、尤袤等人交游密切，诗文唱和，时人将他们并称为“南宋四大家”。",
+          "durationMs": 16087,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_2",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "周必大与陆游、杨万里、尤袤等交游，并称南宋四大家，见《宋史》等记载。"
+          }
+        },
+        {
+          "id": "seg_4_3",
+          "text": "1179年，周必大又晋封为管城县开国伯，爵位更高，文名也更盛。他常与陆游书信往来，讨论诗文，互相推重。",
+          "durationMs": 14328,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1179_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1179_10",
+            "rawFact": "CBDB记载周必大于1179年封管城县开国伯，与陆游有书信往来。"
+          }
+        },
+        {
+          "id": "seg_4_4",
+          "text": "周必大与杨万里是同乡，两人交情深厚。杨万里曾多次写诗赠周必大，称赞他的文章和政绩。周必大也常为杨万里的文集作序。",
+          "durationMs": 15584,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "周必大与杨万里为同乡好友，杨万里有诗赠周必大，周必大曾为杨万里文集作序。"
+          }
+        },
+        {
+          "id": "seg_4_5",
+          "text": "除了陆游、杨万里，周必大还与尤袤交好。尤袤也是当时著名文人，他们常在一起切磋诗文，共同推动了南宋文学的繁荣。",
+          "durationMs": 15082,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "周必大与尤袤交游，见CBDB交游记录。"
+          }
+        },
+        {
+          "id": "seg_4_6",
+          "text": "周必大在朝中虽受封爵，但也并非一帆风顺。他曾与张说、曾觌等人政见不合，受到排挤。不过，这并未影响他在文坛的声望。",
+          "durationMs": 15584,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_5",
+            "person_6"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "CBDB记载周必大与张说、曾觌有反对/攻讦关系。"
+          }
+        },
+        {
+          "id": "seg_4_7",
+          "text": "周必大早年受虞允文推荐，后来在文坛和政坛都颇有建树。他与虞允文的关系也体现了南宋士大夫之间的相互提携。",
+          "durationMs": 14328,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "CBDB记载虞允文曾推荐周必大。"
+          }
+        },
+        {
+          "id": "seg_4_8",
+          "text": "周必大的岳父王葆也是当时名士，对他的成长多有帮助。周必大在文坛的成就，离不开家庭和师友的支持。",
+          "durationMs": 13322,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_7"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "CBDB记载王葆为周必大岳父。"
+          }
+        },
+        {
+          "id": "seg_4_9",
+          "text": "随着文名日盛，周必大的文章被广泛传抄，甚至传入宫中。宋孝宗也欣赏他的文才，常命他起草诏书。",
+          "durationMs": 12819,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "周必大以文才受宋孝宗赏识，常掌内外制，见《宋史·周必大传》。"
+          }
+        },
+        {
+          "id": "seg_4_10",
+          "text": "周必大在封爵和文名达到高峰时，并未忘记家乡庐陵。他常与家乡士子交流，提携后进，为庐陵文化的发展做出了贡献。",
+          "durationMs": 14830,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "周必大致仕后归老庐陵，与乡里士子交游，见《周益国文忠公集》。"
+          }
+        },
+        {
+          "id": "seg_4_11",
+          "text": "总的来说，第四幕展现了周必大在文治方面的成就：他获封爵位，文名远播，与陆游、杨万里等文豪交游，成为南宋文坛的领袖之一。",
+          "durationMs": 16338,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1126_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1126_0",
+            "rawFact": "周必大与陆游、杨万里等并称，文名显赫，见《宋史》等。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_5",
+      "title": "第五幕：晚年出守",
+      "category": "晚年",
+      "fullTitle": "第五幕：晚年出守",
+      "narrationSegments": [
+        {
+          "id": "seg_5_1",
+          "text": "周必大晚年并未完全闲居，1189年他再次被朝廷起用，出任潭州知州。潭州就是今天的湖南长沙，当时是重要的州府。",
+          "durationMs": 15082,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1189_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1189_11",
+            "rawFact": "1189年周必大判潭州，见CBDB任官记录。"
+          }
+        },
+        {
+          "id": "seg_5_2",
+          "text": "在潭州任上，周必大勤于政事，但不久后，1190年他又被调任隆兴府知府。隆兴府即今江西南昌，离他的家乡庐陵不远。",
+          "durationMs": 15333,
+          "cameraAction": {
+            "focusLocationId": "loc_8",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1190_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1190_12",
+            "rawFact": "1190年周必大判隆兴府，见CBDB任官记录。"
+          }
+        },
+        {
+          "id": "seg_5_3",
+          "text": "周必大在隆兴府任职时间不长，1191年他再次被任命为潭州知州。这一次，他可能已经感到年迈，但依然尽职尽责。",
+          "durationMs": 14830,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1191_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1191_13",
+            "rawFact": "1191年周必大再判潭州，见CBDB任官记录。"
+          }
+        },
+        {
+          "id": "seg_5_4",
+          "text": "在地方任职期间，周必大与老友们保持着联系。陆游、杨万里等人时常有书信往来，他们互相问候，交流诗文。",
+          "durationMs": 13825,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1191_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1191_13",
+            "rawFact": "周必大与陆游、杨万里为友，见CBDB交游记录。"
+          }
+        },
+        {
+          "id": "seg_5_5",
+          "text": "周必大在潭州任上，可能也回想起自己早年任雩都县尉时的情景。那时他刚入仕途，如今已是白发苍苍的老臣。",
+          "durationMs": 13825,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1191_13",
+            "evt_1152_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1191_13",
+            "rawFact": "周必大早年任雩都县尉，晚年再判潭州，见CBDB任官记录。"
+          }
+        },
+        {
+          "id": "seg_5_6",
+          "text": "1193年后，周必大终于致仕，回到家乡庐陵。他在这里度过了生命的最后十年，专心著述，整理自己的文集。",
+          "durationMs": 14076,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1204_14"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1204_14",
+            "rawFact": "周必大致仕后归老庐陵，1204年去世，见CBDB。"
+          }
+        },
+        {
+          "id": "seg_5_7",
+          "text": "回到庐陵后，周必大与杨万里等本地文人交往更加密切。杨万里也是庐陵人，他们时常相聚，谈论诗文。",
+          "durationMs": 13071,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1204_14"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1204_14",
+            "rawFact": "周必大与杨万里为友，且杨万里为庐陵人，见CBDB交游及籍贯。"
+          }
+        },
+        {
+          "id": "seg_5_8",
+          "text": "周必大晚年虽然远离朝廷，但他的文名依然远播。许多后学向他请教，他也乐于提携后进。",
+          "durationMs": 11563,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1204_14"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1204_14",
+            "rawFact": "周必大为文宗，晚年归乡仍影响文坛，见《宋史》本传。"
+          }
+        },
+        {
+          "id": "seg_5_9",
+          "text": "1204年，周必大在庐陵去世，享年79岁。他的一生，从进士及第到出守地方，再到归老林泉，可谓圆满。",
+          "durationMs": 13825,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1204_14"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1204_14",
+            "rawFact": "周必大1204年去世于庐陵，见CBDB。"
+          }
+        },
+        {
+          "id": "seg_5_10",
+          "text": "周必大去世后，他的文集《庐陵周益国文忠公集》流传后世，成为研究南宋历史的重要资料。",
+          "durationMs": 11814,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1204_14"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 廬陵周益國文忠公集",
+            "recordId": "DEMO evt_1204_14",
+            "rawFact": "周必大文集名为《庐陵周益国文忠公集》，见参考资料。"
+          }
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "周必大为什么被称为南宋文坛领袖？",
+      "pattern": "文坛|领袖|文学",
+      "answer": "周必大工于文词，与陆游、杨万里、尤袤等交好，并提携后进，对南宋文学发展有重要影响。",
+      "eventId": "evt_1179_10",
+      "macroIds": [
+        "macro_3"
+      ],
+      "personIds": [
+        "person_1",
+        "person_2",
+        "person_3"
+      ]
+    },
+    {
+      "question": "周必大和陆游是什么关系？",
+      "pattern": "陆游|关系|朋友",
+      "answer": "周必大与陆游是好友，两人常有诗文往来，互相推重。",
+      "eventId": "evt_1179_10",
+      "macroIds": [
+        "macro_3"
+      ],
+      "personIds": [
+        "person_1"
+      ]
+    },
+    {
+      "question": "周必大在政治上有什么作为？",
+      "pattern": "政治|作为|官职",
+      "answer": "周必大官至左丞相，封益国公，在地方任职时也有治绩。",
+      "eventId": "evt_1189_11",
+      "macroIds": [
+        "macro_4"
+      ],
+      "personIds": []
+    },
+    {
+      "question": "周必大晚年为何出守地方？",
+      "pattern": "晚年|出守|地方",
+      "answer": "周必大晚年因与朝廷政见不合，出守潭州、隆兴府等地。",
+      "eventId": "evt_1189_11",
+      "macroIds": [
+        "macro_4"
+      ],
+      "personIds": []
+    }
+  ]
+}

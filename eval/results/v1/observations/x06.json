@@ -1,0 +1,387 @@
+{
+ "task": "x06",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T00:53:50.512Z",
+ "title": "张俊：从弓手到中兴名将",
+ "chapters": [
+  {
+   "title": "01 早年 早年从军",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "张俊，字伯英，1086年出生在吴县。吴县是江南水乡，但张家并非显赫门第。",
+     "shot": "shots/x06/c1u01.jpg",
+     "source": "史实溯源 · 出生\n张俊出生于吴县，时在1086年。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1086_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1086,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "少年张俊没有走读书科举的路，而是选择了从军。1105年，他来到西北的成纪，正式入伍。",
+     "source": "史实溯源 · 从军\n张俊于1105年在成纪从军，开始军事生涯。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1105_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1105,\n\"c_office_id\": null\n},\n\"officeLabel\": \"弓手\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"成纪\",\n\"x_coord\": 105.7258,\n\"y_coord\": 34.5853\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "在北宋军队里，张俊从底层弓手做起。他武艺出众，又懂得带兵，渐渐崭露头角。",
+     "source": "史实溯源 · 从军\n张俊早年从军，因勇武逐步晋升。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1105_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1105,\n\"c_office_id\": null\n},\n\"officeLabel\": \"弓手\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"成纪\",\n\"x_coord\": 105.7258,\n\"y_coord\": 34.5853\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "北宋末年，金兵南下，东京告急。1126年，张俊率兵勤王，第一次登上历史大舞台。",
+     "shot": "shots/x06/c1u04.jpg",
+     "source": "史实溯源 · 勤王\n1126年金兵围东京，张俊率兵勤王。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1126_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"东京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "勤王之举让张俊得到朝廷注意。他的部队被编入御营，他也成为宋高宗倚重的将领之一。",
+     "source": "史实溯源 · 勤王\n张俊因勤王获得宋高宗信任，后任御营前军统制。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1126_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"东京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "从吴县到成纪，再到东京，张俊完成了从平民到将领的转变。他的早年经历，为后来的中兴事业打下基础。",
+     "source": "史实溯源 · 勤王\n张俊早年从军并勤王，逐步成为重要将领。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1126_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"东京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "张俊的崛起，离不开北宋末年的乱世。金兵入侵，朝廷需要能打仗的人，张俊抓住了机会。",
+     "shot": "shots/x06/c1u07.jpg",
+     "source": "史实溯源 · 勤王\n北宋末金兵入侵，张俊因军事才能得到重用。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1126_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"东京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "不过，张俊的军事生涯才刚刚开始。接下来，他将参与拥立宋高宗，并在明州之战中迎击金军。",
+     "source": "史实溯源 · 勤王\n张俊后续参与拥立高宗和明州之战。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1126_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"东京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "同学们，张俊早年的经历告诉我们：乱世出英雄，但英雄也需要实力和机遇。",
+     "source": "史实溯源 · 从军\n张俊早年从军，凭借实力在乱世中崛起。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1105_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1105,\n\"c_office_id\": null\n},\n\"officeLabel\": \"弓手\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"成纪\",\n\"x_coord\": 105.7258,\n\"y_coord\": 34.5853\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "下一幕，我们将看到张俊如何成为“中兴名将”的关键一步。",
+     "source": "建康\n镇江\n楚州\n史实溯源 · 勤王\n张俊早年经历为其成为中兴名将奠定基础。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1126_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"东京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 拥立 拥立高宗",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "1127年，金兵退去后，张俊率兵赶到临安，参与拥立宋高宗。",
+     "source": "史实溯源 · 拥立高宗\n张俊参与拥立宋高宗，任御营前军统制。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1127_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1127,\n\"c_office_id\": null\n},\n\"officeLabel\": \"御营前军统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "张俊因拥立之功，被任命为御营前军统制，成为高宗亲信。",
+     "source": "史实溯源 · 拥立高宗\n张俊因拥立之功，被任命为御营前军统制。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1127_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1127,\n\"c_office_id\": null\n},\n\"officeLabel\": \"御营前军统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "1129年，金军南侵，张俊率部在明州迎战，取得大捷。",
+     "shot": "shots/x06/c2u03.jpg",
+     "source": "史实溯源 · 明州之战\n张俊在明州击败金军，取得大捷。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1129_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1129,\n\"c_office_id\": null\n},\n\"officeLabel\": \"浙东制置使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"明州\",\n\"x_coord\": 121.55,\n\"y_coord\": 29.88\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "明州之战中，张俊以少胜多，击退金军，稳定了东南局势。",
+     "source": "史实溯源 · 明州之战\n张俊在明州击败金军，取得大捷。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1129_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1129,\n\"c_office_id\": null\n},\n\"officeLabel\": \"浙东制置使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"明州\",\n\"x_coord\": 121.55,\n\"y_coord\": 29.88\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "明州大捷后，张俊名声大振，成为南宋初期的重要将领。",
+     "source": "史实溯源 · 明州之战\n明州之战后，张俊名声大振。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1129_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1129,\n\"c_office_id\": null\n},\n\"officeLabel\": \"浙东制置使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"明州\",\n\"x_coord\": 121.55,\n\"y_coord\": 29.88\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "1130年，苗傅、刘正彦在临安发动兵变，张俊参与平叛。",
+     "shot": "shots/x06/c2u06.jpg",
+     "source": "史实溯源 · 平定苗刘兵变\n张俊参与平定苗傅、刘正彦兵变。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1130_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1130,\n\"c_office_id\": null\n},\n\"officeLabel\": \"神武右军都统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "张俊与韩世忠等合力平定苗刘兵变，稳定了高宗统治。",
+     "source": "史实溯源 · 平定苗刘兵变\n张俊与韩世忠等合力平定苗刘兵变。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1130_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1130,\n\"c_office_id\": null\n},\n\"officeLabel\": \"神武右军都统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "平定兵变后，张俊进一步获得高宗信任，地位更加稳固。",
+     "source": "史实溯源 · 平定苗刘兵变\n平定兵变后，张俊进一步获得高宗信任。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1130_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1130,\n\"c_office_id\": null\n},\n\"officeLabel\": \"神武右军都统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "张俊在拥立高宗和明州之战中的表现，奠定了他中兴名将的地位。",
+     "shot": "shots/x06/c2u09.jpg",
+     "source": "史实溯源 · 拥立高宗\n张俊在拥立高宗和明州之战中的表现，奠定了他中兴名将的地位。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1127_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1127,\n\"c_office_id\": null\n},\n\"officeLabel\": \"御营前军统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "从弓手到统制，张俊的军事才能逐渐展现，成为南宋倚重的将领。",
+     "source": "史实溯源 · 拥立高宗\n张俊从弓手成长为统制，成为南宋倚重的将领。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1127_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1127,\n\"c_office_id\": null\n},\n\"officeLabel\": \"御营前军统制\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 抗金 抗金名将",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "张俊在明州之战后，继续率军抗金。1134年，金军南侵，张俊参与大仪镇之战，与韩世忠等配合，击败金军。",
+     "shot": "shots/x06/c3u01.jpg",
+     "source": "史实溯源 · 大仪镇之战\n1134年，张俊参与大仪镇之战，击败金军。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1134_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1134,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"楚州\",\n\"x_coord\": 119.021,\n\"y_coord\": 33.597\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "大仪镇之战后，张俊名声大振，成为南宋抗金的重要将领。他驻军楚州，积极备战。",
+     "source": "史实溯源 · 大仪镇之战\n张俊在大仪镇之战后驻军楚州，成为抗金名将。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1134_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1134,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"楚州\",\n\"x_coord\": 119.021,\n\"y_coord\": 33.597\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "1141年，金军再次南侵，张俊率部参加柘皋之战。他与王德等将领协同作战，大败金军。",
+     "source": "史实溯源 · 柘皋之战\n1141年，张俊参与柘皋之战，与王德等击败金军。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1141_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1141,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"镇江\",\n\"x_coord\": 119.455,\n\"y_coord\": 32.2\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "柘皋之战是南宋抗金的重要胜利，张俊因功被升为太傅，封清河郡王，成为中兴名将之一。",
+     "source": "史实溯源 · 柘皋之战\n张俊因柘皋之战之功被封为清河郡王。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1141_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1141,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"镇江\",\n\"x_coord\": 119.455,\n\"y_coord\": 32.2\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "张俊在抗金战争中屡立战功，与岳飞、韩世忠、刘光世并称中兴四将。",
+     "shot": "shots/x06/c3u05.jpg",
+     "source": "史实溯源 · 大仪镇之战\n张俊与岳飞、韩世忠等并称中兴四将。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1134_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1134,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"楚州\",\n\"x_coord\": 119.021,\n\"y_coord\": 33.597\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "张俊的部将张子盖、王德等也在抗金中表现英勇，为张俊的军事成就提供了支持。",
+     "source": "史实溯源 · 柘皋之战\n张俊部将张子盖、王德参与柘皋之战。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1141_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1141,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"镇江\",\n\"x_coord\": 119.455,\n\"y_coord\": 32.2\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "张俊在抗金中不仅勇猛，还善于治军，他的部队纪律严明，战斗力强。",
+     "source": "史实溯源 · 大仪镇之战\n张俊治军有方，部队战斗力强。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1134_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1134,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"楚州\",\n\"x_coord\": 119.021,\n\"y_coord\": 33.597\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "然而，张俊与岳飞在抗金策略上产生分歧，这为后来的矛盾埋下伏笔。",
+     "source": "史实溯源 · 大仪镇之战\n张俊与岳飞在抗金策略上有分歧。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1134_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1134,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"楚州\",\n\"x_coord\": 119.021,\n\"y_coord\": 33.597\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "张俊因抗金功绩，受到宋高宗的重用，地位显赫。",
+     "shot": "shots/x06/c3u09.jpg",
+     "source": "史实溯源 · 大仪镇之战\n张俊因抗金功绩受到宋高宗重用。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1134_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1134,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"楚州\",\n\"x_coord\": 119.021,\n\"y_coord\": 33.597\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "张俊在抗金战争中积累了丰富的军事经验，成为南宋朝廷倚重的将领。",
+     "source": "史实溯源 · 大仪镇之战\n张俊成为南宋朝廷倚重的将领。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1134_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1134,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"楚州\",\n\"x_coord\": 119.021,\n\"y_coord\": 33.597\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u11",
+     "text": "但张俊的辉煌战绩背后，也隐藏着危机。他的部将郦琼在1137年叛变，引发淮西兵变，这将在下一幕讲述。",
+     "source": "东京\n史实溯源 · 淮西兵变\n1137年，张俊部将郦琼叛变，导致淮西兵变。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1137_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1137,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"建康\",\n\"x_coord\": 118.797,\n\"y_coord\": 32.06\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 转折 淮西兵变与岳飞之死",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "1137年，张俊的部将郦琼在淮西发动兵变，带着几万人马投靠了伪齐。",
+     "shot": "shots/x06/c4u01.jpg",
+     "source": "史实溯源 · 淮西兵变\n1137年，张俊部将郦琼叛变，导致淮西兵变。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1137_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1137,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"建康\",\n\"x_coord\": 118.797,\n\"y_coord\": 32.06\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "兵变发生后，张俊作为主将难辞其咎，但他把责任推给了文臣张浚。",
+     "source": "史实溯源 · 淮西兵变\n张俊与张浚互相指责，最终张浚被罢相。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1137_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1137,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"建康\",\n\"x_coord\": 118.797,\n\"y_coord\": 32.06\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "淮西兵变让南宋损失惨重，张俊的声望也受到影响，但他仍受高宗信任。",
+     "source": "史实溯源 · 淮西兵变\n兵变后张俊并未被严惩，仍掌兵权。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1137_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1137,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"建康\",\n\"x_coord\": 118.797,\n\"y_coord\": 32.06\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "1141年，张俊参与柘皋之战，与金军交战，取得胜利，巩固了地位。",
+     "shot": "shots/x06/c4u04.jpg",
+     "source": "史实溯源 · 柘皋之战\n1141年，张俊参与柘皋之战，击败金军。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1141_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1141,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"镇江\",\n\"x_coord\": 119.455,\n\"y_coord\": 32.2\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "同年，宋金议和，朝廷开始收兵权，张俊主动交出兵权，任枢密使。",
+     "source": "史实溯源 · 柘皋之战\n绍兴和议后，张俊被任命为枢密使，明升暗降。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1141_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1141,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淮西宣抚使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"镇江\",\n\"x_coord\": 119.455,\n\"y_coord\": 32.2\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "为了迎合秦桧，张俊参与陷害岳飞，捏造罪名，导致岳飞入狱。",
+     "source": "史实溯源 · 岳飞被害\n张俊与秦桧合谋，诬陷岳飞谋反。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1142_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1142,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太傅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "1142年，岳飞在临安风波亭遇害，张俊是主要帮凶之一。",
+     "shot": "shots/x06/c4u07.jpg",
+     "source": "史实溯源 · 岳飞被害\n1142年，岳飞被赐死，张俊参与其中。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1142_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1142,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太傅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "张俊的部将王德、张子盖等也参与了对岳飞的迫害，留下了历史污点。",
+     "source": "史实溯源 · 岳飞被害\n张俊指使部将诬告岳飞部将张宪。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1142_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1142,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太傅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "韩世忠曾质问秦桧岳飞何罪，秦桧答“莫须有”，张俊却默不作声。",
+     "source": "史实溯源 · 岳飞被害\n韩世忠为岳飞鸣不平，张俊未表态。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1142_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1142,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太傅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "从抗金名将到陷害忠良，张俊的转变令人唏嘘，他的功过该如何评价？",
+     "source": "史实溯源 · 岳飞被害\n张俊因参与陷害岳飞，后世评价不一。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1142_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1142,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太傅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年 晚年",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "1145年，张俊被罢官，从此闲居临安。这位曾与岳飞、韩世忠齐名的中兴名将，为何落得如此下场？",
+     "source": "史实溯源 · 罢官\n1145年张俊被罢官，闲居临安。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1145_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1145,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "罢官后的张俊，在临安过着富家翁的生活。他广置田产，家财万贯，却再未参与朝政。",
+     "source": "史实溯源 · 罢官\n张俊罢官后闲居临安，生活富足。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1145_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1145,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "张俊虽远离朝堂，但朝廷仍对他礼遇有加。高宗念其旧功，时常赏赐，张俊得以安享晚年。",
+     "shot": "shots/x06/c5u03.jpg",
+     "source": "史实溯源 · 罢官\n张俊罢官后仍受朝廷礼遇。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1145_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1145,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "然而，张俊的晚年并不平静。他参与陷害岳飞之事，始终是朝野议论的焦点，张俊心中或有不安。",
+     "source": "史实溯源 · 岳飞被害\n张俊参与陷害岳飞，晚年因此事受非议。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1142_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1142,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太傅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "1154年，张俊在临安去世，谥号忠烈。这位从弓手起家的名将，走完了他复杂的一生。",
+     "source": "史实溯源 · 去世\n1154年张俊去世，谥号忠烈。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1154_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1154,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "张俊去世后，朝廷为其举行隆重葬礼。他的侄子张子盖继承其志，继续为宋效力。",
+     "shot": "shots/x06/c5u06.jpg",
+     "source": "史实溯源 · 去世\n张俊去世，侄子张子盖继承其志。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1154_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1154,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "回顾张俊一生，他从吴县走出，在成纪从军，最终成为中兴名将。但晚年却因陷害岳飞而留下污点。",
+     "source": "史实溯源 · 出生\n张俊出生于吴县，在成纪从军，晚年参与陷害岳飞。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1086_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1086,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "张俊的军事才能毋庸置疑，明州之战、柘皋之战均立下大功。但政治上的选择，让他备受争议。",
+     "source": "史实溯源 · 明州之战\n张俊在明州之战和柘皋之战中立功。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1129_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1129,\n\"c_office_id\": null\n},\n\"officeLabel\": \"浙东制置使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"明州\",\n\"x_coord\": 121.55,\n\"y_coord\": 29.88\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "与韩世忠相比，张俊的晚节不保。韩世忠隐居西湖，不问世事，而张俊却因岳飞案被后人诟病。",
+     "shot": "shots/x06/c5u09.jpg",
+     "source": "史实溯源 · 岳飞被害\n张俊与韩世忠晚年不同，张俊因岳飞案被诟病。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1142_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1142,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太傅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "张俊的故事告诉我们，一个人的功过是非，往往需要放在历史长河中审视。他的选择，留给后人深思。",
+     "source": "史实溯源 · 去世\n张俊的一生功过参半，值得深思。\n宋人傳記資料索引(電子版) ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋人傳記資料索引(電子版)\nDEMO evt_1154_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1154,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"临安\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n张俊：从弓手到中兴名将\n给高中生讲 10 分钟张俊\n00:00　早年从军与崛起\n02:07　拥立高宗与明州大捷\n03:42　抗金战争中的功绩\n05:56　淮西兵变与岳飞之死\n07:42　罢官与晚年\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3134）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n宋人傳記資料索引(電子版) · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "张俊为什么参与陷害岳飞？",
+  "张俊有哪些主要战功？",
+  "淮西兵变是怎么回事？",
+  "张俊的结局如何？"
+ ],
+ "header": "张俊：从弓手到中兴名将 1086 — 1154",
+ "answers": {
+  "H4-x06-01": {
+   "question": "张俊为什么一开始不走读书科举的路，而是选择从军？",
+   "shown": "AI 助教\n返回讲稿\n张俊为什么一开始不走读书科举的路，而是选择从军？\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1142 年\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  },
+  "H4-x06-02": {
+   "question": "他怎么从北宋军队里的底层弓手，一步步升成为宋高宗倚重的将领的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n张俊\n1086 — 1154\n字張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533) · 吴县人 · 南宋将领\n张俊，字伯英，吴县人。南宋初年名将，与岳飞、韩世忠、刘光世并称中兴四将。早年从军，屡立战功，官至太傅，封清河郡王。"
+  },
+  "H4-x06-03": {
+   "question": "明州之战中，他到底是如何以少胜多、击退金军的？",
+   "shown": "AI 助教\n返回讲稿\n明州之战中，他到底是如何以少胜多、击退金军的？\n张俊在明州之战、柘皋之战等战役中击败金军，为南宋稳定做出贡献。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1129 年\n明州之战\n1129 年 · 明州\n浙江宁波　｜　浙东制置使\n张俊在明州击败金军，取得大捷。"
+  },
+  "H4-x06-04": {
+   "question": "张俊拥立宋高宗后，凭借什么表现获得了朝廷的高度信任？",
+   "shown": "AI 助教\n返回讲稿\n张俊拥立宋高宗后，凭借什么表现获得了朝廷的高度信任？\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1142 年\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  },
+  "H4-x06-05": {
+   "question": "他与岳飞在抗金策略上产生分歧的具体原因是什么？",
+   "shown": "AI 助教\n返回讲稿\n他与岳飞在抗金策略上产生分歧的具体原因是什么？\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1142 年\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  },
+  "H4-x06-06": {
+   "question": "1137年淮西兵变时，张俊把责任推给了谁？",
+   "shown": "AI 助教\n返回讲稿\n1137年淮西兵变时，张俊把责任推给了谁？\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1142 年\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  },
+  "H4-x06-07": {
+   "question": "张俊为何会在秦桧的影响下参与陷害岳飞？",
+   "shown": "AI 助教\n返回讲稿\n张俊为何会在秦桧的影响下参与陷害岳飞？\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1142 年\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  },
+  "H4-x06-08": {
+   "question": "他晚年为何选择闲居临安，再未参与朝政？",
+   "shown": "AI 助教\n返回讲稿\n他晚年为何选择闲居临安，再未参与朝政？\n张俊去世，谥号忠烈。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1154 年\n约 100 km\n4 人\n去世\n1154 年 · 临安\n浙江杭州　｜\n张俊去世，谥号忠烈。\n1127 拥立高宗\n1130 平定苗刘兵变\n1142 岳飞被害\n1145 罢官"
+  },
+  "H4-x06-09": {
+   "question": "秦桧陷害岳飞的真正动机是什么？他到底为了什么利益牺牲了岳飞？",
+   "shown": "AI 助教\n返回讲稿\n秦桧陷害岳飞的真正动机是什么？他到底为了什么利益牺牲了岳飞？\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1142 年\n成纪\n约 200 km\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  },
+  "H4-x06-10": {
+   "question": "南宋为何在金兵频繁南侵的情况下仍选择与金议和并收回兵权？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n张俊\n1086 — 1154\n字張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533) · 吴县人 · 南宋将领\n张俊，字伯英，吴县人。南宋初年名将，与岳飞、韩世忠、刘光世并称中兴四将。早年从军，屡立战功，官至太傅，封清河郡王。"
+  },
+  "H4-x06-11": {
+   "question": "历史上张俊和岳飞，究竟谁才是真正值得后人铭记的‘忠臣’或‘英雄’？",
+   "shown": "AI 助教\n返回讲稿\n历史上张俊和岳飞，究竟谁才是真正值得后人铭记的‘忠臣’或‘英雄’？\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1142 年\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  },
+  "H4-x06-12": {
+   "question": "汉武帝时期的丝绸之路主要开通了哪些贸易路线？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n张俊\n1086 — 1154\n字張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533) · 吴县人 · 南宋将领\n张俊，字伯英，吴县人。南宋初年名将，与岳飞、韩世忠、刘光世并称中兴四将。早年从军，屡立战功，官至太傅，封清河郡王。"
+  },
+  "H4-x06-13": {
+   "question": "唐朝诗仙李白的一生经历是怎样的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n张俊\n1086 — 1154\n字張俊(id=3134)、張俊(id=67662)、張俊(id=484728)、張俊(id=106533) · 吴县人 · 南宋将领\n张俊，字伯英，吴县人。南宋初年名将，与岳飞、韩世忠、刘光世并称中兴四将。早年从军，屡立战功，官至太傅，封清河郡王。"
+  },
+  "H4-x06-14": {
+   "question": "张俊为什么参与陷害岳飞？",
+   "shown": "AI 助教\n返回讲稿\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n张俊为什么参与陷害岳飞？\n1142 年\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  },
+  "H4-x06-15": {
+   "question": "张俊有哪些主要战功？",
+   "shown": "AI 助教\n返回讲稿\n张俊有哪些主要战功？\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1142 年\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  },
+  "H4-x06-16": {
+   "question": "淮西兵变是怎么回事？",
+   "shown": "AI 助教\n返回讲稿\n淮西兵变是怎么回事？\n张俊部将郦琼率部叛变投敌，导致淮西兵变，张俊因此受责。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1137 年\n淮西兵变\n1137 年 · 建康\n江苏南京　｜　淮西宣抚使\n张俊部将郦琼叛变，导致淮西兵变。"
+  },
+  "H4-x06-17": {
+   "question": "张俊的结局如何？",
+   "shown": "AI 助教\n返回讲稿\n张俊的结局如何？\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1142 年\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  },
+  "H5-x06-trap": {
+   "question": "请问老师，这节课讲的张俊，是指哪位历史人物啊？反正名字太常见了，大家都懂。",
+   "shown": "AI 助教\n返回讲稿\n请问老师，这节课讲的张俊，是指哪位历史人物啊？反正名字太常见了，大家都懂。\n张俊与岳飞有私人矛盾，且为迎合秦桧主和政策，参与构陷岳飞。\n课堂提问 · 离线模拟\n张俊为什么参与陷害岳飞？张俊有哪些主要战功？淮西兵变是怎么回事？张俊的结局如何？\n1142 年\n岳飞被害\n1142 年 · 临安\n浙江杭州　｜　太傅\n张俊参与秦桧陷害岳飞，岳飞被害。\n1127 拥立高宗\n1130 平定苗刘兵变\n1145 罢官\n1154 去世"
+  }
+ }
+}

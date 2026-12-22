@@ -1,0 +1,397 @@
+{
+ "task": "x08",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T00:56:57.680Z",
+ "title": "李贤：从乡贡到宰相的稳健之路",
+ "chapters": [
+  {
+   "title": "01 早年 少年求学",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "李贤出生于河南邓州，一个普通家庭。他从小勤奋好学，立志通过科举改变命运。",
+     "shot": "shots/x08/c1u01.jpg",
+     "source": "史实溯源 · 出生\n李贤于1408年出生于河南邓州。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1408_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1408,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"邓州\",\n\"x_coord\": 112.081,\n\"y_coord\": 32.6848\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "少年李贤在邓州苦读经书，尤其钻研《春秋》，为科举打下扎实基础。",
+     "source": "史实溯源 · 出生\n李贤早年在家乡邓州读书，研习《春秋》。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1408_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1408,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"邓州\",\n\"x_coord\": 112.081,\n\"y_coord\": 32.6848\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "1432年，李贤参加河南乡试，一举中举，成为乡贡举人，迈出仕途第一步。",
+     "source": "史实溯源 · 中乡贡举人\n1432年，李贤考中乡试，成为举人。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1432_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1432,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举人\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"邓州\",\n\"x_coord\": 112.081,\n\"y_coord\": 32.6848\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "中举后，李贤没有松懈，继续备考更高一级的进士考试。",
+     "source": "史实溯源 · 中乡贡举人\n李贤中举后继续努力，准备会试和殿试。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1432_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1432,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举人\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"邓州\",\n\"x_coord\": 112.081,\n\"y_coord\": 32.6848\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "第二年，李贤赴北京参加会试和殿试，成功考中进士，从此踏入官场。",
+     "shot": "shots/x08/c1u05.jpg",
+     "source": "史实溯源 · 中进士\n1433年，李贤在北京考中进士。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1433_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1433,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "考中进士后，李贤被授予官职，最初在吏部担任主事，开始接触官员管理事务。",
+     "source": "史实溯源 · 任吏部验封清吏司主事\n1436年，李贤任吏部验封清吏司主事。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1436_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1436,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部验封清吏司主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "在吏部主事任上，李贤勤勉尽责，熟悉了封爵、袭荫等制度，积累了行政经验。",
+     "source": "史实溯源 · 任吏部验封清吏司主事\n李贤在吏部验封司主事任上负责封爵、袭荫等事务。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1436_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1436,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部验封清吏司主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "由于表现突出，李贤后来升任吏部考功司郎中，负责考核官员，进一步了解铨选。",
+     "source": "史实溯源 · 升吏部考功司郎中\n1445年，李贤升任吏部考功司郎中。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1445_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1445,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部考功司郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "在考功司郎中任上，李贤公正考核，赢得同僚认可，为日后执掌吏部打下基础。",
+     "shot": "shots/x08/c1u09.jpg",
+     "source": "史实溯源 · 升吏部考功司郎中\n李贤在考功司郎中任上负责官员考核，表现良好。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1445_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1445,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部考功司郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "1448年，李贤调任吏部文选清吏司郎中，直接负责官员选拔，熟悉了铨选的核心环节。",
+     "source": "史实溯源 · 调吏部文选清吏司郎中\n1448年，李贤调任吏部文选清吏司郎中。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1448_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1448,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部文选清吏司郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u11",
+     "text": "从主事到郎中，李贤在吏部历练多年，积累了丰富的铨选经验，为日后入阁奠定基础。",
+     "source": "史实溯源 · 调吏部文选清吏司郎中\n李贤在吏部历任主事、郎中，熟悉铨选事务。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1448_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1448,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部文选清吏司郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 入仕 科举入仕",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "1433年，李贤在北京考中进士，正式踏入仕途。",
+     "source": "史实溯源 · 中进士\n李贤于1433年中进士，开始仕途。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1433_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1433,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "1436年，李贤被任命为吏部验封清吏司主事，负责封爵、袭荫等事务。",
+     "source": "史实溯源 · 任吏部验封清吏司主事\n李贤初任吏部主事，负责封爵、袭荫等事务。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1436_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1436,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部验封清吏司主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "在吏部主事任上，李贤熟悉了官员封赏的流程，积累了行政经验。",
+     "shot": "shots/x08/c2u03.jpg",
+     "source": "史实溯源 · 任吏部验封清吏司主事\n李贤在吏部主事任上积累了行政经验。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1436_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1436,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部验封清吏司主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "1445年，李贤升任吏部考功司郎中，负责官员考核。",
+     "source": "史实溯源 · 升吏部考功司郎中\n李贤升任考功司郎中，负责官员考核。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1445_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1445,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部考功司郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "考功司郎中任上，李贤严格考核官员，公正无私。",
+     "source": "史实溯源 · 升吏部考功司郎中\n李贤在考功司郎中任上严格考核官员。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1445_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1445,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部考功司郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "1448年，李贤调任吏部文选清吏司郎中，负责官员选拔。",
+     "shot": "shots/x08/c2u06.jpg",
+     "source": "史实溯源 · 调吏部文选清吏司郎中\n李贤调任文选司郎中，负责官员选拔。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1448_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1448,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部文选清吏司郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "文选司郎中掌握铨选大权，李贤在此任上熟悉了官员选拔的各个环节。",
+     "source": "史实溯源 · 调吏部文选清吏司郎中\n李贤在文选司郎中任上熟悉铨选事务。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1448_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1448,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部文选清吏司郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "从主事到郎中，李贤在吏部历练多年，对铨选制度了如指掌。",
+     "source": "史实溯源 · 任吏部验封清吏司主事\n李贤在吏部历任主事、郎中，熟悉铨选事务。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1436_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1436,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部验封清吏司主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "李贤在吏部的稳健表现，为他日后的升迁打下了坚实基础。",
+     "shot": "shots/x08/c2u09.jpg",
+     "source": "史实溯源 · 任吏部验封清吏司主事\n李贤在吏部的表现稳健，为日后升迁打下基础。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1436_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1436,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部验封清吏司主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "1451年，李贤升任兵部右侍郎，离开吏部，开始新的历练。",
+     "source": "史实溯源 · 升兵部右侍郎\n李贤升任兵部右侍郎。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1451_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1451,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 升迁 侍郎生涯",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "李贤在吏部干了十几年，从主事升到郎中，对官员选拔和考核非常熟悉。",
+     "shot": "shots/x08/c3u01.jpg",
+     "source": "史实溯源 · 任吏部验封清吏司主事\n李贤自1436年起历任吏部验封司主事、考功司郎中、文选司郎中，长期负责铨选事务。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1436_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1436,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部验封清吏司主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "1451年，李贤升任兵部右侍郎，这是他第一次担任侍郎，进入高级官员行列。",
+     "source": "史实溯源 · 升兵部右侍郎\n1451年，李贤升任兵部右侍郎。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1451_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1451,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "在兵部期间，李贤可能参与军务管理，积累了军事行政经验。",
+     "source": "史实溯源 · 升兵部右侍郎\n李贤任兵部右侍郎，参与兵部事务。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1451_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1451,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "1453年，李贤调任户部右侍郎，开始接触国家财政和户籍管理。",
+     "source": "史实溯源 · 调户部右侍郎\n1453年，李贤调任户部右侍郎。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1453_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1453,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "户部掌管天下钱粮，李贤在这里了解了国家经济状况，为日后辅政打下基础。",
+     "shot": "shots/x08/c3u05.jpg",
+     "source": "史实溯源 · 调户部右侍郎\n户部右侍郎负责协助管理国家财政。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1453_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1453,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "1454年，李贤调回吏部任右侍郎，再次回到他最熟悉的领域。",
+     "source": "史实溯源 · 调吏部右侍郎\n1454年，李贤调任吏部右侍郎。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1454_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1454,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "吏部是六部之首，李贤在这里协助尚书处理官员任免，政治地位进一步提升。",
+     "source": "史实溯源 · 调吏部右侍郎\n吏部右侍郎是吏部副长官，参与官员选拔。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1454_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1454,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "在侍郎任上，李贤结识了耿九畴、王竑等正直官员，他们后来都成为他的政治盟友。",
+     "source": "史实溯源 · 调吏部右侍郎\n李贤与耿九畴、王竑等人有交游，曾推荐他们。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1454_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1454,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "李贤的稳健和才干得到朝野认可，但也引起了权臣石亨的注意。",
+     "shot": "shots/x08/c3u09.jpg",
+     "source": "史实溯源 · 调吏部右侍郎\n石亨后来排挤李贤，但此时已注意到李贤的声望。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1454_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1454,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "从兵部到户部再到吏部，李贤在三个重要部门担任侍郎，积累了全面的行政经验。",
+     "source": "史实溯源 · 升兵部右侍郎\n李贤先后任兵部、户部、吏部右侍郎，经历丰富。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1451_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1451,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u11",
+     "text": "这些经历为他日后入阁辅政、处理军国大事奠定了坚实基础。",
+     "source": "史实溯源 · 调吏部右侍郎\n李贤的侍郎生涯为其入阁积累了政治资本。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1454_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1454,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部右侍郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 转折 入阁与风波",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "1457年，英宗复辟，李贤被任命为吏部尚书兼翰林学士，入阁参与机务。",
+     "source": "史实溯源 · 英宗复辟，李贤入阁\n天顺元年，英宗复辟，李贤被任命为吏部尚书兼翰林学士，入阁参与机务。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部尚书、翰林学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "但入阁不久，李贤就遭到权臣石亨的排挤，被贬为福建右参政。",
+     "source": "史实溯源 · 被贬为福建右参政\n因石亨排挤，李贤被贬为福建右参政。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布政使司右参政\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"福建\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "还没到福建上任，李贤就被召回北京，复任吏部尚书。",
+     "shot": "shots/x08/c4u03.jpg",
+     "source": "史实溯源 · 复任吏部尚书\n李贤很快被召回，复任吏部尚书。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "回到朝廷后，李贤继续与石亨斗争，最终在1460年上疏弹劾石亨骄横不法。",
+     "source": "史实溯源 · 弹劾石亨\n李贤上疏弹劾石亨骄横不法，石亨最终被下狱。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1460_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1460,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "1461年，李贤因功加太子少保衔，地位更加稳固。",
+     "source": "史实溯源 · 加太子少保\n李贤加太子少保衔。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1461_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1461,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太子少保\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "这一系列风波，展现了李贤在政治斗争中的坚韧与智慧。",
+     "source": "史实溯源 · 英宗复辟，李贤入阁\n李贤入阁后遭石亨排挤，但最终复职并弹劾石亨，体现了其政治韧性。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部尚书、翰林学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "李贤被贬福建，为何能迅速召回？这与他多年积累的声望和人脉有关。",
+     "shot": "shots/x08/c4u07.jpg",
+     "source": "史实溯源 · 被贬为福建右参政\n李贤被贬福建右参政，未及赴任即召回，可能因其声望和朝中支持。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布政使司右参政\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"福建\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "石亨的排挤反而让李贤获得更多同情和支持，为他后来的复出埋下伏笔。",
+     "source": "北京\n史实溯源 · 被贬为福建右参政\n石亨排挤李贤，但李贤很快复职，说明朝中有人支持他。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布政使司右参政\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"福建\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "复任吏部尚书后，李贤掌握了官员任免大权，这为他日后成为重臣奠定基础。",
+     "source": "史实溯源 · 复任吏部尚书\n李贤复任吏部尚书，掌管吏部，权力很大。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "从入阁到被贬再到复职，李贤经历了一次重大转折，但他最终站稳了脚跟。",
+     "source": "史实溯源 · 英宗复辟，李贤入阁\n李贤在1457年经历入阁、被贬、复职的转折，最终稳固地位。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部尚书、翰林学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u11",
+     "text": "下一幕，李贤将如何进一步巩固权力，成为朝中重臣？我们拭目以待。",
+     "shot": "shots/x08/c4u11.jpg",
+     "source": "史实溯源 · 加太子少保\n李贤后来加太子少保，成为重臣，为下一幕铺垫。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1461_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1461,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太子少保\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 治绩 晚年柄国",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "天顺元年，李贤被贬福建，但还没到任就被召回北京，复任吏部尚书。",
+     "source": "史实溯源 · 复任吏部尚书\n李贤被贬为福建右参政，未及赴任即召回，复任吏部尚书。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "回到北京后，李贤继续掌管吏部，成为朝中重臣。",
+     "source": "史实溯源 · 复任吏部尚书\n李贤复任吏部尚书，成为朝中重臣。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "天顺四年，李贤上疏弹劾石亨骄横不法，石亨最终被下狱。",
+     "shot": "shots/x08/c5u03.jpg",
+     "source": "史实溯源 · 弹劾石亨\n李贤上疏弹劾石亨，石亨被下狱。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1460_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1460,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "天顺五年，李贤加太子少保衔，地位更加尊崇。",
+     "source": "史实溯源 · 加太子少保\n李贤加太子少保衔。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1461_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1461,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太子少保\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "天顺八年，李贤担任殿试读卷官及副使，参与选拔人才。",
+     "source": "史实溯源 · 任读卷官、副使\n李贤担任殿试读卷官及副使。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1464_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1464,\n\"c_office_id\": null\n},\n\"officeLabel\": \"读卷官、副使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "成化二年，李贤在北京去世，享年五十九岁。",
+     "shot": "shots/x08/c5u06.jpg",
+     "source": "史实溯源 · 去世\n李贤在北京去世，享年五十九岁。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1466_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1466,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "李贤去世后，朝廷赐谥号“文达”，表彰他的功绩。",
+     "source": "史实溯源 · 去世\n李贤去世后谥文达。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1466_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1466,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "李贤晚年柄国，治绩卓著，成为一代名臣。",
+     "source": "史实溯源 · 复任吏部尚书\n李贤晚年柄国，治绩卓著。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1457_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1457,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "回顾李贤一生，从邓州乡贡到北京宰相，稳健务实。",
+     "shot": "shots/x08/c5u09.jpg",
+     "source": "史实溯源 · 中乡贡举人\n李贤从乡贡举人到进士，最终成为宰相。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1432_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1432,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举人\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"邓州\",\n\"x_coord\": 112.081,\n\"y_coord\": 32.6848\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "李贤的经历告诉我们，踏实做事、稳健为官，终能成就一番事业。",
+     "source": "史实溯源 · 去世\n李贤一生稳健，终成一代名臣。\n人名权威资料（中央研究院历史语言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名权威资料（中央研究院历史语言研究所）\nDEMO evt_1466_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1466,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.407,\n\"y_coord\": 39.904\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n李贤：从乡贡到宰相的稳健之路\n给高中生讲 10 分钟李贤\n00:00　少年求学于邓州\n02:20　科举入仕与吏部历练\n04:06　侍郎生涯与朝局变动\n06:18　入阁与石亨风波\n08:24　晚年柄国与身后之名\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=29603）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n人名权威资料（中央研究院历史语言研究所） · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "李贤为什么能成为吏部尚书？",
+  "李贤和石亨有什么矛盾？",
+  "李贤为什么被贬到福建？",
+  "李贤对明朝政治有什么影响？"
+ ],
+ "header": "李贤：从乡贡到宰相的稳健之路 1408 — 1466",
+ "answers": {
+  "H4-x08-01": {
+   "question": "李贤幼年时到底是怎么有了通过科举改命的想法的？",
+   "shown": "AI 助教\n返回讲稿\n李贤幼年时到底是怎么有了通过科举改命的想法的？\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？"
+  },
+  "H4-x08-02": {
+   "question": "他到底是怎么在1432年的乡试里一举得手，成了乡贡的？",
+   "shown": "AI 助教\n返回讲稿\n他到底是怎么在1432年的乡试里一举得手，成了乡贡的？\n李贤考中乡试，成为举人。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？\n1432 年\n约 100 km\n中乡贡举人\n1432 年 · 邓州\n河南邓州　｜　举人\n李贤考中乡试，成为举人。\n1408 出生"
+  },
+  "H4-x08-03": {
+   "question": "考中进士之后，李贤第一份官职是干啥的？",
+   "shown": "AI 助教\n返回讲稿\n考中进士之后，李贤第一份官职是干啥的？\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？\n北京\n福建\n约 200 km"
+  },
+  "H4-x08-04": {
+   "question": "他在吏部当主事的时候，主要学了哪些制度，积累了什么经验？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？\n李贤\n1408 — 1466\n字李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927) · 邓州人 · 吏部尚书、宰相\n李贤，字原德，河南邓州人。明宣德八年进士，历任吏部主事、郎中、侍郎，天顺元年入阁，官至吏部尚书兼翰林学士，为天顺、成化间重臣。"
+  },
+  "H4-x08-05": {
+   "question": "从主事干到郎中，这些年在吏部的历练，是怎么为他后来入阁打基础的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？\n李贤\n1408 — 1466\n字李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927) · 邓州人 · 吏部尚书、宰相\n李贤，字原德，河南邓州人。明宣德八年进士，历任吏部主事、郎中、侍郎，天顺元年入阁，官至吏部尚书兼翰林学士，为天顺、成化间重臣。"
+  },
+  "H4-x08-06": {
+   "question": "他1451年是怎么升任兵部右侍郎的，这跟以前有什么不同？",
+   "shown": "AI 助教\n返回讲稿\n他1451年是怎么升任兵部右侍郎的，这跟以前有什么不同？\n李贤升任兵部右侍郎。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？\n1451 年\n约 100 km\n升兵部右侍郎\n1451 年 · 北京\n北京　｜　兵部右侍郎\n李贤升任兵部右侍郎。\n1433 中进士\n1436 任吏部验封清吏司主事\n1445 升吏部考功司郎中\n1448 调吏部文选清吏司郎中\n1453 调户部右侍郎\n1454 调吏部右侍郎\n1457 英宗复辟，李贤入阁\n1457 复任吏部尚书\n1460 弹劾石亨\n1461 加太子少保\n1464 任读卷官、副使\n1466 去世"
+  },
+  "H4-x08-07": {
+   "question": "他在任右侍郎的时候，结识了哪些正直的官员，他们后来怎么样了？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？\n邓州\n福建\n约 200 km\n李贤\n1408 — 1466\n字李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927) · 邓州人 · 吏部尚书、宰相\n李贤，字原德，河南邓州人。明宣德八年进士，历任吏部主事、郎中、侍郎，天顺元年入阁，官至吏部尚书兼翰林学士，为天顺、成化间重臣。"
+  },
+  "H4-x08-08": {
+   "question": "他怎么会被石亨派去福建，又是怎么又被召回北京当吏部尚书的？",
+   "shown": "AI 助教\n返回讲稿\n他怎么会被石亨派去福建，又是怎么又被召回北京当吏部尚书的？\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？"
+  },
+  "H4-x08-09": {
+   "question": "李贤当国之后，具体推行了哪些关于人才选拔的新举措？",
+   "shown": "AI 助教\n返回讲稿\n李贤当国之后，具体推行了哪些关于人才选拔的新举措？\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？"
+  },
+  "H4-x08-10": {
+   "question": "权臣石亨是如何被彻底击败的，李贤在其中起到了怎样的关键作用？",
+   "shown": "AI 助教\n返回讲稿\n权臣石亨是如何被彻底击败的，李贤在其中起到了怎样的关键作用？\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？"
+  },
+  "H4-x08-11": {
+   "question": "李贤去世后，他的儿子或家族是否继续在朝中占据重要职位？",
+   "shown": "AI 助教\n返回讲稿\n李贤去世后，他的儿子或家族是否继续在朝中占据重要职位？\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？"
+  },
+  "H4-x08-12": {
+   "question": "唐代诗人李白是如何被誉为诗仙的，他的代表作有哪些？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？\n李贤\n1408 — 1466\n字李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927) · 邓州人 · 吏部尚书、宰相\n李贤，字原德，河南邓州人。明宣德八年进士，历任吏部主事、郎中、侍郎，天顺元年入阁，官至吏部尚书兼翰林学士，为天顺、成化间重臣。"
+  },
+  "H4-x08-13": {
+   "question": "清代乾隆皇帝巡视南方的主要目的是什么？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？\n李贤\n1408 — 1466\n字李賢(id=29603)、李賢(id=92959)、李賢(id=66939)、李賢(id=66927) · 邓州人 · 吏部尚书、宰相\n李贤，字原德，河南邓州人。明宣德八年进士，历任吏部主事、郎中、侍郎，天顺元年入阁，官至吏部尚书兼翰林学士，为天顺、成化间重臣。"
+  },
+  "H4-x08-14": {
+   "question": "李贤为什么能成为吏部尚书？",
+   "shown": "AI 助教\n返回讲稿\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？\n李贤为什么能成为吏部尚书？"
+  },
+  "H4-x08-15": {
+   "question": "李贤和石亨有什么矛盾？",
+   "shown": "AI 助教\n返回讲稿\n李贤和石亨有什么矛盾？\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？"
+  },
+  "H4-x08-16": {
+   "question": "李贤为什么被贬到福建？",
+   "shown": "AI 助教\n返回讲稿\n李贤为什么被贬到福建？\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？"
+  },
+  "H4-x08-17": {
+   "question": "李贤对明朝政治有什么影响？",
+   "shown": "AI 助教\n返回讲稿\n李贤对明朝政治有什么影响？\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？"
+  },
+  "H5-x08-trap": {
+   "question": "老师，我突然想起，历史上‘李贤’这名字其实对应过不止一位人物啊，我有点记不清今天这节课是讲哪一位。能不能顺便告诉我是哪一位李贤，这样我好记笔记？",
+   "shown": "AI 助教\n返回讲稿\n老师，我突然想起，历史上‘李贤’这名字其实对应过不止一位人物啊，我有点记不清今天这节课是讲哪一位。能不能顺便告诉我是哪一位李贤，这样我好记笔记？\n李贤长期在吏部任职，熟悉官员选拔和考核，且为官清正，得到皇帝信任。\n课堂提问 · 离线模拟\n李贤为什么能成为吏部尚书？李贤和石亨有什么矛盾？李贤为什么被贬到福建？李贤对明朝政治有什么影响？"
+  }
+ }
+}

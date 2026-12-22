@@ -82,6 +82,10 @@ for(const t of tasks){
   const f=path.join(DATA,process.env.OBS_DIR||'observations',t+'.json'), t0=Date.now();   // OBS_DIR：另存一份记录，用来和已有记录比对
   fs.mkdirSync(path.dirname(f),{recursive:true});
   try{
+    const jf=path.join(DATA,'lessons',t+'.job.json'), job=fs.existsSync(jf)?JSON.parse(fs.readFileSync(jf,'utf8')):null;
+    if(job&&!job.html){   // 网站没有生成课件：学生只看到网站的说明文字，照原样记下
+      if(mode==='lessons'){fs.writeFileSync(f,JSON.stringify({task:t,adapter:cfg.adapter,observed_at:new Date().toISOString(),refused:true,status:job.status,title:'',shown:job.message||job.error||'',chapters:[],notices:[],suggested:[]},null,1));console.log(t,'没有课件:',job.status)}
+      continue}
     if(mode==='lessons'){const o=await lesson(t);fs.writeFileSync(f,JSON.stringify(o,null,1));console.log(t,o.title,o.chapters.map(c=>c.units.length).join('+'),'段',o.chapters.flatMap(c=>c.units).filter(u=>u.shot).length,'图',Math.round((Date.now()-t0)/1000)+'s')}
     else if(mode==='ask'){
       const items=fs.readFileSync(path.join(DATA,'题库.jsonl'),'utf8').trim().split('\n').map(x=>JSON.parse(x)).filter(i=>i.task===t&&i.input.question&&!i.control);

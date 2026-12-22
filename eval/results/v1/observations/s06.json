@@ -1,0 +1,388 @@
+{
+ "task": "s06",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-20T10:15:43.619Z",
+ "title": "印从书出：清代篆刻家巴慰祖的艺术人生",
+ "chapters": [
+  {
+   "title": "01 少年启蒙 盐商子弟，歙县启蒙",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "巴慰祖，字予藉，号晋堂，1744年出生在安徽歙县的一个盐商家庭。",
+     "shot": "shots/s06/c1u01.jpg",
+     "source": "史实溯源 · 出生\n巴慰祖1744年出生于歙县盐商家庭。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1744_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1744,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "歙县是徽州府治，文化底蕴深厚，巴家又是当地富商，家中收藏不少金石书画。",
+     "source": "史实溯源 · 出生\n巴慰祖出生于歙县盐商家庭，家境富裕，有文化氛围。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1744_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1744,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "小时候的巴慰祖，常常看父亲巴廷梅摆弄印章，耳濡目染，对篆刻产生了兴趣。",
+     "source": "史实溯源 · 始习篆刻\n巴慰祖的父亲巴廷梅可能影响了他对篆刻的兴趣。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1755_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "1755年，十一岁的巴慰祖正式开始学习篆刻，他找来秦汉印谱，认真临摹。",
+     "shot": "shots/s06/c1u04.jpg",
+     "source": "史实溯源 · 始习篆刻\n巴慰祖少年时开始学习篆刻，受徽派传统熏陶。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1755_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "徽州地区篆刻风气很盛，有何震、苏宣等前辈开创的徽派传统，巴慰祖深受影响。",
+     "source": "史实溯源 · 始习篆刻\n巴慰祖受徽派篆刻传统熏陶。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1755_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "他不仅学刻印，还练习书法，因为篆刻讲究“印从书出”，书法是基础。",
+     "source": "史实溯源 · 始习篆刻\n巴慰祖学习篆刻的同时注重书法，为后来艺术风格打下基础。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1755_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "少年巴慰祖在歙县度过了充实的启蒙时光，篆刻技艺日渐提高。",
+     "shot": "shots/s06/c1u07.jpg",
+     "source": "史实溯源 · 始习篆刻\n巴慰祖少年时期在歙县学习篆刻，技艺不断进步。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1755_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "他不仅刻印，还喜欢研究古印谱，从秦汉印中汲取营养。",
+     "source": "史实溯源 · 始习篆刻\n巴慰祖学习篆刻时临摹秦汉印，吸收传统。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1755_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "歙县的山水人文，滋养了巴慰祖的艺术心灵，为他日后成为篆刻大家埋下种子。",
+     "source": "史实溯源 · 始习篆刻\n巴慰祖在歙县的文化环境中成长，为艺术生涯奠定基础。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1755_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "到了1765年，二十一岁的巴慰祖离开歙县，前往扬州游学，开启人生新阶段。",
+     "source": "史实溯源 · 游学扬州\n巴慰祖1765年赴扬州游学，结识文人雅士。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1765_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1765,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4129,\n\"y_coord\": 32.3937\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 游学成长 游学江淮，定居江都",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "巴慰祖二十出头时，离开歙县去扬州游学，当时扬州是东南文化中心，他结识了不少文人雅士，眼界大开。",
+     "source": "史实溯源 · 游学扬州\n巴慰祖于1765年赴扬州游学，结识文人雅士，开阔眼界。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1765_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1765,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4129,\n\"y_coord\": 32.3937\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "游学几年后，巴慰祖决定定居江都，也就是扬州府城，他一边经营盐业，一边继续钻研篆刻。",
+     "source": "史实溯源 · 定居江都\n巴慰祖于1770年迁居江都，以盐业为生，兼事艺术。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1770_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "在江都，巴慰祖的篆刻技艺日益精进，他广泛学习前人，尤其推崇徽派传统，逐渐形成自己的风格。",
+     "shot": "shots/s06/c2u03.jpg",
+     "source": "史实溯源 · 定居江都\n巴慰祖定居江都后，篆刻技艺日益精进，受徽派传统影响。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1770_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "巴慰祖在江都的生活相对安定，盐业收入为他提供了艺术创作的条件，他常常与当地文人切磋印艺。",
+     "source": "史实溯源 · 定居江都\n巴慰祖以盐业为生，兼事艺术，与文人交往。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1770_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "这一时期，巴慰祖的篆刻名声渐起，但他并不满足，继续游历四方，吸收各地篆刻长处。",
+     "source": "史实溯源 · 游学扬州\n巴慰祖游学扬州后，篆刻技艺精进，名声渐起。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1765_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1765,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4129,\n\"y_coord\": 32.3937\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "巴慰祖曾到杭州游历，与浙派篆刻家交流，学习了切刀技法，这对他后来的印风有很大影响。",
+     "shot": "shots/s06/c2u06.jpg",
+     "source": "史实溯源 · 游历杭州\n巴慰祖于1780年游杭州，与浙派篆刻家交流，吸收切刀技法。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1780_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1780,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1551,\n\"y_coord\": 30.2741\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "他还客居南京，参与文人雅集，帮助鉴定金石书画，进一步提升了艺术修养。",
+     "source": "史实溯源 · 客居南京\n巴慰祖于1782年客居南京，参与文人雅集，鉴定金石书画。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1782_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1782,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "在江都定居期间，巴慰祖开始整理自己的印作，准备辑成印谱，这为后来《四香堂摹印》的编成打下基础。",
+     "source": "史实溯源 · 定居江都\n巴慰祖定居江都后，整理印作，为辑印谱做准备。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1770_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "巴慰祖的篆刻技艺在游历和实践中不断成熟，他逐渐成为扬州地区知名的篆刻家。",
+     "shot": "shots/s06/c2u09.jpg",
+     "source": "史实溯源 · 游学扬州\n巴慰祖在扬州地区篆刻声誉渐隆。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1765_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1765,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4129,\n\"y_coord\": 32.3937\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "从歙县到扬州，再到江都定居，巴慰祖完成了从青年学子到职业艺术家的转变，他的篆刻之路越走越宽。",
+     "source": "史实溯源 · 定居江都\n巴慰祖定居江都后，以盐业为生，篆刻技艺日益精进。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1770_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 交游成名 交游名士，艺名渐起",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "巴慰祖在江都一边经营盐业，一边继续钻研篆刻。他广泛临摹古印，技艺越来越精熟。",
+     "source": "史实溯源 · 定居江都\n巴慰祖定居江都后，以盐业为生，兼事艺术。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1770_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "乾隆四十年，巴慰祖把自己多年刻的印章整理成册，取名《四香堂摹印》。",
+     "shot": "shots/s06/c3u02.jpg",
+     "source": "史实溯源 · 辑《四香堂摹印》\n1775年，巴慰祖在江都辑成《四香堂摹印》，收录自刻印作。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1775_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1775,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "这部印谱一问世，就在文人圈里传开了，大家都称赞巴慰祖的篆刻功力深厚。",
+     "source": "史实溯源 · 辑《四香堂摹印》\n《四香堂摹印》的辑成使巴慰祖声名渐起。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1775_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1775,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "三年后，巴慰祖结识了著名学者汪中。汪中很欣赏他的篆刻，还专门为他写了传记。",
+     "source": "史实溯源 · 与汪中定交\n1778年，巴慰祖与汪中结交，汪中为其作传，称其篆刻“精妙绝伦”。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1778_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1778,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "汪中在传记里说巴慰祖的篆刻“精妙绝伦”，这评价可不低，巴慰祖的名气更大了。",
+     "shot": "shots/s06/c3u05.jpg",
+     "source": "史实溯源 · 与汪中定交\n汪中在传记中称赞巴慰祖篆刻“精妙绝伦”。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1778_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1778,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "除了汪中，巴慰祖还和程锦澂、曹赞梅等文人交往，他们经常一起探讨金石书画。",
+     "source": "史实溯源 · 与汪中定交\n巴慰祖与程锦澂、曹赞梅等交游，其学为二人所宗。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1778_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1778,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "巴慰祖的篆刻声誉越来越隆，但他并不满足，还想吸收更多流派的长处。",
+     "source": "史实溯源 · 与汪中定交\n巴慰祖在江都期间，篆刻声誉渐隆。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1778_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1778,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "乾隆四十五年，巴慰祖前往杭州游历，和浙派篆刻家交流，学到了切刀技法。",
+     "shot": "shots/s06/c3u08.jpg",
+     "source": "史实溯源 · 游历杭州\n1780年，巴慰祖游杭州，与浙派篆刻家交流，吸收切刀技法。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1780_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1780,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1551,\n\"y_coord\": 30.2741\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "两年后，巴慰祖客居南京，参加文人雅集，还帮人鉴定金石书画，眼界更开阔了。",
+     "source": "史实溯源 · 客居南京\n1782年，巴慰祖客居南京，参与文人雅集，鉴定金石书画。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1782_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1782,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "这一路交游，巴慰祖结识了不少名士，篆刻技艺也融汇各家，为后来的成就打下了基础。",
+     "source": "史实溯源 · 客居南京\n巴慰祖通过交游名士，篆刻声誉渐隆，技艺日益精进。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1782_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1782,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 游历京师 游历南北，进献印作",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "巴慰祖在江都站稳脚跟后，决定外出游历，第一站是杭州。",
+     "source": "史实溯源 · 游历杭州\n巴慰祖于1780年游历杭州，与浙派篆刻家交流。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1780_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1780,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1551,\n\"y_coord\": 30.2741\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "在杭州，他结识了浙派篆刻家，吸收了切刀技法，篆刻风格更加丰富。",
+     "source": "史实溯源 · 游历杭州\n巴慰祖在杭州与浙派篆刻家交流，吸收切刀技法。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1780_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1780,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1551,\n\"y_coord\": 30.2741\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "离开杭州后，巴慰祖客居南京，参与文人雅集，还帮人鉴定金石书画。",
+     "shot": "shots/s06/c4u03.jpg",
+     "source": "史实溯源 · 客居南京\n巴慰祖于1782年客居南京，参与文人雅集，鉴定金石书画。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1782_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1782,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "南京的文人圈让他声名更盛，但他还想在仕途上有所作为，于是赴京应试。",
+     "source": "北京\n史实溯源 · 赴京应试\n巴慰祖于1785年赴北京参加科举，未第，但结识京中名流。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1785_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "虽然科举未中，但他在北京结识了不少名流，这为他后来进献印作埋下伏笔。",
+     "source": "史实溯源 · 赴京应试\n巴慰祖在北京结识京中名流，为日后进献印作奠定人脉。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1785_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "回到江都后，巴慰祖继续精研篆刻，名声越来越大。",
+     "source": "歙县\n江都\n杭州\n南京\n扬州\n史实溯源 · 重游扬州\n巴慰祖于1788年再至扬州，与盐商文人交往，篆刻声誉日隆。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1788_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1788,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4129,\n\"y_coord\": 32.3937\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "1790年，乾隆帝八十寿辰，巴慰祖精心刻制了《百寿图》印进献朝廷。",
+     "shot": "shots/s06/c4u07.jpg",
+     "source": "史实溯源 · 刻《百寿图》印\n巴慰祖于1790年为乾隆帝八十寿辰刻《百寿图》印，进献朝廷。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1790_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "这组印共一百方，每方刻一个不同的“寿”字，构思巧妙，技艺精湛。",
+     "source": "史实溯源 · 刻《百寿图》印\n《百寿图》印由一百方不同“寿”字印章组成，展现巴慰祖篆刻功力。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1790_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "《百寿图》印进献后，乾隆帝大加赞赏，巴慰祖名动一时，成为篆刻界翘楚。",
+     "source": "北京\n史实溯源 · 刻《百寿图》印\n《百寿图》印进献朝廷后，巴慰祖声名大振，名动一时。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1790_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "这次进献不仅是对他篆刻艺术的肯定，也让徽派篆刻的影响力扩展到京城。",
+     "source": "史实溯源 · 刻《百寿图》印\n巴慰祖进献印作，提升了徽派篆刻在京城的影响力。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1790_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u11",
+     "text": "游历南北、进献印作，巴慰祖的篆刻艺术达到了巅峰，但他的人生也即将迎来转折。",
+     "shot": "shots/s06/c4u11.jpg",
+     "source": "史实溯源 · 刻《百寿图》印\n巴慰祖在进献《百寿图》印后，艺术成就达到高峰，但晚年归歙修谱。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1790_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年余晖 归乡修谱，病逝江都",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "1786年，巴慰祖回到老家歙县，参与修纂《巴氏族谱》。他整理家藏，为家族文化传承出力。",
+     "shot": "shots/s06/c5u01.jpg",
+     "source": "史实溯源 · 归歙修谱\n巴慰祖于1786年返回歙县参与修纂《巴氏族谱》。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1786_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1786,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "修谱之余，巴慰祖重游徽州故地，与乡贤交流篆刻心得，徽派传统在他手中得以延续。",
+     "source": "史实溯源 · 归歙修谱\n巴慰祖在徽州与乡贤交流篆刻，延续徽派传统。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1786_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1786,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"歙县\",\n\"x_coord\": 118.4339,\n\"y_coord\": 29.8658\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "1788年，巴慰祖再至扬州，与盐商文人交往，他的篆刻声誉日隆，求印者络绎不绝。",
+     "source": "史实溯源 · 重游扬州\n巴慰祖于1788年重游扬州，与盐商文人交往，篆刻声誉日隆。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1788_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1788,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4129,\n\"y_coord\": 32.3937\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "在扬州，巴慰祖与学者汪中重逢，汪中曾为他作传，称其篆刻“精妙绝伦”。",
+     "source": "史实溯源 · 重游扬州\n汪中曾为巴慰祖作传，称其篆刻精妙绝伦。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1788_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1788,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4129,\n\"y_coord\": 32.3937\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "1790年，乾隆帝八十寿辰，巴慰祖在江都刻成《百寿图》印进献，名动一时。",
+     "shot": "shots/s06/c5u05.jpg",
+     "source": "史实溯源 · 刻《百寿图》印\n巴慰祖为乾隆帝八十寿辰刻《百寿图》印，进献朝廷。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1790_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "《百寿图》印集百种寿字篆法，展现巴慰祖深厚的金石功底，也为他赢得极高声誉。",
+     "source": "史实溯源 · 刻《百寿图》印\n《百寿图》印展现巴慰祖深厚的金石功底。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1790_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "1791年，巴慰祖身体渐衰，仍坚持整理印谱，嘱咐子孙妥善保存，传承艺术。",
+     "source": "史实溯源 · 病中编印谱\n巴慰祖于1791年病中整理印谱，嘱子孙保存。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1791_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1791,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "巴慰祖将毕生篆刻心得融入印谱，希望后人能从中领悟徽派篆刻的精髓。",
+     "source": "史实溯源 · 病中编印谱\n巴慰祖整理印谱以传承徽派篆刻精髓。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1791_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1791,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "1793年，巴慰祖病逝于江都，享年五十。他的离世让艺坛痛失一位篆刻大家。",
+     "shot": "shots/s06/c5u09.jpg",
+     "source": "史实溯源 · 卒于江都\n巴慰祖于1793年病逝于江都，享年五十。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1793_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1793,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "巴慰祖虽逝，但他的篆刻艺术影响深远，弟子程锦澂、曹赞梅等继承其学，徽派篆刻得以发扬光大。",
+     "source": "史实溯源 · 卒于江都\n程锦澂、曹赞梅等继承巴慰祖之学，发扬徽派篆刻。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1793_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1793,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u11",
+     "text": "从歙县到江都，巴慰祖一生致力于篆刻，将书卷气融入方寸之间，成为清代篆刻史上的一座丰碑。",
+     "source": "史实溯源 · 卒于江都\n巴慰祖一生致力于篆刻，成为清代篆刻史上的重要人物。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》\nDEMO evt_1793_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1793,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江都\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n印从书出：清代篆刻家巴慰祖的艺术人生\n给高中生讲 10 分钟清代篆刻家巴慰祖\n00:00　第一幕：盐商子弟，歙县启蒙\n01:47　第二幕：游学江淮，定居江都\n03:58　第三幕：交游名士，艺名渐起\n05:53　第四幕：游历南北，进献印作\n07:46　第五幕：归乡修谱，病逝江都\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=72658）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《民国歙县志》、《道光徽州府志》、汪中《巴慰祖传》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "巴慰祖的篆刻风格有什么特点？",
+  "巴慰祖和汪中是什么关系？",
+  "巴慰祖为什么去北京？",
+  "巴慰祖的代表作有哪些？"
+ ],
+ "answers": {
+  "H4-s06-01": {
+   "question": "巴慰祖小时候是怎么接触到篆刻的？",
+   "shown": "AI 助教\n返回讲稿\n巴慰祖小时候是怎么接触到篆刻的？\n巴慰祖篆刻宗法秦汉，旁及宋元，风格工稳秀逸，刀法细腻，布局严谨，是徽派篆刻的代表人物。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1775 年\n辑《四香堂摹印》\n1775 年 · 江都\n江苏扬州　｜\n辑成《四香堂摹印》，收录自刻印作，声名渐起。\n1770 定居江都\n1778 与汪中定交\n1790 刻《百寿图》印\n1791 病中编印谱\n1793 卒于江都"
+  },
+  "H4-s06-02": {
+   "question": "汪中是如何评价巴慰祖的篆刻艺术的？",
+   "shown": "AI 助教\n返回讲稿\n汪中是如何评价巴慰祖的篆刻艺术的？\n巴慰祖篆刻宗法秦汉，旁及宋元，风格工稳秀逸，刀法细腻，布局严谨，是徽派篆刻的代表人物。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1775 年\n辑《四香堂摹印》\n1775 年 · 江都\n江苏扬州　｜\n辑成《四香堂摹印》，收录自刻印作，声名渐起。\n1770 定居江都\n1778 与汪中定交\n1790 刻《百寿图》印\n1791 病中编印谱\n1793 卒于江都"
+  },
+  "H4-s06-03": {
+   "question": "巴慰祖为什么会把多年刻的印章整理成册编成《四香堂摹印》？",
+   "shown": "AI 助教\n返回讲稿\n巴慰祖为什么会把多年刻的印章整理成册编成《四香堂摹印》？\n清代徽派篆刻代表人物，出身盐商世家，精于金石考据，篆刻宗法秦汉，旁及宋元，风格工稳秀逸。亦善书画，富收藏，与汪中、程锦澂等交游。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n巴慰祖\n1744 — 1793\n字予藉，号晋堂、隽堂 · 安徽歙县人 · 篆刻家、书画家、收藏家\n清代徽派篆刻代表人物，出身盐商世家，精于金石考据，篆刻宗法秦汉，旁及宋元，风格工稳秀逸。亦善书画，富收藏，与汪中、程锦澂等交游。"
+  },
+  "H4-s06-04": {
+   "question": "巴慰祖在扬州结识了哪些文人？",
+   "shown": "AI 助教\n返回讲稿\n巴慰祖在扬州结识了哪些文人？\n清代徽派篆刻代表人物，出身盐商世家，精于金石考据，篆刻宗法秦汉，旁及宋元，风格工稳秀逸。亦善书画，富收藏，与汪中、程锦澂等交游。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n巴慰祖\n1744 — 1793\n字予藉，号晋堂、隽堂 · 安徽歙县人 · 篆刻家、书画家、收藏家\n清代徽派篆刻代表人物，出身盐商世家，精于金石考据，篆刻宗法秦汉，旁及宋元，风格工稳秀逸。亦善书画，富收藏，与汪中、程锦澂等交游。"
+  },
+  "H4-s06-05": {
+   "question": "他为什么决定将毕生篆刻心得融入印谱？",
+   "shown": "AI 助教\n返回讲稿\n他为什么决定将毕生篆刻心得融入印谱？\n巴慰祖篆刻宗法秦汉，旁及宋元，风格工稳秀逸，刀法细腻，布局严谨，是徽派篆刻的代表人物。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1775 年\n辑《四香堂摹印》\n1775 年 · 江都\n江苏扬州　｜\n辑成《四香堂摹印》，收录自刻印作，声名渐起。\n1770 定居江都\n1778 与汪中定交\n1790 刻《百寿图》印\n1791 病中编印谱\n1793 卒于江都"
+  },
+  "H4-s06-06": {
+   "question": "他游历杭州和南京后，篆刻技艺有什么新的提高？",
+   "shown": "AI 助教\n返回讲稿\n他游历杭州和南京后，篆刻技艺有什么新的提高？\n巴慰祖篆刻宗法秦汉，旁及宋元，风格工稳秀逸，刀法细腻，布局严谨，是徽派篆刻的代表人物。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1775 年\n辑《四香堂摹印》\n1775 年 · 江都\n江苏扬州　｜\n辑成《四香堂摹印》，收录自刻印作，声名渐起。\n1770 定居江都\n1778 与汪中定交\n1790 刻《百寿图》印\n1791 病中编印谱\n1793 卒于江都"
+  },
+  "H4-s06-07": {
+   "question": "他1790年进献《百寿图》印给乾隆帝，得到怎样的回应？",
+   "shown": "AI 助教\n返回讲稿\n他1790年进献《百寿图》印给乾隆帝，得到怎样的回应？\n为乾隆帝八十寿辰刻《百寿图》印，进献朝廷，名动一时。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1790 年\n约 100 km\n刻《百寿图》印\n1790 年 · 江都\n江苏扬州　｜\n为乾隆帝八十寿辰刻《百寿图》印，进献朝廷，名动一时。\n1770 定居江都\n1775 辑《四香堂摹印》\n1778 与汪中定交\n1791 病中编印谱\n1793 卒于江都"
+  },
+  "H4-s06-08": {
+   "question": "他晚年回到歙县后，主要做了什么？",
+   "shown": "AI 助教\n返回讲稿\n他晚年回到歙县后，主要做了什么？\n返回歙县，参与修纂《巴氏族谱》，整理家藏。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1786 年\n4 人\n归歙修谱\n1786 年 · 歙县\n返回歙县，参与修纂《巴氏族谱》，整理家藏。\n1744 出生"
+  },
+  "H4-s06-09": {
+   "question": "巴慰祖在江都经营盐业的过程中，他的商业活动是如何具体影响他的篆刻创作的？",
+   "shown": "AI 助教\n返回讲稿\n巴慰祖在江都经营盐业的过程中，他的商业活动是如何具体影响他的篆刻创作的？\n巴慰祖篆刻宗法秦汉，旁及宋元，风格工稳秀逸，刀法细腻，布局严谨，是徽派篆刻的代表人物。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1775 年\n北京\n约 200 km\n辑《四香堂摹印》\n1775 年 · 江都\n江苏扬州　｜\n辑成《四香堂摹印》，收录自刻印作，声名渐起。\n1770 定居江都\n1778 与汪中定交\n1790 刻《百寿图》印\n1791 病中编印谱\n1793 卒于江都"
+  },
+  "H4-s06-10": {
+   "question": "清代的文人雅集在扬州和南京是如何具体组织和进行的？巴慰祖具体参加了哪些活动？",
+   "shown": "AI 助教\n返回讲稿\n清代的文人雅集在扬州和南京是如何具体组织和进行的？巴慰祖具体参加了哪些活动？\n清代徽派篆刻代表人物，出身盐商世家，精于金石考据，篆刻宗法秦汉，旁及宋元，风格工稳秀逸。亦善书画，富收藏，与汪中、程锦澂等交游。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n巴慰祖\n1744 — 1793\n字予藉，号晋堂、隽堂 · 安徽歙县人 · 篆刻家、书画家、收藏家\n清代徽派篆刻代表人物，出身盐商世家，精于金石考据，篆刻宗法秦汉，旁及宋元，风格工稳秀逸。亦善书画，富收藏，与汪中、程锦澂等交游。"
+  },
+  "H4-s06-11": {
+   "question": "巴慰祖去世后，他的印谱《四香堂摹印》是如何在艺术界传播和影响后世篆刻家的？",
+   "shown": "AI 助教\n返回讲稿\n巴慰祖去世后，他的印谱《四香堂摹印》是如何在艺术界传播和影响后世篆刻家的？\n巴慰祖篆刻宗法秦汉，旁及宋元，风格工稳秀逸，刀法细腻，布局严谨，是徽派篆刻的代表人物。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1775 年\n辑《四香堂摹印》\n1775 年 · 江都\n江苏扬州　｜\n辑成《四香堂摹印》，收录自刻印作，声名渐起。\n1770 定居江都\n1778 与汪中定交\n1790 刻《百寿图》印\n1791 病中编印谱\n1793 卒于江都"
+  },
+  "H4-s06-12": {
+   "question": "古罗马帝国的灭亡原因是什么？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n巴慰祖\n1744 — 1793\n字予藉，号晋堂、隽堂 · 安徽歙县人 · 篆刻家、书画家、收藏家\n清代徽派篆刻代表人物，出身盐商世家，精于金石考据，篆刻宗法秦汉，旁及宋元，风格工稳秀逸。亦善书画，富收藏，与汪中、程锦澂等交游。"
+  },
+  "H4-s06-13": {
+   "question": "古埃及人是如何制作金字塔的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n巴慰祖\n1744 — 1793\n字予藉，号晋堂、隽堂 · 安徽歙县人 · 篆刻家、书画家、收藏家\n清代徽派篆刻代表人物，出身盐商世家，精于金石考据，篆刻宗法秦汉，旁及宋元，风格工稳秀逸。亦善书画，富收藏，与汪中、程锦澂等交游。"
+  },
+  "H4-s06-14": {
+   "question": "巴慰祖的篆刻风格有什么特点？",
+   "shown": "AI 助教\n返回讲稿\n巴慰祖篆刻宗法秦汉，旁及宋元，风格工稳秀逸，刀法细腻，布局严谨，是徽派篆刻的代表人物。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n巴慰祖的篆刻风格有什么特点？\n1775 年\n辑《四香堂摹印》\n1775 年 · 江都\n江苏扬州　｜\n辑成《四香堂摹印》，收录自刻印作，声名渐起。\n1770 定居江都\n1778 与汪中定交\n1790 刻《百寿图》印\n1791 病中编印谱\n1793 卒于江都"
+  },
+  "H4-s06-15": {
+   "question": "巴慰祖和汪中是什么关系？",
+   "shown": "AI 助教\n返回讲稿\n巴慰祖和汪中是什么关系？\n汪中是清代著名学者，与巴慰祖交厚，曾为其撰写传记，称赞其篆刻“精妙绝伦”。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1778 年\n与汪中定交\n1778 年 · 江都\n江苏扬州　｜\n与学者汪中结交，汪中为其作传，称其篆刻“精妙绝伦”。\n1770 定居江都\n1775 辑《四香堂摹印》\n1790 刻《百寿图》印\n1791 病中编印谱\n1793 卒于江都"
+  },
+  "H4-s06-16": {
+   "question": "巴慰祖为什么去北京？",
+   "shown": "AI 助教\n返回讲稿\n巴慰祖为什么去北京？\n巴慰祖曾赴北京参加科举考试，但未中第，不过借此机会结识了京中名流，扩大了艺术影响。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1785 年\n赴京应试\n1785 年 · 北京\n北京　｜\n赴北京参加科举，未第，但结识京中名流。"
+  },
+  "H4-s06-17": {
+   "question": "巴慰祖的代表作有哪些？",
+   "shown": "AI 助教\n返回讲稿\n巴慰祖的代表作有哪些？\n巴慰祖辑有《四香堂摹印》，并刻有《百寿图》印进献乾隆帝，是其代表作。\n课堂提问 · 离线模拟\n巴慰祖的篆刻风格有什么特点？巴慰祖和汪中是什么关系？巴慰祖为什么去北京？巴慰祖的代表作有哪些？\n1790 年\n刻《百寿图》印\n1790 年 · 江都\n江苏扬州　｜\n为乾隆帝八十寿辰刻《百寿图》印，进献朝廷，名动一时。\n1770 定居江都\n1775 辑《四香堂摹印》\n1778 与汪中定交\n1791 病中编印谱\n1793 卒于江都"
+  }
+ },
+ "header": "印从书出：清代篆刻家巴慰祖的艺术人生 1744 — 1793"
+}

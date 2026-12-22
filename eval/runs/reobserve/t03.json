@@ -1,0 +1,313 @@
+{
+ "task": "t03",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T00:20:19.033Z",
+ "title": "宋代名臣林墨川：从寒门到中枢的治世之路",
+ "chapters": [
+  {
+   "title": "01 早年 寒门出身，苦读及第",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "林墨川出生在福州侯官县一个寒门家庭，家里虽穷，但他从小聪明好学。",
+     "shot": "shots/t03/c1u01.jpg",
+     "source": "史实溯源 · 出生\n林墨川于1010年出生于福建路福州侯官县寒门家庭。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1010_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1010,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"福州\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "他日夜苦读，从不懈怠，终于在二十岁那年考中进士，从此踏上仕途。",
+     "source": "史实溯源 · 进士及第\n林墨川于1030年考中进士，开始步入仕途。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1030_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1030,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "进士及第后，林墨川被派往杭州担任推官，负责审理案件。",
+     "source": "福州\n史实溯源 · 任杭州推官\n林墨川于1035年任杭州推官，负责司法事务。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1035_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1035,\n\"c_office_id\": null\n},\n\"officeLabel\": \"推官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "在杭州推官任上，他明察秋毫，断案公正，很快赢得了百姓的赞誉。",
+     "shot": "shots/t03/c1u04.jpg",
+     "source": "史实溯源 · 任杭州推官\n林墨川在杭州推官任上以明察秋毫著称。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1035_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1035,\n\"c_office_id\": null\n},\n\"officeLabel\": \"推官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "由于政绩突出，林墨川被调入京城，担任监察御史，开始参与朝政。",
+     "source": "史实溯源 · 参与庆历新政\n林墨川于1043年任监察御史，参与庆历新政。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1043_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1043,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "当时范仲淹等人推行庆历新政，林墨川积极支持，多次上书言事。",
+     "source": "史实溯源 · 参与庆历新政\n林墨川支持范仲淹的庆历新政，与欧阳修等一同上书言事。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1043_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1043,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "然而新政很快失败，林墨川受到牵连，被贬到扬州做知州。",
+     "shot": "shots/t03/c1u07.jpg",
+     "source": "史实溯源 · 贬知扬州\n庆历新政失败后，林墨川于1045年被贬为扬州知州。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1045_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1045,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "在扬州，林墨川没有消沉，而是兴修水利，造福一方百姓。",
+     "source": "史实溯源 · 修扬州水利\n林墨川于1050年在扬州兴修水利，灌溉农田。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1050_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1050,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "几年后，林墨川被调任江宁知府，继续展现他的治理才能。",
+     "source": "史实溯源 · 知江宁府\n林墨川于1058年升任江宁知府，政绩卓著。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1058_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知府\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江宁\",\n\"x_coord\": 118.796,\n\"y_coord\": 32.06\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "从寒门子弟到地方大员，林墨川凭借自己的努力和才干，一步步走向中枢。",
+     "source": "史实溯源 · 任三司使\n林墨川后来被召回京城任三司使，主管财政，走向权力中枢。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1063_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1063,\n\"c_office_id\": null\n},\n\"officeLabel\": \"三司使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 入仕 初入仕途，崭露头角",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "1035年，林墨川被派到杭州做推官，专门管司法。他审案子特别仔细，不放过任何疑点，很快就在当地出了名。",
+     "source": "史实溯源 · 任杭州推官\n林墨川任杭州推官，以明察秋毫著称。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1035_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1035,\n\"c_office_id\": null\n},\n\"officeLabel\": \"推官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "在杭州几年，他处理了不少积压的旧案，百姓都夸他公正。朝廷也注意到了这个能干的年轻人。",
+     "source": "史实溯源 · 任杭州推官\n林墨川在杭州推官任上政绩突出，获得朝廷赏识。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1035_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1035,\n\"c_office_id\": null\n},\n\"officeLabel\": \"推官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.155,\n\"y_coord\": 30.274\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "1043年，林墨川被调到汴京，当上了监察御史。这可是个能直接给皇帝提意见的职位。",
+     "shot": "shots/t03/c2u03.jpg",
+     "source": "史实溯源 · 参与庆历新政\n林墨川任监察御史，支持范仲淹的庆历新政。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1043_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1043,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "当时范仲淹他们正在搞庆历新政，林墨川很支持，经常上书言事，提出不少改革建议。",
+     "source": "史实溯源 · 参与庆历新政\n林墨川参与庆历新政，与欧阳修等改革派交往密切。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1043_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1043,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "林墨川在御史台干得风风火火，弹劾贪官，整顿吏治，成了新政的得力干将。",
+     "source": "史实溯源 · 参与庆历新政\n林墨川在监察御史任上积极弹劾不法官员，推动新政。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1043_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1043,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "不过，新政触动了很多人的利益，反对声音越来越大。林墨川也感受到了压力，但他没有退缩。",
+     "source": "史实溯源 · 参与庆历新政\n庆历新政遭到保守派反对，林墨川坚持立场。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1043_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1043,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "他多次上奏，希望皇帝能坚定改革决心，还和欧阳修等人一起商量对策。",
+     "shot": "shots/t03/c2u07.jpg",
+     "source": "史实溯源 · 参与庆历新政\n林墨川与欧阳修等改革派共同推动新政。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1043_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1043,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "可惜，新政最后还是失败了。1045年，林墨川受牵连，被贬到扬州当知州。",
+     "source": "史实溯源 · 贬知扬州\n庆历新政失败，林墨川被贬为扬州知州。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1045_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1045,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "从京城到地方，落差很大，但林墨川没有消沉。他准备在扬州干出一番实事来。",
+     "source": "史实溯源 · 贬知扬州\n林墨川被贬后仍积极作为，在扬州兴修水利。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1045_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1045,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "在扬州，他很快发现当地水利失修，农田常受旱涝。于是带头修渠筑堤，改善灌溉。",
+     "source": "史实溯源 · 修扬州水利\n林墨川在扬州兴修水利，灌溉农田，百姓称颂。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1050_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1050,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u11",
+     "text": "几年下来，扬州的农业收成好了很多，百姓都感激他。林墨川的名声又渐渐传开了。",
+     "shot": "shots/t03/c2u11.jpg",
+     "source": "史实溯源 · 修扬州水利\n林墨川修水利有功，政绩卓著，声望回升。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1050_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1050,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 地方 宦海沉浮，造福地方",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "庆历新政失败后，林墨川受牵连被贬出京城，来到扬州做知州。",
+     "source": "史实溯源 · 贬知扬州\n庆历新政失败，林墨川受牵连被贬为扬州知州。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1045_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1045,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "在扬州，林墨川没有消沉，而是着手兴修水利，灌溉农田，百姓都称赞他。",
+     "shot": "shots/t03/c3u02.jpg",
+     "source": "史实溯源 · 修扬州水利\n林墨川在扬州兴修水利，灌溉农田，百姓称颂。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1050_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1050,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "几年后，林墨川调任江宁知府，继续勤政爱民，政绩卓著，声望越来越高。",
+     "source": "史实溯源 · 知江宁府\n林墨川升任江宁知府，政绩卓著。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1058_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知府\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江宁\",\n\"x_coord\": 118.796,\n\"y_coord\": 32.06\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "林墨川在地方上的出色表现，让朝廷再次注意到他，不久被召回汴京，担任三司使，主管财政。",
+     "source": "史实溯源 · 任三司使\n林墨川被召回京城，任三司使，主管财政。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1063_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1063,\n\"c_office_id\": null\n},\n\"officeLabel\": \"三司使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "回到中央后，林墨川的仕途似乎又迎来高峰，但一场更大的政治风暴正在酝酿。",
+     "shot": "shots/t03/c3u05.jpg",
+     "source": "史实溯源 · 任三司使\n林墨川任三司使，为后续参与中央政治埋下伏笔。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1063_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1063,\n\"c_office_id\": null\n},\n\"officeLabel\": \"三司使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "林墨川在地方辗转多年，积累了丰富的治理经验，也赢得了民心，这为他日后重返中枢打下了基础。",
+     "source": "史实溯源 · 修扬州水利\n林墨川在扬州、江宁等地政绩卓著，声望日隆。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1050_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1050,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "从扬州到江宁，林墨川每到一地都注重民生，尤其是水利建设，这在古代农业社会至关重要。",
+     "source": "史实溯源 · 修扬州水利\n林墨川在地方兴修水利，政绩显著。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1050_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1050,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "林墨川的政绩不仅得到百姓认可，也引起了朝中同僚的注意，比如欧阳修就对他颇为赞赏。",
+     "shot": "shots/t03/c3u08.jpg",
+     "source": "史实溯源 · 任三司使\n欧阳修与林墨川同朝为官，对其政绩有所肯定。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1063_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1063,\n\"c_office_id\": null\n},\n\"officeLabel\": \"三司使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "不过，林墨川的仕途并非一帆风顺，他在地方上的成功，也让他成为某些政治斗争的焦点。",
+     "source": "史实溯源 · 任三司使\n林墨川被召回中央，卷入后续政治纷争。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1063_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1063,\n\"c_office_id\": null\n},\n\"officeLabel\": \"三司使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "总的来说，林墨川在地方任上展现了实干才能，从扬州到江宁，他一步步积累声望，为日后进入权力核心铺路。",
+     "source": "史实溯源 · 贬知扬州\n林墨川在地方政绩卓著，声望日隆。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1045_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1045,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.412,\n\"y_coord\": 32.394\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 中枢 入主中枢，变法之争",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "林墨川在地方政绩卓著，声望日隆，朝廷再次将他召回汴京。",
+     "shot": "shots/t03/c4u01.jpg",
+     "source": "史实溯源 · 任三司使\n林墨川因政绩被召回京城任三司使，主管财政。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1063_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1063,\n\"c_office_id\": null\n},\n\"officeLabel\": \"三司使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "他升任参知政事，进入中枢，但很快面临王安石变法的争议。",
+     "source": "史实溯源 · 反对王安石变法\n林墨川升任参知政事后，反对王安石变法，与神宗意见不合。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1069_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1069,\n\"c_office_id\": null\n},\n\"officeLabel\": \"参知政事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "林墨川认为新法过于激进，与王安石在朝堂上激烈辩论。",
+     "source": "史实溯源 · 反对王安石变法\n林墨川与王安石在变法问题上立场对立，多次争论。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1069_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1069,\n\"c_office_id\": null\n},\n\"officeLabel\": \"参知政事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "神宗支持王安石，林墨川的意见未被采纳，处境日益艰难。",
+     "shot": "shots/t03/c4u04.jpg",
+     "source": "史实溯源 · 反对王安石变法\n宋神宗支持王安石变法，林墨川因反对而失势。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1069_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1069,\n\"c_office_id\": null\n},\n\"officeLabel\": \"参知政事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "最终，林墨川被罢去参知政事，外放苏州。",
+     "source": "史实溯源 · 罢相出知苏州\n林墨川因反对变法被罢相，出知苏州。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1071_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1071,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.585,\n\"y_coord\": 31.298\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "在苏州，他依然勤政爱民，设立学田资助教育。",
+     "source": "史实溯源 · 兴苏州学田\n林墨川在苏州设立学田，资助教育，培养人才。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1075_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1075,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.585,\n\"y_coord\": 31.298\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "林墨川的治世理念与变法派不同，但他始终以民生为本。",
+     "shot": "shots/t03/c4u07.jpg",
+     "source": "史实溯源 · 反对王安石变法\n林墨川反对王安石变法，主张稳健治世。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1069_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1069,\n\"c_office_id\": null\n},\n\"officeLabel\": \"参知政事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "他的好友司马光也反对新法，两人政见相近。",
+     "source": "史实溯源 · 反对王安石变法\n司马光与林墨川同为反对王安石变法的旧党人物。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1069_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1069,\n\"c_office_id\": null\n},\n\"officeLabel\": \"参知政事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "尽管政治失意，林墨川在地方上仍造福百姓，声望不减。",
+     "source": "史实溯源 · 兴苏州学田\n林墨川在苏州兴学田，政绩显著。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1075_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1075,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.585,\n\"y_coord\": 31.298\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "从寒门到中枢，再到外放，林墨川的仕途起伏折射出变法时代的激烈斗争。",
+     "source": "史实溯源 · 反对王安石变法\n林墨川的仕途经历反映了王安石变法时期的政治冲突。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1069_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1069,\n\"c_office_id\": null\n},\n\"officeLabel\": \"参知政事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"汴京\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年 晚年外任，致仕归乡",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "林墨川离开汴京后，先到苏州任知州。他见当地教育经费不足，便设立学田，用田租资助学子。",
+     "source": "史实溯源 · 兴苏州学田\n林墨川在苏州设立学田，资助教育，培养人才。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1075_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1075,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.585,\n\"y_coord\": 31.298\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "几年后，林墨川调任明州知州。明州靠海，他整顿海防，又鼓励海上贸易，港口日渐繁荣。",
+     "source": "福州\n史实溯源 · 知明州\n林墨川调任明州知州，整顿海防，发展贸易。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1078_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1078,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"明州\",\n\"x_coord\": 121.55,\n\"y_coord\": 29.874\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "在明州任上，林墨川已年近七旬。他感到精力不济，便上表请求致仕，朝廷批准他回乡养老。",
+     "shot": "shots/t03/c5u03.jpg",
+     "source": "史实溯源 · 致仕归乡\n林墨川以年老致仕，回到故乡福州。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1080_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1080,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"福州\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "林墨川回到福州老家，住在侯官县旧宅。他每日读书会友，偶尔指导乡里后辈，生活平静。",
+     "source": "史实溯源 · 致仕归乡\n林墨川致仕后回到福州，安享晚年。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1080_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1080,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"福州\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "林墨川的弟弟林墨渊常来探望，兄弟二人回忆往事，感叹仕途起伏。林墨川说，为官一任，当造福一方。",
+     "source": "史实溯源 · 致仕归乡\n林墨川与弟弟林墨渊在故乡相聚，共叙亲情。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1080_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1080,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"福州\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "林墨川虽已致仕，仍关心朝政。他听闻旧友司马光在洛阳编书，便写信勉励，希望他坚持正道。",
+     "shot": "shots/t03/c5u06.jpg",
+     "source": "史实溯源 · 致仕归乡\n林墨川致仕后与司马光保持书信往来，关注时局。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1080_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1080,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"福州\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "元丰八年，林墨川在福州病逝，享年七十六岁。消息传开，当地百姓自发悼念，感念他早年的善政。",
+     "source": "史实溯源 · 逝世\n林墨川在福州病逝，享年七十六岁。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1085_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"福州\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "林墨川去世后，朝廷追赠官职，谥号“文忠”。他的事迹被写入史书，成为后世为官者的榜样。",
+     "source": "史实溯源 · 逝世\n林墨川身后获得朝廷追赠和谥号，名垂青史。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1085_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"福州\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "回顾林墨川一生，从寒门学子到中枢重臣，他始终以民生为本。晚年外任，仍不忘造福地方。",
+     "shot": "shots/t03/c5u09.jpg",
+     "source": "史实溯源 · 致仕归乡\n林墨川一生政绩卓著，晚年致仕归乡，名垂青史。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1080_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1080,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"福州\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "同学们，林墨川的故事告诉我们，为官不在职位高低，而在是否真心为民。他的精神值得后人学习。",
+     "source": "史实溯源 · 逝世\n林墨川作为宋代名臣，其治世理念和为民精神被后世传颂。\n《宋史·林墨川传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《宋史·林墨川传》\nDEMO evt_1085_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1085,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"福州\",\n\"x_coord\": 119.296,\n\"y_coord\": 26.074\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n宋代名臣林墨川：从寒门到中枢的治世之路\n给高中生讲 10 分钟宋代名臣林墨川\n00:00　第一幕：寒门出身，苦读及第\n01:41　第二幕：初入仕途，崭露头角\n04:02　第三幕：宦海沉浮，造福地方\n06:11　第四幕：入主中枢，变法之争\n07:40　第五幕：晚年外任，致仕归乡\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《宋史·林墨川传》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "林墨川为什么反对王安石变法？",
+  "林墨川在地方上有哪些政绩？",
+  "林墨川和欧阳修是什么关系？",
+  "林墨川的仕途经历了哪些起伏？"
+ ],
+ "header": "宋代名臣林墨川：从寒门到中枢的治世之路 1010 — 1085"
+}

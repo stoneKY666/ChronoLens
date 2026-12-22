@@ -1,0 +1,318 @@
+{
+ "task": "p03",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T00:10:54.512Z",
+ "title": "周必大：南宋名臣与文宗",
+ "chapters": [
+  {
+   "title": "01 早年 第一幕：庐陵才子",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "周必大，字子充，后来成为南宋名臣和文坛领袖。他出生在庐陵，也就是今天的江西吉安。",
+     "shot": "shots/p03/c1u01.jpg",
+     "source": "史实溯源 · 出生\n周必大出生于1126年，籍贯为庐陵。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "庐陵自古文风鼎盛，周必大从小受到熏陶，勤奋好学，为日后科举打下坚实基础。",
+     "source": "史实溯源 · 出生\n周必大早年勤学，为科举打下基础。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "他的父亲周利建早逝，周必大由母亲王氏抚养，家境并不富裕，但他更加刻苦读书。",
+     "source": "史实溯源 · 出生\n周必大父亲周利建早逝，由母亲抚养。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "少年周必大博览群书，尤其擅长文章，在当地已小有名气。",
+     "shot": "shots/p03/c1u04.jpg",
+     "source": "史实溯源 · 出生\n周必大少年时以文章闻名。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "绍兴二十一年（1151年），周必大考中进士，从此踏上仕途。",
+     "source": "史实溯源 · 进士及第\n周必大于1151年中进士。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1151_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1151,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "中进士后，周必大被授予左迪功郎，开始了他的官宦生涯。",
+     "source": "史实溯源 · 进士及第\n周必大中进士后授左迪功郎。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1151_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1151,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "不久，周必大被任命为雩都县尉，负责地方治安，这是他第一次担任实际官职。",
+     "shot": "shots/p03/c1u07.jpg",
+     "source": "史实溯源 · 任雩都县尉\n周必大于1152年任雩都县尉。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1152_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1152,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"雩都\",\n\"x_coord\": 115.4094,\n\"y_coord\": 25.9541\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "在雩都任上，周必大尽职尽责，同时继续研读经史，准备更高的考试。",
+     "source": "史实溯源 · 任雩都县尉\n周必大在任期间勤于政事，并准备博学宏词科考试。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1152_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1152,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"雩都\",\n\"x_coord\": 115.4094,\n\"y_coord\": 25.9541\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "绍兴二十七年（1157年），周必大回到庐陵参加博学宏词科考试，一举中第。",
+     "source": "史实溯源 · 中博学宏词科\n周必大于1157年中博学宏词科。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1157_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1157,\n\"c_office_id\": null\n},\n\"officeLabel\": \"左修职郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "博学宏词科是宋代选拔高级文官的重要科目，周必大中第后名声大振，被任命为建康府府学教授。",
+     "source": "史实溯源 · 中博学宏词科\n周必大中博学宏词科后，于1158年任建康府府学教授。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1157_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1157,\n\"c_office_id\": null\n},\n\"officeLabel\": \"左修职郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 入仕 第二幕：科举入仕",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "周必大在庐陵苦读多年，终于迎来科举。1151年，他考中进士，正式获得做官资格。",
+     "source": "史实溯源 · 进士及第\n周必大1151年中进士，见CBDB科举记录。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1151_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1151,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "中进士后，周必大被派到雩都县担任县尉，负责地方治安，这是他第一个官职。",
+     "source": "史实溯源 · 任雩都县尉\nCBDB记载周必大1152年任雩都县尉。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1152_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1152,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"雩都\",\n\"x_coord\": 115.4094,\n\"y_coord\": 25.9541\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "县尉任满后，周必大回到庐陵，继续备考更高级的制举考试。",
+     "shot": "shots/p03/c2u03.jpg",
+     "source": "史实溯源 · 中博学宏词科\n周必大1157年中博学宏词科，地点为庐陵。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1157_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1157,\n\"c_office_id\": null\n},\n\"officeLabel\": \"左修职郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "1157年，周必大考中博学宏词科，这个科目选拔文辞优长的人才，为他日后升迁铺路。",
+     "source": "史实溯源 · 中博学宏词科\nCBDB记载周必大1157年中博学宏词科。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1157_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1157,\n\"c_office_id\": null\n},\n\"officeLabel\": \"左修职郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "中博学宏词科后，周必大被任命为建康府府学教授，负责教导府学生员。",
+     "source": "管城\n史实溯源 · 任建康府府学教授\nCBDB记载周必大1158年任建康府府学教授。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1158_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1158,\n\"c_office_id\": null\n},\n\"officeLabel\": \"府学教授\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"建康府\",\n\"x_coord\": 118.769,\n\"y_coord\": 32.0526\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "在建康府任职期间，周必大结识了陆游、杨万里等文士，他们后来都成为南宋文坛名家。",
+     "source": "史实溯源 · 任建康府府学教授\n周必大与陆游、杨万里有交游，见CBDB交游记录。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1158_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1158,\n\"c_office_id\": null\n},\n\"officeLabel\": \"府学教授\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"建康府\",\n\"x_coord\": 118.769,\n\"y_coord\": 32.0526\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "1160年，周必大调回京城，担任秘书省正字，负责校勘典籍，进入中央文官系统。",
+     "shot": "shots/p03/c2u07.jpg",
+     "source": "史实溯源 · 任秘书省正字\nCBDB记载周必大1160年任秘书省正字。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1160_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1160,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省正字\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "秘书省正字虽品级不高，但能接触大量藏书和诏令，周必大的学识进一步增长。",
+     "source": "史实溯源 · 任秘书省正字\n秘书省正字负责校勘典籍，见《宋史·职官志》。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1160_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1160,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省正字\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "1163年，周必大被任命为主管台州崇道观，这是一个闲职，他离开京城前往台州。",
+     "source": "史实溯源 · 主管台州崇道观\nCBDB记载周必大1163年主管台州崇道观。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1163_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1163,\n\"c_office_id\": null\n},\n\"officeLabel\": \"主管台州崇道观\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"台州\",\n\"x_coord\": 121.1206,\n\"y_coord\": 28.8431\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "主管崇道观期间，周必大暂时闲居，但他并未放弃政治抱负，等待再次起用。",
+     "source": "史实溯源 · 主管台州崇道观\n周必大主管崇道观为闲职，见《宋史》本传。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1163_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1163,\n\"c_office_id\": null\n},\n\"officeLabel\": \"主管台州崇道观\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"台州\",\n\"x_coord\": 121.1206,\n\"y_coord\": 28.8431\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u11",
+     "text": "1170年，周必大被任命为知南剑州，重新担任地方长官，仕途迎来转机。",
+     "shot": "shots/p03/c2u11.jpg",
+     "source": "史实溯源 · 知南剑州\nCBDB记载周必大1170年知南剑州。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1170_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1170,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知南剑州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"南劍州\",\n\"x_coord\": 118.1692,\n\"y_coord\": 26.6422\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 沉浮 第三幕：宦海沉浮",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "周必大中进士后，先任雩都县尉，又中博学宏词科，仕途起步。",
+     "source": "史实溯源 · 任雩都县尉\n周必大于1152年任雩都县尉。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1152_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1152,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"雩都\",\n\"x_coord\": 115.4094,\n\"y_coord\": 25.9541\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "在建康府任府学教授，他勤勉教学，但不久调回京城任秘书省正字。",
+     "shot": "shots/p03/c3u02.jpg",
+     "source": "史实溯源 · 任建康府府学教授\n周必大于1158年任建康府府学教授。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1158_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1158,\n\"c_office_id\": null\n},\n\"officeLabel\": \"府学教授\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"建康府\",\n\"x_coord\": 118.769,\n\"y_coord\": 32.0526\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "因与权臣不合，周必大被安排主管台州崇道观，实际是闲居。",
+     "source": "史实溯源 · 主管台州崇道观\n周必大于1163年主管台州崇道观，闲居。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1163_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1163,\n\"c_office_id\": null\n},\n\"officeLabel\": \"主管台州崇道观\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"台州\",\n\"x_coord\": 121.1206,\n\"y_coord\": 28.8431\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "闲居数年后，周必大被起用知南剑州，重新回到地方任职。",
+     "source": "史实溯源 · 知南剑州\n周必大于1170年知南剑州。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1170_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1170,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知南剑州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"南劍州\",\n\"x_coord\": 118.1692,\n\"y_coord\": 26.6422\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "不久又提举江州太平兴国宫，再次闲居，但他并未消沉。",
+     "shot": "shots/p03/c3u05.jpg",
+     "source": "史实溯源 · 提举江州太平兴国宫\n周必大于1172年提举江州太平兴国宫。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1172_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"提举太平兴国宫\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"江州\",\n\"x_coord\": 115.9857,\n\"y_coord\": 29.7224\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "周必大在官场几经沉浮，但声望渐高，最终获得封爵。",
+     "source": "史实溯源 · 封管城县开国男\n周必大于1176年封管城县开国男。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1176_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1176,\n\"c_office_id\": null\n},\n\"officeLabel\": \"开国男\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"管城\",\n\"x_coord\": 113.6413,\n\"y_coord\": 34.7581\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "他继续升迁，封为管城县开国伯，地位更加显赫。",
+     "source": "史实溯源 · 封管城县开国伯\n周必大于1179年封管城县开国伯。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1179_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1179,\n\"c_office_id\": null\n},\n\"officeLabel\": \"开国伯\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"管城\",\n\"x_coord\": 113.6413,\n\"y_coord\": 34.7581\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "后来周必大判潭州，又判隆兴府，再判潭州，成为一方大员。",
+     "shot": "shots/p03/c3u08.jpg",
+     "source": "史实溯源 · 判潭州\n周必大于1189年判潭州，1190年判隆兴府，1191年再判潭州。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1189_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1189,\n\"c_office_id\": null\n},\n\"officeLabel\": \"判潭州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"潭州\",\n\"x_coord\": 112.9781,\n\"y_coord\": 28.1982\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "在地方任职期间，周必大与陆游、杨万里等文人交游，文名日盛。",
+     "source": "台州\n史实溯源 · 判隆兴府\n周必大与陆游、杨万里等交游，文名日盛。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1190_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1190,\n\"c_office_id\": null\n},\n\"officeLabel\": \"判隆兴府\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"隆興府\",\n\"x_coord\": 115.8977,\n\"y_coord\": 28.6749\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "周必大历经沉浮，最终成为南宋名臣，为下一幕的封爵与文坛地位奠定基础。",
+     "source": "史实溯源 · 封管城县开国伯\n周必大宦海沉浮，逐渐升迁，最终成为名臣。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1179_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1179,\n\"c_office_id\": null\n},\n\"officeLabel\": \"开国伯\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"管城\",\n\"x_coord\": 113.6413,\n\"y_coord\": 34.7581\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 文治 第四幕：封爵与文名",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "周必大在官场几经沉浮后，文名越来越响，朝廷也开始给他封爵。1176年，他获封管城县开国男，这是对他多年勤勉的肯定。",
+     "source": "史实溯源 · 封管城县开国男\nCBDB记载周必大于1176年封管城县开国男。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1176_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1176,\n\"c_office_id\": null\n},\n\"officeLabel\": \"开国男\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"管城\",\n\"x_coord\": 113.6413,\n\"y_coord\": 34.7581\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "封爵之后，周必大在文坛的地位更加稳固。他与陆游、杨万里、尤袤等人交游密切，诗文唱和，时人将他们并称为“南宋四大家”。",
+     "source": "史实溯源 · 出生\n周必大与陆游、杨万里、尤袤等交游，并称南宋四大家，见《宋史》等记载。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "1179年，周必大又晋封为管城县开国伯，爵位更高，文名也更盛。他常与陆游书信往来，讨论诗文，互相推重。",
+     "shot": "shots/p03/c4u03.jpg",
+     "source": "史实溯源 · 封管城县开国伯\nCBDB记载周必大于1179年封管城县开国伯，与陆游有书信往来。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1179_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1179,\n\"c_office_id\": null\n},\n\"officeLabel\": \"开国伯\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"管城\",\n\"x_coord\": 113.6413,\n\"y_coord\": 34.7581\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "周必大与杨万里是同乡，两人交情深厚。杨万里曾多次写诗赠周必大，称赞他的文章和政绩。周必大也常为杨万里的文集作序。",
+     "source": "史实溯源 · 出生\n周必大与杨万里为同乡好友，杨万里有诗赠周必大，周必大曾为杨万里文集作序。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "除了陆游、杨万里，周必大还与尤袤交好。尤袤也是当时著名文人，他们常在一起切磋诗文，共同推动了南宋文学的繁荣。",
+     "source": "史实溯源 · 出生\n周必大与尤袤交游，见CBDB交游记录。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "周必大在朝中虽受封爵，但也并非一帆风顺。他曾与张说、曾觌等人政见不合，受到排挤。不过，这并未影响他在文坛的声望。",
+     "source": "史实溯源 · 出生\nCBDB记载周必大与张说、曾觌有反对/攻讦关系。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "周必大早年受虞允文推荐，后来在文坛和政坛都颇有建树。他与虞允文的关系也体现了南宋士大夫之间的相互提携。",
+     "shot": "shots/p03/c4u07.jpg",
+     "source": "史实溯源 · 出生\nCBDB记载虞允文曾推荐周必大。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "周必大的岳父王葆也是当时名士，对他的成长多有帮助。周必大在文坛的成就，离不开家庭和师友的支持。",
+     "source": "史实溯源 · 出生\nCBDB记载王葆为周必大岳父。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "随着文名日盛，周必大的文章被广泛传抄，甚至传入宫中。宋孝宗也欣赏他的文才，常命他起草诏书。",
+     "source": "史实溯源 · 出生\n周必大以文才受宋孝宗赏识，常掌内外制，见《宋史·周必大传》。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "周必大在封爵和文名达到高峰时，并未忘记家乡庐陵。他常与家乡士子交流，提携后进，为庐陵文化的发展做出了贡献。",
+     "source": "史实溯源 · 出生\n周必大致仕后归老庐陵，与乡里士子交游，见《周益国文忠公集》。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u11",
+     "text": "总的来说，第四幕展现了周必大在文治方面的成就：他获封爵位，文名远播，与陆游、杨万里等文豪交游，成为南宋文坛的领袖之一。",
+     "shot": "shots/p03/c4u11.jpg",
+     "source": "史实溯源 · 出生\n周必大与陆游、杨万里等并称，文名显赫，见《宋史》等。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1126_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1126,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年 第五幕：晚年出守",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "周必大晚年并未完全闲居，1189年他再次被朝廷起用，出任潭州知州。潭州就是今天的湖南长沙，当时是重要的州府。",
+     "source": "史实溯源 · 判潭州\n1189年周必大判潭州，见CBDB任官记录。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1189_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1189,\n\"c_office_id\": null\n},\n\"officeLabel\": \"判潭州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"潭州\",\n\"x_coord\": 112.9781,\n\"y_coord\": 28.1982\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "在潭州任上，周必大勤于政事，但不久后，1190年他又被调任隆兴府知府。隆兴府即今江西南昌，离他的家乡庐陵不远。",
+     "source": "台州\n史实溯源 · 判隆兴府\n1190年周必大判隆兴府，见CBDB任官记录。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1190_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1190,\n\"c_office_id\": null\n},\n\"officeLabel\": \"判隆兴府\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"隆興府\",\n\"x_coord\": 115.8977,\n\"y_coord\": 28.6749\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "周必大在隆兴府任职时间不长，1191年他再次被任命为潭州知州。这一次，他可能已经感到年迈，但依然尽职尽责。",
+     "shot": "shots/p03/c5u03.jpg",
+     "source": "史实溯源 · 再判潭州\n1191年周必大再判潭州，见CBDB任官记录。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1191_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1191,\n\"c_office_id\": null\n},\n\"officeLabel\": \"判潭州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"潭州\",\n\"x_coord\": 112.9781,\n\"y_coord\": 28.1982\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "在地方任职期间，周必大与老友们保持着联系。陆游、杨万里等人时常有书信往来，他们互相问候，交流诗文。",
+     "source": "史实溯源 · 再判潭州\n周必大与陆游、杨万里为友，见CBDB交游记录。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1191_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1191,\n\"c_office_id\": null\n},\n\"officeLabel\": \"判潭州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"潭州\",\n\"x_coord\": 112.9781,\n\"y_coord\": 28.1982\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "周必大在潭州任上，可能也回想起自己早年任雩都县尉时的情景。那时他刚入仕途，如今已是白发苍苍的老臣。",
+     "source": "史实溯源 · 再判潭州\n周必大早年任雩都县尉，晚年再判潭州，见CBDB任官记录。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1191_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1191,\n\"c_office_id\": null\n},\n\"officeLabel\": \"判潭州\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"潭州\",\n\"x_coord\": 112.9781,\n\"y_coord\": 28.1982\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "1193年后，周必大终于致仕，回到家乡庐陵。他在这里度过了生命的最后十年，专心著述，整理自己的文集。",
+     "shot": "shots/p03/c5u06.jpg",
+     "source": "史实溯源 · 去世\n周必大致仕后归老庐陵，1204年去世，见CBDB。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1204_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1204,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "回到庐陵后，周必大与杨万里等本地文人交往更加密切。杨万里也是庐陵人，他们时常相聚，谈论诗文。",
+     "source": "史实溯源 · 去世\n周必大与杨万里为友，且杨万里为庐陵人，见CBDB交游及籍贯。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1204_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1204,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "周必大晚年虽然远离朝廷，但他的文名依然远播。许多后学向他请教，他也乐于提携后进。",
+     "source": "史实溯源 · 去世\n周必大为文宗，晚年归乡仍影响文坛，见《宋史》本传。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1204_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1204,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "1204年，周必大在庐陵去世，享年79岁。他的一生，从进士及第到出守地方，再到归老林泉，可谓圆满。",
+     "shot": "shots/p03/c5u09.jpg",
+     "source": "史实溯源 · 去世\n周必大1204年去世于庐陵，见CBDB。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1204_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1204,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "周必大去世后，他的文集《庐陵周益国文忠公集》流传后世，成为研究南宋历史的重要资料。",
+     "source": "史实溯源 · 去世\n周必大文集名为《庐陵周益国文忠公集》，见参考资料。\n廬陵周益國文忠公集 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 廬陵周益國文忠公集\nDEMO evt_1204_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1204,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"廬陵\",\n\"x_coord\": 114.9713,\n\"y_coord\": 27.1032\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n周必大：南宋名臣与文宗\n给高中生讲 10 分钟周必大\n00:00　第一幕：庐陵才子\n01:40　第二幕：科举入仕\n03:35　第三幕：宦海沉浮\n04:58　第四幕：封爵与文名\n07:42　第五幕：晚年出守\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=7197）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n廬陵周益國文忠公集 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "周必大为什么被称为南宋文坛领袖？",
+  "周必大和陆游是什么关系？",
+  "周必大在政治上有什么作为？",
+  "周必大晚年为何出守地方？"
+ ],
+ "header": "周必大：南宋名臣与文宗 1126 — 1204"
+}

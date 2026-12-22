@@ -1,0 +1,318 @@
+{
+ "task": "p11",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T00:15:42.611Z",
+ "title": "纪昀：从才子到总纂官",
+ "chapters": [
+  {
+   "title": "01 早年 神童出世",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "1724年，纪昀出生在直隶献县，也就是今天的河北献县。这里是他人生故事的起点。",
+     "shot": "shots/p11/c1u01.jpg",
+     "source": "史实溯源 · 出生\n纪昀1724年出生于直隶献县。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1724_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1724,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"獻縣\",\n\"x_coord\": 116.1149,\n\"y_coord\": 38.1907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "纪昀的父亲纪容舒是朝廷官员，家里有读书传统。小纪昀从小耳濡目染，对书本特别亲近。",
+     "source": "史实溯源 · 出生\n纪昀父亲纪容舒为官，家庭有读书氛围。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1724_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1724,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"獻縣\",\n\"x_coord\": 116.1149,\n\"y_coord\": 38.1907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "据说纪昀小时候就聪明过人，反应快，记性好，邻里都夸他是神童。",
+     "source": "史实溯源 · 出生\n纪昀自幼聪颖，被誉为神童。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1724_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1724,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"獻縣\",\n\"x_coord\": 116.1149,\n\"y_coord\": 38.1907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "在献县老家，纪昀接受了启蒙教育，读经史、学诗文，打下了扎实的学问底子。",
+     "shot": "shots/p11/c1u04.jpg",
+     "source": "史实溯源 · 出生\n纪昀早年在家乡接受启蒙教育。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1724_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1724,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"獻縣\",\n\"x_coord\": 116.1149,\n\"y_coord\": 38.1907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "少年纪昀不仅读书用功，还喜欢和堂兄弟纪昭一起讨论问题，思维越来越敏捷。",
+     "source": "史实溯源 · 出生\n纪昀与堂兄弟纪昭有交往，共同学习。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1724_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1724,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"獻縣\",\n\"x_coord\": 116.1149,\n\"y_coord\": 38.1907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "纪昀的才华渐渐传开，连顺天府的学官都听说了献县有个了不起的少年。",
+     "source": "史实溯源 · 出生\n纪昀早年才名远播，引起关注。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1724_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1724,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"獻縣\",\n\"x_coord\": 116.1149,\n\"y_coord\": 38.1907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "1747年，纪昀到顺天府参加乡试，一举中了举人。这一年他23岁，正式踏上科举之路。",
+     "shot": "shots/p11/c1u07.jpg",
+     "source": "史实溯源 · 中举人\n1747年，纪昀在顺天府乡试中举。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1747_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1747,\n\"c_office_id\": null\n},\n\"officeLabel\": \"舉人\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "中举之后，纪昀没有停步，继续苦读，准备更高一级的会试和殿试。",
+     "source": "史实溯源 · 中举人\n纪昀中举后继续备考进士。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1747_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1747,\n\"c_office_id\": null\n},\n\"officeLabel\": \"舉人\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "1754年，纪昀在顺天府考中进士，被选为庶吉士，进入翰林院深造。",
+     "source": "史实溯源 · 中进士\n1754年，纪昀中进士，选庶吉士。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1754_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1754,\n\"c_office_id\": null\n},\n\"officeLabel\": \"進士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "从献县神童到顺天府进士，纪昀用三十年完成了从才子到官员的转变。",
+     "source": "史实溯源 · 中进士\n纪昀早年经历概括：从神童到进士。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1754_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1754,\n\"c_office_id\": null\n},\n\"officeLabel\": \"進士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 入仕 科举之路",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "纪昀自幼聪颖，但科举之路并非一帆风顺。他先在家乡献县苦读，准备乡试。",
+     "source": "史实溯源 · 出生\n纪昀出生于直隶献县，自幼聪颖，被誉为神童。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1724_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1724,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"獻縣\",\n\"x_coord\": 116.1149,\n\"y_coord\": 38.1907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "1747年，纪昀到顺天府参加乡试，一举中举，从此有了做官的资格。",
+     "source": "史实溯源 · 中举人\n纪昀于1747年参加顺天乡试，中举人。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1747_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1747,\n\"c_office_id\": null\n},\n\"officeLabel\": \"舉人\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "中举后，纪昀继续苦读，准备会试和殿试。1754年，他考中进士，被选为庶吉士，进入翰林院。",
+     "shot": "shots/p11/c2u03.jpg",
+     "source": "史实溯源 · 中进士\n纪昀于1754年考中进士，选庶吉士。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1754_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1754,\n\"c_office_id\": null\n},\n\"officeLabel\": \"進士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "纪昀的才华很快得到认可。1757年，他被任命为左春坊左庶子，成为东宫属官。",
+     "source": "史实溯源 · 任左春坊左庶子\n纪昀于1757年任左春坊左庶子。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1757_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1757,\n\"c_office_id\": null\n},\n\"officeLabel\": \"左春坊左庶子\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "1759年，纪昀被派往山西担任乡试考官，这是他第一次主持地方科举。",
+     "source": "史实溯源 · 任山西乡试考官\n纪昀于1759年任山西乡试考官。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1759_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1759,\n\"c_office_id\": null\n},\n\"officeLabel\": \"鄉試考官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"山西省\",\n\"x_coord\": 112.5648,\n\"y_coord\": 37.8738\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "1762年，纪昀回到顺天府，担任乡试同考官，继续参与科举选拔。",
+     "source": "史实溯源 · 任顺天府同考官\n纪昀于1762年任顺天府乡试同考官。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1762_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1762,\n\"c_office_id\": null\n},\n\"officeLabel\": \"同考官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "纪昀在官场稳步升迁。1767年，他再次担任左庶子，地位更加稳固。",
+     "shot": "shots/p11/c2u07.jpg",
+     "source": "史实溯源 · 任左庶子\n纪昀于1767年任左庶子。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1767_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1767,\n\"c_office_id\": null\n},\n\"officeLabel\": \"左庶子\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "然而，仕途并非一帆风顺。1768年，纪昀因姻亲卢见曾的盐务案受到牵连，被革职。",
+     "source": "史实溯源 · 卢见曾案牵连\n纪昀因卢见曾盐务案牵连，于1768年被革职。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1768_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1768,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "革职后，纪昀被发配到遥远的新疆乌鲁木齐。这一去，就是两年多。",
+     "source": "新疆省\n史实溯源 · 谪戍乌鲁木齐\n纪昀于1769年被发配乌鲁木齐。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1769_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1769,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"新疆省\",\n\"x_coord\": 87.6041,\n\"y_coord\": 43.7907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "在新疆期间，纪昀并未消沉，他考察风土人情，为日后写作积累素材。",
+     "source": "史实溯源 · 谪戍乌鲁木齐\n纪昀在乌鲁木齐期间，了解当地风土人情，后写入《阅微草堂笔记》。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1769_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1769,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"新疆省\",\n\"x_coord\": 87.6041,\n\"y_coord\": 43.7907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u11",
+     "text": "1771年，纪昀遇赦返回京师，结束了流放生涯，等待新的任命。",
+     "shot": "shots/p11/c2u11.jpg",
+     "source": "史实溯源 · 赦还\n纪昀于1771年遇赦返回京师。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1771_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1771,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"新疆省\",\n\"x_coord\": 87.6041,\n\"y_coord\": 43.7907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 变故 宦海浮沉",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "纪昀在顺天府做官，日子本来挺安稳。可谁想到，一桩大案要把他卷进去。",
+     "source": "史实溯源 · 任左庶子\n纪昀于1767年任左庶子，在顺天府任职。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1767_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1767,\n\"c_office_id\": null\n},\n\"officeLabel\": \"左庶子\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "他的姻亲卢见曾，在扬州做盐运使，被人告发贪污盐务。朝廷要查办卢见曾。",
+     "shot": "shots/p11/c3u02.jpg",
+     "source": "史实溯源 · 卢见曾案牵连\n卢见曾任两淮盐运使，因盐务案被查。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1768_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1768,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "纪昀得知消息，私下给卢家通风报信，结果被乾隆帝发现。这下麻烦大了。",
+     "source": "史实溯源 · 卢见曾案牵连\n纪昀因泄密给卢见曾被牵连。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1768_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1768,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "乾隆帝大怒，把纪昀革职。纪昀从朝廷官员一下子成了罪人。",
+     "source": "史实溯源 · 卢见曾案牵连\n纪昀因卢见曾案被革职。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1768_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1768,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "第二年，纪昀被发配到新疆乌鲁木齐。从京城到边疆，路途遥远，他心里什么滋味？",
+     "shot": "shots/p11/c3u05.jpg",
+     "source": "史实溯源 · 谪戍乌鲁木齐\n1769年，纪昀被谪戍乌鲁木齐。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1769_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1769,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"新疆省\",\n\"x_coord\": 87.6041,\n\"y_coord\": 43.7907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "在乌鲁木齐，纪昀待了两年多。他见识了西域风光，也吃了不少苦。",
+     "source": "史实溯源 · 谪戍乌鲁木齐\n纪昀在乌鲁木齐戍边两年多。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1769_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1769,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"新疆省\",\n\"x_coord\": 87.6041,\n\"y_coord\": 43.7907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "不过，纪昀没有消沉。他写诗作文，记录当地风土人情，后来编成《乌鲁木齐杂诗》。",
+     "source": "史实溯源 · 谪戍乌鲁木齐\n纪昀在乌鲁木齐期间创作了《乌鲁木齐杂诗》。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1769_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1769,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"新疆省\",\n\"x_coord\": 87.6041,\n\"y_coord\": 43.7907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "1771年，朝廷大赦，纪昀终于可以回京了。他离开新疆，踏上归途。",
+     "shot": "shots/p11/c3u08.jpg",
+     "source": "史实溯源 · 赦还\n1771年，纪昀遇赦返回京师。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1771_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1771,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"新疆省\",\n\"x_coord\": 87.6041,\n\"y_coord\": 43.7907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "回到顺天府，纪昀等待重新起用。他没想到，更大的任务还在后头。",
+     "source": "獻縣\n順天府\n山西省\n史实溯源 · 赦还\n纪昀赦还后回到京师。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1771_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1771,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"新疆省\",\n\"x_coord\": 87.6041,\n\"y_coord\": 43.7907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "这场变故，让纪昀尝尽宦海沉浮。但也为他日后主持编纂《四库全书》积累了阅历。",
+     "source": "史实溯源 · 卢见曾案牵连\n纪昀经历贬谪后，于1773年被任命为《四库全书》总纂官。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1768_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1768,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 文化 四库总纂",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "纪昀在新疆待了两年多，终于等来赦免的旨意，可以回京师了。",
+     "source": "史实溯源 · 赦还\n纪昀于1771年遇赦返回京师。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1771_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1771,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"新疆省\",\n\"x_coord\": 87.6041,\n\"y_coord\": 43.7907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "回到京师后，纪昀没有马上被重用，但机会很快来了。",
+     "source": "獻縣\n順天府\n山西省\n史实溯源 · 赦还\n纪昀赦还后回到京师，等待重新任职。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1771_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1771,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"新疆省\",\n\"x_coord\": 87.6041,\n\"y_coord\": 43.7907\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "乾隆帝要编一部大书，就是《四库全书》，需要得力的人来主持。",
+     "shot": "shots/p11/c4u03.jpg",
+     "source": "史实溯源 · 任《四库全书》总纂官\n乾隆帝下令编纂《四库全书》，任命纪昀为总纂官。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1773_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1773,\n\"c_office_id\": null\n},\n\"officeLabel\": \"總纂官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "1773年，纪昀被任命为《四库全书》总纂官，这可是个重任。",
+     "source": "史实溯源 · 任《四库全书》总纂官\n纪昀于1773年被任命为《四库全书》总纂官。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1773_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1773,\n\"c_office_id\": null\n},\n\"officeLabel\": \"總纂官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "总纂官要统筹全局，纪昀的才学正好派上用场。",
+     "source": "史实溯源 · 任《四库全书》总纂官\n纪昀作为总纂官，负责《四库全书》的编纂工作。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1773_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1773,\n\"c_office_id\": null\n},\n\"officeLabel\": \"總纂官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "编书需要很多学者，纪昀的朋友们帮了大忙。",
+     "source": "史实溯源 · 任《四库全书》总纂官\n纪昀与钱大昕、王鸣盛、朱筠等学者交游，他们可能参与了《四库全书》的编纂。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1773_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1773,\n\"c_office_id\": null\n},\n\"officeLabel\": \"總纂官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "《四库全书》规模宏大，纪昀每天都要审阅大量书稿。",
+     "shot": "shots/p11/c4u07.jpg",
+     "source": "史实溯源 · 任《四库全书》总纂官\n纪昀作为总纂官，负责审阅和整理《四库全书》的书稿。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1773_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1773,\n\"c_office_id\": null\n},\n\"officeLabel\": \"總纂官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "纪昀还亲自撰写提要，为每本书做介绍和评价。",
+     "source": "史实溯源 · 任《四库全书》总纂官\n纪昀主持编纂《四库全书总目提要》，撰写大量提要。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1773_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1773,\n\"c_office_id\": null\n},\n\"officeLabel\": \"總纂官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "这项工作持续多年，纪昀投入了大量心血。",
+     "source": "史实溯源 · 任《四库全书》总纂官\n《四库全书》编纂历时多年，纪昀长期担任总纂官。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1773_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1773,\n\"c_office_id\": null\n},\n\"officeLabel\": \"總纂官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "在纪昀的主持下，《四库全书》逐渐成形，成为文化史上的壮举。",
+     "source": "史实溯源 · 任《四库全书》总纂官\n纪昀主持编纂的《四库全书》是中国历史上规模最大的丛书。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1773_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1773,\n\"c_office_id\": null\n},\n\"officeLabel\": \"總纂官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u11",
+     "text": "纪昀从流放地回来，靠编书重新站稳脚跟，人生迎来转折。",
+     "shot": "shots/p11/c4u11.jpg",
+     "source": "史实溯源 · 任《四库全书》总纂官\n纪昀因编纂《四库全书》而重新获得乾隆帝的信任和重用。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1773_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1773,\n\"c_office_id\": null\n},\n\"officeLabel\": \"總纂官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年 晚年余晖",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "纪昀晚年官运亨通，1784年他担任会试考官，为国家选拔人才。",
+     "source": "史实溯源 · 任会试考官\n1784年，纪昀任会试考官。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1784_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1784,\n\"c_office_id\": null\n},\n\"officeLabel\": \"會試考官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "第二年，纪昀升任左都御史，成为朝廷重臣。",
+     "source": "史实溯源 · 任左都御史\n1785年，纪昀升任左都御史。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1785_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"左都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "1791年，纪昀再次担任左都御史，可见皇帝对他的信任。",
+     "shot": "shots/p11/c5u03.jpg",
+     "source": "史实溯源 · 再任左都御史\n1791年，纪昀再次担任左都御史。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1791_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1791,\n\"c_office_id\": null\n},\n\"officeLabel\": \"左都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "1796年，纪昀又任会试考官，此时他已年过七旬。",
+     "source": "史实溯源 · 任会试考官\n1796年，纪昀任会试考官。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1784_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1784,\n\"c_office_id\": null\n},\n\"officeLabel\": \"會試考官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "1802年，纪昀最后一次担任会试考官，为朝廷选拔了众多人才。",
+     "source": "史实溯源 · 再任会试考官\n1802年，纪昀再次担任会试考官。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1802_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1802,\n\"c_office_id\": null\n},\n\"officeLabel\": \"會試考官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "纪昀晚年多次主持科举考试，门生遍布天下。",
+     "shot": "shots/p11/c5u06.jpg",
+     "source": "史实溯源 · 任会试考官\n纪昀在1784、1796、1802年多次担任会试考官。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1784_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1784,\n\"c_office_id\": null\n},\n\"officeLabel\": \"會試考官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "1805年，纪昀病逝于京师，享年八十二岁。",
+     "source": "史实溯源 · 逝世\n1805年，纪昀病逝于京师。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1805_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 1805,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "纪昀去世后，朝廷给予谥号“文达”，表彰他的文学成就。",
+     "source": "史实溯源 · 逝世\n纪昀去世后，谥号文达。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1805_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 1805,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "纪昀一生从才子到总纂官，晚年官居高位，多次典试，可谓功成名就。",
+     "shot": "shots/p11/c5u09.jpg",
+     "source": "史实溯源 · 任会试考官\n纪昀晚年官居高位，多次典试，直至逝世。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1784_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1784,\n\"c_office_id\": null\n},\n\"officeLabel\": \"會試考官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "同学们，纪昀的故事告诉我们，才华与机遇结合，才能成就一番事业。",
+     "source": "史实溯源 · 逝世\n纪昀一生经历丰富，最终成为一代文宗。\n人名權威資料（中央研究院歷史語言研究所） ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 人名權威資料（中央研究院歷史語言研究所）\nDEMO evt_1805_16\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -117\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -117,\n\"c_personid\": -1,\n\"c_firstyear\": 1805,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"順天府\",\n\"x_coord\": 116.368,\n\"y_coord\": 39.9314\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n纪昀：从才子到总纂官\n给高中生讲 10 分钟纪昀\n00:00　神童出世：献县的才子\n02:08　科举之路：从举人到进士\n04:27　宦海浮沉：卢见曾案与谪戍\n06:31　四库总纂：文化伟业\n08:18　晚年余晖：显达与逝世\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n人名權威資料（中央研究院歷史語言研究所） · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "纪昀为什么被发配到新疆？",
+  "《四库全书》是谁主持编纂的？",
+  "纪昀有哪些重要的朋友？",
+  "纪昀最后的官职是什么？"
+ ],
+ "header": "纪昀：从才子到总纂官 1724 — 1805"
+}

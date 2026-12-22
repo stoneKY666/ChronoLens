@@ -1,0 +1,323 @@
+{
+ "task": "t04",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T00:21:59.306Z",
+ "title": "宦官刘瑾的权宦之路与覆灭",
+ "chapters": [
+  {
+   "title": "01 早年 东宫旧侍",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "刘瑾是陕西兴平人，早年入宫做了宦官，后来被派去侍奉太子朱厚照。",
+     "shot": "shots/t04/c1u01.jpg",
+     "source": "史实溯源 · 入侍东宫\n刘瑾为陕西兴平人，入宫后侍奉太子朱厚照。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1505_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宦官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "他侍奉太子十分尽心，深得太子的信任和喜爱。",
+     "source": "史实溯源 · 入侍东宫\n刘瑾在东宫侍奉太子，深得宠信。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1505_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宦官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "刘瑾知道太子将来会当皇帝，所以格外用心，太子对他几乎是言听计从。",
+     "source": "史实溯源 · 入侍东宫\n刘瑾在东宫期间深得太子信任，为日后专权奠定基础。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1505_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宦官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "除了刘瑾，还有几个宦官也一起侍奉太子，但刘瑾最受宠。",
+     "source": "史实溯源 · 入侍东宫\n刘瑾与马永成、高凤等宦官同侍东宫，而刘瑾最得宠。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1505_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宦官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "刘瑾在太子身边，不仅照顾生活，还经常陪太子玩耍，太子对他越来越依赖。",
+     "shot": "shots/t04/c1u05.jpg",
+     "source": "史实溯源 · 入侍东宫\n刘瑾以俳优杂戏等博取太子欢心，太子对他日益依赖。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1505_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宦官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "1505年，明孝宗去世，太子朱厚照即位，就是明武宗。",
+     "source": "史实溯源 · 入侍东宫\n1505年明孝宗驾崩，太子朱厚照即位，是为明武宗。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1505_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宦官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "武宗即位后，刘瑾立刻被重用，被任命为司礼监掌印太监。",
+     "source": "史实溯源 · 掌司礼监\n武宗即位后，刘瑾被任命为司礼监掌印太监。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1506_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1506,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "司礼监是宦官机构中最有权力的部门，刘瑾从此开始掌握大权。",
+     "source": "史实溯源 · 掌司礼监\n司礼监掌印太监有“内相”之称，刘瑾由此开始专权。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1506_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1506,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "刘瑾掌权后，首先排挤了内阁大臣刘健和谢迁，让他们退休回家。",
+     "shot": "shots/t04/c1u09.jpg",
+     "source": "史实溯源 · 刘健谢迁致仕\n刘瑾迫使内阁首辅刘健、谢迁致仕，清除异己。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1506_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1506,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "刘瑾还把反对他的官员贬到南京去，朝廷里没人敢跟他作对。",
+     "source": "南京\n史实溯源 · 贬谪官员\n刘瑾将反对他的官员贬谪至南京等地。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1506_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1506,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u11",
+     "text": "就这样，刘瑾从东宫旧侍一步步走上了专权之路，他的覆灭也埋下了伏笔。",
+     "source": "北京\n史实溯源 · 掌司礼监\n刘瑾专权引起朝野不满，最终导致其覆灭。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1506_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1506,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 崛起 专权之始",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "1505年，明武宗朱厚照即位，刘瑾作为东宫旧人，很快被提升为司礼监掌印太监。这个职位让他能代皇帝批红，权力极大。",
+     "source": "史实溯源 · 掌司礼监\n武宗即位后，刘瑾掌司礼监，开始专权。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1506_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1506,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "刘瑾掌权后，首先对付内阁。1506年，他迫使内阁首辅刘健和谢迁致仕，清除了朝中主要反对力量。",
+     "source": "史实溯源 · 刘健谢迁致仕\n刘瑾迫使内阁首辅刘健、谢迁致仕，清除异己。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1506_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1506,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "为了进一步打击异己，刘瑾将反对他的官员贬谪到南京等地，让他们远离政治中心。",
+     "shot": "shots/t04/c2u03.jpg",
+     "source": "史实溯源 · 贬谪官员\n刘瑾将反对他的官员贬谪至南京等地。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1506_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1506,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "刘瑾还杖责上疏弹劾他的言官，用暴力压制舆论，朝中大臣多敢怒不敢言。",
+     "source": "北京\n史实溯源 · 杖责言官\n刘瑾杖责上疏弹劾他的言官。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1506_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1506,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "1507年，刘瑾设立内行厂，由自己直接指挥，加强特务统治，监视百官和百姓。",
+     "source": "史实溯源 · 设立内行厂\n刘瑾设立内行厂，加强特务统治。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1507_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1507,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "刘瑾利用厂卫镇压异己，许多朝臣遭到迫害，朝廷上下笼罩在恐怖气氛中。",
+     "source": "史实溯源 · 镇压异己\n刘瑾利用厂卫镇压异己，朝臣多遭迫害。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1507_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1507,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "刘瑾还矫诏令天下，假借皇帝名义发号施令，权势日盛，人称“立皇帝”。",
+     "shot": "shots/t04/c2u07.jpg",
+     "source": "史实溯源 · 矫诏令天下\n刘瑾矫诏令天下，权倾朝野。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1507_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1507,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "1508年，刘瑾推行清查天下钱粮，整顿财政，但手段严苛，地方官员苦不堪言。",
+     "source": "史实溯源 · 清查天下钱粮\n刘瑾推行清查钱粮，整顿财政，但手段严苛。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1508_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1508,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "同年，刘瑾推行盐法改革，试图增加财政收入，但触动了既得利益者，引发不满。",
+     "source": "史实溯源 · 改革盐法\n刘瑾推行盐法改革，增加财政收入。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1508_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1508,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "1509年，刘瑾的党羽焦芳入阁，帮助刘瑾控制内阁，进一步巩固了刘瑾的权力。",
+     "source": "史实溯源 · 焦芳入阁\n刘瑾党羽焦芳入阁，控制内阁。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1509_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1509,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u11",
+     "text": "刘瑾还整顿军屯，清查土地，试图增加军粮供应，但过程中也引发了许多矛盾。",
+     "shot": "shots/t04/c2u11.jpg",
+     "source": "史实溯源 · 整顿军屯\n刘瑾整顿军屯，清查土地。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1509_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1509,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 巅峰 权倾朝野",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "刘瑾掌权后，为了进一步控制朝野，在1507年设立了内行厂。这个机构比东厂、西厂更厉害，专门监视官员和百姓。",
+     "source": "史实溯源 · 设立内行厂\n1507年刘瑾设立内行厂，加强特务统治。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1507_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1507,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "内行厂一开，刘瑾的权势更大了。他利用厂卫到处抓人，反对他的官员都遭到迫害，朝中人人自危。",
+     "shot": "shots/t04/c3u02.jpg",
+     "source": "史实溯源 · 镇压异己\n刘瑾利用厂卫镇压异己，朝臣多遭迫害。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1507_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1507,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "刘瑾还常常假传圣旨，把自己的意思说成是皇帝的命令，天下大事几乎都由他一人说了算。",
+     "source": "史实溯源 · 矫诏令天下\n刘瑾矫诏令天下，权倾朝野。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1507_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1507,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "当时人们都说，北京城里有两位皇帝：一个是坐着的皇帝朱厚照，一个是站着的皇帝刘瑾。刘瑾的权势达到了顶峰。",
+     "source": "史实溯源 · 设立内行厂\n刘瑾权倾朝野，人称“立皇帝”。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1507_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1507,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "刘瑾不仅抓权，还推行了一些财政改革。1508年，他下令清查天下钱粮，想整顿财政，但手段非常严苛。",
+     "shot": "shots/t04/c3u05.jpg",
+     "source": "史实溯源 · 清查天下钱粮\n1508年刘瑾推行清查钱粮，整顿财政，但手段严苛。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1508_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1508,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "同年，刘瑾又改革盐法，想增加国家收入。这些措施虽然有一定效果，但也得罪了很多人。",
+     "source": "史实溯源 · 改革盐法\n1508年刘瑾推行盐法改革，增加财政收入。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1508_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1508,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "1509年，刘瑾整顿军屯，清查土地，进一步控制军队和财政。他的权力越来越大，党羽也越来越多。",
+     "source": "史实溯源 · 整顿军屯\n1509年刘瑾整顿军屯，清查土地。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1509_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1509,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "刘瑾还把自己的亲信焦芳安排进内阁，这样内阁也成了他的工具。焦芳入阁后，事事听刘瑾的。",
+     "shot": "shots/t04/c3u08.jpg",
+     "source": "史实溯源 · 焦芳入阁\n1509年刘瑾党羽焦芳入阁，控制内阁。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1509_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1509,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "内阁首辅李东阳虽然还在位，但也不敢得罪刘瑾，只能委曲求全。朝中大臣大多依附刘瑾，否则就遭打击。",
+     "source": "史实溯源 · 焦芳入阁\n刘瑾控制内阁，李东阳等大臣不敢对抗。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1509_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1509,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "刘瑾的权势如日中天，但他没想到，一场危机正在酝酿。远在宁夏的安化王朱寘鐇，正以讨伐刘瑾为名准备起兵。",
+     "source": "宁夏\n史实溯源 · 安化王叛乱\n1510年安化王以讨伐刘瑾为名起兵。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 转折 盛极而衰",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "刘瑾的专权让很多人不满，尤其是各地的藩王。安化王朱寘鐇在宁夏，觉得这是个机会。",
+     "source": "史实溯源 · 安化王叛乱\n安化王朱寘鐇在宁夏以讨伐刘瑾为名起兵。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "1510年，安化王正式起兵，他打出的旗号就是清除皇帝身边的奸臣刘瑾。",
+     "source": "史实溯源 · 安化王叛乱\n安化王以讨伐刘瑾为名起兵。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "消息传到北京，明武宗赶紧派兵平叛，领兵的是杨一清，监军是太监张永。",
+     "shot": "shots/t04/c4u03.jpg",
+     "source": "史实溯源 · 安化王叛乱\n明武宗派杨一清和张永平定安化王叛乱。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "杨一清和张永到了宁夏，很快就平定了叛乱，安化王被俘。",
+     "source": "宁夏\n史实溯源 · 安化王叛乱\n杨一清和张永平定安化王叛乱。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "叛乱虽然平定了，但刘瑾的危机才刚刚开始。杨一清和张永在宁夏密谋，要除掉刘瑾。",
+     "source": "史实溯源 · 杨一清张永定计\n杨一清与张永在平定叛乱后密谋除掉刘瑾。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "刘瑾在朝中树敌太多，连皇帝身边的太监张永都对他不满，这就给了杨一清机会。",
+     "source": "北京\n史实溯源 · 杨一清张永定计\n张永与刘瑾有矛盾，杨一清利用这一点说服张永。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "安化王起兵时，列举了刘瑾的种种罪状，这些罪状让刘瑾非常紧张。",
+     "shot": "shots/t04/c4u07.jpg",
+     "source": "史实溯源 · 安化王叛乱\n安化王起兵檄文中列举刘瑾罪状。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "刘瑾想压下这些消息，但纸包不住火，朝廷内外都在议论他的专权。",
+     "source": "北京\n史实溯源 · 安化王叛乱\n刘瑾试图隐瞒安化王叛乱的真实原因。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "杨一清和张永商量，回京后由张永向皇帝揭发刘瑾，杨一清在朝中策应。",
+     "source": "宁夏\n史实溯源 · 杨一清张永定计\n杨一清与张永定计，由张永弹劾刘瑾。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "刘瑾的权势看似稳固，但安化王的起兵已经动摇了皇帝对他的信任。",
+     "source": "北京\n史实溯源 · 安化王叛乱\n安化王叛乱使明武宗对刘瑾产生疑虑。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u11",
+     "text": "盛极而衰，刘瑾的末日就要到了。下一幕，杨一清和张永将联手扳倒他。",
+     "shot": "shots/t04/c4u11.jpg",
+     "source": "史实溯源 · 杨一清张永定计\n杨一清和张永的密谋为刘瑾覆灭埋下伏笔。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 结局 覆灭",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "安化王叛乱被平定后，杨一清与监军张永在宁夏相遇。杨一清看出张永与刘瑾有矛盾，便密劝张永趁回京献俘之机向武宗揭发刘瑾。",
+     "source": "史实溯源 · 杨一清张永定计\n杨一清与张永在宁夏密谋，利用张永与刘瑾的矛盾，定计除瑾。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "张永回京后，在武宗面前呈上安化王讨伐刘瑾的檄文，并当面弹劾刘瑾十七条大罪。武宗起初犹豫，张永叩头力谏，武宗终于下令逮捕刘瑾。",
+     "source": "北京\n史实溯源 · 刘瑾被逮下狱\n张永弹劾刘瑾，武宗下令逮捕刘瑾下狱。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "刘瑾被抄家时，搜出大量金银财宝、伪玺、玉带等违禁物品，甚至发现他常拿的扇子里藏有匕首。武宗大怒，下令将刘瑾凌迟处死。",
+     "shot": "shots/t04/c5u03.jpg",
+     "source": "史实溯源 · 凌迟处死\n刘瑾家产被抄，发现违禁物品，武宗下令凌迟处死。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "刘瑾被凌迟处死，行刑时许多受害者家属争相购买其肉以祭奠死者。这个权倾一时的宦官最终落得如此下场。",
+     "source": "史实溯源 · 凌迟处死\n刘瑾被凌迟处死，受害者家属争购其肉。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "刘瑾死后，其党羽焦芳等人被清算，内阁首辅李东阳曾与刘瑾周旋，此时也上疏自责。朝政虽有所好转，但武宗依旧宠信宦官，政治并未根本改善。",
+     "source": "史实溯源 · 刘瑾被逮下狱\n刘瑾死后，其党羽被清算，李东阳上疏自责。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "刘瑾专权期间，曾将反对他的官员贬谪至南京等地，如今这些官员陆续被召回。但武宗并未吸取教训，后来又有江彬等佞臣得宠。",
+     "shot": "shots/t04/c5u06.jpg",
+     "source": "史实溯源 · 贬谪官员\n刘瑾曾贬谪官员至南京，死后部分官员被召回。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1506_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1506,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "刘瑾出身陕西兴平，从一个侍奉太子的宦官到位极人臣，再到凌迟处死，其兴衰不过五年。他的覆灭是正德朝政治斗争的一个缩影。",
+     "source": "北京\n史实溯源 · 凌迟处死\n刘瑾籍贯兴平，从得宠到覆灭仅五年。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "刘瑾掌权时推行清查钱粮、整顿军屯等政策，虽有一定成效，但手段严苛，导致民怨沸腾。他的倒台也使得这些政策被废止。",
+     "source": "史实溯源 · 清查天下钱粮\n刘瑾推行清查钱粮和整顿军屯，但死后政策被废。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1508_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1508,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "刘瑾设立内行厂，利用厂卫镇压异己，朝臣多遭迫害。他死后，内行厂被撤销，但东厂、西厂依然存在，特务统治并未结束。",
+     "shot": "shots/t04/c5u09.jpg",
+     "source": "史实溯源 · 设立内行厂\n刘瑾设立内行厂镇压异己，死后内行厂被撤。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1507_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1507,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "回顾刘瑾的覆灭，杨一清与张永的合谋是关键。杨一清利用张永与刘瑾的矛盾，借张永之手除掉刘瑾，展现了政治斗争的复杂。",
+     "source": "宁夏\n史实溯源 · 杨一清张永定计\n杨一清与张永定计，利用矛盾除掉刘瑾。\n《明史·刘瑾传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·刘瑾传》\nDEMO evt_1510_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1510,\n\"c_office_id\": null\n},\n\"officeLabel\": \"司礼监掌印太监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"宁夏\",\n\"x_coord\": 106.2309,\n\"y_coord\": 38.4872\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n宦官刘瑾的权宦之路与覆灭\n给高中生讲 10 分钟刘瑾\n00:00　东宫旧侍：从兴平到北京\n01:33　专权之始：掌司礼监\n03:32　权倾朝野：立皇帝\n05:40　盛极而衰：安化王叛乱\n07:24　覆灭：凌迟处死\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=132918）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：劉瑾(id=132918)、劉瑾(id=1188)、劉瑾(id=437917)、劉瑾(id=99971)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《明史·刘瑾传》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "刘瑾为什么被称为“立皇帝”？",
+  "刘瑾是怎么被除掉的？",
+  "刘瑾有哪些改革措施？",
+  "安化王叛乱是怎么回事？"
+ ],
+ "header": "宦官刘瑾的权宦之路与覆灭 1505 — 1510"
+}

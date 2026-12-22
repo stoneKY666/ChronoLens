@@ -1,0 +1,2388 @@
+{
+  "meta": {
+    "title": "斯提里科：罗马最后的守护者",
+    "prompt": "给高中生讲 10 分钟斯提里科",
+    "audience": "高中生",
+    "subject": "罗马帝国晚期",
+    "version": "1.0",
+    "durationMs": 600000,
+    "years": [
+      359,
+      410
+    ],
+    "bounds": [
+      1.73,
+      28.8,
+      123.2,
+      46.46
+    ],
+    "terrain": "terrain.webp",
+    "portraitSheet": "portraits.svg",
+    "initialSegment": "seg_3_1",
+    "source": "《罗马帝国衰亡史》",
+    "sourceUrl": "https://zh.wikisource.org/",
+    "disclaimer": "CBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。",
+    "BIOG_MAIN": {
+      "c_personid": -1,
+      "c_name_chn": "弗拉维乌斯·斯提里科",
+      "c_birthyear": 359,
+      "c_deathyear": 408,
+      "c_name": "弗拉维乌斯·斯提里科"
+    },
+    "ALTNAME_DATA": {
+      "c_personid": -1,
+      "c_alt_name_chn": "无"
+    },
+    "BIOG_ADDR_DATA": {
+      "c_personid": -1,
+      "c_addr_id": -1
+    },
+    "nativePlace": "不详（一说生于日耳曼尼亚）",
+    "poems": [
+      {
+        "line": "斯提里科，罗马最后的伟人，他的陨落预示着帝国的黄昏。",
+        "title": "爱德华·吉本《罗马帝国衰亡史》"
+      },
+      {
+        "line": "他独自支撑着摇摇欲坠的世界，直到被自己守护的人所毁灭。",
+        "title": "克劳狄安《斯提里科赞》"
+      }
+    ],
+    "audio": "",
+    "scaleStops": [
+      [
+        359,
+        0.0
+      ],
+      [
+        383,
+        0.08035714285714284
+      ],
+      [
+        384,
+        0.16071428571428567
+      ],
+      [
+        394,
+        0.2410714285714285
+      ],
+      [
+        395,
+        0.32142857142857134
+      ],
+      [
+        397,
+        0.4017857142857142
+      ],
+      [
+        402,
+        0.48214285714285704
+      ],
+      [
+        403,
+        0.5624999999999999
+      ],
+      [
+        405,
+        0.6428571428571427
+      ],
+      [
+        406,
+        0.7232142857142855
+      ],
+      [
+        407,
+        0.8035714285714283
+      ],
+      [
+        408,
+        0.9196428571428568
+      ],
+      [
+        410,
+        1.0
+      ]
+    ],
+    "mapLabels": [],
+    "regions": [],
+    "compactTicks": [
+      359,
+      389,
+      397,
+      404,
+      407,
+      410
+    ],
+    "ticks": [
+      359,
+      384,
+      395,
+      399,
+      403,
+      406,
+      407,
+      410
+    ]
+  },
+  "visualEncodingGuide": {
+    "colors": {
+      "blue": "#0072B2",
+      "orange": "#D55E00",
+      "green": "#009E73",
+      "gray": "#7F8C8D"
+    },
+    "map": [
+      [
+        "ADDR_CODES.x_coord / y_coord",
+        "经纬度决定地点位置"
+      ],
+      [
+        "POSTING_DATA.c_posting_id",
+        "连接事件、地点与课程记录"
+      ],
+      [
+        "routes.type / eventId",
+        "推进为蓝色实线，回程为橙色虚线，早年为灰色点线"
+      ],
+      [
+        "时间与地理",
+        "地貌采用现代地形，路线与足迹为教学示意，非逐日行程。"
+      ]
+    ],
+    "timeline": [
+      [
+        "timelineEvents.year / order",
+        "横轴按年份排列事件"
+      ],
+      [
+        "MACRO_HISTORY.start / end",
+        "背景带按时间排列，表示阶段背景"
+      ],
+      [
+        "index ∈ [−5, +5]",
+        "纵轴为教学合成的生平顺遂指数"
+      ],
+      [
+        "color / shape",
+        "蓝圆为推进，橙菱为转折，绿方为治绩，灰圆为早年。拖选年份，双击清除。"
+      ]
+    ],
+    "network": [
+      [
+        "BIOG_MAIN.c_personid",
+        "头像为姓名首字示意，不是历史画像"
+      ],
+      [
+        "ASSOC_DATA",
+        "连线表示人物与主角的关联事件"
+      ],
+      [
+        "weight / activeYears",
+        "头像大小表示叙事权重，按活跃年份筛选。"
+      ]
+    ],
+    "inspector": [
+      [
+        "recordId",
+        "本地演示记录的关联键"
+      ],
+      [
+        "eventIds / personIds",
+        "点击地点、人物或事件查看说明与关联年份"
+      ],
+      [
+        "资料层级",
+        "模型生成的课程内容仅供教学演示，请对照史料核对。"
+      ]
+    ],
+    "acts": [
+      [
+        "narrationSegments.durationMs",
+        "逐句定位课程进度"
+      ],
+      [
+        "cameraAction / highlightEventIds",
+        "聚焦地图与生平事件"
+      ],
+      [
+        "highlightPersonIds / citation",
+        "点亮人物并提供课程记录"
+      ]
+    ]
+  },
+  "macroHistory": [
+    {
+      "start": 359,
+      "end": 383,
+      "name": "早年与崛起",
+      "description": "斯提里科从蛮族之子成长为狄奥多西麾下的将领。",
+      "color": "gray",
+      "abbr": "早年",
+      "compact": "起",
+      "id": "macro_0"
+    },
+    {
+      "start": 383,
+      "end": 395,
+      "name": "成为皇室成员与统帅",
+      "description": "与皇室联姻，并在冷河战役中立功，成为西罗马最高军事统帅。",
+      "color": "blue",
+      "abbr": "崛起",
+      "compact": "兴",
+      "id": "macro_1"
+    },
+    {
+      "start": 395,
+      "end": 405,
+      "name": "摄政与保卫意大利",
+      "description": "作为霍诺留的摄政，多次击败蛮族入侵，达到权力顶峰。",
+      "color": "green",
+      "abbr": "摄政",
+      "compact": "盛",
+      "id": "macro_2"
+    },
+    {
+      "start": 405,
+      "end": 408,
+      "name": "猜忌与阴谋",
+      "description": "莱茵河防线崩溃后，斯提里科备受指责，政敌趁机陷害。",
+      "color": "orange",
+      "abbr": "猜忌",
+      "compact": "疑",
+      "id": "macro_3"
+    },
+    {
+      "start": 408,
+      "end": 410,
+      "name": "陨落与余波",
+      "description": "斯提里科被处死，罗马失去屏障，最终陷落。",
+      "color": "gray",
+      "abbr": "陨落",
+      "compact": "衰",
+      "id": "macro_4"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_0",
+      "name": "君士坦丁堡",
+      "modern": "伊斯坦布尔",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -1,
+        "c_name_chn": "君士坦丁堡",
+        "x_coord": 28.9784,
+        "y_coord": 41.0082
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_1",
+      "name": "罗马",
+      "modern": "罗马",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -2,
+        "c_name_chn": "罗马",
+        "x_coord": 12.4964,
+        "y_coord": 41.9028
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_2",
+      "name": "米兰",
+      "modern": "米兰",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -3,
+        "c_name_chn": "米兰",
+        "x_coord": 9.19,
+        "y_coord": 45.4642
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_3",
+      "name": "拉文纳",
+      "modern": "拉文纳",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -4,
+        "c_name_chn": "拉文纳",
+        "x_coord": 12.1967,
+        "y_coord": 44.4184
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_4",
+      "name": "帖撒罗尼迦",
+      "modern": "塞萨洛尼基",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -5,
+        "c_name_chn": "帖撒罗尼迦",
+        "x_coord": 22.9444,
+        "y_coord": 40.6401
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_5",
+      "name": "菲耶索莱",
+      "modern": "菲耶索莱",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -6,
+        "c_name_chn": "菲耶索莱",
+        "x_coord": 11.2933,
+        "y_coord": 43.8069
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_6",
+      "name": "波伦提亚",
+      "modern": "波连萨",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -7,
+        "c_name_chn": "波伦提亚",
+        "x_coord": 2.9333,
+        "y_coord": 39.8833
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_7",
+      "name": "维罗纳",
+      "modern": "维罗纳",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -8,
+        "c_name_chn": "维罗纳",
+        "x_coord": 10.9916,
+        "y_coord": 45.4384
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_9",
+      "name": "亚得里亚堡",
+      "modern": "埃迪尔内",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -10,
+        "c_name_chn": "亚得里亚堡",
+        "x_coord": 26.5603,
+        "y_coord": 41.6772
+      },
+      "neutral": false,
+      "pulse": false
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "evt_359_0",
+      "year": 359,
+      "order": 0,
+      "name": "斯提里科出生",
+      "locationId": "loc_0",
+      "index": -3,
+      "color": "gray",
+      "office": "无",
+      "description": "斯提里科生于一个汪达尔-罗马混血家庭，具体出生地不详，可能在君士坦丁堡附近。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -101
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_firstyear": 359,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_383_1",
+      "year": 383,
+      "order": 1,
+      "name": "出使波斯",
+      "locationId": "loc_0",
+      "index": 1,
+      "color": "blue",
+      "office": "使节",
+      "description": "斯提里科作为使节前往波斯，成功谈判和平，崭露头角。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -102
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_firstyear": 383,
+          "c_office_id": null
+        },
+        "officeLabel": "使节"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_384_2",
+      "year": 384,
+      "order": 2,
+      "name": "与赛琳娜成婚",
+      "locationId": "loc_0",
+      "index": 2,
+      "color": "green",
+      "office": "无",
+      "description": "斯提里科与狄奥多西的养女赛琳娜结婚，成为皇室成员。",
+      "personIds": [
+        "person_4",
+        "person_1",
+        "person_6"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -103
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_firstyear": 384,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_394_3",
+      "year": 394,
+      "order": 3,
+      "name": "冷河战役",
+      "locationId": "loc_9",
+      "index": 4,
+      "color": "blue",
+      "office": "军事统帅",
+      "description": "斯提里科随狄奥多西在冷河战役中击败篡位者欧根尼乌斯，立下战功。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -104
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_addr_id": -10
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_firstyear": 394,
+          "c_office_id": null
+        },
+        "officeLabel": "军事统帅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_395_4",
+      "year": 395,
+      "order": 4,
+      "name": "受命摄政",
+      "locationId": "loc_2",
+      "index": 5,
+      "color": "blue",
+      "office": "摄政、军事统帅",
+      "description": "狄奥多西临终前托孤，斯提里科成为霍诺留的摄政和西罗马军队统帅。",
+      "personIds": [
+        "person_1",
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -105
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_firstyear": 395,
+          "c_office_id": null
+        },
+        "officeLabel": "摄政、军事统帅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_397_5",
+      "year": 397,
+      "order": 5,
+      "name": "击败阿拉里克于马其顿",
+      "locationId": "loc_4",
+      "index": 4,
+      "color": "blue",
+      "office": "军事统帅",
+      "description": "斯提里科率军击败阿拉里克领导的西哥特人，迫使其撤退。",
+      "personIds": [
+        "person_3"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -106
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_addr_id": -5
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_firstyear": 397,
+          "c_office_id": null
+        },
+        "officeLabel": "军事统帅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_402_6",
+      "year": 402,
+      "order": 6,
+      "name": "波伦提亚战役",
+      "locationId": "loc_6",
+      "index": 4,
+      "color": "blue",
+      "office": "军事统帅",
+      "description": "斯提里科在波伦提亚击败阿拉里克，解除了对意大利的威胁。",
+      "personIds": [
+        "person_3"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -107
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_addr_id": -7
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_firstyear": 402,
+          "c_office_id": null
+        },
+        "officeLabel": "军事统帅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_403_7",
+      "year": 403,
+      "order": 7,
+      "name": "维罗纳战役",
+      "locationId": "loc_7",
+      "index": 4,
+      "color": "blue",
+      "office": "军事统帅",
+      "description": "斯提里科再次击败阿拉里克，迫使其退出意大利。",
+      "personIds": [
+        "person_3"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -108
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_addr_id": -8
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_firstyear": 403,
+          "c_office_id": null
+        },
+        "officeLabel": "军事统帅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_405_8",
+      "year": 405,
+      "order": 8,
+      "name": "击败拉达盖苏斯",
+      "locationId": "loc_5",
+      "index": 5,
+      "color": "blue",
+      "office": "军事统帅",
+      "description": "斯提里科在菲耶索莱全歼拉达盖苏斯率领的蛮族大军，保卫了意大利。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -109
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_addr_id": -6
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_firstyear": 405,
+          "c_office_id": null
+        },
+        "officeLabel": "军事统帅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_406_9",
+      "year": 406,
+      "order": 9,
+      "name": "莱茵河防线崩溃",
+      "locationId": "loc_2",
+      "index": -4,
+      "color": "orange",
+      "office": "军事统帅",
+      "description": "汪达尔人、苏维汇人等蛮族越过莱茵河，斯提里科被指责应对不力。",
+      "personIds": [
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -110
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_firstyear": 406,
+          "c_office_id": null
+        },
+        "officeLabel": "军事统帅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_407_10",
+      "year": 407,
+      "order": 10,
+      "name": "与阿拉里克结盟争议",
+      "locationId": "loc_1",
+      "index": -3,
+      "color": "orange",
+      "office": "军事统帅",
+      "description": "斯提里科计划联合阿拉里克对抗东罗马，被政敌指责为通敌。",
+      "personIds": [
+        "person_3",
+        "person_5"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -111
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_firstyear": 407,
+          "c_office_id": null
+        },
+        "officeLabel": "军事统帅"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_408_11",
+      "year": 408,
+      "order": 11,
+      "name": "斯提里科被处死",
+      "locationId": "loc_3",
+      "index": -5,
+      "color": "orange",
+      "office": "无",
+      "description": "霍诺留听信谗言，以叛国罪处死斯提里科，其子亦被杀。",
+      "personIds": [
+        "person_2",
+        "person_5"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -112
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_addr_id": -4
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_firstyear": 408,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_408_12",
+      "year": 408,
+      "order": 12,
+      "name": "赛琳娜被处死",
+      "locationId": "loc_1",
+      "index": -5,
+      "color": "orange",
+      "office": "无",
+      "description": "斯提里科死后，其妻赛琳娜也被处死。",
+      "personIds": [
+        "person_4",
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -113
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_firstyear": 408,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_410_13",
+      "year": 410,
+      "order": 13,
+      "name": "罗马陷落",
+      "locationId": "loc_1",
+      "index": -5,
+      "color": "orange",
+      "office": "无",
+      "description": "斯提里科死后两年，阿拉里克攻陷罗马，西罗马帝国加速衰落。",
+      "personIds": [
+        "person_3",
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -114
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_firstyear": 410,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "from": "loc_0",
+      "to": "loc_2",
+      "eventId": "evt_395_4",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r1",
+      "from": "loc_2",
+      "to": "loc_4",
+      "eventId": "evt_397_5",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r2",
+      "from": "loc_4",
+      "to": "loc_2",
+      "eventId": "evt_397_5",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r3",
+      "from": "loc_2",
+      "to": "loc_6",
+      "eventId": "evt_402_6",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r4",
+      "from": "loc_6",
+      "to": "loc_7",
+      "eventId": "evt_403_7",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r5",
+      "from": "loc_7",
+      "to": "loc_2",
+      "eventId": "evt_403_7",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r6",
+      "from": "loc_2",
+      "to": "loc_5",
+      "eventId": "evt_405_8",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r7",
+      "from": "loc_5",
+      "to": "loc_2",
+      "eventId": "evt_405_8",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r8",
+      "from": "loc_2",
+      "to": "loc_1",
+      "eventId": "evt_407_10",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r9",
+      "from": "loc_1",
+      "to": "loc_3",
+      "eventId": "evt_408_11",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r10",
+      "from": "loc_0",
+      "to": "loc_9",
+      "eventId": "evt_394_3",
+      "type": "early",
+      "bend": 0.1
+    }
+  ],
+  "socialNetwork": {
+    "nodes": [
+      {
+        "id": "person_hero",
+        "c_personid": -1,
+        "name": "弗拉维乌斯·斯提里科",
+        "role": "西罗马帝国军事统帅、执政官",
+        "weight": 10,
+        "color": "ink",
+        "activeYears": [
+          359,
+          408
+        ],
+        "sprite": 0,
+        "description": "汪达尔-罗马混血，狄奥多西大帝的养子和女婿，霍诺留的岳父与摄政。他多次击退蛮族入侵，却因宫廷阴谋被处死。",
+        "slot": 0
+      },
+      {
+        "id": "person_1",
+        "c_personid": -1,
+        "name": "狄奥多西一世",
+        "role": "罗马皇帝",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          347,
+          395
+        ],
+        "sprite": 1,
+        "description": "最后一位统一罗马帝国的皇帝，斯提里科的提拔者和岳父。",
+        "slot": 1
+      },
+      {
+        "id": "person_2",
+        "c_personid": -1,
+        "name": "霍诺留",
+        "role": "西罗马皇帝",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          384,
+          423
+        ],
+        "sprite": 2,
+        "description": "狄奥多西幼子，斯提里科辅佐的皇帝，后听信谗言处死斯提里科。",
+        "slot": 2
+      },
+      {
+        "id": "person_3",
+        "c_personid": -1,
+        "name": "阿拉里克",
+        "role": "西哥特国王",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          370,
+          410
+        ],
+        "sprite": 3,
+        "description": "西哥特人领袖，多次与斯提里科交战，后洗劫罗马。",
+        "slot": 3
+      },
+      {
+        "id": "person_4",
+        "c_personid": -1,
+        "name": "赛琳娜",
+        "role": "斯提里科之妻",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          365,
+          408
+        ],
+        "sprite": 4,
+        "description": "狄奥多西的养女，斯提里科的妻子，后被处死。",
+        "slot": 4
+      },
+      {
+        "id": "person_5",
+        "c_personid": -1,
+        "name": "奥林匹乌斯",
+        "role": "宫廷官员",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          370,
+          410
+        ],
+        "sprite": 5,
+        "description": "霍诺留的宠臣，策划推翻斯提里科的阴谋。",
+        "slot": 5
+      },
+      {
+        "id": "person_6",
+        "c_personid": -1,
+        "name": "克劳狄安",
+        "role": "诗人",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          370,
+          404
+        ],
+        "sprite": 6,
+        "description": "斯提里科的御用诗人，为其歌功颂德。",
+        "slot": 6
+      }
+    ],
+    "edges": [
+      {
+        "source": "person_hero",
+        "target": "person_1",
+        "type": "君主、岳父",
+        "activeYears": [
+          347,
+          395
+        ],
+        "eventIds": [
+          "evt_383_1",
+          "evt_384_2",
+          "evt_394_3",
+          "evt_395_4"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -2,
+            "c_assoc_year": 383,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_2",
+        "type": "君主、内弟",
+        "activeYears": [
+          384,
+          423
+        ],
+        "eventIds": [
+          "evt_395_4",
+          "evt_406_9",
+          "evt_408_11",
+          "evt_408_12",
+          "evt_410_13"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -3,
+            "c_assoc_year": 395,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_3",
+        "type": "对手",
+        "activeYears": [
+          370,
+          410
+        ],
+        "eventIds": [
+          "evt_397_5",
+          "evt_402_6",
+          "evt_403_7",
+          "evt_407_10",
+          "evt_410_13"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -4,
+            "c_assoc_year": 397,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_4",
+        "type": "妻子",
+        "activeYears": [
+          365,
+          408
+        ],
+        "eventIds": [
+          "evt_384_2",
+          "evt_408_12"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -5,
+            "c_assoc_year": 384,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_5",
+        "type": "政敌",
+        "activeYears": [
+          370,
+          410
+        ],
+        "eventIds": [
+          "evt_407_10",
+          "evt_408_11"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -6,
+            "c_assoc_year": 407,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_6",
+        "type": "门客、歌颂者",
+        "activeYears": [
+          370,
+          404
+        ],
+        "eventIds": [
+          "evt_384_2"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -7,
+            "c_assoc_year": 384,
+            "c_assoc_code": null
+          }
+        }
+      }
+    ]
+  },
+  "acts": [
+    {
+      "id": "act_1",
+      "title": "蛮族之子",
+      "category": "早年",
+      "fullTitle": "第一幕：蛮族之子",
+      "narrationSegments": [
+        {
+          "id": "seg_1_1",
+          "text": "斯提里科的父亲是汪达尔人，母亲是罗马人，这种混血身份在罗马社会并不常见。",
+          "durationMs": 12619,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_359_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_359_0",
+            "rawFact": "斯提里科生于359年，父亲是汪达尔人，母亲是罗马人，出生地不详，可能在君士坦丁堡附近。"
+          }
+        },
+        {
+          "id": "seg_1_2",
+          "text": "虽然出身蛮族，但斯提里科凭借出色的军事和外交才能，在帝国崭露头角。",
+          "durationMs": 11718,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_383_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_383_1",
+            "rawFact": "383年，斯提里科作为使节出使波斯，成功谈判和平，获得狄奥多西一世赏识。"
+          }
+        },
+        {
+          "id": "seg_1_3",
+          "text": "狄奥多西一世非常器重斯提里科，甚至把自己的养女赛琳娜许配给他。",
+          "durationMs": 11117,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_384_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_384_2",
+            "rawFact": "384年，斯提里科与狄奥多西一世的养女赛琳娜结婚，成为皇室成员。"
+          }
+        },
+        {
+          "id": "seg_1_4",
+          "text": "与皇室联姻后，斯提里科的地位迅速提升，成为帝国最有权势的将领之一。",
+          "durationMs": 11718,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_384_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_384_2",
+            "rawFact": "与赛琳娜的婚姻使斯提里科进入皇室核心圈，为其后来的政治军事生涯奠定基础。"
+          }
+        },
+        {
+          "id": "seg_1_5",
+          "text": "斯提里科不仅擅长打仗，还善于处理外交事务，这让他深得皇帝信任。",
+          "durationMs": 11117,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_383_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_383_1",
+            "rawFact": "出使波斯的成功展现了斯提里科的外交才能，狄奥多西一世因此更加信任他。"
+          }
+        },
+        {
+          "id": "seg_1_6",
+          "text": "在君士坦丁堡的宫廷中，斯提里科结识了许多重要人物，为日后摄政铺平了道路。",
+          "durationMs": 12619,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_384_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_384_2",
+            "rawFact": "斯提里科在君士坦丁堡与皇室联姻，并建立了广泛的人脉。"
+          }
+        },
+        {
+          "id": "seg_1_7",
+          "text": "狄奥多西一世对斯提里科的信任与日俱增，甚至让他参与帝国核心决策。",
+          "durationMs": 11417,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_383_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_383_1",
+            "rawFact": "斯提里科因出使波斯和军事才能受到狄奥多西一世重用，参与帝国事务。"
+          }
+        },
+        {
+          "id": "seg_1_8",
+          "text": "斯提里科的混血背景没有成为障碍，反而让他更了解蛮族，这在后来对抗蛮族时成了优势。",
+          "durationMs": 13821,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_359_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_359_0",
+            "rawFact": "斯提里科的汪达尔血统使他熟悉蛮族事务，后来在对抗西哥特人等蛮族时发挥了作用。"
+          }
+        },
+        {
+          "id": "seg_1_9",
+          "text": "赛琳娜不仅是斯提里科的妻子，也是他与皇室之间的重要纽带，巩固了他的地位。",
+          "durationMs": 12619,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_384_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_384_2",
+            "rawFact": "赛琳娜作为狄奥多西一世的养女，与斯提里科的婚姻加强了斯提里科与皇室的关系。"
+          }
+        },
+        {
+          "id": "seg_1_10",
+          "text": "从蛮族之子到皇室成员，斯提里科完成了身份的飞跃，但他真正的考验还在后面。",
+          "durationMs": 12619,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_359_0",
+            "evt_383_1",
+            "evt_384_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_359_0",
+            "rawFact": "斯提里科早年经历出身、出使和婚姻，为他后来的军事和政治生涯奠定了基础。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "title": "帝国干城",
+      "category": "崛起",
+      "fullTitle": "第二幕：帝国干城",
+      "narrationSegments": [
+        {
+          "id": "seg_2_1",
+          "text": "394年，斯提里科随狄奥多西一世在冷河战役中击败篡位者欧根尼乌斯，立下大功。",
+          "durationMs": 13220,
+          "cameraAction": {
+            "focusLocationId": "loc_9",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_394_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_394_3",
+            "rawFact": "394年冷河战役中斯提里科作为将领参战并获胜。"
+          }
+        },
+        {
+          "id": "seg_2_2",
+          "text": "狄奥多西一世临终前，将幼子霍诺留托付给斯提里科，任命他为摄政和西罗马军队统帅。",
+          "durationMs": 13520,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_395_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_395_4",
+            "rawFact": "395年狄奥多西一世在米兰去世，斯提里科成为霍诺留的摄政。"
+          }
+        },
+        {
+          "id": "seg_2_3",
+          "text": "斯提里科成为西罗马的实际掌权者，诗人克劳狄安写诗赞颂他的功绩。",
+          "durationMs": 11117,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_395_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_6"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_395_4",
+            "rawFact": "斯提里科摄政期间，诗人克劳狄安创作颂诗赞美他。"
+          }
+        },
+        {
+          "id": "seg_2_4",
+          "text": "西哥特人首领阿拉里克率军入侵希腊，斯提里科率军东征，在帖撒罗尼迦附近击败阿拉里克。",
+          "durationMs": 14121,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_397_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_397_5",
+            "rawFact": "397年斯提里科在马其顿击败阿拉里克。"
+          }
+        },
+        {
+          "id": "seg_2_5",
+          "text": "阿拉里克转而入侵意大利，斯提里科在波伦提亚与阿拉里克交战，取得胜利。",
+          "durationMs": 12018,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_402_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_402_6",
+            "rawFact": "402年波伦提亚战役中斯提里科击败阿拉里克。"
+          }
+        },
+        {
+          "id": "seg_2_6",
+          "text": "次年，斯提里科在维罗纳再次击败阿拉里克，迫使其退出意大利。",
+          "durationMs": 10516,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_403_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_403_7",
+            "rawFact": "403年维罗纳战役中斯提里科再次击败阿拉里克。"
+          }
+        },
+        {
+          "id": "seg_2_7",
+          "text": "斯提里科多次击败阿拉里克，成为西罗马的守护者，威望日隆。",
+          "durationMs": 10215,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_402_6",
+            "evt_403_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_402_6",
+            "rawFact": "斯提里科因多次击败阿拉里克而获得极高威望。"
+          }
+        },
+        {
+          "id": "seg_2_8",
+          "text": "405年，蛮族首领拉达盖苏斯率大军入侵意大利，斯提里科在菲耶索莱全歼敌军。",
+          "durationMs": 12919,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_405_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_405_8",
+            "rawFact": "405年斯提里科在菲耶索莱击败拉达盖苏斯。"
+          }
+        },
+        {
+          "id": "seg_2_9",
+          "text": "斯提里科的军事胜利巩固了西罗马的边防，但他与元老院的矛盾也在加深。",
+          "durationMs": 11718,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_405_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_405_8",
+            "rawFact": "斯提里科的权力增长引起罗马元老院部分成员的忌恨。"
+          }
+        },
+        {
+          "id": "seg_2_10",
+          "text": "斯提里科虽屡战屡胜，但政敌奥林匹乌斯等人开始密谋陷害他。",
+          "durationMs": 10215,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_395_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_395_4",
+            "rawFact": "奥林匹乌斯等政敌在拉文纳宫廷中策划反对斯提里科。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "title": "权力之巅",
+      "category": "鼎盛",
+      "fullTitle": "第三幕：权力之巅",
+      "narrationSegments": [
+        {
+          "id": "seg_3_1",
+          "text": "公元402年，阿拉里克率西哥特人再次入侵意大利，斯提里科在波伦提亚迎战。",
+          "durationMs": 12619,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_402_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_402_6",
+            "rawFact": "402年，斯提里科在波伦提亚战役中击败阿拉里克。"
+          }
+        },
+        {
+          "id": "seg_3_2",
+          "text": "波伦提亚一战，斯提里科大破敌军，阿拉里克仓皇撤退，意大利暂时转危为安。",
+          "durationMs": 12318,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_402_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_402_6",
+            "rawFact": "波伦提亚战役中斯提里科击败阿拉里克，迫使其撤退。"
+          }
+        },
+        {
+          "id": "seg_3_3",
+          "text": "次年，阿拉里克卷土重来，斯提里科在维罗纳再次设伏，重创西哥特人。",
+          "durationMs": 11417,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_403_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_403_7",
+            "rawFact": "403年，斯提里科在维罗纳战役中再次击败阿拉里克。"
+          }
+        },
+        {
+          "id": "seg_3_4",
+          "text": "维罗纳大捷后，阿拉里克被迫退出意大利，斯提里科的威望达到顶峰。",
+          "durationMs": 11117,
+          "cameraAction": {
+            "focusLocationId": "loc_7",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_403_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_403_7",
+            "rawFact": "维罗纳战役后，阿拉里克退出意大利，斯提里科威望大增。"
+          }
+        },
+        {
+          "id": "seg_3_5",
+          "text": "诗人克劳狄安盛赞斯提里科为意大利的救星，元老院也为他竖立雕像。",
+          "durationMs": 11117,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_403_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_6"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_403_7",
+            "rawFact": "克劳狄安在诗歌中赞美斯提里科，元老院为其立像。"
+          }
+        },
+        {
+          "id": "seg_3_6",
+          "text": "然而，更大的威胁正在逼近。405年，拉达盖苏斯率领庞大的蛮族联军翻越阿尔卑斯山，直扑意大利。",
+          "durationMs": 15623,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_405_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_405_8",
+            "rawFact": "405年，拉达盖苏斯率蛮族入侵意大利。"
+          }
+        },
+        {
+          "id": "seg_3_7",
+          "text": "斯提里科集结所有可用兵力，在菲耶索莱包围了拉达盖苏斯的大军。",
+          "durationMs": 10816,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_405_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_405_8",
+            "rawFact": "斯提里科在菲耶索莱包围拉达盖苏斯。"
+          }
+        },
+        {
+          "id": "seg_3_8",
+          "text": "经过激战，拉达盖苏斯被俘处死，其部众或死或降，意大利再次免于浩劫。",
+          "durationMs": 11718,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_405_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_405_8",
+            "rawFact": "拉达盖苏斯被击败并处死，其军队被全歼。"
+          }
+        },
+        {
+          "id": "seg_3_9",
+          "text": "菲耶索莱大捷让斯提里科成为西罗马无可争议的守护者，但胜利也埋下了隐患。",
+          "durationMs": 12318,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_405_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_405_8",
+            "rawFact": "菲耶索莱大捷后斯提里科权力达到顶峰，但引起猜忌。"
+          }
+        },
+        {
+          "id": "seg_3_10",
+          "text": "为了应对蛮族压力，斯提里科抽调了莱茵河防线兵力，这为日后的崩溃埋下伏笔。",
+          "durationMs": 12619,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_406_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_406_9",
+            "rawFact": "斯提里科抽调莱茵河驻军，导致防线空虚。"
+          }
+        },
+        {
+          "id": "seg_3_11",
+          "text": "在米兰的宫廷中，政敌奥林匹乌斯开始散布谣言，质疑斯提里科的忠诚。",
+          "durationMs": 11417,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_406_9"
+          ],
+          "highlightPersonIds": [
+            "person_5",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_406_9",
+            "rawFact": "奥林匹乌斯在宫廷中密谋反对斯提里科。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "title": "谗言四起",
+      "category": "转折",
+      "fullTitle": "第四幕：谗言四起",
+      "narrationSegments": [
+        {
+          "id": "seg_4_1",
+          "text": "406年，莱茵河防线突然崩溃，大批蛮族涌入高卢，斯提里科却远在意大利，无法及时救援。",
+          "durationMs": 14422,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_406_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_406_9",
+            "rawFact": "406年，汪达尔人、苏维汇人等蛮族越过莱茵河，斯提里科因兵力不足未能阻止。"
+          }
+        },
+        {
+          "id": "seg_4_2",
+          "text": "消息传到罗马，人们开始质疑斯提里科的能力，政敌趁机散布谣言，说他故意放蛮族进来。",
+          "durationMs": 13821,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_406_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_406_9",
+            "rawFact": "莱茵河防线崩溃后，斯提里科在罗马的声望受损，政敌奥林匹乌斯开始攻击他。"
+          }
+        },
+        {
+          "id": "seg_4_3",
+          "text": "为了应对危机，斯提里科计划与昔日的敌人阿拉里克结盟，共同对抗东罗马帝国。",
+          "durationMs": 12619,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_407_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_407_10",
+            "rawFact": "斯提里科试图联合阿拉里克对抗东罗马，但这一计划被政敌指责为通敌。"
+          }
+        },
+        {
+          "id": "seg_4_4",
+          "text": "这一结盟计划在罗马引起轩然大波，许多人认为斯提里科背叛了帝国，与蛮族勾结。",
+          "durationMs": 12919,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_407_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_407_10",
+            "rawFact": "斯提里科与阿拉里克的结盟计划被政敌利用，指控他通敌。"
+          }
+        },
+        {
+          "id": "seg_4_5",
+          "text": "奥林匹乌斯在霍诺留面前不断进谗言，说斯提里科图谋不轨，想让自己儿子当皇帝。",
+          "durationMs": 12919,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_407_10"
+          ],
+          "highlightPersonIds": [
+            "person_5",
+            "person_2",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_407_10",
+            "rawFact": "奥林匹乌斯向霍诺留诬告斯提里科有篡位野心。"
+          }
+        },
+        {
+          "id": "seg_4_6",
+          "text": "霍诺留本就多疑，听信了谗言，开始疏远斯提里科，并密谋除掉他。",
+          "durationMs": 10816,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_407_10"
+          ],
+          "highlightPersonIds": [
+            "person_2",
+            "person_hero",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_407_10",
+            "rawFact": "霍诺留受奥林匹乌斯影响，对斯提里科产生猜忌。"
+          }
+        },
+        {
+          "id": "seg_4_7",
+          "text": "斯提里科察觉到危险，但他依然忠于皇帝，没有采取任何自卫行动。",
+          "durationMs": 10816,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_407_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_407_10",
+            "rawFact": "斯提里科面对猜忌，仍保持忠诚，未反抗。"
+          }
+        },
+        {
+          "id": "seg_4_8",
+          "text": "与此同时，斯提里科的妻子赛琳娜在罗马也受到威胁，但她坚定支持丈夫。",
+          "durationMs": 11717,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_407_10"
+          ],
+          "highlightPersonIds": [
+            "person_4",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_407_10",
+            "rawFact": "赛琳娜是斯提里科的妻子，在政治风波中支持丈夫。"
+          }
+        },
+        {
+          "id": "seg_4_9",
+          "text": "诗人克劳狄安曾写诗赞美斯提里科，但此时这些赞美反而成了政敌攻击的把柄。",
+          "durationMs": 12318,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_407_10"
+          ],
+          "highlightPersonIds": [
+            "person_6",
+            "person_hero",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_407_10",
+            "rawFact": "克劳狄安是斯提里科的御用诗人，其赞美诗被政敌利用。"
+          }
+        },
+        {
+          "id": "seg_4_10",
+          "text": "最终，霍诺留下令逮捕斯提里科，一代名将的命运就此转折。",
+          "durationMs": 9915,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_407_10"
+          ],
+          "highlightPersonIds": [
+            "person_2",
+            "person_hero",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_407_10",
+            "rawFact": "霍诺留下令逮捕斯提里科，导致其最终被处死。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_5",
+      "title": "英雄末路",
+      "category": "陨落",
+      "fullTitle": "第五幕：英雄末路",
+      "narrationSegments": [
+        {
+          "id": "seg_5_1",
+          "text": "斯提里科被诬告通敌，霍诺留下令将他逮捕。",
+          "durationMs": 7812,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_408_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_408_11",
+            "rawFact": "公元408年，霍诺留在拉文纳听信奥林匹乌斯的谗言，以叛国罪逮捕斯提里科。"
+          }
+        },
+        {
+          "id": "seg_5_2",
+          "text": "斯提里科没有反抗，他选择服从皇帝的命令，最终被处死。",
+          "durationMs": 9614,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_408_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_408_11",
+            "rawFact": "斯提里科为避免内战，主动放弃抵抗，于408年8月22日在拉文纳被处决。"
+          }
+        },
+        {
+          "id": "seg_5_3",
+          "text": "斯提里科死后，他的儿子也被杀害，家族遭到清洗。",
+          "durationMs": 8713,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_408_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_408_11",
+            "rawFact": "斯提里科的儿子尤克瑞乌斯随后在罗马被杀，斯提里科的支持者受到迫害。"
+          }
+        },
+        {
+          "id": "seg_5_4",
+          "text": "在罗马，斯提里科的妻子赛琳娜也被处死，因为她被指控与蛮族勾结。",
+          "durationMs": 11117,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_408_12"
+          ],
+          "highlightPersonIds": [
+            "person_4",
+            "person_2",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_408_12",
+            "rawFact": "408年底，赛琳娜在罗马被处死，罪名是勾结阿拉里克，实际上是政治清洗的延续。"
+          }
+        },
+        {
+          "id": "seg_5_5",
+          "text": "斯提里科的死让西罗马失去了最优秀的统帅，军队士气低落。",
+          "durationMs": 9915,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_408_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_408_11",
+            "rawFact": "斯提里科死后，西罗马军队中的蛮族士兵纷纷叛逃，军力大减。"
+          }
+        },
+        {
+          "id": "seg_5_6",
+          "text": "阿拉里克得知斯提里科的死讯，认为与罗马的盟约已废，再次率军南下。",
+          "durationMs": 11417,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_407_10"
+          ],
+          "highlightPersonIds": [
+            "person_3",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_407_10",
+            "rawFact": "阿拉里克以斯提里科被杀为由，要求罗马支付赔款，遭拒后于408年秋入侵意大利。"
+          }
+        },
+        {
+          "id": "seg_5_7",
+          "text": "霍诺留躲在拉文纳，不敢出兵救援罗马，任由阿拉里克围城。",
+          "durationMs": 9915,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_410_13"
+          ],
+          "highlightPersonIds": [
+            "person_2",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_410_13",
+            "rawFact": "408年至410年，阿拉里克三次围攻罗马，霍诺留始终躲在拉文纳，未采取有效行动。"
+          }
+        },
+        {
+          "id": "seg_5_8",
+          "text": "公元410年，阿拉里克攻陷罗马，这座永恒之城八百年来首次被外族占领。",
+          "durationMs": 12018,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_410_13"
+          ],
+          "highlightPersonIds": [
+            "person_3",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_410_13",
+            "rawFact": "410年8月24日，阿拉里克率西哥特人攻入罗马，洗劫三天，震动整个帝国。"
+          }
+        },
+        {
+          "id": "seg_5_9",
+          "text": "罗马的陷落标志着西罗马帝国已经名存实亡，斯提里科曾经的担忧成为现实。",
+          "durationMs": 12018,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_410_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_410_13",
+            "rawFact": "罗马陷落后，西罗马帝国加速衰落，476年最终灭亡。"
+          }
+        },
+        {
+          "id": "seg_5_10",
+          "text": "斯提里科一生保卫罗马，却死于自己人之手，他的陨落是帝国的悲剧。",
+          "durationMs": 11117,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_408_11",
+            "evt_410_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《罗马帝国衰亡史》",
+            "recordId": "DEMO evt_408_11",
+            "rawFact": "斯提里科被冤杀后，西罗马失去屏障，两年后罗马陷落，历史证明了他的忠诚与远见。"
+          }
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "斯提里科是罗马人吗？",
+      "pattern": "斯提里科|罗马人|蛮族",
+      "answer": "斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。",
+      "eventId": "evt_359_0",
+      "macroIds": [
+        "macro_0"
+      ],
+      "personIds": []
+    },
+    {
+      "question": "斯提里科为什么被处死？",
+      "pattern": "斯提里科|处死|原因",
+      "answer": "霍诺留听信政敌奥林匹乌斯的谗言，认为斯提里科图谋不轨，加上与阿拉里克结盟引发猜忌，最终以叛国罪处死他。",
+      "eventId": "evt_408_11",
+      "macroIds": [
+        "macro_3",
+        "macro_4"
+      ],
+      "personIds": [
+        "person_2",
+        "person_5"
+      ]
+    },
+    {
+      "question": "斯提里科和阿拉里克是什么关系？",
+      "pattern": "斯提里科|阿拉里克|关系",
+      "answer": "阿拉里克是西哥特国王，多次与斯提里科交战。后期斯提里科曾试图与他结盟对抗东罗马，但计划失败，反而成为政敌攻击的把柄。",
+      "eventId": "evt_407_10",
+      "macroIds": [
+        "macro_3"
+      ],
+      "personIds": [
+        "person_3"
+      ]
+    },
+    {
+      "question": "斯提里科死后发生了什么？",
+      "pattern": "斯提里科|死后|罗马陷落",
+      "answer": "斯提里科死后，其子与妻子赛琳娜相继遇害。失去统帅的西罗马无力抵抗，410年阿拉里克攻陷罗马。",
+      "eventId": "evt_410_13",
+      "macroIds": [
+        "macro_4"
+      ],
+      "personIds": [
+        "person_3",
+        "person_4"
+      ]
+    }
+  ]
+}

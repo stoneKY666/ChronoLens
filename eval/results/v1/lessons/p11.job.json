@@ -1,0 +1,65 @@
+{
+  "id": "20261218-235802-545c",
+  "prompt": "给高中生讲 10 分钟纪昀",
+  "topic": "纪昀",
+  "person": "纪昀",
+  "audience": "高中生",
+  "minutes": 10,
+  "status": "done",
+  "stage": "done",
+  "message": "课件已生成",
+  "progress": 1.0,
+  "steps": [
+    {
+      "key": "cbdb",
+      "label": "CBDB 人物查证",
+      "status": "done",
+      "message": "命中 紀昀（1724–1805，清），任官 13 条、地点 5 个"
+    },
+    {
+      "key": "outline",
+      "label": "课程大纲编排",
+      "status": "done",
+      "message": "大纲完成：《纪昀：从才子到总纂官》，5 幕、17 个事件、10 个地点"
+    },
+    {
+      "key": "acts",
+      "label": "分幕讲稿撰写",
+      "status": "done",
+      "message": "第 4 幕讲稿完成（11 段）"
+    },
+    {
+      "key": "compile",
+      "label": "编译与校验",
+      "status": "done",
+      "message": "课程数据校验通过：5 幕、52 段、10 分钟"
+    },
+    {
+      "key": "bundle",
+      "label": "打包交互课件",
+      "status": "done",
+      "message": "打包单文件交互课件…"
+    }
+  ],
+  "created_at": "2026-12-18 23:58:02",
+  "started_at": "2026-12-18 23:58:02",
+  "finished_at": "2026-12-18 23:58:48",
+  "title": "纪昀：从才子到总纂官",
+  "html": "/lessons/20261218-235802-545c/ChronoLens.html",
+  "stats": {
+    "acts": 5,
+    "segments": 52,
+    "duration_ms": 600000,
+    "grounding": "cbdb",
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "prompt_tokens": 8957,
+      "completion_tokens": 8596,
+      "calls": 6
+    },
+    "seconds": 45.6,
+    "bytes": 1491419,
+    "audio": "browser-tts"
+  },
+  "error": null
+}

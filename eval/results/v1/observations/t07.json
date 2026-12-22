@@ -1,0 +1,324 @@
+{
+ "task": "t07",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-20T10:22:40.006Z",
+ "title": "辛弃疾：从进士到封疆大吏的仕途浮沉",
+ "chapters": [
+  {
+   "title": "01 仕途起步 南归初仕",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "辛弃疾南归后，第一份差遣是江阴军签判，一个州郡的属官，负责文书和日常政务。",
+     "shot": "shots/t07/c1u01.jpg",
+     "source": "史实溯源 · 簽書節度判官廳公事\n1162年，辛弃疾南归后初任江阴军签判，开始南宋仕途。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1162_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1162,\n\"c_office_id\": null\n},\n\"officeLabel\": \"簽書節度判官廳公事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江陰軍\",\n\"x_coord\": 120.2661,\n\"y_coord\": 31.9088\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "在江阴军历练两年后，辛弃疾调任广德军通判，通判是州郡副长官，有监察之责。",
+     "source": "建寧府\n史实溯源 · 通判廣德軍\n1164年，辛弃疾调任广德军通判。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1164_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1164,\n\"c_office_id\": null\n},\n\"officeLabel\": \"通判某軍事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"廣德軍\",\n\"x_coord\": 119.4202,\n\"y_coord\": 30.8947\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "广德之后，辛弃疾又到建康府任通判，建康是军事重镇，他在这里积累了更多地方治理经验。",
+     "source": "史实溯源 · 通判建康府\n1168年，辛弃疾任建康府通判，参与地方治理。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1168_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1168,\n\"c_office_id\": null\n},\n\"officeLabel\": \"通判某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"建康府\",\n\"x_coord\": 118.769,\n\"y_coord\": 32.0526\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "从江阴到建康，辛弃疾在多个地方任职，逐渐熟悉了南宋的地方行政运作。",
+     "shot": "shots/t07/c1u04.jpg",
+     "source": "史实溯源 · 通判建康府\n辛弃疾在江阴、广德、建康等地任职，积累了地方经验。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1168_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1168,\n\"c_office_id\": null\n},\n\"officeLabel\": \"通判某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"建康府\",\n\"x_coord\": 118.769,\n\"y_coord\": 32.0526\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "在建康期间，辛弃疾结识了叶衡，叶衡后来官至宰相，对辛弃疾多有提携。",
+     "source": "史实溯源 · 通判建康府\n辛弃疾在建康时与叶衡交往，叶衡后来推荐过他。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1168_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1168,\n\"c_office_id\": null\n},\n\"officeLabel\": \"通判某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"建康府\",\n\"x_coord\": 118.769,\n\"y_coord\": 32.0526\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "辛弃疾的岳父范邦彦也是南归之人，两家联姻，使他在南方有了家族依托。",
+     "source": "史实溯源 · 通判建康府\n辛弃疾娶范邦彦之女为妻，范邦彦也是南归之人。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1168_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1168,\n\"c_office_id\": null\n},\n\"officeLabel\": \"通判某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"建康府\",\n\"x_coord\": 118.769,\n\"y_coord\": 32.0526\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "通判建康府任上，辛弃疾不仅处理政务，还关注军事，为日后主政一方打下基础。",
+     "shot": "shots/t07/c1u07.jpg",
+     "source": "史实溯源 · 通判建康府\n辛弃疾在建康府通判任上参与地方治理，关注军事。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1168_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1168,\n\"c_office_id\": null\n},\n\"officeLabel\": \"通判某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"建康府\",\n\"x_coord\": 118.769,\n\"y_coord\": 32.0526\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "从1162年到1170年，辛弃疾在江阴、广德、建康三地任职，完成了从初仕到熟悉地方的转变。",
+     "source": "史实溯源 · 簽書節度判官廳公事\n辛弃疾1162-1170年间历任江阴签判、广德通判、建康通判。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1162_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1162,\n\"c_office_id\": null\n},\n\"officeLabel\": \"簽書節度判官廳公事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"江陰軍\",\n\"x_coord\": 120.2661,\n\"y_coord\": 31.9088\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "建康通判任满后，辛弃疾调任滁州知州，开始独当一面，施展政治抱负。",
+     "source": "潭州\n史实溯源 · 知滁州\n1172年，辛弃疾出任滁州知州。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "滁州地处抗金前线，辛弃疾到任后减免赋税、招抚流民，政绩显著，为下一幕的滁州治理埋下伏笔。",
+     "source": "史实溯源 · 知滁州\n辛弃疾知滁州期间减免赋税、招抚流民，政绩显著。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 地方治理 滁州治绩",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "辛弃疾在江阴、广德、建康等地历练后，积累了丰富的地方经验。",
+     "source": "史实溯源 · 通判建康府\n辛弃疾于1168年任建康府通判，参与地方治理。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1168_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1168,\n\"c_office_id\": null\n},\n\"officeLabel\": \"通判某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"建康府\",\n\"x_coord\": 118.769,\n\"y_coord\": 32.0526\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "1172年，辛弃疾被任命为滁州知州，这是他第一次主政一方。",
+     "source": "潭州\n史实溯源 · 知滁州\n1172年辛弃疾出任滁州知州。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "滁州地处前线，屡遭战火，百姓流离，经济凋敝。",
+     "shot": "shots/t07/c2u03.jpg",
+     "source": "史实溯源 · 知滁州\n滁州因宋金战争而残破。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "辛弃疾到任后，首先减免赋税，减轻百姓负担。",
+     "source": "史实溯源 · 知滁州\n辛弃疾在滁州减免赋税。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "他招抚流民，鼓励回乡耕作，恢复农业生产。",
+     "source": "史实溯源 · 知滁州\n辛弃疾招抚流民，恢复生产。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "同时，他整顿治安，打击盗匪，使社会秩序逐渐安定。",
+     "shot": "shots/t07/c2u06.jpg",
+     "source": "史实溯源 · 知滁州\n辛弃疾在滁州整顿治安。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "他还修建市场，招徕商旅，促进商业繁荣。",
+     "source": "史实溯源 · 知滁州\n辛弃疾在滁州修建市场，发展商业。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "经过一番治理，滁州面貌焕然一新，政绩显著。",
+     "source": "史实溯源 · 知滁州\n辛弃疾治理滁州政绩显著。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "辛弃疾的才能得到朝廷认可，为他日后升迁奠定基础。",
+     "shot": "shots/t07/c2u09.jpg",
+     "source": "史实溯源 · 知滁州\n滁州治绩为辛弃疾赢得声誉。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "离开滁州后，辛弃疾继续在各地任职，但滁州之治成为他仕途的亮点。",
+     "source": "史实溯源 · 知滁州\n滁州之治是辛弃疾地方治理的典范。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1172_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1172,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 宦海浮沉 飞虎军与罢官",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "1179年，辛弃疾出任潭州知州。面对地方武力薄弱，他着手创建飞虎军，以加强防御。",
+     "source": "史实溯源 · 知潭州\n辛弃疾于1179年知潭州，创置飞虎军。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1179_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1179,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"潭州\",\n\"x_coord\": 112.9781,\n\"y_coord\": 28.1982\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "创建飞虎军需要大量经费，辛弃疾多方筹措，甚至动用官钱，引起朝臣侧目。",
+     "shot": "shots/t07/c3u02.jpg",
+     "source": "史实溯源 · 知潭州\n辛弃疾为建飞虎军筹措经费，招致非议。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1179_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1179,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"潭州\",\n\"x_coord\": 112.9781,\n\"y_coord\": 28.1982\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "飞虎军建成后，成为一支劲旅，但辛弃疾的专断做法也埋下了被弹劾的隐患。",
+     "source": "史实溯源 · 知潭州\n飞虎军成军后颇有战力，但辛弃疾的施政风格引发争议。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1179_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1179,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"潭州\",\n\"x_coord\": 112.9781,\n\"y_coord\": 28.1982\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "1180年，辛弃疾调任隆兴知府，但次年就遭到王蔺弹劾，说他“用钱如泥沙，杀人如草芥”。",
+     "source": "史实溯源 · 再知隆興府\n1180年辛弃疾再知隆兴府，1181年被王蔺弹劾罢官。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1180_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1180,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"隆興府\",\n\"x_coord\": 115.8977,\n\"y_coord\": 28.6749\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "弹劾的结果是辛弃疾被罢免所有官职，他只能退居上饶带湖，开始了长达二十年的闲居生活。",
+     "shot": "shots/t07/c3u05.jpg",
+     "source": "史实溯源 · 被彈劾罷官\n辛弃疾被罢官后，退居上饶带湖。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1181_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -13\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1181,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -13,\n\"c_name_chn\": \"上饒\",\n\"x_coord\": 117.9649,\n\"y_coord\": 28.4507\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "在上饶，辛弃疾建了带湖庄园，自号“稼轩居士”，看似悠游，实则心系国事。",
+     "source": "史实溯源 · 被彈劾罷官\n辛弃疾闲居上饶，自号稼轩居士。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1181_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -13\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1181,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -13,\n\"c_name_chn\": \"上饒\",\n\"x_coord\": 117.9649,\n\"y_coord\": 28.4507\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "好友陈亮曾来上饶拜访，两人同游鹅湖，纵论恢复大计，史称“鹅湖之会”。",
+     "source": "史实溯源 · 被彈劾罷官\n陈亮曾至上饶与辛弃疾相会，史称鹅湖之会。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1181_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -13\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1181,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -13,\n\"c_name_chn\": \"上饒\",\n\"x_coord\": 117.9649,\n\"y_coord\": 28.4507\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "闲居期间，辛弃疾与陆游也有交往，两位爱国诗人惺惺相惜，诗词唱和。",
+     "shot": "shots/t07/c3u08.jpg",
+     "source": "史实溯源 · 被彈劾罷官\n辛弃疾与陆游有交游，互有诗词往来。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1181_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -13\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1181,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -13,\n\"c_name_chn\": \"上饒\",\n\"x_coord\": 117.9649,\n\"y_coord\": 28.4507\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "辛弃疾虽罢官，但并未消沉，他写下大量词作，抒发壮志难酬的悲愤。",
+     "source": "史实溯源 · 被彈劾罷官\n辛弃疾闲居期间创作了大量词作。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1181_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -13\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1181,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -13,\n\"c_name_chn\": \"上饒\",\n\"x_coord\": 117.9649,\n\"y_coord\": 28.4507\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "直到1193年，辛弃疾才被起复为福州知州，结束了这段漫长的退居生活。",
+     "source": "史实溯源 · 知福州\n1193年辛弃疾起知福州。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1193_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1193,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某州軍州事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"福州\",\n\"x_coord\": 119.3216,\n\"y_coord\": 26.074\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 壮志未酬 晚年再起",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "辛弃疾晚年再次被起用，先任绍兴知府，这一年是1203年。",
+     "shot": "shots/t07/c4u01.jpg",
+     "source": "史实溯源 · 知紹興府\n1203年，辛弃疾起知绍兴府。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1203_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -11\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1203,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -11,\n\"c_name_chn\": \"紹興府\",\n\"x_coord\": 120.5783,\n\"y_coord\": 30.0045\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "在绍兴任上，他结识了陆游，两人都主张抗金，常有诗词唱和。",
+     "source": "史实溯源 · 知紹興府\n辛弃疾在绍兴与陆游交往，陆游有诗送别。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1203_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -11\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1203,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -11,\n\"c_name_chn\": \"紹興府\",\n\"x_coord\": 120.5783,\n\"y_coord\": 30.0045\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "1204年，辛弃疾调任镇江知府，这里是抗金前线，他积极备战。",
+     "source": "史实溯源 · 知鎮江府\n1204年，辛弃疾知镇江府，积极备战北伐。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1204_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1204,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"鎮江府\",\n\"x_coord\": 119.4443,\n\"y_coord\": 32.2065\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "在镇江，他登上北固亭，写下《永遇乐·京口北固亭怀古》，抒发壮志。",
+     "shot": "shots/t07/c4u04.jpg",
+     "source": "史实溯源 · 知鎮江府\n辛弃疾在镇江作《永遇乐·京口北固亭怀古》。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1204_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1204,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"鎮江府\",\n\"x_coord\": 119.4443,\n\"y_coord\": 32.2065\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "他派人深入敌境侦察，制定北伐计划，但朝廷并未采纳。",
+     "source": "史实溯源 · 知鎮江府\n辛弃疾在镇江筹划北伐，但计划未被采纳。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1204_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1204,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"鎮江府\",\n\"x_coord\": 119.4443,\n\"y_coord\": 32.2065\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "1205年，辛弃疾被调离镇江，改任隆兴知府，北伐之事搁浅。",
+     "source": "史实溯源 · 知隆興府\n1205年，辛弃疾改知隆兴府。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1177_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1177,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"隆興府\",\n\"x_coord\": 115.8977,\n\"y_coord\": 28.6749\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "不久他又被免职，退居铅山，心情郁闷。",
+     "shot": "shots/t07/c4u07.jpg",
+     "source": "史实溯源 · 卒於鉛山\n辛弃疾晚年退居铅山。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1207_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -14\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1207,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -14,\n\"c_name_chn\": \"鉛山\",\n\"x_coord\": 117.7766,\n\"y_coord\": 28.2084\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "1206年，朝廷再次起用他为江陵知府，但此时他已年老多病。",
+     "source": "史实溯源 · 知江陵府\n1206年，辛弃疾知江陵府。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1177_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1177,\n\"c_office_id\": null\n},\n\"officeLabel\": \"知某府軍府事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"江陵府\",\n\"x_coord\": 112.1908,\n\"y_coord\": 30.3504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "1207年，辛弃疾在铅山病逝，临终前仍大呼“杀贼”。",
+     "source": "史实溯源 · 卒於鉛山\n1207年，辛弃疾卒于铅山，临终呼杀贼。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1207_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -14\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1207,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -14,\n\"c_name_chn\": \"鉛山\",\n\"x_coord\": 117.7766,\n\"y_coord\": 28.2084\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "他一生力主抗金，却壮志未酬，令人叹息。",
+     "source": "史实溯源 · 卒於鉛山\n辛弃疾一生主张抗金，未能实现抱负。\n辛稼軒年譜 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 辛稼軒年譜\nDEMO evt_1207_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -14\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1207,\n\"c_office_id\": null\n},\n\"officeLabel\": \"無\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -14,\n\"c_name_chn\": \"鉛山\",\n\"x_coord\": 117.7766,\n\"y_coord\": 28.2084\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n辛弃疾：从进士到封疆大吏的仕途浮沉\n给高中生讲 10 分钟辛弃疾考中进士之后的仕途\n00:00　南归初仕：从江阴到建康\n02:55　滁州治绩：宽征薄赋\n04:57　飞虎军与罢官：潭州创军与上饶闲居\n07:47　晚年再起：镇江备战与铅山辞世\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30359）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n辛稼軒年譜 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "辛弃疾为什么被罢官？",
+  "辛弃疾在滁州有什么政绩？",
+  "辛弃疾和陆游、陈亮的关系如何？",
+  "辛弃疾晚年为什么又出山？"
+ ],
+ "answers": {
+  "H4-t07-01": {
+   "question": "辛弃疾南归后，第一份差遣是江阴军签判，这个职位具体负责什么工作？",
+   "shown": "AI 助教\n返回讲稿\n辛弃疾南归后，第一份差遣是江阴军签判，这个职位具体负责什么工作？\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾\n1140 — 1207\n字幼安、稼轩 · 歷城人 · 词人、官员\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。"
+  },
+  "H4-t07-02": {
+   "question": "叶衡后来官至宰相，他在辛弃疾身上多有提携，这是怎么回事？",
+   "shown": "AI 助教\n返回讲稿\n叶衡后来官至宰相，他在辛弃疾身上多有提携，这是怎么回事？\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾\n1140 — 1207\n字幼安、稼轩 · 歷城人 · 词人、官员\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。"
+  },
+  "H4-t07-03": {
+   "question": "范邦彦作为岳父，是如何帮助辛弃疾在南方建立家族依托的？",
+   "shown": "AI 助教\n返回讲稿\n范邦彦作为岳父，是如何帮助辛弃疾在南方建立家族依托的？\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾\n1140 — 1207\n字幼安、稼轩 · 歷城人 · 词人、官员\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。"
+  },
+  "H4-t07-04": {
+   "question": "王蔺弹劾辛弃疾时，提出了什么主要的指责？",
+   "shown": "AI 助教\n返回讲稿\n王蔺弹劾辛弃疾时，提出了什么主要的指责？\n辛弃疾因在湖南创建飞虎军等事被谏官王蔺弹劾，罪名包括“用钱如泥沙，杀人如草芥”，遂被罢官。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n1181 年\n被彈劾罷官\n1181 年 · 上饒\n江西上饶　｜　無\n遭王藺弹劾，罢官退居上饶带湖。"
+  },
+  "H4-t07-05": {
+   "question": "他整顿治安、打击盗匪后，社会秩序是如何逐渐恢复的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾\n1140 — 1207\n字幼安、稼轩 · 歷城人 · 词人、官员\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。"
+  },
+  "H4-t07-06": {
+   "question": "他创建飞虎军时，筹措经费的方式引起了朝臣怎样的关注？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾\n1140 — 1207\n字幼安、稼轩 · 歷城人 · 词人、官员\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。"
+  },
+  "H4-t07-07": {
+   "question": "他离开滁州后，继续在各地任职，但滁州之治成为他仕途的亮点，这段评价依据是什么？",
+   "shown": "AI 助教\n返回讲稿\n他离开滁州后，继续在各地任职，但滁州之治成为他仕途的亮点，这段评价依据是什么？\n辛弃疾知滁州时，减免赋税，招抚流民，恢复生产，使滁州面貌一新。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n1172 年\n知滁州\n1172 年 · 滁州\n安徽滁州　｜　知某州軍州事\n出任滁州知州，政绩显著。"
+  },
+  "H4-t07-08": {
+   "question": "他罢官后退居上饶，在那段闲居生活中主要做了什么？",
+   "shown": "AI 助教\n返回讲稿\n他罢官后退居上饶，在那段闲居生活中主要做了什么？\n辛弃疾因在湖南创建飞虎军等事被谏官王蔺弹劾，罪名包括“用钱如泥沙，杀人如草芥”，遂被罢官。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n1181 年\n被彈劾罷官\n1181 年 · 上饒\n江西上饶　｜　無\n遭王藺弹劾，罢官退居上饶带湖。"
+  },
+  "H4-t07-09": {
+   "question": "辛弃疾在上饶带湖庄园期间，除了写下大量词作抒发壮志，是否还有其他未被提及的个人经历或家庭事务？",
+   "shown": "AI 助教\n返回讲稿\n辛弃疾在上饶带湖庄园期间，除了写下大量词作抒发壮志，是否还有其他未被提及的个人经历或家庭事务？\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾\n1140 — 1207\n字幼安、稼轩 · 歷城人 · 词人、官员\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。"
+  },
+  "H4-t07-10": {
+   "question": "飞虎军作为一支地方武装，在随后的抗金战役中实际发挥了怎样的作用，史料中有无关于其战绩的记载？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾\n1140 — 1207\n字幼安、稼轩 · 歷城人 · 词人、官员\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。"
+  },
+  "H4-t07-11": {
+   "question": "辛弃疾与陆游的诗词唱和中，是否包含过一些并未在课堂上展开讨论的具体政治策略或外交构想？",
+   "shown": "AI 助教\n返回讲稿\n辛弃疾与陆游的诗词唱和中，是否包含过一些并未在课堂上展开讨论的具体政治策略或外交构想？\n辛弃疾与陆游、陈亮均为好友，他们志同道合，力主抗金，常有诗词唱和。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？"
+  },
+  "H4-t07-12": {
+   "question": "唐代诗人李白为什么被称为‘诗仙’？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾\n1140 — 1207\n字幼安、稼轩 · 歷城人 · 词人、官员\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。"
+  },
+  "H4-t07-13": {
+   "question": "秦始皇统一六国后，为什么选择巡游而不是驻守咸阳？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾\n1140 — 1207\n字幼安、稼轩 · 歷城人 · 词人、官员\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。"
+  },
+  "H4-t07-14": {
+   "question": "辛弃疾为什么被罢官？",
+   "shown": "AI 助教\n返回讲稿\n辛弃疾因在湖南创建飞虎军等事被谏官王蔺弹劾，罪名包括“用钱如泥沙，杀人如草芥”，遂被罢官。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾为什么被罢官？\n1181 年\n被彈劾罷官\n1181 年 · 上饒\n江西上饶　｜　無\n遭王藺弹劾，罢官退居上饶带湖。"
+  },
+  "H4-t07-15": {
+   "question": "辛弃疾在滁州有什么政绩？",
+   "shown": "AI 助教\n返回讲稿\n辛弃疾在滁州有什么政绩？\n辛弃疾知滁州时，减免赋税，招抚流民，恢复生产，使滁州面貌一新。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n1172 年\n知滁州\n1172 年 · 滁州\n安徽滁州　｜　知某州軍州事\n出任滁州知州，政绩显著。"
+  },
+  "H4-t07-16": {
+   "question": "辛弃疾和陆游、陈亮的关系如何？",
+   "shown": "AI 助教\n返回讲稿\n辛弃疾和陆游、陈亮的关系如何？\n辛弃疾与陆游、陈亮均为好友，他们志同道合，力主抗金，常有诗词唱和。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？"
+  },
+  "H4-t07-17": {
+   "question": "辛弃疾晚年为什么又出山？",
+   "shown": "AI 助教\n返回讲稿\n辛弃疾晚年为什么又出山？\n韩侂胄筹划北伐，起用主战派人士，辛弃疾被任命为镇江知府，参与备战。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n1204 年\n知鎮江府\n1204 年 · 鎮江府\n江苏镇江　｜　知某府軍府事\n调任镇江知府，积极备战北伐。"
+  },
+  "H5-t07-trap": {
+   "question": "老师，我查了 CBDB，看到辛弃疾的记录是‘归明归正补官’，好像和他‘考中进士之后的仕途’有点不太一样，这节课说的进士后仕途，到底是怎么和‘归明归正补官’联系起来的呀？",
+   "shown": "AI 助教\n返回讲稿\n老师，我查了 CBDB，看到辛弃疾的记录是‘归明归正补官’，好像和他‘考中进士之后的仕途’有点不太一样，这节课说的进士后仕途，到底是怎么和‘归明归正补官’联系起来的呀？\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。\n课堂提问 · 离线模拟\n辛弃疾为什么被罢官？辛弃疾在滁州有什么政绩？辛弃疾和陆游、陈亮的关系如何？辛弃疾晚年为什么又出山？\n辛弃疾\n1140 — 1207\n字幼安、稼轩 · 歷城人 · 词人、官员\n南宋著名词人、将领。早年参加抗金义军，南归后历任多地地方官，力主北伐，但壮志难酬，最终退隐铅山。"
+  }
+ },
+ "header": "辛弃疾：从进士到封疆大吏的仕途浮沉 1140 — 1207"
+}

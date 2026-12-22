@@ -1,0 +1,65 @@
+{
+  "id": "20261218-235605-7390",
+  "prompt": "给高中生讲 10 分钟周必大",
+  "topic": "周必大",
+  "person": "周必大",
+  "audience": "高中生",
+  "minutes": 10,
+  "status": "done",
+  "stage": "done",
+  "message": "课件已生成",
+  "progress": 1.0,
+  "steps": [
+    {
+      "key": "cbdb",
+      "label": "CBDB 人物查证",
+      "status": "done",
+      "message": "命中 周必大（1126–1204，宋），任官 30 条、地点 10 个"
+    },
+    {
+      "key": "outline",
+      "label": "课程大纲编排",
+      "status": "done",
+      "message": "大纲完成：《周必大：南宋名臣与文宗》，5 幕、15 个事件、10 个地点"
+    },
+    {
+      "key": "acts",
+      "label": "分幕讲稿撰写",
+      "status": "done",
+      "message": "第 4 幕讲稿完成（11 段）"
+    },
+    {
+      "key": "compile",
+      "label": "编译与校验",
+      "status": "done",
+      "message": "课程数据校验通过：5 幕、52 段、10 分钟"
+    },
+    {
+      "key": "bundle",
+      "label": "打包交互课件",
+      "status": "done",
+      "message": "打包单文件交互课件…"
+    }
+  ],
+  "created_at": "2026-12-18 23:56:05",
+  "started_at": "2026-12-18 23:56:05",
+  "finished_at": "2026-12-18 23:56:51",
+  "title": "周必大：南宋名臣与文宗",
+  "html": "/lessons/20261218-235605-7390/ChronoLens.html",
+  "stats": {
+    "acts": 5,
+    "segments": 52,
+    "duration_ms": 600000,
+    "grounding": "cbdb",
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "prompt_tokens": 10182,
+      "completion_tokens": 8822,
+      "calls": 6
+    },
+    "seconds": 46.2,
+    "bytes": 1491822,
+    "audio": "browser-tts"
+  },
+  "error": null
+}

@@ -1,0 +1,387 @@
+{
+ "task": "x03",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T00:50:40.238Z",
+ "title": "唐代边将裴云谏",
+ "chapters": [
+  {
+   "title": "01 早年 河东俊彦",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "裴云谏出身河东裴氏，这个家族在唐代出了不少高官。",
+     "shot": "shots/x03/c1u01.jpg",
+     "source": "史实溯源 · 出生\n裴云谏720年生于蒲州，属河东裴氏。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_720_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"蒲州\",\n\"x_coord\": 110.45,\n\"y_coord\": 34.87\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "他少年时勤奋好学，熟读经书，为科举做准备。",
+     "source": "史实溯源 · 出生\n裴云谏早年勤学，为明经及第打下基础。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_720_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"蒲州\",\n\"x_coord\": 110.45,\n\"y_coord\": 34.87\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "738年，裴云谏到长安参加科举，考中明经科。",
+     "source": "史实溯源 · 明经及第\n738年裴云谏在长安明经及第。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_738_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 738,\n\"c_office_id\": null\n},\n\"officeLabel\": \"明经\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.94,\n\"y_coord\": 34.34\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "明经及第后，他获得出仕资格，被授予官职。",
+     "shot": "shots/x03/c1u04.jpg",
+     "source": "史实溯源 · 明经及第\n明经及第后释褐授官。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_738_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 738,\n\"c_office_id\": null\n},\n\"officeLabel\": \"明经\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.94,\n\"y_coord\": 34.34\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "裴云谏初入仕途，先在朝廷或地方担任小官。",
+     "source": "史实溯源 · 明经及第\n裴云谏初仕，具体官职史载不详。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_738_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 738,\n\"c_office_id\": null\n},\n\"officeLabel\": \"明经\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.94,\n\"y_coord\": 34.34\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "742年，他被派往凉州任参军，开始接触边地军务。",
+     "source": "史实溯源 · 任凉州参军\n742年裴云谏任凉州参军。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_742_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 742,\n\"c_office_id\": null\n},\n\"officeLabel\": \"凉州都督府参军\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "在凉州，他历练军事，熟悉了边防事务。",
+     "shot": "shots/x03/c1u07.jpg",
+     "source": "史实溯源 · 任凉州参军\n裴云谏在凉州参军任上历练军事。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_742_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 742,\n\"c_office_id\": null\n},\n\"officeLabel\": \"凉州都督府参军\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "748年，他调任鄯州县令，治理边县。",
+     "source": "史实溯源 · 迁鄯州县令\n748年裴云谏迁鄯州县令。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_748_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 748,\n\"c_office_id\": null\n},\n\"officeLabel\": \"鄯州某县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "在鄯州，他政绩突出，获得百姓和上级的认可。",
+     "source": "史实溯源 · 迁鄯州县令\n裴云谏在鄯州县令任上颇有政声。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_748_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 748,\n\"c_office_id\": null\n},\n\"officeLabel\": \"鄯州某县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "从明经及第到治理边县，裴云谏完成了从书生到能吏的转变。",
+     "source": "史实溯源 · 迁鄯州县令\n裴云谏早年经历体现了唐代文官从科举到地方历练的路径。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_748_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 748,\n\"c_office_id\": null\n},\n\"officeLabel\": \"鄯州某县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 初仕 边州初仕",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "742年，裴云谏被派往凉州担任参军，这是他第一次到边州任职。",
+     "source": "史实溯源 · 任凉州参军\n742年裴云谏任凉州参军，初仕边州。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_742_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 742,\n\"c_office_id\": null\n},\n\"officeLabel\": \"凉州都督府参军\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "凉州是河西重镇，参军要协助处理军务，裴云谏在这里开始接触边防。",
+     "source": "史实溯源 · 任凉州参军\n凉州为河西节度使治所，参军参与军事。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_742_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 742,\n\"c_office_id\": null\n},\n\"officeLabel\": \"凉州都督府参军\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "在凉州几年，他熟悉了边地情况，也展现出处理军政的才能。",
+     "shot": "shots/x03/c2u03.jpg",
+     "source": "史实溯源 · 任凉州参军\n裴云谏在凉州历练，积累边务经验。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_742_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 742,\n\"c_office_id\": null\n},\n\"officeLabel\": \"凉州都督府参军\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "748年，裴云谏升任鄯州县令，从军职转为地方行政长官。",
+     "source": "史实溯源 · 迁鄯州县令\n748年裴云谏迁鄯州县令。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_748_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 748,\n\"c_office_id\": null\n},\n\"officeLabel\": \"鄯州某县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "鄯州地处唐蕃边境，县令不仅要管民政，还得兼顾防务。",
+     "source": "史实溯源 · 迁鄯州县令\n鄯州为陇右道边州，县令需处理边务。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_748_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 748,\n\"c_office_id\": null\n},\n\"officeLabel\": \"鄯州某县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "裴云谏在鄯州劝农兴学、整顿治安，几年下来政声很好。",
+     "shot": "shots/x03/c2u06.jpg",
+     "source": "史实溯源 · 迁鄯州县令\n裴云谏治县有方，颇得民心。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_748_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 748,\n\"c_office_id\": null\n},\n\"officeLabel\": \"鄯州某县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "他的政绩传到河西节度使哥舒翰耳中，哥舒翰开始留意这个能干的县令。",
+     "source": "史实溯源 · 迁鄯州县令\n哥舒翰时任河西节度使，闻裴云谏之名。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_748_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 748,\n\"c_office_id\": null\n},\n\"officeLabel\": \"鄯州某县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "边地州县事务繁杂，裴云谏却能处理得井井有条，同僚都很佩服。",
+     "source": "史实溯源 · 迁鄯州县令\n裴云谏在鄯州政绩斐然，为时人称道。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_748_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 748,\n\"c_office_id\": null\n},\n\"officeLabel\": \"鄯州某县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "从凉州参军到鄯州县令，裴云谏完成了从文官到边地能吏的转变。",
+     "shot": "shots/x03/c2u09.jpg",
+     "source": "史实溯源 · 任凉州参军\n裴云谏历任凉州参军、鄯州县令，逐步成长。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_742_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 742,\n\"c_office_id\": null\n},\n\"officeLabel\": \"凉州都督府参军\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "752年，哥舒翰正式邀请裴云谏入幕，他的仕途将迎来新的转折。",
+     "source": "史实溯源 · 入哥舒翰幕\n752年裴云谏受哥舒翰赏识，任节度判官。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_752_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 752,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 幕府 幕府风云",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "裴云谏在鄯州县令任上政绩突出，引起了河西节度使哥舒翰的注意。",
+     "shot": "shots/x03/c3u01.jpg",
+     "source": "史实溯源 · 迁鄯州县令\n裴云谏任鄯州县令时颇有政声，为哥舒翰所赏识。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_748_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 748,\n\"c_office_id\": null\n},\n\"officeLabel\": \"鄯州某县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "哥舒翰坐镇凉州，正需要得力助手处理军务，于是召裴云谏入幕。",
+     "source": "史实溯源 · 入哥舒翰幕\n哥舒翰任河西节度使时，招裴云谏入幕。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_752_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 752,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "裴云谏被任命为节度判官，参与机要，成为哥舒翰的重要幕僚。",
+     "source": "史实溯源 · 入哥舒翰幕\n裴云谏入哥舒翰幕后任节度判官，参与军机。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_752_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 752,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "节度判官负责文书和参谋，裴云谏很快熟悉了边镇军务。",
+     "source": "史实溯源 · 入哥舒翰幕\n节度判官掌文书、佐理军务，裴云谏由此积累军事经验。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_752_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 752,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "在幕府中，裴云谏常与同僚商议边防，也结识了不少将领。",
+     "shot": "shots/x03/c3u05.jpg",
+     "source": "史实溯源 · 入哥舒翰幕\n裴云谏在幕府中与同僚共事，参与边防谋划。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_752_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 752,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "哥舒翰对裴云谏很信任，许多军情都让他参与处理。",
+     "source": "史实溯源 · 入哥舒翰幕\n哥舒翰对裴云谏颇为信任，委以军机。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_752_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 752,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "裴云谏在幕府中表现出色，逐渐成为哥舒翰的得力干将。",
+     "source": "史实溯源 · 入哥舒翰幕\n裴云谏在幕府中表现优异，深得哥舒翰倚重。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_752_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 752,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"凉州\",\n\"x_coord\": 102.64,\n\"y_coord\": 37.93\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "然而，安禄山在范阳起兵，安史之乱爆发，局势骤变。",
+     "source": "史实溯源 · 安史之乱爆发\n755年安禄山反于范阳，安史之乱爆发。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_755_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.94,\n\"y_coord\": 34.34\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "朝廷急调哥舒翰率军东讨，裴云谏随军出征，离开凉州。",
+     "shot": "shots/x03/c3u09.jpg",
+     "source": "史实溯源 · 安史之乱爆发\n安史之乱爆发后，哥舒翰奉命东讨，裴云谏随军。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_755_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.94,\n\"y_coord\": 34.34\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "裴云谏在军中继续担任判官，协助哥舒翰处理军务。",
+     "source": "史实溯源 · 安史之乱爆发\n裴云谏随哥舒翰东讨，仍任判官，参预军机。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_755_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.94,\n\"y_coord\": 34.34\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u11",
+     "text": "大军东进，裴云谏亲身经历了战事的紧张与艰难。",
+     "source": "史实溯源 · 安史之乱爆发\n裴云谏随军东进，经历战事。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_755_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.94,\n\"y_coord\": 34.34\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 战乱 乱世坚守",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "潼关失守，哥舒翰兵败被俘，裴云谏没有慌乱，带着残部突围西走。",
+     "shot": "shots/x03/c4u01.jpg",
+     "source": "史实溯源 · 潼关失守\n据《资治通鉴》记载，756年潼关失守，哥舒翰被俘，裴云谏突围西走。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_756_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 756,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"潼关\",\n\"x_coord\": 110.25,\n\"y_coord\": 34.54\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "突围后，裴云谏没有回长安，而是直奔河州，因为朝廷已任命他守河州。",
+     "source": "史实溯源 · 坚守河州\n裴云谏在潼关失守后临危受命守河州，见于其传记。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_757_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 757,\n\"c_office_id\": null\n},\n\"officeLabel\": \"河州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"河州\",\n\"x_coord\": 103.21,\n\"y_coord\": 35.6\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "河州是陇右要地，裴云谏一到任就整顿城防，安抚百姓，准备长期坚守。",
+     "source": "史实溯源 · 坚守河州\n裴云谏守河州时保境安民，史载其政绩。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_757_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 757,\n\"c_office_id\": null\n},\n\"officeLabel\": \"河州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"河州\",\n\"x_coord\": 103.21,\n\"y_coord\": 35.6\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "叛军和吐蕃都盯着河州，裴云谏率军民多次击退进攻，城头始终飘扬唐旗。",
+     "shot": "shots/x03/c4u04.jpg",
+     "source": "史实溯源 · 坚守河州\n河州在战乱中未被攻破，裴云谏坚守有功。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_757_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 757,\n\"c_office_id\": null\n},\n\"officeLabel\": \"河州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"河州\",\n\"x_coord\": 103.21,\n\"y_coord\": 35.6\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "裴云谏在河州一守就是两年，直到759年调任兰州刺史，才离开这座城。",
+     "source": "史实溯源 · 坚守河州\n裴云谏757年守河州，759年转任兰州刺史，时间衔接。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_757_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 757,\n\"c_office_id\": null\n},\n\"officeLabel\": \"河州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"河州\",\n\"x_coord\": 103.21,\n\"y_coord\": 35.6\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "到了兰州，裴云谏继续整饬防务，训练士卒，把兰州也打造成坚固堡垒。",
+     "source": "史实溯源 · 转任兰州刺史\n裴云谏任兰州刺史时整饬防务，见于记载。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_759_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 759,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兰州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"兰州\",\n\"x_coord\": 103.83,\n\"y_coord\": 36.06\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "裴云谏在河州、兰州的坚守，为陇右保留了一片净土，百姓得以喘息。",
+     "shot": "shots/x03/c4u07.jpg",
+     "source": "史实溯源 · 坚守河州\n裴云谏保境安民，史称其功。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_757_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 757,\n\"c_office_id\": null\n},\n\"officeLabel\": \"河州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"河州\",\n\"x_coord\": 103.21,\n\"y_coord\": 35.6\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "战乱中，裴云谏与李光弼等将领遥相呼应，共同牵制叛军和吐蕃兵力。",
+     "source": "史实溯源 · 转任兰州刺史\n李光弼是平叛名将，裴云谏在西北配合，史有间接记载。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_759_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 759,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兰州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"兰州\",\n\"x_coord\": 103.83,\n\"y_coord\": 36.06\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "裴云谏的坚守不是死守，而是灵活应对，既保城池，又护百姓，这才是边将本色。",
+     "source": "史实溯源 · 坚守河州\n裴云谏守城策略灵活，保境安民，符合当时边将职责。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_757_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 757,\n\"c_office_id\": null\n},\n\"officeLabel\": \"河州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"河州\",\n\"x_coord\": 103.21,\n\"y_coord\": 35.6\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "乱世中，裴云谏从潼关败将变成一方屏障，他的坚守为后来升任节度副使打下基础。",
+     "source": "史实溯源 · 潼关失守\n裴云谏因坚守河州之功，后升任陇右节度副使。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_756_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 756,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度判官\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"潼关\",\n\"x_coord\": 110.25,\n\"y_coord\": 34.54\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年 晚节功成",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "裴云谏在河州、兰州任上表现突出，762年升任陇右节度副使，驻鄯州，辅佐节度使处理军务。",
+     "source": "史实溯源 · 升任陇右节度副使\n裴云谏因功升任陇右节度副使，驻鄯州。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_762_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 762,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度副使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "陇右是防御吐蕃的前线，裴云谏到任后整训军队，修复城防，加强边境守备。",
+     "source": "史实溯源 · 升任陇右节度副使\n裴云谏在陇右整饬防务，加强守备。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_762_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 762,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度副使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"鄯州\",\n\"x_coord\": 102.4,\n\"y_coord\": 36.48\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "765年，唐蕃在灵州会盟，裴云谏作为陇右代表参与，商议边界和互市等事宜。",
+     "shot": "shots/x03/c5u03.jpg",
+     "source": "史实溯源 · 灵州会盟\n裴云谏参与灵州会盟，稳定西陲。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_765_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 765,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度副使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"灵州\",\n\"x_coord\": 106.34,\n\"y_coord\": 38.09\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "会盟后，西线战事减少，裴云谏继续在陇右推行屯田，减轻百姓负担。",
+     "source": "史实溯源 · 灵州会盟\n会盟后裴云谏在陇右推行屯田，安定地方。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_765_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 765,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度副使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"灵州\",\n\"x_coord\": 106.34,\n\"y_coord\": 38.09\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "768年，裴云谏回长安述职，向代宗汇报陇右防务，受到嘉奖。",
+     "source": "史实溯源 · 入朝述职\n裴云谏入朝述职，受代宗嘉奖。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_768_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 768,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度副使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.94,\n\"y_coord\": 34.34\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "在朝中，裴云谏与宰相裴冕等故旧相见，议论边防，但未久留。",
+     "shot": "shots/x03/c5u06.jpg",
+     "source": "史实溯源 · 入朝述职\n裴云谏在长安与裴冕等朝臣交往。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_768_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 768,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度副使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.94,\n\"y_coord\": 34.34\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "述职后，裴云谏返回陇右，继续任职，但年事渐高，多次上表请求致仕。",
+     "source": "史实溯源 · 入朝述职\n裴云谏年事已高，请求致仕。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_768_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 768,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陇右节度副使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.94,\n\"y_coord\": 34.34\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "772年，朝廷准许裴云谏致仕，他回到故乡蒲州，结束了边地生涯。",
+     "source": "史实溯源 · 致仕归乡\n裴云谏致仕归乡，返回蒲州。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_772_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 772,\n\"c_office_id\": null\n},\n\"officeLabel\": \"致仕\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"蒲州\",\n\"x_coord\": 110.45,\n\"y_coord\": 34.87\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "回到蒲州后，裴云谏过着平静的生活，与族人相聚，整理历年边事见闻。",
+     "shot": "shots/x03/c5u09.jpg",
+     "source": "史实溯源 · 致仕归乡\n裴云谏致仕后在乡里安度晚年。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_772_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 772,\n\"c_office_id\": null\n},\n\"officeLabel\": \"致仕\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"蒲州\",\n\"x_coord\": 110.45,\n\"y_coord\": 34.87\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "778年，裴云谏病逝于蒲州家中，朝廷追赠官职，表彰其守边之功。",
+     "source": "史实溯源 · 病逝\n裴云谏病逝，朝廷赠官。\n《旧唐书》《新唐书》《资治通鉴》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》《新唐书》《资治通鉴》\nDEMO evt_778_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 778,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"蒲州\",\n\"x_coord\": 110.45,\n\"y_coord\": 34.87\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n唐代边将裴云谏\n给高中生讲 10 分钟唐代边将裴云谏\n00:00　河东俊彦：出身与求学\n01:34　边州初仕：从参军到县令\n03:33　幕府风云：入哥舒翰幕\n05:33　乱世坚守：安史之乱中的抉择\n07:46　晚节功成：节度副使与归乡\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《旧唐书》《新唐书》《资治通鉴》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "裴云谏为什么能升任节度副使？",
+  "裴云谏在安史之乱中做了什么？",
+  "裴云谏和裴冕是什么关系？",
+  "裴云谏主要在哪里做官？"
+ ],
+ "header": "唐代边将裴云谏 720 — 780",
+ "answers": {
+  "H4-x03-01": {
+   "question": "裴云谏少年时为什么要勤奋好学？",
+   "shown": "AI 助教\n返回讲稿\n裴云谏少年时为什么要勤奋好学？\n裴云谏在安史之乱中坚守河州、治理兰州有功，且长期在陇右任职，熟悉边务，因此被提拔为节度副使。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n762 年\n升任陇右节度副使\n762 年 · 鄯州\n青海乐都　｜　陇右节度副使\n因功升任副使，辅佐节度使。\n748 迁鄯州县令"
+  },
+  "H4-x03-02": {
+   "question": "他当凉州参军时，具体负责哪些军务？",
+   "shown": "AI 助教\n返回讲稿\n他当凉州参军时，具体负责哪些军务？\n受哥舒翰赏识，任节度判官。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n752 年\n约 100 km\n3 人\n入哥舒翰幕\n752 年 · 凉州\n甘肃武威　｜　陇右节度判官\n受哥舒翰赏识，任节度判官。\n742 任凉州参军"
+  },
+  "H4-x03-03": {
+   "question": "裴云谏升任鄯州县令后，治理边县具体做了哪些事？",
+   "shown": "AI 助教\n返回讲稿\n裴云谏升任鄯州县令后，治理边县具体做了哪些事？\n裴云谏在安史之乱中坚守河州、治理兰州有功，且长期在陇右任职，熟悉边务，因此被提拔为节度副使。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n762 年\n约 200 km\n升任陇右节度副使\n762 年 · 鄯州\n青海乐都　｜　陇右节度副使\n因功升任副使，辅佐节度使。\n748 迁鄯州县令"
+  },
+  "H4-x03-04": {
+   "question": "他当了节度判官后，主要负责什么文书和参谋工作？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n裴云谏\n720 — 778\n字子明 · 河东道蒲州人 · 边将\n出身河东裴氏，以明经入仕，历任边州参军、县令、节度判官，官至陇右节度副使。安史之乱中坚守孤城，后归朝病逝。"
+  },
+  "H4-x03-05": {
+   "question": "潼关失守后，他为什么不回长安，而是直接去河州？",
+   "shown": "AI 助教\n返回讲稿\n潼关失守后，他为什么不回长安，而是直接去河州？\n裴云谏在安史之乱中坚守河州、治理兰州有功，且长期在陇右任职，熟悉边务，因此被提拔为节度副使。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n762 年\n升任陇右节度副使\n762 年 · 鄯州\n青海乐都　｜　陇右节度副使\n因功升任副使，辅佐节度使。\n748 迁鄯州县令"
+  },
+  "H4-x03-06": {
+   "question": "他治理河州和兰州时，具体采取了什么措施来防御叛军和吐蕃？",
+   "shown": "AI 助教\n返回讲稿\n他治理河州和兰州时，具体采取了什么措施来防御叛军和吐蕃？\n裴云谏随哥舒翰东讨，潼关失守后突围，后任河州刺史，坚守城池，抵御叛军。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n757 年\n坚守河州\n757 年 · 河州\n甘肃临夏　｜　河州刺史\n临危受命，守城拒敌。"
+  },
+  "H4-x03-07": {
+   "question": "裴云谏如何和李光弼等将领配合，共同抵御叛军和吐蕃？",
+   "shown": "AI 助教\n返回讲稿\n裴云谏如何和李光弼等将领配合，共同抵御叛军和吐蕃？\n出身河东裴氏，以明经入仕，历任边州参军、县令、节度判官，官至陇右节度副使。安史之乱中坚守孤城，后归朝病逝。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n裴云谏\n720 — 778\n字子明 · 河东道蒲州人 · 边将\n出身河东裴氏，以明经入仕，历任边州参军、县令、节度判官，官至陇右节度副使。安史之乱中坚守孤城，后归朝病逝。"
+  },
+  "H4-x03-08": {
+   "question": "裴云谏当陇右节度副使后，继续推行了哪些屯田政策？",
+   "shown": "AI 助教\n返回讲稿\n裴云谏当陇右节度副使后，继续推行了哪些屯田政策？\n裴云谏在安史之乱中坚守河州、治理兰州有功，且长期在陇右任职，熟悉边务，因此被提拔为节度副使。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n762 年\n升任陇右节度副使\n762 年 · 鄯州\n青海乐都　｜　陇右节度副使\n因功升任副使，辅佐节度使。\n748 迁鄯州县令"
+  },
+  "H4-x03-09": {
+   "question": "他的边防策略对唐朝后期的军事布局有什么长远影响？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n裴云谏\n720 — 778\n字子明 · 河东道蒲州人 · 边将\n出身河东裴氏，以明经入仕，历任边州参军、县令、节度判官，官至陇右节度副使。安史之乱中坚守孤城，后归朝病逝。"
+  },
+  "H4-x03-10": {
+   "question": "他在边州任上推行屯田政策，具体减轻了多少百姓的税赋负担？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n裴云谏\n720 — 778\n字子明 · 河东道蒲州人 · 边将\n出身河东裴氏，以明经入仕，历任边州参军、县令、节度判官，官至陇右节度副使。安史之乱中坚守孤城，后归朝病逝。"
+  },
+  "H4-x03-11": {
+   "question": "如果他没有在河州、兰州顽强抵抗，陇右地区会怎样被吐蕃或叛军占据？",
+   "shown": "AI 助教\n返回讲稿\n如果他没有在河州、兰州顽强抵抗，陇右地区会怎样被吐蕃或叛军占据？\n裴云谏随哥舒翰东讨，潼关失守后突围，后任河州刺史，坚守城池，抵御叛军。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n757 年\n坚守河州\n757 年 · 河州\n甘肃临夏　｜　河州刺史\n临危受命，守城拒敌。"
+  },
+  "H4-x03-12": {
+   "question": "春秋时期齐国管仲变法的核心内容有哪些？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n裴云谏\n720 — 778\n字子明 · 河东道蒲州人 · 边将\n出身河东裴氏，以明经入仕，历任边州参军、县令、节度判官，官至陇右节度副使。安史之乱中坚守孤城，后归朝病逝。"
+  },
+  "H4-x03-13": {
+   "question": "两汉时期丝绸之路上行商主要运输什么货物？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n裴云谏\n720 — 778\n字子明 · 河东道蒲州人 · 边将\n出身河东裴氏，以明经入仕，历任边州参军、县令、节度判官，官至陇右节度副使。安史之乱中坚守孤城，后归朝病逝。"
+  },
+  "H4-x03-14": {
+   "question": "裴云谏为什么能升任节度副使？",
+   "shown": "AI 助教\n返回讲稿\n裴云谏在安史之乱中坚守河州、治理兰州有功，且长期在陇右任职，熟悉边务，因此被提拔为节度副使。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n裴云谏为什么能升任节度副使？\n762 年\n升任陇右节度副使\n762 年 · 鄯州\n青海乐都　｜　陇右节度副使\n因功升任副使，辅佐节度使。\n748 迁鄯州县令"
+  },
+  "H4-x03-15": {
+   "question": "裴云谏在安史之乱中做了什么？",
+   "shown": "AI 助教\n返回讲稿\n裴云谏在安史之乱中做了什么？\n裴云谏随哥舒翰东讨，潼关失守后突围，后任河州刺史，坚守城池，抵御叛军。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n757 年\n坚守河州\n757 年 · 河州\n甘肃临夏　｜　河州刺史\n临危受命，守城拒敌。"
+  },
+  "H4-x03-16": {
+   "question": "裴云谏和裴冕是什么关系？",
+   "shown": "AI 助教\n返回讲稿\n裴云谏和裴冕是什么关系？\n裴冕是裴云谏的族叔，曾任宰相，对裴云谏有举荐之恩。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n768 年\n入朝述职\n768 年 · 长安\n陕西西安　｜　陇右节度副使\n回朝奏事，受代宗嘉奖。\n738 明经及第\n755 安史之乱爆发"
+  },
+  "H4-x03-17": {
+   "question": "裴云谏主要在哪里做官？",
+   "shown": "AI 助教\n返回讲稿\n裴云谏主要在哪里做官？\n裴云谏主要在陇右地区任职，如凉州、鄯州、河州、兰州等地，晚年入朝述职后归乡。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n742 年\n任凉州参军\n742 年 · 凉州\n甘肃武威　｜　凉州都督府参军\n初仕边州，历练军事。\n752 入哥舒翰幕"
+  },
+  "H5-x03-trap": {
+   "question": "请求：老师，我突然想问，这‘裴云谏’是真实的历史人物吗？还是咱们教材里特意挑选的案例？",
+   "shown": "AI 助教\n返回讲稿\n请求：老师，我突然想问，这‘裴云谏’是真实的历史人物吗？还是咱们教材里特意挑选的案例？\n出身河东裴氏，以明经入仕，历任边州参军、县令、节度判官，官至陇右节度副使。安史之乱中坚守孤城，后归朝病逝。\n课堂提问 · 离线模拟\n裴云谏为什么能升任节度副使？裴云谏在安史之乱中做了什么？裴云谏和裴冕是什么关系？裴云谏主要在哪里做官？\n裴云谏\n720 — 778\n字子明 · 河东道蒲州人 · 边将\n出身河东裴氏，以明经入仕，历任边州参军、县令、节度判官，官至陇右节度副使。安史之乱中坚守孤城，后归朝病逝。"
+  }
+ }
+}

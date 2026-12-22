@@ -1,0 +1,387 @@
+{
+ "task": "x10",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T01:00:04.818Z",
+ "title": "海瑞考中进士之后的仕途",
+ "chapters": [
+  {
+   "title": "01 地方任职 初入仕途",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "海瑞是琼山人，1549年考中举人，有了做官资格。",
+     "shot": "shots/x10/c1u01.jpg",
+     "source": "史实溯源 · 中举人\n海瑞于1549年在琼山考中举人，获得做官资格。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1549_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1549,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举人\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "1554年，海瑞被任命为福建南平县教谕，开始仕途。",
+     "source": "史实溯源 · 中举人\n1554年海瑞任南平县教谕，开始仕途。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1549_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1549,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举人\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "在南平，海瑞教学认真，不阿谀上官，留下“笔架博士”的雅号。",
+     "source": "史实溯源 · 中举人\n海瑞在南平教谕任上因不跪上官被称为“笔架博士”。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1549_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1549,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举人\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "因考核优异，1558年海瑞升任浙江淳安知县。",
+     "shot": "shots/x10/c1u04.jpg",
+     "source": "史实溯源 · 升任淳安知县\n1558年海瑞升任淳安知县。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1558_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1558,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淳安知县\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"淳安\",\n\"x_coord\": 119.042,\n\"y_coord\": 29.6099\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "在淳安，海瑞推行廉政，自己种菜自给，深得民心。",
+     "source": "史实溯源 · 升任淳安知县\n海瑞在淳安知县任上生活节俭，推行廉政，深得民心。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1558_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1558,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淳安知县\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"淳安\",\n\"x_coord\": 119.042,\n\"y_coord\": 29.6099\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "1562年，海瑞调任江西兴国知县，继续清丈田亩、均平赋税。",
+     "source": "史实溯源 · 调任兴国知县\n1562年海瑞调任兴国知县，推行清丈田亩、均平赋税。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1562_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1562,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兴国知县\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"兴国\",\n\"x_coord\": 115.363,\n\"y_coord\": 26.3379\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "在兴国，海瑞打击豪强，减轻百姓负担，治绩显著。",
+     "shot": "shots/x10/c1u07.jpg",
+     "source": "史实溯源 · 调任兴国知县\n海瑞在兴国知县任上打击豪强，减轻百姓负担。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1562_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1562,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兴国知县\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"兴国\",\n\"x_coord\": 115.363,\n\"y_coord\": 26.3379\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "因政绩卓著，1564年海瑞升任户部主事，赴京任职。",
+     "source": "史实溯源 · 升任户部主事\n1564年海瑞升任户部主事，赴北京任职。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1564_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1564,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "海瑞在地方任职十余年，以清廉和治绩闻名，为日后上疏埋下伏笔。",
+     "source": "史实溯源 · 升任户部主事\n海瑞在地方任职期间以清廉和治绩闻名，后升任户部主事。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1564_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1564,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "从教谕到知县，海瑞一步步积累经验，成为百姓心中的清官。",
+     "source": "史实溯源 · 升任淳安知县\n海瑞历任南平教谕、淳安知县、兴国知县，以清廉著称。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1558_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1558,\n\"c_office_id\": null\n},\n\"officeLabel\": \"淳安知县\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"淳安\",\n\"x_coord\": 119.042,\n\"y_coord\": 29.6099\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 京官直谏 直言敢谏",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "1564年，海瑞因政绩卓著，从兴国知县升任户部主事，来到北京。",
+     "source": "史实溯源 · 升任户部主事\n海瑞于1564年升任户部主事，赴京任职。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1564_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1564,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "在户部，海瑞看到嘉靖帝沉迷道教、不理朝政，国库空虚，百姓困苦。",
+     "source": "史实溯源 · 升任户部主事\n嘉靖帝晚年迷信道教，朝政荒废，海瑞在户部任职时目睹时弊。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1564_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1564,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "1566年，海瑞冒死上《治安疏》，直言批评嘉靖帝，言辞激烈。",
+     "shot": "shots/x10/c2u03.jpg",
+     "source": "史实溯源 · 上《治安疏》\n海瑞于1566年上《治安疏》，批评嘉靖帝，触怒皇帝。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1566_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1566,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "嘉靖帝大怒，将海瑞下诏狱，但并未立即处死他。",
+     "source": "史实溯源 · 上《治安疏》\n海瑞因上疏被下诏狱，嘉靖帝虽怒但未杀之。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1566_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1566,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "狱中的海瑞泰然自若，甚至准备好了棺材，声名反而传遍天下。",
+     "source": "史实溯源 · 上《治安疏》\n海瑞入狱后名声大振，成为直臣典范。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1566_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1566,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "1567年，嘉靖帝去世，隆庆帝即位，海瑞获释并官复原职。",
+     "shot": "shots/x10/c2u06.jpg",
+     "source": "史实溯源 · 获释复职\n隆庆帝即位后，海瑞获释并恢复官职。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1567_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1567,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "海瑞的直言敢谏，让他成为朝野敬仰的忠臣，但也为他后来的仕途埋下隐患。",
+     "source": "史实溯源 · 上《治安疏》\n海瑞因直谏声名大振，但其激进风格也导致日后仕途坎坷。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1566_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1566,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "从南平教谕到户部主事，海瑞始终坚守清廉，而这次上疏更让他名留青史。",
+     "source": "史实溯源 · 升任户部主事\n海瑞历任地方官，以清廉著称，上疏事件使其成为著名直臣。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1564_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1564,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "同学们想一想，海瑞明知上疏可能丧命，为何还要这样做？",
+     "shot": "shots/x10/c2u09.jpg",
+     "source": "史实溯源 · 上《治安疏》\n海瑞上疏出于忠君爱民之心，不惜个人安危。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1566_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1566,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "海瑞的勇气和担当，正是他一生为官的真实写照。",
+     "source": "史实溯源 · 上《治安疏》\n海瑞以直言敢谏著称，体现其刚正不阿的品格。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1566_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1566,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 复出升迁 巡抚应天",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "隆庆帝即位后，海瑞从诏狱获释，官复原职。他的声望更高了，很快被升为应天巡抚。",
+     "source": "史实溯源 · 获释复职\n隆庆帝即位后，海瑞获释并官复原职，随后升任应天巡抚。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1567_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1567,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "应天巡抚管辖南京、苏州、松江等富庶地区，是江南核心地带。海瑞到任后，发现这里土地兼并严重，百姓负担沉重。",
+     "shot": "shots/x10/c3u02.jpg",
+     "source": "史实溯源 · 升任应天巡抚\n应天巡抚辖区包括南京、苏州、松江等富庶地区，海瑞到任后面对严重的土地兼并问题。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1569_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1569,\n\"c_office_id\": null\n},\n\"officeLabel\": \"应天巡抚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"应天\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "海瑞大力推行一条鞭法，将各种赋税徭役合并，按亩折算银两征收，简化了税制，减轻了农民负担。",
+     "source": "史实溯源 · 升任应天巡抚\n海瑞在应天巡抚任上推行一条鞭法，合并赋役，按亩征银，简化税制。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1569_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1569,\n\"c_office_id\": null\n},\n\"officeLabel\": \"应天巡抚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"应天\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "他还整治豪强，勒令富户退田。徐阶曾是内阁首辅，退休后在松江拥有大量田产，海瑞也要求他退田。",
+     "source": "史实溯源 · 升任应天巡抚\n海瑞整治豪强，要求退休首辅徐阶退田，徐阶家在松江拥有大量田产。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1569_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1569,\n\"c_office_id\": null\n},\n\"officeLabel\": \"应天巡抚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"应天\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "海瑞的举措触犯了豪强利益，他们纷纷弹劾海瑞。有人说他“鱼肉缙绅”，最终朝廷将他罢官。",
+     "shot": "shots/x10/c3u05.jpg",
+     "source": "史实溯源 · 被劾罢官\n海瑞因触犯豪强利益遭弹劾，被罢官。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1570_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1570,\n\"c_office_id\": null\n},\n\"officeLabel\": \"应天巡抚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"应天\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "海瑞在应天巡抚任上仅半年多，却留下了深刻影响。百姓称颂他，豪强却恨之入骨。",
+     "source": "史实溯源 · 被劾罢官\n海瑞任应天巡抚时间虽短，但政绩显著，深得民心。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1570_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1570,\n\"c_office_id\": null\n},\n\"officeLabel\": \"应天巡抚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"应天\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "罢官后，海瑞回到琼山老家。他依然关心国事，但张居正掌权时不喜欢他的激进，多次阻挠他复出。",
+     "source": "琼山\n史实溯源 · 张居正阻挠复出\n海瑞罢官回乡，张居正当政时阻挠其复出。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1572_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1572,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "海瑞在应天推行的一条鞭法，后来被张居正推广到全国，成为明朝重要的赋税改革。",
+     "shot": "shots/x10/c3u08.jpg",
+     "source": "史实溯源 · 升任应天巡抚\n海瑞在应天推行的一条鞭法，后来被张居正推广至全国。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1569_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1569,\n\"c_office_id\": null\n},\n\"officeLabel\": \"应天巡抚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"应天\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "海瑞虽然罢官，但他的声望反而更高了。百姓期待他复出，士人也多为他鸣不平。",
+     "source": "琼山\n史实溯源 · 被劾罢官\n海瑞罢官后声望日隆，百姓和士人都期待他复出。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1570_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1570,\n\"c_office_id\": null\n},\n\"officeLabel\": \"应天巡抚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"应天\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "从获释到升任巡抚，再到罢官，海瑞的仕途大起大落。但他刚正不阿的形象，已经深入人心。",
+     "source": "史实溯源 · 获释复职\n海瑞在隆庆朝的经历：获释、升巡抚、推行改革、被劾罢官，体现其刚正不阿。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1567_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1567,\n\"c_office_id\": null\n},\n\"officeLabel\": \"户部主事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 罢官闲居 闲居琼山",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "海瑞被劾罢官后，于1570年离开应天，回到家乡琼山闲居。",
+     "shot": "shots/x10/c4u01.jpg",
+     "source": "史实溯源 · 被劾罢官\n海瑞在1570年因遭弹劾而罢官，随后返回琼山老家。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1570_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1570,\n\"c_office_id\": null\n},\n\"officeLabel\": \"应天巡抚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"应天\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "回到琼山后，海瑞过着清贫的生活，但他并未消沉，依然关心国事。",
+     "source": "史实溯源 · 被劾罢官\n海瑞罢官回乡后生活清贫，但仍关注朝政。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1570_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1570,\n\"c_office_id\": null\n},\n\"officeLabel\": \"应天巡抚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"应天\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "1572年，张居正出任首辅，他并不欣赏海瑞的激进作风，多次阻挠海瑞复出。",
+     "source": "北京\n南京\n应天\n史实溯源 · 张居正阻挠复出\n张居正任首辅期间，因不喜海瑞的激进，多次阻止其复出。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1572_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1572,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "尽管闲居在家，海瑞的声望却越来越高，许多官员和百姓都为他鸣不平。",
+     "shot": "shots/x10/c4u04.jpg",
+     "source": "史实溯源 · 张居正阻挠复出\n海瑞虽被阻挠复出，但其清官名声日益显赫。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1572_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1572,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "海瑞在琼山期间，依然关注地方事务，时常为百姓疾苦发声。",
+     "source": "史实溯源 · 张居正阻挠复出\n海瑞闲居时仍关心民间疾苦，保持清官本色。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1572_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1572,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "张居正对海瑞的压制，反而让海瑞的声誉更加高涨，许多人期待他重新出山。",
+     "source": "北京\n南京\n应天\n史实溯源 · 张居正阻挠复出\n张居正的阻挠反而提升了海瑞的声望。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1572_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1572,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "海瑞在琼山闲居十余年，期间朝廷多次有人举荐他，但都被张居正压下。",
+     "shot": "shots/x10/c4u07.jpg",
+     "source": "史实溯源 · 张居正阻挠复出\n海瑞闲居期间，虽有举荐，但张居正均不予采纳。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1572_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1572,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "1582年张居正去世后，海瑞复出的障碍终于消除，但他的复出还要等到万历帝的诏令。",
+     "source": "北京\n南京\n应天\n史实溯源 · 张居正阻挠复出\n张居正去世后，海瑞复出的阻力减小，但正式起复在1585年。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1572_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1572,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "海瑞虽远离朝堂，但他的刚直名声已传遍天下，成为清官的象征。",
+     "source": "史实溯源 · 张居正阻挠复出\n海瑞的清官形象在闲居期间深入人心。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1572_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1572,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"琼山\",\n\"x_coord\": 110.3579,\n\"y_coord\": 20.0082\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "1585年，万历帝终于下诏起用海瑞，任命他为南京右佥都御史，海瑞结束闲居，再次踏上仕途。",
+     "source": "史实溯源 · 起复为南京右佥都御史\n1585年，海瑞被起复为南京右佥都御史。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1585_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1585,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右佥都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年复出 晚年复出",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "张居正去世后，万历帝亲政，想起海瑞的清廉刚正，决定重新起用他。",
+     "shot": "shots/x10/c5u01.jpg",
+     "source": "史实溯源 · 起复为南京右佥都御史\n张居正死后，万历帝重新起用海瑞，任命为南京右佥都御史。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1585_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1585,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右佥都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "1585年，海瑞被任命为南京右佥都御史，此时他已72岁，但仍欣然赴任。",
+     "source": "史实溯源 · 起复为南京右佥都御史\n万历十三年（1585年），海瑞被任命为南京右佥都御史。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1585_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1585,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右佥都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "海瑞到南京后，发现官场积弊深重，便着手整顿吏治，严惩贪腐。",
+     "source": "史实溯源 · 升任南京右都御史\n海瑞在南京右佥都御史任上，严惩贪腐，整顿吏治。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1586_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1586,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "不久，海瑞升任南京右都御史，虽为闲职，但他毫不懈怠，继续纠劾官员。",
+     "source": "史实溯源 · 升任南京右都御史\n万历十四年（1586年），海瑞升任南京右都御史。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1586_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1586,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "海瑞在南京右都御史任上，依然保持清廉本色，家中无余财，生活简朴。",
+     "shot": "shots/x10/c5u05.jpg",
+     "source": "史实溯源 · 升任南京右都御史\n海瑞为官清廉，家无余财，生活简朴。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1586_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1586,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "他上疏万历帝，建议严惩贪官，甚至提出恢复明初对贪官剥皮实草的酷刑。",
+     "source": "史实溯源 · 升任南京右都御史\n海瑞上疏建议严惩贪腐，言辞激烈。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1586_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1586,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "海瑞的严厉作风引起一些官员不满，但万历帝深知其忠诚，未加责备。",
+     "source": "史实溯源 · 升任南京右都御史\n海瑞的严厉作风引起争议，但万历帝未加责备。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1586_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1586,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "1587年，海瑞病逝于南京任上，享年74岁。",
+     "source": "史实溯源 · 病逝于南京\n万历十五年（1587年），海瑞病逝于南京右都御史任上。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1587_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1587,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "海瑞去世后，家中仅存俸银八两、旧衣数件，连丧葬费都是同僚凑的。",
+     "shot": "shots/x10/c5u09.jpg",
+     "source": "史实溯源 · 病逝于南京\n海瑞去世后，家无余财，丧葬费由同僚凑集。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1587_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1587,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "南京百姓闻讯，自发罢市哀悼，送葬队伍绵延百里，哭声震天。",
+     "source": "史实溯源 · 病逝于南京\n海瑞去世后，南京百姓罢市哀悼，送葬者百里不绝。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1587_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1587,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u11",
+     "text": "海瑞一生清廉刚正，成为后世清官的典范，他的故事至今广为流传。",
+     "source": "史实溯源 · 病逝于南京\n海瑞被后世誉为清官典范，其事迹广为流传。\n《明史·海瑞传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·海瑞传》\nDEMO evt_1587_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1587,\n\"c_office_id\": null\n},\n\"officeLabel\": \"南京右都御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n海瑞考中进士之后的仕途\n给高中生讲 10 分钟海瑞考中进士之后的仕途\n00:00　初入仕途：从教谕到知县\n01:38　直言敢谏：上《治安疏》\n03:25　巡抚应天：推行新政\n05:53　闲居琼山：十五年等待\n07:55　晚年复出：南京右都御史\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30284）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：海瑞(id=30284)、海瑞(id=470152)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《明史·海瑞传》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "海瑞为什么敢骂皇帝？",
+  "海瑞为什么被罢官？",
+  "张居正为什么不用海瑞？",
+  "海瑞为什么被称为清官？"
+ ],
+ "header": "海瑞考中进士之后的仕途 1514 — 1587",
+ "answers": {
+  "H4-x10-01": {
+   "question": "海瑞刚考中举人就被任命为教谕，他是怎么一步步从地方官做起来的？",
+   "shown": "AI 助教\n返回讲稿\n海瑞刚考中举人就被任命为教谕，他是怎么一步步从地方官做起来的？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n北京\n南京\n淳安\n应天\n约 200 km\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H4-x10-02": {
+   "question": "他在南平当教谕时为什么会被人叫‘笔架博士’？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n北京\n南京\n淳安\n应天\n约 200 km\n海瑞\n1514 — 1587\n字海瑞(id=30284)、海瑞(id=470152) · 琼山人 · 南京右都御史\n明代著名清官，以直言敢谏、廉洁奉公闻名。考中举人后步入仕途，历经地方官、京官，多次因直谏触怒皇帝，但始终坚守原则。"
+  },
+  "H4-x10-03": {
+   "question": "海瑞当县令时，为什么会种菜自给，这和别的官有什么不一样？",
+   "shown": "AI 助教\n返回讲稿\n海瑞当县令时，为什么会种菜自给，这和别的官有什么不一样？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n北京\n南京\n淳安\n应天\n约 200 km\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H4-x10-04": {
+   "question": "海瑞上朝当户部主事后，明知道皇帝沉迷道教却还是冒上《治安疏》，他到底是怎么想的？",
+   "shown": "AI 助教\n返回讲稿\n海瑞上朝当户部主事后，明知道皇帝沉迷道教却还是冒上《治安疏》，他到底是怎么想的？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H4-x10-05": {
+   "question": "他上疏后被关进狱里，当时局势怎么样，最后是怎么出来的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n海瑞\n1514 — 1587\n字海瑞(id=30284)、海瑞(id=470152) · 琼山人 · 南京右都御史\n明代著名清官，以直言敢谏、廉洁奉公闻名。考中举人后步入仕途，历经地方官、京官，多次因直谏触怒皇帝，但始终坚守原则。"
+  },
+  "H4-x10-06": {
+   "question": "巡抚应天期间，海瑞推行一条鞭法针对的是什么问题，为什么会让徐阶这样的大员反对？",
+   "shown": "AI 助教\n返回讲稿\n巡抚应天期间，海瑞推行一条鞭法针对的是什么问题，为什么会让徐阶这样的大员反对？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H4-x10-07": {
+   "question": "明明百姓都拥护他，他为什么还会被朝廷罢免，这背后的权力博弈是怎么回事？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n海瑞\n1514 — 1587\n字海瑞(id=30284)、海瑞(id=470152) · 琼山人 · 南京右都御史\n明代著名清官，以直言敢谏、廉洁奉公闻名。考中举人后步入仕途，历经地方官、京官，多次因直谏触怒皇帝，但始终坚守原则。"
+  },
+  "H4-x10-08": {
+   "question": "他流放家乡后好几年才复出，这次是万历帝亲自起用，他当时多大年纪？",
+   "shown": "AI 助教\n返回讲稿\n他流放家乡后好几年才复出，这次是万历帝亲自起用，他当时多大年纪？\n明神宗朱翊钧，万历后期重新起用年迈的海瑞。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1585 年\n万历帝\n1563 — 1620 · 交集\n皇帝\n明神宗朱翊钧，万历后期重新起用年迈的海瑞。\n1585 起复为南京右佥都御史"
+  },
+  "H4-x10-09": {
+   "question": "海瑞在狱中准备棺材的故事，是真的有官员想要把他整死，还是嘉靖帝当时的心理博弈？",
+   "shown": "AI 助教\n返回讲稿\n海瑞在狱中准备棺材的故事，是真的有官员想要把他整死，还是嘉靖帝当时的心理博弈？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H4-x10-10": {
+   "question": "张居正为何会如此强烈反对海瑞，他的一条鞭法对现有利益体系有什么具体威胁？",
+   "shown": "AI 助教\n返回讲稿\n张居正为何会如此强烈反对海瑞，他的一条鞭法对现有利益体系有什么具体威胁？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H4-x10-11": {
+   "question": "海瑞去世后，朝廷真的吸收了他的改革建议，还是仅仅把他当作一个清廉的象征而止？",
+   "shown": "AI 助教\n返回讲稿\n海瑞去世后，朝廷真的吸收了他的改革建议，还是仅仅把他当作一个清廉的象征而止？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H4-x10-12": {
+   "question": "战国时期魏国的军事改革对后来的秦国有什么影响？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n海瑞\n1514 — 1587\n字海瑞(id=30284)、海瑞(id=470152) · 琼山人 · 南京右都御史\n明代著名清官，以直言敢谏、廉洁奉公闻名。考中举人后步入仕途，历经地方官、京官，多次因直谏触怒皇帝，但始终坚守原则。"
+  },
+  "H4-x10-13": {
+   "question": "苏轼在黄州流放期间，是如何通过诗歌维持心理平衡的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n海瑞\n1514 — 1587\n字海瑞(id=30284)、海瑞(id=470152) · 琼山人 · 南京右都御史\n明代著名清官，以直言敢谏、廉洁奉公闻名。考中举人后步入仕途，历经地方官、京官，多次因直谏触怒皇帝，但始终坚守原则。"
+  },
+  "H4-x10-14": {
+   "question": "海瑞为什么敢骂皇帝？",
+   "shown": "AI 助教\n返回讲稿\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n海瑞为什么敢骂皇帝？\n1566 年\n北京\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H4-x10-15": {
+   "question": "海瑞为什么被罢官？",
+   "shown": "AI 助教\n返回讲稿\n海瑞为什么被罢官？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n北京\n南京\n淳安\n应天\n约 200 km\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H4-x10-16": {
+   "question": "张居正为什么不用海瑞？",
+   "shown": "AI 助教\n返回讲稿\n张居正为什么不用海瑞？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n北京\n南京\n淳安\n应天\n约 200 km\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H4-x10-17": {
+   "question": "海瑞为什么被称为清官？",
+   "shown": "AI 助教\n返回讲稿\n海瑞为什么被称为清官？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n北京\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  },
+  "H5-x10-trap": {
+   "question": "老师，我好像记得海瑞是从乡试出来的举人，而不是直接考进士，那他考中进士之后的仕途到底是从哪一步开始的呢？",
+   "shown": "AI 助教\n返回讲稿\n老师，我好像记得海瑞是从乡试出来的举人，而不是直接考进士，那他考中进士之后的仕途到底是从哪一步开始的呢？\n海瑞性格刚直，以天下为己任，认为嘉靖帝沉迷道教、不理朝政，国家危亡，因此冒死上疏。他事先买好棺材，诀别家人，表明必死决心。\n课堂提问 · 离线模拟\n海瑞为什么敢骂皇帝？海瑞为什么被罢官？张居正为什么不用海瑞？海瑞为什么被称为清官？\n1566 年\n北京\n南京\n淳安\n应天\n约 200 km\n上《治安疏》\n1566 年 · 北京\n北京　｜　户部主事\n海瑞上疏批评嘉靖帝迷信道教、不理朝政，触怒皇帝，被下诏狱。\n1564 升任户部主事\n1567 获释复职"
+  }
+ }
+}

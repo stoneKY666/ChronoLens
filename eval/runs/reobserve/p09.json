@@ -1,0 +1,313 @@
+{
+ "task": "p09",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T00:14:11.081Z",
+ "title": "夏言：从礼部尚书到内阁首辅的浮沉",
+ "chapters": [
+  {
+   "title": "01 早年 早年求学",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "夏言出生在江西贵溪，一个普通读书人家。",
+     "shot": "shots/p09/c1u01.jpg",
+     "source": "史实溯源 · 出生\n夏言于1482年出生于江西贵溪。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1482_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1482,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"贵溪\",\n\"x_coord\": 117.2023,\n\"y_coord\": 28.2879\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "他从小勤奋好学，立志通过科举改变命运。",
+     "source": "史实溯源 · 出生\n夏言早年在家乡贵溪读书，勤奋刻苦。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1482_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1482,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"贵溪\",\n\"x_coord\": 117.2023,\n\"y_coord\": 28.2879\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "1517年，夏言赴北京参加会试，一举中进士。",
+     "source": "北京\n史实溯源 · 中进士\n1517年夏言考中进士，入仕。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1517_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1517,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "中进士后，夏言留在北京，等待朝廷授官。",
+     "shot": "shots/p09/c1u04.jpg",
+     "source": "史实溯源 · 中进士\n夏言中进士后在北京等待授职。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1517_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1517,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "他的才华很快得到认可，被授予兵科给事中的职位。",
+     "source": "史实溯源 · 任兵科给事中\n1520年夏言任兵科给事中。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1520_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1520,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵科给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "给事中虽品级不高，但能监察六部，夏言开始崭露头角。",
+     "source": "史实溯源 · 任兵科给事中\n夏言任兵科给事中，职责为监察兵部。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1520_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1520,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵科给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "在给事中任上，夏言以直言敢谏闻名，连皇帝都注意到他。",
+     "shot": "shots/p09/c1u07.jpg",
+     "source": "史实溯源 · 任兵科给事中\n夏言任给事中期间以直言敢谏著称。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1520_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1520,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵科给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "1528年，夏言升任兵科都给事中，成为科道言官的首领。",
+     "source": "史实溯源 · 任兵科都给事中\n1528年夏言升任兵科都给事中。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1528_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1528,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵科都给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "次年，他转任吏科都给事中，负责监察官员选拔。",
+     "source": "史实溯源 · 任吏科都给事中\n1529年夏言转任吏科都给事中。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1529_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1529,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏科都给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "从贵溪到北京，夏言凭借才学和胆识，一步步走向权力中心。",
+     "source": "史实溯源 · 中进士\n夏言从进士到都给事中的仕途历程。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1517_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1517,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 入仕 初入仕途",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "1517年，夏言在北京考中进士，正式踏入仕途。",
+     "source": "史实溯源 · 中进士\n夏言于1517年中进士，入仕。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1517_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1517,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "1520年，夏言被任命为兵科给事中，开始参与朝政。",
+     "source": "史实溯源 · 任兵科给事中\n夏言1520年任兵科给事中。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1520_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1520,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵科给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "给事中品级虽不高，但负责监察六部，有封驳之权。",
+     "shot": "shots/p09/c2u03.jpg",
+     "source": "史实溯源 · 任兵科给事中\n明代给事中掌侍从规谏、稽察六部弊误，有封驳权。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1520_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1520,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵科给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "夏言在兵科任上，以直言敢谏著称，多次上疏言事。",
+     "source": "史实溯源 · 任兵科给事中\n夏言以直言敢谏闻名。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1520_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1520,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵科给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "1528年，夏言升任兵科都给事中，成为兵科负责人。",
+     "source": "史实溯源 · 任兵科都给事中\n夏言1528年升任兵科都给事中。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1528_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1528,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵科都给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "1529年，夏言转任吏科都给事中，监察吏部。",
+     "shot": "shots/p09/c2u06.jpg",
+     "source": "史实溯源 · 任吏科都给事中\n夏言1529年转任吏科都给事中。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1529_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1529,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏科都给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "在吏科任上，夏言继续直言进谏，弹劾不法官吏。",
+     "source": "史实溯源 · 任吏科都给事中\n夏言在吏科都给事中任上以直言著称。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1529_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1529,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏科都给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "夏言的敢言作风，让他在朝中逐渐崭露头角。",
+     "source": "史实溯源 · 任吏科都给事中\n夏言因直言敢谏而知名。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1529_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1529,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏科都给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "1530年，夏言升任翰林院侍读学士，转向文学侍从。",
+     "shot": "shots/p09/c2u09.jpg",
+     "source": "史实溯源 · 任翰林院侍读学士\n夏言1530年升任翰林院侍读学士。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1530_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1530,\n\"c_office_id\": null\n},\n\"officeLabel\": \"翰林院侍读学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "从给事中到翰林院，夏言的仕途稳步上升，为日后进入权力核心打下基础。",
+     "source": "史实溯源 · 任翰林院侍读学士\n夏言历任给事中、翰林院侍读学士，仕途顺利。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1530_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1530,\n\"c_office_id\": null\n},\n\"officeLabel\": \"翰林院侍读学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 升迁 平步青云",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "夏言在给事中任上直言敢谏，逐渐引起明世宗的注意。",
+     "shot": "shots/p09/c3u01.jpg",
+     "source": "史实溯源 · 任兵科都给事中\n夏言任兵科都给事中，以直言敢谏著称。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1528_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1528,\n\"c_office_id\": null\n},\n\"officeLabel\": \"兵科都给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "嘉靖九年，夏言转任吏科都给事中，继续在朝廷上崭露头角。",
+     "source": "史实溯源 · 任吏科都给事中\n夏言于1529年转任吏科都给事中。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1529_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1529,\n\"c_office_id\": null\n},\n\"officeLabel\": \"吏科都给事中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "夏言因议礼有功，升任翰林院侍读学士，成为皇帝近臣。",
+     "source": "史实溯源 · 任翰林院侍读学士\n夏言因议礼得宠，升任翰林院侍读学士。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1530_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1530,\n\"c_office_id\": null\n},\n\"officeLabel\": \"翰林院侍读学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "嘉靖十年，夏言升任礼部尚书，正式进入权力核心。",
+     "source": "史实溯源 · 任礼部尚书\n夏言于1531年升任礼部尚书。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1531_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1531,\n\"c_office_id\": null\n},\n\"officeLabel\": \"礼部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "夏言担任礼部尚书后，主持多项重要礼仪活动，深得皇帝信任。",
+     "shot": "shots/p09/c3u05.jpg",
+     "source": "史实溯源 · 任礼部尚书\n夏言任礼部尚书期间，主持礼仪活动，深得明世宗信任。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1531_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1531,\n\"c_office_id\": null\n},\n\"officeLabel\": \"礼部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "夏言因礼部尚书任内表现优异，加太子少保衔。",
+     "source": "史实溯源 · 加太子少保\n夏言于1532年加太子少保衔。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1532_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1532,\n\"c_office_id\": null\n},\n\"officeLabel\": \"太子少保\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "夏言继续加官进爵，加少保衔，地位更加稳固。",
+     "source": "史实溯源 · 加少保\n夏言于1534年加少保衔。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1534_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1534,\n\"c_office_id\": null\n},\n\"officeLabel\": \"少保\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "夏言在嘉靖十五年同时加少傅、太子太傅、太子太师衔，荣宠至极。",
+     "source": "史实溯源 · 加少傅\n夏言于1536年加少傅、太子太傅、太子太师衔。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1536_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1536,\n\"c_office_id\": null\n},\n\"officeLabel\": \"少傅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "夏言在礼部尚书任上，与费宏、陆深等朝臣交往密切，声望日隆。",
+     "shot": "shots/p09/c3u09.jpg",
+     "source": "史实溯源 · 任礼部尚书\n夏言与费宏、陆深等有书信往来，交游广泛。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1531_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1531,\n\"c_office_id\": null\n},\n\"officeLabel\": \"礼部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "夏言在礼部尚书任上，还兼任詹事府少詹事，为日后入阁铺路。",
+     "source": "史实溯源 · 任礼部尚书\n夏言任礼部尚书时兼任詹事府少詹事。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1531_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1531,\n\"c_office_id\": null\n},\n\"officeLabel\": \"礼部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u11",
+     "text": "夏言凭借皇帝的宠信和自身的才干，逐渐成为朝中举足轻重的人物。",
+     "source": "史实溯源 · 任礼部尚书\n夏言因议礼得宠，升任礼部尚书，进入权力核心。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1531_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1531,\n\"c_office_id\": null\n},\n\"officeLabel\": \"礼部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 首辅 首辅时期",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "嘉靖十八年，夏言升任内阁首辅，成为朝中第一人。",
+     "shot": "shots/p09/c4u01.jpg",
+     "source": "史实溯源 · 任内阁首辅\n1539年夏言升任内阁首辅。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "首辅位高权重，夏言却因此树敌众多，严嵩便是其一。",
+     "source": "史实溯源 · 任内阁首辅\n夏言任首辅后与严嵩产生矛盾。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "夏言性格刚直，对明世宗也不肯一味顺从。",
+     "source": "史实溯源 · 任内阁首辅\n夏言为人刚直，常忤帝意。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "严嵩表面恭敬，暗中却等待时机扳倒夏言。",
+     "shot": "shots/p09/c4u04.jpg",
+     "source": "史实溯源 · 任内阁首辅\n严嵩表面依附夏言，暗中图谋。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "夏言在首辅任上，曾提拔同乡后进，但也招来非议。",
+     "source": "贵溪\n史实溯源 · 任内阁首辅\n夏言任首辅时提拔同乡，引起议论。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "他与费宏、陆深等官员有书信往来，讨论朝政。",
+     "source": "北京\n史实溯源 · 任内阁首辅\n夏言与费宏、陆深等有书信往来。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "王慎中、湛若水等文人也与夏言交游，诗文唱和。",
+     "shot": "shots/p09/c4u07.jpg",
+     "source": "史实溯源 · 任内阁首辅\n夏言与王慎中、湛若水等交游。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "王世贞后来为夏言作传，记录其首辅生涯。",
+     "source": "史实溯源 · 任内阁首辅\n王世贞为夏言作传记。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "夏言权势显赫，但朝中暗流涌动，危机渐近。",
+     "source": "史实溯源 · 任内阁首辅\n夏言任首辅期间树敌众多，为日后被排挤埋下伏笔。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "首辅生涯不过数年，夏言即将迎来严嵩的致命一击。",
+     "source": "史实溯源 · 任内阁首辅\n夏言任首辅后不久即遭严嵩排挤。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 变故 罢官与被害",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "夏言当上首辅后，严嵩表面恭敬，暗地里却一直在找机会扳倒他。",
+     "source": "史实溯源 · 任内阁首辅\n夏言任首辅期间，严嵩表面顺从，暗中觊觎其位。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1539_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 1539,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "1542年，严嵩利用明世宗对夏言的不满，终于让夏言被罢官。",
+     "source": "史实溯源 · 被严嵩排挤罢官\n1542年，夏言因明世宗不满及严嵩排挤被罢官。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1542_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1542,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "夏言罢官后回到家乡贵溪，但严嵩仍不放过他。",
+     "shot": "shots/p09/c5u03.jpg",
+     "source": "史实溯源 · 被严嵩排挤罢官\n夏言罢官后归乡贵溪，严嵩继续构陷。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1542_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 1542,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "三年后，明世宗又想起夏言，召他回京复任首辅。",
+     "source": "北京\n史实溯源 · 复任内阁首辅\n1545年，夏言被召回北京复任首辅。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1545_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1545,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "夏言复出后，与严嵩的矛盾更加尖锐，严嵩决心置他于死地。",
+     "source": "史实溯源 · 复任内阁首辅\n夏言复任后与严嵩斗争激烈，严嵩蓄意陷害。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1545_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 1545,\n\"c_office_id\": null\n},\n\"officeLabel\": \"内阁首辅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "严嵩利用“议复河套”一事，诬陷夏言结交边将、图谋不轨。",
+     "shot": "shots/p09/c5u06.jpg",
+     "source": "史实溯源 · 被诬陷处死\n严嵩借河套之议诬陷夏言，导致其被处死。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1548_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1548,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "1548年，夏言在北京被处死，终年六十七岁。",
+     "source": "史实溯源 · 被诬陷处死\n1548年，夏言因严嵩诬陷被处死于北京。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1548_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1548,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "夏言死后，严嵩独揽大权，但最终也难逃败亡的命运。",
+     "source": "史实溯源 · 被诬陷处死\n夏言死后严嵩专权，后亦失势。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1548_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1548,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "夏言从礼部尚书到首辅，再到被冤杀，一生大起大落。",
+     "shot": "shots/p09/c5u09.jpg",
+     "source": "史实溯源 · 任礼部尚书\n夏言历任礼部尚书、首辅，最终被处死。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1531_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1531,\n\"c_office_id\": null\n},\n\"officeLabel\": \"礼部尚书\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "他的遭遇反映了明代中后期内阁斗争的残酷。",
+     "source": "史实溯源 · 被诬陷处死\n夏言之死是明代内阁权力斗争的典型事例。\n《明史·夏言传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·夏言传》\nDEMO evt_1548_15\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -116\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -116,\n\"c_personid\": -1,\n\"c_firstyear\": 1548,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n夏言：从礼部尚书到内阁首辅的浮沉\n给高中生讲 10 分钟夏言\n00:00　早年求学与科举之路\n01:54　初入仕途与给事中生涯\n03:52　平步青云与礼部尚书\n06:11　内阁首辅与权力顶峰\n07:59　罢官归乡与复出被害\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=68194）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《明史·夏言传》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "夏言为什么能得到嘉靖帝的重用？",
+  "夏言和严嵩是什么关系？",
+  "夏言最后是怎么死的？",
+  "夏言在历史上有什么贡献？"
+ ],
+ "header": "夏言：从礼部尚书到内阁首辅的浮沉 1482 — 1548"
+}

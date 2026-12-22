@@ -1,0 +1,382 @@
+{
+ "task": "x12",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T01:03:17.753Z",
+ "title": "唐寅高中状元之后的官场生涯",
+ "chapters": [
+  {
+   "title": "01 早年 少年才子",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "唐寅，字伯虎，1470年出生在苏州府吴县的一个商人家庭。",
+     "shot": "shots/x12/c1u01.jpg",
+     "source": "史实溯源 · 出生吴县\n唐寅出生于苏州府吴县一个商人家庭。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1470_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1470,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "他早年就表现出绘画天赋，1485年拜职业画家周臣为师，学习绘画。",
+     "source": "史实溯源 · 师从周臣\n唐寅拜职业画家周臣为师，学习绘画。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1485_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1485,\n\"c_office_id\": null\n},\n\"officeLabel\": \"学生\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "在周臣的指导下，唐寅的画艺日益精进，逐渐在苏州文人圈中崭露头角。",
+     "source": "史实溯源 · 师从周臣\n唐寅在周臣门下学习，画艺精进。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1485_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1485,\n\"c_office_id\": null\n},\n\"officeLabel\": \"学生\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "唐寅不仅绘画出色，还广泛交游，与祝允明、文林等文人往来密切。",
+     "shot": "shots/x12/c1u04.jpg",
+     "source": "史实溯源 · 师从周臣\n唐寅与祝允明、文林等文人交游。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1485_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1485,\n\"c_office_id\": null\n},\n\"officeLabel\": \"学生\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "然而，1494年唐寅的父亲去世，家道中落，生活变得困顿。",
+     "source": "史实溯源 · 父丧家变\n唐寅父亲去世，家道中落，生活困顿。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1494_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1494,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "尽管家境艰难，唐寅仍坚持读书，准备科举考试，希望改变命运。",
+     "source": "史实溯源 · 父丧家变\n唐寅在困境中坚持读书，准备科举。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1494_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1494,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "唐寅的才华得到了文林的赏识，文林曾为他作临别赠言，鼓励他进取。",
+     "shot": "shots/x12/c1u07.jpg",
+     "source": "史实溯源 · 父丧家变\n文林为唐寅作临别赠言。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1494_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1494,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "在朋友们的支持下，唐寅逐渐走出阴霾，继续在艺术和学业上努力。",
+     "source": "史实溯源 · 父丧家变\n唐寅在朋友支持下继续努力。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1494_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1494,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "1498年，唐寅赴南京参加应天府乡试，一举高中第一名，人称唐解元。",
+     "source": "史实溯源 · 乡试第一\n唐寅参加应天府乡试，高中第一名。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1498_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1498,\n\"c_office_id\": null\n},\n\"officeLabel\": \"解元\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "乡试的成功让唐寅声名大噪，他踌躇满志，准备赴京参加会试。",
+     "source": "史实溯源 · 乡试第一\n唐寅乡试第一后准备赴京会试。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1498_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1498,\n\"c_office_id\": null\n},\n\"officeLabel\": \"解元\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 转折 科场风波",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "唐寅在弘治十一年参加应天府乡试，一举高中第一名，人称唐解元。",
+     "source": "史实溯源 · 乡试第一\n唐寅于1498年在南京参加应天府乡试，高中第一名解元。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1498_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1498,\n\"c_office_id\": null\n},\n\"officeLabel\": \"解元\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"南京\",\n\"x_coord\": 118.7969,\n\"y_coord\": 32.0603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "第二年，唐寅满怀信心赴北京参加会试，同行的还有江阴举人徐经。",
+     "source": "史实溯源 · 赴京会试\n1499年，唐寅赴北京参加会试，与徐经同行。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1499_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1499,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举人\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "没想到，徐经卷入科场舞弊案，唐寅也受牵连被下狱。",
+     "shot": "shots/x12/c2u03.jpg",
+     "source": "史实溯源 · 科场案发\n因徐经科场舞弊案，唐寅被牵连下狱。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1499_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1499,\n\"c_office_id\": null\n},\n\"officeLabel\": \"囚犯\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "最终，唐寅被革去功名，贬为小吏，人生从此转折。",
+     "source": "史实溯源 · 科场案发\n唐寅被革去功名，贬为小吏。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1499_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1499,\n\"c_office_id\": null\n},\n\"officeLabel\": \"囚犯\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "唐寅觉得这是奇耻大辱，拒绝就任小吏，决定返回苏州。",
+     "source": "史实溯源 · 耻为小吏\n唐寅拒绝就任小吏，返回苏州。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1500_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1500,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "这场科场案不仅断送了他的仕途，也让他看透了官场的黑暗。",
+     "shot": "shots/x12/c2u06.jpg",
+     "source": "史实溯源 · 科场案发\n科场案使唐寅绝意仕途。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1499_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1499,\n\"c_office_id\": null\n},\n\"officeLabel\": \"囚犯\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "回到家乡后，唐寅的心情十分低落，昔日好友也对他避而远之。",
+     "source": "史实溯源 · 耻为小吏\n唐寅返回吴县后，生活困顿，心情低落。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1500_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1500,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "但唐寅并没有就此沉沦，他决定用画笔来抒发胸中的不平。",
+     "source": "史实溯源 · 耻为小吏\n唐寅以绘画为寄托，继续艺术创作。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1500_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1500,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "这段经历让唐寅的性格发生了很大变化，从热衷功名转向放浪形骸。",
+     "shot": "shots/x12/c2u09.jpg",
+     "source": "史实溯源 · 科场案发\n科场案后，唐寅性格转变，不再追求功名。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1499_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1499,\n\"c_office_id\": null\n},\n\"officeLabel\": \"囚犯\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "唐寅的遭遇也引起了朋友们的同情，祝允明等人常来安慰他。",
+     "source": "史实溯源 · 耻为小吏\n祝允明等友人在唐寅失意时给予安慰。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1500_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1500,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 归隐 绝意仕途",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "唐寅在狱中受尽苦楚，出狱后朝廷只给他一个小吏的职位。他耻于就任，决定放弃仕途。",
+     "source": "史实溯源 · 耻为小吏\n唐寅因科场案被革功名，贬为小吏，耻不就任。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1500_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1500,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "回到苏州，唐寅心情低落，亲友劝慰，但他已绝意功名。",
+     "shot": "shots/x12/c3u02.jpg",
+     "source": "史实溯源 · 耻为小吏\n唐寅返回苏州，绝意仕途，与祝允明等友人交往。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1500_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1500,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "为了排遣郁闷，唐寅决定远游，离开家乡，前往福建、浙江等地。",
+     "source": "史实溯源 · 远游闽浙\n唐寅远游闽浙，开阔眼界，排遣心中苦闷。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1501_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1501,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"福建\",\n\"x_coord\": 119.2965,\n\"y_coord\": 26.0745\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "在旅途中，唐寅饱览名山大川，绘画技艺和心境都有了变化。",
+     "source": "史实溯源 · 远游闽浙\n远游使唐寅的绘画风格更加成熟，心境逐渐平和。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1501_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1501,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"福建\",\n\"x_coord\": 119.2965,\n\"y_coord\": 26.0745\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "回到苏州后，唐寅在桃花坞筑室，自号桃花庵主，开始卖画为生。",
+     "shot": "shots/x12/c3u05.jpg",
+     "source": "史实溯源 · 筑室桃花坞\n唐寅在苏州桃花坞筑室，以卖画为生，自号桃花庵主。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1505_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "唐寅在桃花庵中过着半隐居的生活，与诗画为伴，偶尔与友人唱和。",
+     "source": "史实溯源 · 筑室桃花坞\n唐寅隐居桃花坞，与祝允明等友人诗酒唱和。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1505_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "他的画作逐渐受到欢迎，求画者众多，生活虽不富裕，但也算自在。",
+     "source": "史实溯源 · 筑室桃花坞\n唐寅以卖画为生，画作颇受欢迎。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1505_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "唐寅的老师周臣曾教他绘画，如今唐寅的画名甚至超过了老师。",
+     "shot": "shots/x12/c3u08.jpg",
+     "source": "史实溯源 · 师从周臣\n唐寅早年师从周臣，后画名超过老师。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1485_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1485,\n\"c_office_id\": null\n},\n\"officeLabel\": \"学生\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"吴县\",\n\"x_coord\": 120.6186,\n\"y_coord\": 31.3127\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "唐寅在桃花坞写下不少诗篇，表达对功名的淡泊和对自由生活的向往。",
+     "source": "史实溯源 · 筑室桃花坞\n唐寅在桃花坞创作了大量诗文，表达隐逸情怀。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1505_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "就这样，唐寅在苏州度过了十余年，直到宁王派人来聘请他。",
+     "source": "史实溯源 · 筑室桃花坞\n唐寅在苏州隐居多年，后宁王聘召。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1505_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 危机 宁王之祸",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "1514年，宁王朱宸濠仰慕唐寅才名，派人到苏州请他到南昌做幕僚。唐寅以为能再展抱负，便动身前往。",
+     "shot": "shots/x12/c4u01.jpg",
+     "source": "史实溯源 · 宁王聘召\n1514年宁王朱宸濠聘唐寅至南昌。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1514_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1514,\n\"c_office_id\": null\n},\n\"officeLabel\": \"幕僚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"南昌\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "到了南昌，唐寅渐渐发现宁王暗中招兵买马、图谋不轨。他意识到自己已陷入险境，必须设法脱身。",
+     "source": "史实溯源 · 宁王聘召\n唐寅察觉宁王有反意。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1514_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1514,\n\"c_office_id\": null\n},\n\"officeLabel\": \"幕僚\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"南昌\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "为了脱身，唐寅开始装疯卖傻，整日胡言乱语，甚至做出种种癫狂举动。宁王见他如此，觉得他已无用，便放他回乡。",
+     "source": "史实溯源 · 脱身归吴\n唐寅装疯被宁王放归。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1515_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1515,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"南昌\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "1515年，唐寅终于离开南昌，回到苏州。这段经历让他彻底断了仕途之念，从此专心书画。",
+     "shot": "shots/x12/c4u04.jpg",
+     "source": "史实溯源 · 脱身归吴\n1515年唐寅回到苏州。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1515_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1515,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"南昌\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "回到桃花坞，唐寅继续以卖画为生。好友祝允明、文林等人常来探望，诗酒唱和，倒也自在。",
+     "source": "史实溯源 · 筑室桃花坞\n唐寅在桃花坞卖画，与祝允明、文林等交游。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1505_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "唐寅虽装疯脱险，但宁王之祸的阴影仍让他心有余悸。他更加看淡功名，寄情山水与诗画。",
+     "source": "史实溯源 · 脱身归吴\n宁王之祸后唐寅绝意仕途。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1515_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1515,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"南昌\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "在苏州，唐寅的画名越来越大，求画者络绎不绝。但他生性豪放，钱财随手散尽，生活并不宽裕。",
+     "shot": "shots/x12/c4u07.jpg",
+     "source": "史实溯源 · 筑室桃花坞\n唐寅以卖画为生，但生活并不富裕。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1505_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "唐寅晚年常与周臣、钱同爱等友人相聚，谈诗论画。然而，宁王之祸的余波和生活的困顿，让他的身体每况愈下。",
+     "source": "史实溯源 · 筑室桃花坞\n唐寅晚年与周臣、钱同爱等交游。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1505_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "1523年，唐寅在贫病中去世，享年54岁。一代才子，就此落幕。",
+     "source": "史实溯源 · 病逝苏州\n1523年唐寅病逝苏州。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1523_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1523,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "唐寅的一生，从解元到囚徒，从名士到疯癫，最终在桃花坞的落花中走完。他的故事，留给后人无限感慨。",
+     "source": "史实溯源 · 病逝苏州\n唐寅一生坎坷，最终病逝苏州。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1523_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1523,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 结局 凄凉晚景",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "唐寅装疯离开南昌，一路颠沛回到苏州。此时他已年近半百，身心俱疲。",
+     "source": "史实溯源 · 脱身归吴\n唐寅于1515年从南昌脱身，返回苏州。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1515_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1515,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"南昌\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "回到苏州后，唐寅的生活更加困顿。他依旧靠卖画为生，但买主越来越少。",
+     "source": "史实溯源 · 筑室桃花坞\n唐寅晚年居苏州桃花坞，以卖画为生，生活贫困。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1505_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "唐寅晚年多病，又嗜酒，身体每况愈下。朋友们也相继离世，他愈发孤独。",
+     "shot": "shots/x12/c5u03.jpg",
+     "source": "史实溯源 · 病逝苏州\n唐寅晚年多病，好友祝允明等曾给予帮助，但他仍孤独潦倒。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1523_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1523,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "1523年冬，唐寅在贫病交加中去世，年仅五十四岁。一代才子就此落幕。",
+     "source": "史实溯源 · 病逝苏州\n唐寅于1523年在苏州病逝，享年54岁。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1523_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1523,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "唐寅死后，家徒四壁，丧事由好友祝允明等人操办。他的墓葬在苏州城外。",
+     "source": "史实溯源 · 病逝苏州\n唐寅去世后，祝允明为其撰写墓志铭，料理后事。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1523_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1523,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "唐寅一生才华横溢，却命运多舛。他的诗文书画流传后世，成为宝贵遗产。",
+     "shot": "shots/x12/c5u06.jpg",
+     "source": "史实溯源 · 病逝苏州\n唐寅的诗文书画作品流传至今，影响深远。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1523_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1523,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "回顾唐寅的一生，从少年得志到科场蒙冤，再到晚年凄凉，令人唏嘘。",
+     "source": "史实溯源 · 科场案发\n唐寅一生经历科场案、仕途断绝，最终贫困而终。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1499_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1499,\n\"c_office_id\": null\n},\n\"officeLabel\": \"囚犯\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"北京\",\n\"x_coord\": 116.4074,\n\"y_coord\": 39.9042\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "唐寅的悲剧，既有时代的原因，也有他个人性格的因素。他的故事引人深思。",
+     "source": "史实溯源 · 病逝苏州\n唐寅的悲剧人生是明代社会与个人选择共同作用的结果。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1523_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1523,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "唐寅去世后，他的艺术成就逐渐被后人推崇，成为明代文人画的代表之一。",
+     "shot": "shots/x12/c5u09.jpg",
+     "source": "史实溯源 · 病逝苏州\n唐寅在绘画上师从周臣，后自成一家，对后世影响很大。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1523_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 1523,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "今天，我们仍能在苏州看到唐寅的遗迹，如桃花坞、唐寅墓等，供人凭吊。",
+     "source": "史实溯源 · 筑室桃花坞\n苏州现存唐寅故居遗址和唐寅墓，为文物保护单位。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》\nDEMO evt_1505_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1505,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n唐寅高中状元之后的官场生涯\n给高中生讲 10 分钟唐寅高中状元之后的官场生涯\n00:00　少年才子：吴门初啼\n01:52　科场风波：从解元到囚徒\n03:34　绝意仕途：远游与归隐\n05:24　宁王之祸：装疯脱身\n07:59　凄凉晚景：贫病而终\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=34868）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《明史·文苑传》、唐寅《六如居士全集》、祝允明《唐子畏墓志铭》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "唐寅真的高中状元了吗？",
+  "科场案是怎么回事？",
+  "唐寅为什么装疯离开宁王？",
+  "唐寅晚年生活如何？"
+ ],
+ "header": "唐寅高中状元之后的官场生涯 1470 — 1523",
+ "answers": {
+  "H4-x12-01": {
+   "question": "唐寅为什么在父亲去世后生活会陷入困境？",
+   "shown": "AI 助教\n返回讲稿\n唐寅为什么在父亲去世后生活会陷入困境？\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n唐寅\n1470 — 1523\n字唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430) · 吴县（今江苏苏州）人 · 明代著名画家、文学家\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。"
+  },
+  "H4-x12-02": {
+   "question": "祝允明等朋友在科场舞弊案后是如何对待唐寅的？",
+   "shown": "AI 助教\n返回讲稿\n祝允明等朋友在科场舞弊案后是如何对待唐寅的？\n弘治十二年，唐寅与江阴徐经赴京会试，因徐经贿赂考官家仆泄露试题，唐寅受牵连下狱，后被革去功名，贬为小吏。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n1499 年\n科场案发\n1499 年 · 北京\n北京　｜　囚犯\n因徐经科场舞弊案牵连，唐寅被下狱，后被革去功名，贬为小吏。\n1499 赴京会试\n1500 耻为小吏"
+  },
+  "H4-x12-03": {
+   "question": "唐寅是如何利用“装疯卖傻”这一招逃出南昌的？",
+   "shown": "AI 助教\n返回讲稿\n唐寅是如何利用“装疯卖傻”这一招逃出南昌的？\n唐寅被宁王朱宸濠聘为幕僚，后察觉宁王有谋反意图，为避祸装疯卖傻，被放归苏州。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n1514 年\n宁王聘召\n1514 年 · 南昌\n江西南昌　｜　幕僚\n宁王朱宸濠慕名聘请唐寅到南昌，唐寅察觉其有反意，装疯离去。\n1515 脱身归吴"
+  },
+  "H4-x12-04": {
+   "question": "唐寅为何坚决拒绝就任小吏，选择返回苏州？",
+   "shown": "AI 助教\n返回讲稿\n唐寅为何坚决拒绝就任小吏，选择返回苏州？\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n唐寅\n1470 — 1523\n字唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430) · 吴县（今江苏苏州）人 · 明代著名画家、文学家\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。"
+  },
+  "H4-x12-05": {
+   "question": "他回到苏州后，是如何利用卖画维持生活的？",
+   "shown": "AI 助教\n返回讲稿\n他回到苏州后，是如何利用卖画维持生活的？\n唐寅晚年以卖画为生，生活贫困，甚至依靠朋友接济，最终在贫病中去世。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n1523 年\n病逝苏州\n1523 年 · 苏州\n唐寅在贫困交加中病逝，享年54岁。\n1505 筑室桃花坞"
+  },
+  "H4-x12-06": {
+   "question": "宁王之祸后，他对仕途和生活有何种心态的转变？",
+   "shown": "AI 助教\n返回讲稿\n宁王之祸后，他对仕途和生活有何种心态的转变？\n唐寅被宁王朱宸濠聘为幕僚，后察觉宁王有谋反意图，为避祸装疯卖傻，被放归苏州。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n1514 年\n宁王聘召\n1514 年 · 南昌\n江西南昌　｜　幕僚\n宁王朱宸濠慕名聘请唐寅到南昌，唐寅察觉其有反意，装疯离去。\n1515 脱身归吴"
+  },
+  "H4-x12-07": {
+   "question": "他去世后，他的艺术成就为何能被后人推崇？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n唐寅\n1470 — 1523\n字唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430) · 吴县（今江苏苏州）人 · 明代著名画家、文学家\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。"
+  },
+  "H4-x12-08": {
+   "question": "他如何在桃花坞与友人吟诗作画？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n唐寅\n1470 — 1523\n字唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430) · 吴县（今江苏苏州）人 · 明代著名画家、文学家\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。"
+  },
+  "H4-x12-09": {
+   "question": "明代科举制度中的舞弊是如何被查出和惩处的？",
+   "shown": "AI 助教\n返回讲稿\n明代科举制度中的舞弊是如何被查出和惩处的？\n弘治十二年，唐寅与江阴徐经赴京会试，因徐经贿赂考官家仆泄露试题，唐寅受牵连下狱，后被革去功名，贬为小吏。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n1499 年\n科场案发\n1499 年 · 北京\n北京　｜　囚犯\n因徐经科场舞弊案牵连，唐寅被下狱，后被革去功名，贬为小吏。\n1499 赴京会试\n1500 耻为小吏"
+  },
+  "H4-x12-10": {
+   "question": "唐寅的画风后来是如何影响明代文人画的发展和后世评价的？",
+   "shown": "AI 助教\n返回讲稿\n唐寅的画风后来是如何影响明代文人画的发展和后世评价的？\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n唐寅\n1470 — 1523\n字唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430) · 吴县（今江苏苏州）人 · 明代著名画家、文学家\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。"
+  },
+  "H4-x12-11": {
+   "question": "明代商人阶层的子弟在接受传统文化教育和参加科举时面临哪些具体限制？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n唐寅\n1470 — 1523\n字唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430) · 吴县（今江苏苏州）人 · 明代著名画家、文学家\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。"
+  },
+  "H4-x12-12": {
+   "question": "秦始皇统一中国后实行的主要经济政策有哪些？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n唐寅\n1470 — 1523\n字唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430) · 吴县（今江苏苏州）人 · 明代著名画家、文学家\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。"
+  },
+  "H4-x12-13": {
+   "question": "清代乾隆皇帝的政治成就主要体现在哪些方面？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n唐寅\n1470 — 1523\n字唐寅(id=34868)、唐寅(id=546903)、唐寅亮(id=395409)、唐寅清(id=387430) · 吴县（今江苏苏州）人 · 明代著名画家、文学家\n唐寅，字伯虎，号六如居士，吴县人。弘治十一年（1498）乡试第一，人称唐解元。次年赴京会试，因科场舞弊案牵连下狱，被黜为吏，耻不就，从此绝意仕途，以卖画为生，终成一代大家。"
+  },
+  "H4-x12-14": {
+   "question": "唐寅真的高中状元了吗？",
+   "shown": "AI 助教\n返回讲稿\n唐寅并未中状元，他只在乡试中得第一，称解元。会试时因科场案被革功名，所以没有获得进士身份。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n唐寅真的高中状元了吗？\n1498 年\n乡试第一\n1498 年 · 南京\n江苏南京　｜　解元\n唐寅参加应天府乡试，高中第一名，人称唐解元。"
+  },
+  "H4-x12-15": {
+   "question": "科场案是怎么回事？",
+   "shown": "AI 助教\n返回讲稿\n科场案是怎么回事？\n弘治十二年，唐寅与江阴徐经赴京会试，因徐经贿赂考官家仆泄露试题，唐寅受牵连下狱，后被革去功名，贬为小吏。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n1499 年\n科场案发\n1499 年 · 北京\n北京　｜　囚犯\n因徐经科场舞弊案牵连，唐寅被下狱，后被革去功名，贬为小吏。\n1499 赴京会试\n1500 耻为小吏"
+  },
+  "H4-x12-16": {
+   "question": "唐寅为什么装疯离开宁王？",
+   "shown": "AI 助教\n返回讲稿\n唐寅为什么装疯离开宁王？\n唐寅被宁王朱宸濠聘为幕僚，后察觉宁王有谋反意图，为避祸装疯卖傻，被放归苏州。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n1514 年\n宁王聘召\n1514 年 · 南昌\n江西南昌　｜　幕僚\n宁王朱宸濠慕名聘请唐寅到南昌，唐寅察觉其有反意，装疯离去。\n1515 脱身归吴"
+  },
+  "H4-x12-17": {
+   "question": "唐寅晚年生活如何？",
+   "shown": "AI 助教\n返回讲稿\n唐寅晚年生活如何？\n唐寅晚年以卖画为生，生活贫困，甚至依靠朋友接济，最终在贫病中去世。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n1523 年\n病逝苏州\n1523 年 · 苏州\n唐寅在贫困交加中病逝，享年54岁。\n1505 筑室桃花坞"
+  },
+  "H5-x12-trap": {
+   "question": "老师，我突然想问，唐寅作为大家熟知的‘状元’人物，他的官场经历和我们通常理解的‘状元’路径似乎不太一样，是因为他有特殊的考试经历吗？",
+   "shown": "AI 助教\n返回讲稿\n老师，我突然想问，唐寅作为大家熟知的‘状元’人物，他的官场经历和我们通常理解的‘状元’路径似乎不太一样，是因为他有特殊的考试经历吗？\n唐寅并未中状元，他只在乡试中得第一，称解元。会试时因科场案被革功名，所以没有获得进士身份。\n课堂提问 · 离线模拟\n唐寅真的高中状元了吗？科场案是怎么回事？唐寅为什么装疯离开宁王？唐寅晚年生活如何？\n1498 年\n乡试第一\n1498 年 · 南京\n江苏南京　｜　解元\n唐寅参加应天府乡试，高中第一名，人称唐解元。"
+  }
+ }
+}

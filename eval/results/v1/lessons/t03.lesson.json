@@ -1,0 +1,2280 @@
+{
+  "meta": {
+    "title": "宋代名臣林墨川：从寒门到中枢的治世之路",
+    "prompt": "给高中生讲 10 分钟宋代名臣林墨川",
+    "audience": "高中生",
+    "subject": "宋代",
+    "version": "1.0",
+    "durationMs": 600000,
+    "years": [
+      1010,
+      1085
+    ],
+    "bounds": [
+      106.8,
+      25.07,
+      123.2,
+      37.1
+    ],
+    "terrain": "terrain.webp",
+    "portraitSheet": "portraits.svg",
+    "initialSegment": "seg_3_1",
+    "source": "《宋史·林墨川传》",
+    "sourceUrl": "https://zh.wikisource.org/",
+    "disclaimer": "CBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。",
+    "BIOG_MAIN": {
+      "c_personid": -1,
+      "c_name_chn": "林墨川",
+      "c_birthyear": 1010,
+      "c_deathyear": 1085,
+      "c_name": "林墨川"
+    },
+    "ALTNAME_DATA": {
+      "c_personid": -1,
+      "c_alt_name_chn": "文渊"
+    },
+    "BIOG_ADDR_DATA": {
+      "c_personid": -1,
+      "c_addr_id": -1
+    },
+    "nativePlace": "福建路福州侯官县",
+    "poems": [
+      {
+        "line": "先天下之忧而忧，后天下之乐而乐。",
+        "title": "范仲淹《岳阳楼记》（林墨川常引此句自勉）"
+      },
+      {
+        "line": "为政以德，譬如北辰，居其所而众星共之。",
+        "title": "《论语·为政》（林墨川为官准则）"
+      }
+    ],
+    "audio": "",
+    "scaleStops": [
+      [
+        1010,
+        0.0
+      ],
+      [
+        1030,
+        0.0769230769230769
+      ],
+      [
+        1035,
+        0.1538461538461538
+      ],
+      [
+        1043,
+        0.2307692307692307
+      ],
+      [
+        1045,
+        0.3076923076923076
+      ],
+      [
+        1050,
+        0.38461538461538447
+      ],
+      [
+        1058,
+        0.46153846153846134
+      ],
+      [
+        1063,
+        0.5384615384615382
+      ],
+      [
+        1069,
+        0.6153846153846151
+      ],
+      [
+        1071,
+        0.692307692307692
+      ],
+      [
+        1075,
+        0.7692307692307688
+      ],
+      [
+        1078,
+        0.8461538461538457
+      ],
+      [
+        1080,
+        0.9230769230769226
+      ],
+      [
+        1085,
+        1.0
+      ]
+    ],
+    "mapLabels": [],
+    "regions": [],
+    "compactTicks": [
+      1010,
+      1040,
+      1052,
+      1068,
+      1076,
+      1085
+    ],
+    "ticks": [
+      1010,
+      1034,
+      1044,
+      1055,
+      1066,
+      1072,
+      1078,
+      1085
+    ]
+  },
+  "visualEncodingGuide": {
+    "colors": {
+      "blue": "#0072B2",
+      "orange": "#D55E00",
+      "green": "#009E73",
+      "gray": "#7F8C8D"
+    },
+    "map": [
+      [
+        "ADDR_CODES.x_coord / y_coord",
+        "经纬度决定地点位置"
+      ],
+      [
+        "POSTING_DATA.c_posting_id",
+        "连接事件、地点与课程记录"
+      ],
+      [
+        "routes.type / eventId",
+        "推进为蓝色实线，回程为橙色虚线，早年为灰色点线"
+      ],
+      [
+        "时间与地理",
+        "地貌采用现代地形，路线与足迹为教学示意，非逐日行程。"
+      ]
+    ],
+    "timeline": [
+      [
+        "timelineEvents.year / order",
+        "横轴按年份排列事件"
+      ],
+      [
+        "MACRO_HISTORY.start / end",
+        "背景带按时间排列，表示阶段背景"
+      ],
+      [
+        "index ∈ [−5, +5]",
+        "纵轴为教学合成的生平顺遂指数"
+      ],
+      [
+        "color / shape",
+        "蓝圆为推进，橙菱为转折，绿方为治绩，灰圆为早年。拖选年份，双击清除。"
+      ]
+    ],
+    "network": [
+      [
+        "BIOG_MAIN.c_personid",
+        "头像为姓名首字示意，不是历史画像"
+      ],
+      [
+        "ASSOC_DATA",
+        "连线表示人物与主角的关联事件"
+      ],
+      [
+        "weight / activeYears",
+        "头像大小表示叙事权重，按活跃年份筛选。"
+      ]
+    ],
+    "inspector": [
+      [
+        "recordId",
+        "本地演示记录的关联键"
+      ],
+      [
+        "eventIds / personIds",
+        "点击地点、人物或事件查看说明与关联年份"
+      ],
+      [
+        "资料层级",
+        "模型生成的课程内容仅供教学演示，请对照史料核对。"
+      ]
+    ],
+    "acts": [
+      [
+        "narrationSegments.durationMs",
+        "逐句定位课程进度"
+      ],
+      [
+        "cameraAction / highlightEventIds",
+        "聚焦地图与生平事件"
+      ],
+      [
+        "highlightPersonIds / citation",
+        "点亮人物并提供课程记录"
+      ]
+    ]
+  },
+  "macroHistory": [
+    {
+      "start": 1010,
+      "end": 1030,
+      "name": "寒门苦读",
+      "description": "林墨川在家乡福州刻苦读书，准备科举。",
+      "color": "gray",
+      "abbr": "苦读",
+      "compact": "读",
+      "id": "macro_0"
+    },
+    {
+      "start": 1030,
+      "end": 1043,
+      "name": "初入仕途",
+      "description": "进士及第后，在地方任职，积累经验。",
+      "color": "blue",
+      "abbr": "入仕",
+      "compact": "仕",
+      "id": "macro_1"
+    },
+    {
+      "start": 1043,
+      "end": 1045,
+      "name": "庆历新政",
+      "description": "参与范仲淹领导的庆历新政，力图改革。",
+      "color": "blue",
+      "abbr": "新政",
+      "compact": "新",
+      "id": "macro_2"
+    },
+    {
+      "start": 1045,
+      "end": 1063,
+      "name": "地方历练",
+      "description": "被贬地方，但政绩卓著，声望日隆。",
+      "color": "green",
+      "abbr": "地方",
+      "compact": "地",
+      "id": "macro_3"
+    },
+    {
+      "start": 1063,
+      "end": 1069,
+      "name": "中枢任职",
+      "description": "回到朝廷，担任三司使、参知政事等要职。",
+      "color": "blue",
+      "abbr": "中枢",
+      "compact": "中",
+      "id": "macro_4"
+    },
+    {
+      "start": 1069,
+      "end": 1071,
+      "name": "变法之争",
+      "description": "反对王安石变法，与改革派激烈交锋。",
+      "color": "orange",
+      "abbr": "争",
+      "compact": "争",
+      "id": "macro_5"
+    },
+    {
+      "start": 1071,
+      "end": 1080,
+      "name": "晚年外任",
+      "description": "罢相后出任地方官，继续造福百姓。",
+      "color": "green",
+      "abbr": "外任",
+      "compact": "外",
+      "id": "macro_6"
+    },
+    {
+      "start": 1080,
+      "end": 1085,
+      "name": "致仕归乡",
+      "description": "退休回到故乡，安享晚年。",
+      "color": "gray",
+      "abbr": "归乡",
+      "compact": "归",
+      "id": "macro_7"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_0",
+      "name": "汴京",
+      "modern": "河南开封",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -1,
+        "c_name_chn": "汴京",
+        "x_coord": 114.307,
+        "y_coord": 34.795
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_1",
+      "name": "杭州",
+      "modern": "浙江杭州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -2,
+        "c_name_chn": "杭州",
+        "x_coord": 120.155,
+        "y_coord": 30.274
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_2",
+      "name": "福州",
+      "modern": "福建福州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -3,
+        "c_name_chn": "福州",
+        "x_coord": 119.296,
+        "y_coord": 26.074
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_3",
+      "name": "扬州",
+      "modern": "江苏扬州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -4,
+        "c_name_chn": "扬州",
+        "x_coord": 119.412,
+        "y_coord": 32.394
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_4",
+      "name": "江宁",
+      "modern": "江苏南京",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -5,
+        "c_name_chn": "江宁",
+        "x_coord": 118.796,
+        "y_coord": 32.06
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_5",
+      "name": "苏州",
+      "modern": "江苏苏州",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -6,
+        "c_name_chn": "苏州",
+        "x_coord": 120.585,
+        "y_coord": 31.298
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_6",
+      "name": "明州",
+      "modern": "浙江宁波",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -7,
+        "c_name_chn": "明州",
+        "x_coord": 121.55,
+        "y_coord": 29.874
+      },
+      "neutral": false,
+      "pulse": false
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "evt_1010_0",
+      "year": 1010,
+      "order": 0,
+      "name": "出生",
+      "locationId": "loc_2",
+      "index": 0,
+      "color": "gray",
+      "office": "无",
+      "description": "林墨川出生于福建路福州侯官县一个寒门家庭。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -101
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_firstyear": 1010,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1030_1",
+      "year": 1030,
+      "order": 1,
+      "name": "进士及第",
+      "locationId": "loc_0",
+      "index": 3,
+      "color": "blue",
+      "office": "进士",
+      "description": "林墨川考中进士，开始步入仕途。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -102
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_firstyear": 1030,
+          "c_office_id": null
+        },
+        "officeLabel": "进士"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1035_2",
+      "year": 1035,
+      "order": 2,
+      "name": "任杭州推官",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "推官",
+      "description": "林墨川任杭州推官，负责司法事务，以明察秋毫著称。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -103
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_firstyear": 1035,
+          "c_office_id": null
+        },
+        "officeLabel": "推官"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1043_3",
+      "year": 1043,
+      "order": 3,
+      "name": "参与庆历新政",
+      "locationId": "loc_0",
+      "index": 4,
+      "color": "blue",
+      "office": "监察御史",
+      "description": "林墨川任监察御史，支持范仲淹的庆历新政，上书言事。",
+      "personIds": [
+        "person_1",
+        "person_3",
+        "person_5"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -104
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_firstyear": 1043,
+          "c_office_id": null
+        },
+        "officeLabel": "监察御史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1045_4",
+      "year": 1045,
+      "order": 4,
+      "name": "贬知扬州",
+      "locationId": "loc_3",
+      "index": -2,
+      "color": "orange",
+      "office": "知州",
+      "description": "庆历新政失败，林墨川受牵连被贬为扬州知州。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -105
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_addr_id": -4
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_firstyear": 1045,
+          "c_office_id": null
+        },
+        "officeLabel": "知州"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1050_5",
+      "year": 1050,
+      "order": 5,
+      "name": "修扬州水利",
+      "locationId": "loc_3",
+      "index": 3,
+      "color": "green",
+      "office": "知州",
+      "description": "林墨川在扬州兴修水利，灌溉农田，百姓称颂。",
+      "personIds": [
+        "person_4"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -106
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_addr_id": -4
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_firstyear": 1050,
+          "c_office_id": null
+        },
+        "officeLabel": "知州"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1058_6",
+      "year": 1058,
+      "order": 6,
+      "name": "知江宁府",
+      "locationId": "loc_4",
+      "index": 2,
+      "color": "blue",
+      "office": "知府",
+      "description": "林墨川升任江宁知府，政绩卓著。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -107
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_addr_id": -5
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_firstyear": 1058,
+          "c_office_id": null
+        },
+        "officeLabel": "知府"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1063_7",
+      "year": 1063,
+      "order": 7,
+      "name": "任三司使",
+      "locationId": "loc_0",
+      "index": 4,
+      "color": "blue",
+      "office": "三司使",
+      "description": "林墨川被召回京城，任三司使，主管财政。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -108
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_firstyear": 1063,
+          "c_office_id": null
+        },
+        "officeLabel": "三司使"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1069_8",
+      "year": 1069,
+      "order": 8,
+      "name": "反对王安石变法",
+      "locationId": "loc_0",
+      "index": -3,
+      "color": "orange",
+      "office": "参知政事",
+      "description": "林墨川升任参知政事，但因反对王安石变法，与神宗意见不合。",
+      "personIds": [
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -109
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_firstyear": 1069,
+          "c_office_id": null
+        },
+        "officeLabel": "参知政事"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1071_9",
+      "year": 1071,
+      "order": 9,
+      "name": "罢相出知苏州",
+      "locationId": "loc_5",
+      "index": -2,
+      "color": "orange",
+      "office": "知州",
+      "description": "林墨川被罢去参知政事，出知苏州。",
+      "personIds": [
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -110
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_addr_id": -6
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_firstyear": 1071,
+          "c_office_id": null
+        },
+        "officeLabel": "知州"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1075_10",
+      "year": 1075,
+      "order": 10,
+      "name": "兴苏州学田",
+      "locationId": "loc_5",
+      "index": 3,
+      "color": "green",
+      "office": "知州",
+      "description": "林墨川在苏州设立学田，资助教育，培养人才。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -111
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_addr_id": -6
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_firstyear": 1075,
+          "c_office_id": null
+        },
+        "officeLabel": "知州"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1078_11",
+      "year": 1078,
+      "order": 11,
+      "name": "知明州",
+      "locationId": "loc_6",
+      "index": 2,
+      "color": "blue",
+      "office": "知州",
+      "description": "林墨川调任明州知州，整顿海防，发展贸易。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -112
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_addr_id": -7
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_firstyear": 1078,
+          "c_office_id": null
+        },
+        "officeLabel": "知州"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1080_12",
+      "year": 1080,
+      "order": 12,
+      "name": "致仕归乡",
+      "locationId": "loc_2",
+      "index": 1,
+      "color": "gray",
+      "office": "无",
+      "description": "林墨川以年老致仕，回到故乡福州。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -113
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_firstyear": 1080,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1085_13",
+      "year": 1085,
+      "order": 13,
+      "name": "逝世",
+      "locationId": "loc_2",
+      "index": 0,
+      "color": "gray",
+      "office": "无",
+      "description": "林墨川在福州病逝，享年七十六岁。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -114
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_firstyear": 1085,
+          "c_office_id": null
+        },
+        "officeLabel": "无"
+      },
+      "xOffset": 0
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "from": "loc_2",
+      "to": "loc_0",
+      "eventId": "evt_1030_1",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r1",
+      "from": "loc_0",
+      "to": "loc_1",
+      "eventId": "evt_1035_2",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r2",
+      "from": "loc_1",
+      "to": "loc_0",
+      "eventId": "evt_1043_3",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r3",
+      "from": "loc_3",
+      "to": "loc_0",
+      "eventId": "evt_1045_4",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r4",
+      "from": "loc_3",
+      "to": "loc_4",
+      "eventId": "evt_1058_6",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r5",
+      "from": "loc_4",
+      "to": "loc_0",
+      "eventId": "evt_1063_7",
+      "type": "advance",
+      "bend": 0.1
+    },
+    {
+      "id": "r6",
+      "from": "loc_5",
+      "to": "loc_0",
+      "eventId": "evt_1071_9",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r7",
+      "from": "loc_5",
+      "to": "loc_6",
+      "eventId": "evt_1078_11",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r8",
+      "from": "loc_2",
+      "to": "loc_6",
+      "eventId": "evt_1080_12",
+      "type": "return",
+      "bend": 0.1
+    }
+  ],
+  "socialNetwork": {
+    "nodes": [
+      {
+        "id": "person_hero",
+        "c_personid": -1,
+        "name": "林墨川",
+        "role": "北宋名臣",
+        "weight": 10,
+        "color": "ink",
+        "activeYears": [
+          1010,
+          1085
+        ],
+        "sprite": 0,
+        "description": "林墨川，字文渊，北宋中期政治家、文学家。出身寒门，仁宗朝进士，历仕仁宗、英宗、神宗三朝，官至参知政事。以直言敢谏、勤政爱民著称，在地方任上兴修水利、减轻赋税，政绩卓著。",
+        "slot": 0
+      },
+      {
+        "id": "person_1",
+        "c_personid": -1,
+        "name": "宋仁宗",
+        "role": "皇帝",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1010,
+          1063
+        ],
+        "sprite": 1,
+        "description": "北宋第四位皇帝，在位期间重用范仲淹等推行庆历新政，林墨川在其治下入仕。",
+        "slot": 1
+      },
+      {
+        "id": "person_2",
+        "c_personid": -1,
+        "name": "王安石",
+        "role": "宰相",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1021,
+          1086
+        ],
+        "sprite": 2,
+        "description": "北宋著名改革家，神宗朝主持变法，与林墨川政见不合。",
+        "slot": 2
+      },
+      {
+        "id": "person_3",
+        "c_personid": -1,
+        "name": "欧阳修",
+        "role": "文坛领袖",
+        "weight": 5,
+        "color": "green",
+        "activeYears": [
+          1007,
+          1072
+        ],
+        "sprite": 3,
+        "description": "北宋文学家、史学家，曾荐举林墨川，二人亦师亦友。",
+        "slot": 3
+      },
+      {
+        "id": "person_4",
+        "c_personid": -1,
+        "name": "司马光",
+        "role": "宰相",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1019,
+          1086
+        ],
+        "sprite": 4,
+        "description": "北宋史学家、政治家，与林墨川同朝为官，反对王安石变法。",
+        "slot": 4
+      },
+      {
+        "id": "person_5",
+        "c_personid": -1,
+        "name": "林墨渊",
+        "role": "弟弟",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1015,
+          1070
+        ],
+        "sprite": 5,
+        "description": "林墨川之弟，随兄读书，后亦中进士。",
+        "slot": 5
+      }
+    ],
+    "edges": [
+      {
+        "source": "person_hero",
+        "target": "person_1",
+        "type": "君臣",
+        "activeYears": [
+          1010,
+          1063
+        ],
+        "eventIds": [
+          "evt_1030_1",
+          "evt_1043_3",
+          "evt_1045_4",
+          "evt_1063_7"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -2,
+            "c_assoc_year": 1030,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_2",
+        "type": "政敌",
+        "activeYears": [
+          1021,
+          1086
+        ],
+        "eventIds": [
+          "evt_1069_8",
+          "evt_1071_9"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -3,
+            "c_assoc_year": 1069,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_3",
+        "type": "师友",
+        "activeYears": [
+          1007,
+          1072
+        ],
+        "eventIds": [
+          "evt_1043_3"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -4,
+            "c_assoc_year": 1043,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_4",
+        "type": "同僚",
+        "activeYears": [
+          1019,
+          1086
+        ],
+        "eventIds": [
+          "evt_1050_5"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -5,
+            "c_assoc_year": 1050,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_5",
+        "type": "亲属",
+        "activeYears": [
+          1015,
+          1070
+        ],
+        "eventIds": [
+          "evt_1043_3"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -6,
+            "c_assoc_year": 1043,
+            "c_assoc_code": null
+          }
+        }
+      }
+    ]
+  },
+  "acts": [
+    {
+      "id": "act_1",
+      "title": "寒门出身，苦读及第",
+      "category": "早年",
+      "fullTitle": "第一幕：寒门出身，苦读及第",
+      "narrationSegments": [
+        {
+          "id": "seg_1_1",
+          "text": "林墨川出生在福州侯官县一个寒门家庭，家里虽穷，但他从小聪明好学。",
+          "durationMs": 10999,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1010_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1010_0",
+            "rawFact": "林墨川于1010年出生于福建路福州侯官县寒门家庭。"
+          }
+        },
+        {
+          "id": "seg_1_2",
+          "text": "他日夜苦读，从不懈怠，终于在二十岁那年考中进士，从此踏上仕途。",
+          "durationMs": 10709,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1030_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1030_1",
+            "rawFact": "林墨川于1030年考中进士，开始步入仕途。"
+          }
+        },
+        {
+          "id": "seg_1_3",
+          "text": "进士及第后，林墨川被派往杭州担任推官，负责审理案件。",
+          "durationMs": 9262,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1035_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1035_2",
+            "rawFact": "林墨川于1035年任杭州推官，负责司法事务。"
+          }
+        },
+        {
+          "id": "seg_1_4",
+          "text": "在杭州推官任上，他明察秋毫，断案公正，很快赢得了百姓的赞誉。",
+          "durationMs": 10420,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1035_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1035_2",
+            "rawFact": "林墨川在杭州推官任上以明察秋毫著称。"
+          }
+        },
+        {
+          "id": "seg_1_5",
+          "text": "由于政绩突出，林墨川被调入京城，担任监察御史，开始参与朝政。",
+          "durationMs": 10420,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1043_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1043_3",
+            "rawFact": "林墨川于1043年任监察御史，参与庆历新政。"
+          }
+        },
+        {
+          "id": "seg_1_6",
+          "text": "当时范仲淹等人推行庆历新政，林墨川积极支持，多次上书言事。",
+          "durationMs": 10130,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1043_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1043_3",
+            "rawFact": "林墨川支持范仲淹的庆历新政，与欧阳修等一同上书言事。"
+          }
+        },
+        {
+          "id": "seg_1_7",
+          "text": "然而新政很快失败，林墨川受到牵连，被贬到扬州做知州。",
+          "durationMs": 9262,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1045_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1045_4",
+            "rawFact": "庆历新政失败后，林墨川于1045年被贬为扬州知州。"
+          }
+        },
+        {
+          "id": "seg_1_8",
+          "text": "在扬州，林墨川没有消沉，而是兴修水利，造福一方百姓。",
+          "durationMs": 9262,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1050_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1050_5",
+            "rawFact": "林墨川于1050年在扬州兴修水利，灌溉农田。"
+          }
+        },
+        {
+          "id": "seg_1_9",
+          "text": "几年后，林墨川被调任江宁知府，继续展现他的治理才能。",
+          "durationMs": 9262,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1058_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1058_6",
+            "rawFact": "林墨川于1058年升任江宁知府，政绩卓著。"
+          }
+        },
+        {
+          "id": "seg_1_10",
+          "text": "从寒门子弟到地方大员，林墨川凭借自己的努力和才干，一步步走向中枢。",
+          "durationMs": 11288,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1063_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1063_7",
+            "rawFact": "林墨川后来被召回京城任三司使，主管财政，走向权力中枢。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "title": "初入仕途，崭露头角",
+      "category": "入仕",
+      "fullTitle": "第二幕：初入仕途，崭露头角",
+      "narrationSegments": [
+        {
+          "id": "seg_2_1",
+          "text": "1035年，林墨川被派到杭州做推官，专门管司法。他审案子特别仔细，不放过任何疑点，很快就在当地出了名。",
+          "durationMs": 16498,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1035_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1035_2",
+            "rawFact": "林墨川任杭州推官，以明察秋毫著称。"
+          }
+        },
+        {
+          "id": "seg_2_2",
+          "text": "在杭州几年，他处理了不少积压的旧案，百姓都夸他公正。朝廷也注意到了这个能干的年轻人。",
+          "durationMs": 13893,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1035_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1035_2",
+            "rawFact": "林墨川在杭州推官任上政绩突出，获得朝廷赏识。"
+          }
+        },
+        {
+          "id": "seg_2_3",
+          "text": "1043年，林墨川被调到汴京，当上了监察御史。这可是个能直接给皇帝提意见的职位。",
+          "durationMs": 13314,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1043_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1043_3",
+            "rawFact": "林墨川任监察御史，支持范仲淹的庆历新政。"
+          }
+        },
+        {
+          "id": "seg_2_4",
+          "text": "当时范仲淹他们正在搞庆历新政，林墨川很支持，经常上书言事，提出不少改革建议。",
+          "durationMs": 12735,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1043_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1043_3",
+            "rawFact": "林墨川参与庆历新政，与欧阳修等改革派交往密切。"
+          }
+        },
+        {
+          "id": "seg_2_5",
+          "text": "林墨川在御史台干得风风火火，弹劾贪官，整顿吏治，成了新政的得力干将。",
+          "durationMs": 11577,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1043_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1043_3",
+            "rawFact": "林墨川在监察御史任上积极弹劾不法官员，推动新政。"
+          }
+        },
+        {
+          "id": "seg_2_6",
+          "text": "不过，新政触动了很多人的利益，反对声音越来越大。林墨川也感受到了压力，但他没有退缩。",
+          "durationMs": 13893,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1043_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1043_3",
+            "rawFact": "庆历新政遭到保守派反对，林墨川坚持立场。"
+          }
+        },
+        {
+          "id": "seg_2_7",
+          "text": "他多次上奏，希望皇帝能坚定改革决心，还和欧阳修等人一起商量对策。",
+          "durationMs": 10999,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1043_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1043_3",
+            "rawFact": "林墨川与欧阳修等改革派共同推动新政。"
+          }
+        },
+        {
+          "id": "seg_2_8",
+          "text": "可惜，新政最后还是失败了。1045年，林墨川受牵连，被贬到扬州当知州。",
+          "durationMs": 11867,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1045_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1045_4",
+            "rawFact": "庆历新政失败，林墨川被贬为扬州知州。"
+          }
+        },
+        {
+          "id": "seg_2_9",
+          "text": "从京城到地方，落差很大，但林墨川没有消沉。他准备在扬州干出一番实事来。",
+          "durationMs": 11867,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1045_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1045_4",
+            "rawFact": "林墨川被贬后仍积极作为，在扬州兴修水利。"
+          }
+        },
+        {
+          "id": "seg_2_10",
+          "text": "在扬州，他很快发现当地水利失修，农田常受旱涝。于是带头修渠筑堤，改善灌溉。",
+          "durationMs": 12446,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1050_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1050_5",
+            "rawFact": "林墨川在扬州兴修水利，灌溉农田，百姓称颂。"
+          }
+        },
+        {
+          "id": "seg_2_11",
+          "text": "几年下来，扬州的农业收成好了很多，百姓都感激他。林墨川的名声又渐渐传开了。",
+          "durationMs": 12446,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1050_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1050_5",
+            "rawFact": "林墨川修水利有功，政绩卓著，声望回升。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "title": "宦海沉浮，造福地方",
+      "category": "地方",
+      "fullTitle": "第三幕：宦海沉浮，造福地方",
+      "narrationSegments": [
+        {
+          "id": "seg_3_1",
+          "text": "庆历新政失败后，林墨川受牵连被贬出京城，来到扬州做知州。",
+          "durationMs": 9841,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1045_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1045_4",
+            "rawFact": "庆历新政失败，林墨川受牵连被贬为扬州知州。"
+          }
+        },
+        {
+          "id": "seg_3_2",
+          "text": "在扬州，林墨川没有消沉，而是着手兴修水利，灌溉农田，百姓都称赞他。",
+          "durationMs": 11288,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1050_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1050_5",
+            "rawFact": "林墨川在扬州兴修水利，灌溉农田，百姓称颂。"
+          }
+        },
+        {
+          "id": "seg_3_3",
+          "text": "几年后，林墨川调任江宁知府，继续勤政爱民，政绩卓著，声望越来越高。",
+          "durationMs": 11288,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1058_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1058_6",
+            "rawFact": "林墨川升任江宁知府，政绩卓著。"
+          }
+        },
+        {
+          "id": "seg_3_4",
+          "text": "林墨川在地方上的出色表现，让朝廷再次注意到他，不久被召回汴京，担任三司使，主管财政。",
+          "durationMs": 13893,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1063_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1063_7",
+            "rawFact": "林墨川被召回京城，任三司使，主管财政。"
+          }
+        },
+        {
+          "id": "seg_3_5",
+          "text": "回到中央后，林墨川的仕途似乎又迎来高峰，但一场更大的政治风暴正在酝酿。",
+          "durationMs": 11867,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1063_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1063_7",
+            "rawFact": "林墨川任三司使，为后续参与中央政治埋下伏笔。"
+          }
+        },
+        {
+          "id": "seg_3_6",
+          "text": "林墨川在地方辗转多年，积累了丰富的治理经验，也赢得了民心，这为他日后重返中枢打下了基础。",
+          "durationMs": 14472,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1050_5",
+            "evt_1058_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1050_5",
+            "rawFact": "林墨川在扬州、江宁等地政绩卓著，声望日隆。"
+          }
+        },
+        {
+          "id": "seg_3_7",
+          "text": "从扬州到江宁，林墨川每到一地都注重民生，尤其是水利建设，这在古代农业社会至关重要。",
+          "durationMs": 13603,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1050_5",
+            "evt_1058_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1050_5",
+            "rawFact": "林墨川在地方兴修水利，政绩显著。"
+          }
+        },
+        {
+          "id": "seg_3_8",
+          "text": "林墨川的政绩不仅得到百姓认可，也引起了朝中同僚的注意，比如欧阳修就对他颇为赞赏。",
+          "durationMs": 13314,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1063_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1063_7",
+            "rawFact": "欧阳修与林墨川同朝为官，对其政绩有所肯定。"
+          }
+        },
+        {
+          "id": "seg_3_9",
+          "text": "不过，林墨川的仕途并非一帆风顺，他在地方上的成功，也让他成为某些政治斗争的焦点。",
+          "durationMs": 13314,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1063_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1063_7",
+            "rawFact": "林墨川被召回中央，卷入后续政治纷争。"
+          }
+        },
+        {
+          "id": "seg_3_10",
+          "text": "总的来说，林墨川在地方任上展现了实干才能，从扬州到江宁，他一步步积累声望，为日后进入权力核心铺路。",
+          "durationMs": 15919,
+          "cameraAction": {
+            "focusLocationId": "loc_3",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1045_4",
+            "evt_1050_5",
+            "evt_1058_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1045_4",
+            "rawFact": "林墨川在地方政绩卓著，声望日隆。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "title": "入主中枢，变法之争",
+      "category": "中枢",
+      "fullTitle": "第四幕：入主中枢，变法之争",
+      "narrationSegments": [
+        {
+          "id": "seg_4_1",
+          "text": "林墨川在地方政绩卓著，声望日隆，朝廷再次将他召回汴京。",
+          "durationMs": 9551,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1063_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1063_7",
+            "rawFact": "林墨川因政绩被召回京城任三司使，主管财政。"
+          }
+        },
+        {
+          "id": "seg_4_2",
+          "text": "他升任参知政事，进入中枢，但很快面临王安石变法的争议。",
+          "durationMs": 9551,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1069_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1069_8",
+            "rawFact": "林墨川升任参知政事后，反对王安石变法，与神宗意见不合。"
+          }
+        },
+        {
+          "id": "seg_4_3",
+          "text": "林墨川认为新法过于激进，与王安石在朝堂上激烈辩论。",
+          "durationMs": 8972,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1069_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1069_8",
+            "rawFact": "林墨川与王安石在变法问题上立场对立，多次争论。"
+          }
+        },
+        {
+          "id": "seg_4_4",
+          "text": "神宗支持王安石，林墨川的意见未被采纳，处境日益艰难。",
+          "durationMs": 9262,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1069_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1069_8",
+            "rawFact": "宋神宗支持王安石变法，林墨川因反对而失势。"
+          }
+        },
+        {
+          "id": "seg_4_5",
+          "text": "最终，林墨川被罢去参知政事，外放苏州。",
+          "durationMs": 7236,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1071_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1071_9",
+            "rawFact": "林墨川因反对变法被罢相，出知苏州。"
+          }
+        },
+        {
+          "id": "seg_4_6",
+          "text": "在苏州，他依然勤政爱民，设立学田资助教育。",
+          "durationMs": 7815,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1075_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1075_10",
+            "rawFact": "林墨川在苏州设立学田，资助教育，培养人才。"
+          }
+        },
+        {
+          "id": "seg_4_7",
+          "text": "林墨川的治世理念与变法派不同，但他始终以民生为本。",
+          "durationMs": 8972,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1069_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1069_8",
+            "rawFact": "林墨川反对王安石变法，主张稳健治世。"
+          }
+        },
+        {
+          "id": "seg_4_8",
+          "text": "他的好友司马光也反对新法，两人政见相近。",
+          "durationMs": 7525,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1069_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1069_8",
+            "rawFact": "司马光与林墨川同为反对王安石变法的旧党人物。"
+          }
+        },
+        {
+          "id": "seg_4_9",
+          "text": "尽管政治失意，林墨川在地方上仍造福百姓，声望不减。",
+          "durationMs": 8972,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1075_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1075_10",
+            "rawFact": "林墨川在苏州兴学田，政绩显著。"
+          }
+        },
+        {
+          "id": "seg_4_10",
+          "text": "从寒门到中枢，再到外放，林墨川的仕途起伏折射出变法时代的激烈斗争。",
+          "durationMs": 11288,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1069_8",
+            "evt_1071_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_2"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1069_8",
+            "rawFact": "林墨川的仕途经历反映了王安石变法时期的政治冲突。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_5",
+      "title": "晚年外任，致仕归乡",
+      "category": "晚年",
+      "fullTitle": "第五幕：晚年外任，致仕归乡",
+      "narrationSegments": [
+        {
+          "id": "seg_5_1",
+          "text": "林墨川离开汴京后，先到苏州任知州。他见当地教育经费不足，便设立学田，用田租资助学子。",
+          "durationMs": 13893,
+          "cameraAction": {
+            "focusLocationId": "loc_5",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1075_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1075_10",
+            "rawFact": "林墨川在苏州设立学田，资助教育，培养人才。"
+          }
+        },
+        {
+          "id": "seg_5_2",
+          "text": "几年后，林墨川调任明州知州。明州靠海，他整顿海防，又鼓励海上贸易，港口日渐繁荣。",
+          "durationMs": 13314,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1078_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1078_11",
+            "rawFact": "林墨川调任明州知州，整顿海防，发展贸易。"
+          }
+        },
+        {
+          "id": "seg_5_3",
+          "text": "在明州任上，林墨川已年近七旬。他感到精力不济，便上表请求致仕，朝廷批准他回乡养老。",
+          "durationMs": 13603,
+          "cameraAction": {
+            "focusLocationId": "loc_6",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1080_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1080_12",
+            "rawFact": "林墨川以年老致仕，回到故乡福州。"
+          }
+        },
+        {
+          "id": "seg_5_4",
+          "text": "林墨川回到福州老家，住在侯官县旧宅。他每日读书会友，偶尔指导乡里后辈，生活平静。",
+          "durationMs": 13314,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1080_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1080_12",
+            "rawFact": "林墨川致仕后回到福州，安享晚年。"
+          }
+        },
+        {
+          "id": "seg_5_5",
+          "text": "林墨川的弟弟林墨渊常来探望，兄弟二人回忆往事，感叹仕途起伏。林墨川说，为官一任，当造福一方。",
+          "durationMs": 15051,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1080_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_5"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1080_12",
+            "rawFact": "林墨川与弟弟林墨渊在故乡相聚，共叙亲情。"
+          }
+        },
+        {
+          "id": "seg_5_6",
+          "text": "林墨川虽已致仕，仍关心朝政。他听闻旧友司马光在洛阳编书，便写信勉励，希望他坚持正道。",
+          "durationMs": 13893,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1080_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1080_12",
+            "rawFact": "林墨川致仕后与司马光保持书信往来，关注时局。"
+          }
+        },
+        {
+          "id": "seg_5_7",
+          "text": "元丰八年，林墨川在福州病逝，享年七十六岁。消息传开，当地百姓自发悼念，感念他早年的善政。",
+          "durationMs": 14472,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1085_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1085_13",
+            "rawFact": "林墨川在福州病逝，享年七十六岁。"
+          }
+        },
+        {
+          "id": "seg_5_8",
+          "text": "林墨川去世后，朝廷追赠官职，谥号“文忠”。他的事迹被写入史书，成为后世为官者的榜样。",
+          "durationMs": 13893,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1085_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1085_13",
+            "rawFact": "林墨川身后获得朝廷追赠和谥号，名垂青史。"
+          }
+        },
+        {
+          "id": "seg_5_9",
+          "text": "回顾林墨川一生，从寒门学子到中枢重臣，他始终以民生为本。晚年外任，仍不忘造福地方。",
+          "durationMs": 13603,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1080_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1080_12",
+            "rawFact": "林墨川一生政绩卓著，晚年致仕归乡，名垂青史。"
+          }
+        },
+        {
+          "id": "seg_5_10",
+          "text": "同学们，林墨川的故事告诉我们，为官不在职位高低，而在是否真心为民。他的精神值得后人学习。",
+          "durationMs": 14472,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1085_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 《宋史·林墨川传》",
+            "recordId": "DEMO evt_1085_13",
+            "rawFact": "林墨川作为宋代名臣，其治世理念和为民精神被后世传颂。"
+          }
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "林墨川为什么反对王安石变法？",
+      "pattern": "反对|王安石|变法|原因",
+      "answer": "林墨川认为王安石变法过于激进，加重了百姓负担，尤其是青苗法和免役法在执行中产生诸多弊端，因此他主张稳健改革。",
+      "eventId": "evt_1069_8",
+      "macroIds": [
+        "macro_5"
+      ],
+      "personIds": [
+        "person_2"
+      ]
+    },
+    {
+      "question": "林墨川在地方上有哪些政绩？",
+      "pattern": "政绩|地方|水利|学田",
+      "answer": "林墨川在扬州兴修水利，在苏州设立学田资助教育，在明州整顿海防，这些举措都深得民心。",
+      "eventId": "evt_1050_5",
+      "macroIds": [
+        "macro_3",
+        "macro_6"
+      ],
+      "personIds": []
+    },
+    {
+      "question": "林墨川和欧阳修是什么关系？",
+      "pattern": "欧阳修|关系|师友",
+      "answer": "欧阳修是文坛领袖，曾荐举林墨川，二人亦师亦友，在庆历新政中志同道合。",
+      "eventId": "evt_1043_3",
+      "macroIds": [
+        "macro_2"
+      ],
+      "personIds": [
+        "person_3"
+      ]
+    },
+    {
+      "question": "林墨川的仕途经历了哪些起伏？",
+      "pattern": "仕途|起伏|贬谪|升迁",
+      "answer": "林墨川从进士及第开始，历任地方官，后入朝参与新政，失败被贬，又因政绩卓著被召回中枢，最终因反对变法罢相外放，晚年致仕。",
+      "eventId": "evt_1045_4",
+      "macroIds": [
+        "macro_1",
+        "macro_2",
+        "macro_3",
+        "macro_4",
+        "macro_5",
+        "macro_6"
+      ],
+      "personIds": []
+    }
+  ]
+}

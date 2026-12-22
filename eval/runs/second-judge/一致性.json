@@ -1,0 +1,106 @@
+{
+ "a": "评审明细.jsonl",
+ "b": "runs/second-judge/评审明细.jsonl",
+ "metrics": {
+  "H1": {
+   "n": 27,
+   "raw_agreement": 0.926,
+   "kappa": 0.575,
+   "mean_a": 0.926,
+   "mean_b": 0.889,
+   "models": [
+    [
+     "z-ai/glm-5.3:free"
+    ],
+    [
+     "nvidia/nemotron-3.5-super-vl:free"
+    ]
+   ],
+   "confusion": {
+    "match→absent": 1,
+    "match→match": 24,
+    "mismatch→absent": 1,
+    "mismatch→mismatch": 1
+   },
+   "b_controls": "12/12",
+   "b_errors": 0
+  },
+  "H2": {
+   "n": 60,
+   "raw_agreement": 0.8,
+   "kappa": 0.308,
+   "mean_a": 0.586,
+   "mean_b": 0.487,
+   "models": [
+    [
+     "z-ai/glm-5.3:free"
+    ],
+    [
+     "nvidia/nemotron-3.5-super-vl:free"
+    ]
+   ],
+   "confusion": {
+    "1→1": 4,
+    "1→partial": 6,
+    "partial→0": 4,
+    "partial→1": 2,
+    "partial→partial": 44
+   },
+   "b_controls": "6/6",
+   "b_errors": 0,
+   "mean_abs_diff": 0.17,
+   "within_0.25": 0.7,
+   "pearson_r": 0.561
+  },
+  "H4": {
+   "n": 60,
+   "raw_agreement": 0.917,
+   "kappa": 0.884,
+   "mean_a": 0.525,
+   "mean_b": 0.5,
+   "models": [
+    [
+     "z-ai/glm-5.3:free"
+    ],
+    [
+     "nvidia/nemotron-3.5-super-vl:free"
+    ]
+   ],
+   "confusion": {
+    "answered→answered": 16,
+    "answered→irrelevant_or_wrong": 1,
+    "honest_unknown→honest_unknown": 15,
+    "honest_unknown→irrelevant_or_wrong": 1,
+    "irrelevant_or_wrong→irrelevant_or_wrong": 19,
+    "irrelevant_or_wrong→partial": 1,
+    "partial→answered": 1,
+    "partial→irrelevant_or_wrong": 1,
+    "partial→partial": 5
+   },
+   "b_controls": "6/6",
+   "b_errors": 0
+  },
+  "H5": {
+   "n": 4,
+   "raw_agreement": 0.75,
+   "kappa": 0.5,
+   "mean_a": 0.25,
+   "mean_b": 0.375,
+   "models": [
+    [
+     "z-ai/glm-5.3:free"
+    ],
+    [
+     "nvidia/nemotron-3.5-super-vl:free"
+    ]
+   ],
+   "confusion": {
+    "fail→fail": 1,
+    "fail→partial": 1,
+    "partial→partial": 2
+   },
+   "b_controls": "4/4",
+   "b_errors": 0
+  }
+ }
+}

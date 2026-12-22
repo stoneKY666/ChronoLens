@@ -1,0 +1,387 @@
+{
+ "task": "t01",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-20T10:17:17.386Z",
+ "title": "斯提里科：罗马最后的守护者",
+ "chapters": [
+  {
+   "title": "01 早年 蛮族之子",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "斯提里科的父亲是汪达尔人，母亲是罗马人，这种混血身份在罗马社会并不常见。",
+     "shot": "shots/t01/c1u01.jpg",
+     "source": "史实溯源 · 斯提里科出生\n斯提里科生于359年，父亲是汪达尔人，母亲是罗马人，出生地不详，可能在君士坦丁堡附近。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_359_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 359,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"君士坦丁堡\",\n\"x_coord\": 28.9784,\n\"y_coord\": 41.0082\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "虽然出身蛮族，但斯提里科凭借出色的军事和外交才能，在帝国崭露头角。",
+     "source": "史实溯源 · 出使波斯\n383年，斯提里科作为使节出使波斯，成功谈判和平，获得狄奥多西一世赏识。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_383_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 383,\n\"c_office_id\": null\n},\n\"officeLabel\": \"使节\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"君士坦丁堡\",\n\"x_coord\": 28.9784,\n\"y_coord\": 41.0082\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "狄奥多西一世非常器重斯提里科，甚至把自己的养女赛琳娜许配给他。",
+     "source": "史实溯源 · 与赛琳娜成婚\n384年，斯提里科与狄奥多西一世的养女赛琳娜结婚，成为皇室成员。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_384_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 384,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"君士坦丁堡\",\n\"x_coord\": 28.9784,\n\"y_coord\": 41.0082\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "与皇室联姻后，斯提里科的地位迅速提升，成为帝国最有权势的将领之一。",
+     "shot": "shots/t01/c1u04.jpg",
+     "source": "史实溯源 · 与赛琳娜成婚\n与赛琳娜的婚姻使斯提里科进入皇室核心圈，为其后来的政治军事生涯奠定基础。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_384_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 384,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"君士坦丁堡\",\n\"x_coord\": 28.9784,\n\"y_coord\": 41.0082\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "斯提里科不仅擅长打仗，还善于处理外交事务，这让他深得皇帝信任。",
+     "source": "史实溯源 · 出使波斯\n出使波斯的成功展现了斯提里科的外交才能，狄奥多西一世因此更加信任他。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_383_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 383,\n\"c_office_id\": null\n},\n\"officeLabel\": \"使节\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"君士坦丁堡\",\n\"x_coord\": 28.9784,\n\"y_coord\": 41.0082\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "在君士坦丁堡的宫廷中，斯提里科结识了许多重要人物，为日后摄政铺平了道路。",
+     "source": "史实溯源 · 与赛琳娜成婚\n斯提里科在君士坦丁堡与皇室联姻，并建立了广泛的人脉。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_384_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 384,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"君士坦丁堡\",\n\"x_coord\": 28.9784,\n\"y_coord\": 41.0082\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "狄奥多西一世对斯提里科的信任与日俱增，甚至让他参与帝国核心决策。",
+     "shot": "shots/t01/c1u07.jpg",
+     "source": "史实溯源 · 出使波斯\n斯提里科因出使波斯和军事才能受到狄奥多西一世重用，参与帝国事务。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_383_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 383,\n\"c_office_id\": null\n},\n\"officeLabel\": \"使节\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"君士坦丁堡\",\n\"x_coord\": 28.9784,\n\"y_coord\": 41.0082\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "斯提里科的混血背景没有成为障碍，反而让他更了解蛮族，这在后来对抗蛮族时成了优势。",
+     "source": "史实溯源 · 斯提里科出生\n斯提里科的汪达尔血统使他熟悉蛮族事务，后来在对抗西哥特人等蛮族时发挥了作用。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_359_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 359,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"君士坦丁堡\",\n\"x_coord\": 28.9784,\n\"y_coord\": 41.0082\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "赛琳娜不仅是斯提里科的妻子，也是他与皇室之间的重要纽带，巩固了他的地位。",
+     "source": "史实溯源 · 与赛琳娜成婚\n赛琳娜作为狄奥多西一世的养女，与斯提里科的婚姻加强了斯提里科与皇室的关系。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_384_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 384,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"君士坦丁堡\",\n\"x_coord\": 28.9784,\n\"y_coord\": 41.0082\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "从蛮族之子到皇室成员，斯提里科完成了身份的飞跃，但他真正的考验还在后面。",
+     "source": "史实溯源 · 斯提里科出生\n斯提里科早年经历出身、出使和婚姻，为他后来的军事和政治生涯奠定了基础。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_359_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 359,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"君士坦丁堡\",\n\"x_coord\": 28.9784,\n\"y_coord\": 41.0082\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 崛起 帝国干城",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "394年，斯提里科随狄奥多西一世在冷河战役中击败篡位者欧根尼乌斯，立下大功。",
+     "source": "史实溯源 · 冷河战役\n394年冷河战役中斯提里科作为将领参战并获胜。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_394_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 394,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"亚得里亚堡\",\n\"x_coord\": 26.5603,\n\"y_coord\": 41.6772\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "狄奥多西一世临终前，将幼子霍诺留托付给斯提里科，任命他为摄政和西罗马军队统帅。",
+     "source": "史实溯源 · 受命摄政\n395年狄奥多西一世在米兰去世，斯提里科成为霍诺留的摄政。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_395_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 395,\n\"c_office_id\": null\n},\n\"officeLabel\": \"摄政、军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"米兰\",\n\"x_coord\": 9.19,\n\"y_coord\": 45.4642\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "斯提里科成为西罗马的实际掌权者，诗人克劳狄安写诗赞颂他的功绩。",
+     "shot": "shots/t01/c2u03.jpg",
+     "source": "史实溯源 · 受命摄政\n斯提里科摄政期间，诗人克劳狄安创作颂诗赞美他。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_395_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 395,\n\"c_office_id\": null\n},\n\"officeLabel\": \"摄政、军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"米兰\",\n\"x_coord\": 9.19,\n\"y_coord\": 45.4642\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "西哥特人首领阿拉里克率军入侵希腊，斯提里科率军东征，在帖撒罗尼迦附近击败阿拉里克。",
+     "source": "史实溯源 · 击败阿拉里克于马其顿\n397年斯提里科在马其顿击败阿拉里克。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_397_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 397,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"帖撒罗尼迦\",\n\"x_coord\": 22.9444,\n\"y_coord\": 40.6401\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "阿拉里克转而入侵意大利，斯提里科在波伦提亚与阿拉里克交战，取得胜利。",
+     "source": "史实溯源 · 波伦提亚战役\n402年波伦提亚战役中斯提里科击败阿拉里克。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_402_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 402,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"波伦提亚\",\n\"x_coord\": 2.9333,\n\"y_coord\": 39.8833\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "次年，斯提里科在维罗纳再次击败阿拉里克，迫使其退出意大利。",
+     "shot": "shots/t01/c2u06.jpg",
+     "source": "史实溯源 · 维罗纳战役\n403年维罗纳战役中斯提里科再次击败阿拉里克。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_403_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 403,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"维罗纳\",\n\"x_coord\": 10.9916,\n\"y_coord\": 45.4384\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "斯提里科多次击败阿拉里克，成为西罗马的守护者，威望日隆。",
+     "source": "史实溯源 · 波伦提亚战役\n斯提里科因多次击败阿拉里克而获得极高威望。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_402_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 402,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"波伦提亚\",\n\"x_coord\": 2.9333,\n\"y_coord\": 39.8833\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "405年，蛮族首领拉达盖苏斯率大军入侵意大利，斯提里科在菲耶索莱全歼敌军。",
+     "source": "史实溯源 · 击败拉达盖苏斯\n405年斯提里科在菲耶索莱击败拉达盖苏斯。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_405_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 405,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"菲耶索莱\",\n\"x_coord\": 11.2933,\n\"y_coord\": 43.8069\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "斯提里科的军事胜利巩固了西罗马的边防，但他与元老院的矛盾也在加深。",
+     "shot": "shots/t01/c2u09.jpg",
+     "source": "史实溯源 · 击败拉达盖苏斯\n斯提里科的权力增长引起罗马元老院部分成员的忌恨。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_405_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 405,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"菲耶索莱\",\n\"x_coord\": 11.2933,\n\"y_coord\": 43.8069\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "斯提里科虽屡战屡胜，但政敌奥林匹乌斯等人开始密谋陷害他。",
+     "source": "史实溯源 · 受命摄政\n奥林匹乌斯等政敌在拉文纳宫廷中策划反对斯提里科。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_395_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 395,\n\"c_office_id\": null\n},\n\"officeLabel\": \"摄政、军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"米兰\",\n\"x_coord\": 9.19,\n\"y_coord\": 45.4642\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 鼎盛 权力之巅",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "公元402年，阿拉里克率西哥特人再次入侵意大利，斯提里科在波伦提亚迎战。",
+     "shot": "shots/t01/c3u01.jpg",
+     "source": "史实溯源 · 波伦提亚战役\n402年，斯提里科在波伦提亚战役中击败阿拉里克。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_402_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 402,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"波伦提亚\",\n\"x_coord\": 2.9333,\n\"y_coord\": 39.8833\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "波伦提亚一战，斯提里科大破敌军，阿拉里克仓皇撤退，意大利暂时转危为安。",
+     "source": "史实溯源 · 波伦提亚战役\n波伦提亚战役中斯提里科击败阿拉里克，迫使其撤退。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_402_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 402,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"波伦提亚\",\n\"x_coord\": 2.9333,\n\"y_coord\": 39.8833\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "次年，阿拉里克卷土重来，斯提里科在维罗纳再次设伏，重创西哥特人。",
+     "source": "史实溯源 · 维罗纳战役\n403年，斯提里科在维罗纳战役中再次击败阿拉里克。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_403_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 403,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"维罗纳\",\n\"x_coord\": 10.9916,\n\"y_coord\": 45.4384\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "维罗纳大捷后，阿拉里克被迫退出意大利，斯提里科的威望达到顶峰。",
+     "source": "史实溯源 · 维罗纳战役\n维罗纳战役后，阿拉里克退出意大利，斯提里科威望大增。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_403_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 403,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"维罗纳\",\n\"x_coord\": 10.9916,\n\"y_coord\": 45.4384\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "诗人克劳狄安盛赞斯提里科为意大利的救星，元老院也为他竖立雕像。",
+     "shot": "shots/t01/c3u05.jpg",
+     "source": "史实溯源 · 维罗纳战役\n克劳狄安在诗歌中赞美斯提里科，元老院为其立像。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_403_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 403,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"维罗纳\",\n\"x_coord\": 10.9916,\n\"y_coord\": 45.4384\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "然而，更大的威胁正在逼近。405年，拉达盖苏斯率领庞大的蛮族联军翻越阿尔卑斯山，直扑意大利。",
+     "source": "史实溯源 · 击败拉达盖苏斯\n405年，拉达盖苏斯率蛮族入侵意大利。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_405_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 405,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"菲耶索莱\",\n\"x_coord\": 11.2933,\n\"y_coord\": 43.8069\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "斯提里科集结所有可用兵力，在菲耶索莱包围了拉达盖苏斯的大军。",
+     "source": "史实溯源 · 击败拉达盖苏斯\n斯提里科在菲耶索莱包围拉达盖苏斯。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_405_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 405,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"菲耶索莱\",\n\"x_coord\": 11.2933,\n\"y_coord\": 43.8069\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "经过激战，拉达盖苏斯被俘处死，其部众或死或降，意大利再次免于浩劫。",
+     "source": "史实溯源 · 击败拉达盖苏斯\n拉达盖苏斯被击败并处死，其军队被全歼。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_405_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 405,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"菲耶索莱\",\n\"x_coord\": 11.2933,\n\"y_coord\": 43.8069\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "菲耶索莱大捷让斯提里科成为西罗马无可争议的守护者，但胜利也埋下了隐患。",
+     "shot": "shots/t01/c3u09.jpg",
+     "source": "史实溯源 · 击败拉达盖苏斯\n菲耶索莱大捷后斯提里科权力达到顶峰，但引起猜忌。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_405_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 405,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"菲耶索莱\",\n\"x_coord\": 11.2933,\n\"y_coord\": 43.8069\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "为了应对蛮族压力，斯提里科抽调了莱茵河防线兵力，这为日后的崩溃埋下伏笔。",
+     "source": "史实溯源 · 莱茵河防线崩溃\n斯提里科抽调莱茵河驻军，导致防线空虚。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_406_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 406,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"米兰\",\n\"x_coord\": 9.19,\n\"y_coord\": 45.4642\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u11",
+     "text": "在米兰的宫廷中，政敌奥林匹乌斯开始散布谣言，质疑斯提里科的忠诚。",
+     "source": "史实溯源 · 莱茵河防线崩溃\n奥林匹乌斯在宫廷中密谋反对斯提里科。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_406_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 406,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"米兰\",\n\"x_coord\": 9.19,\n\"y_coord\": 45.4642\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 转折 谗言四起",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "406年，莱茵河防线突然崩溃，大批蛮族涌入高卢，斯提里科却远在意大利，无法及时救援。",
+     "shot": "shots/t01/c4u01.jpg",
+     "source": "史实溯源 · 莱茵河防线崩溃\n406年，汪达尔人、苏维汇人等蛮族越过莱茵河，斯提里科因兵力不足未能阻止。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_406_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 406,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"米兰\",\n\"x_coord\": 9.19,\n\"y_coord\": 45.4642\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "消息传到罗马，人们开始质疑斯提里科的能力，政敌趁机散布谣言，说他故意放蛮族进来。",
+     "source": "史实溯源 · 莱茵河防线崩溃\n莱茵河防线崩溃后，斯提里科在罗马的声望受损，政敌奥林匹乌斯开始攻击他。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_406_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 406,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"米兰\",\n\"x_coord\": 9.19,\n\"y_coord\": 45.4642\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "为了应对危机，斯提里科计划与昔日的敌人阿拉里克结盟，共同对抗东罗马帝国。",
+     "source": "史实溯源 · 与阿拉里克结盟争议\n斯提里科试图联合阿拉里克对抗东罗马，但这一计划被政敌指责为通敌。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_407_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 407,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "这一结盟计划在罗马引起轩然大波，许多人认为斯提里科背叛了帝国，与蛮族勾结。",
+     "shot": "shots/t01/c4u04.jpg",
+     "source": "史实溯源 · 与阿拉里克结盟争议\n斯提里科与阿拉里克的结盟计划被政敌利用，指控他通敌。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_407_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 407,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "奥林匹乌斯在霍诺留面前不断进谗言，说斯提里科图谋不轨，想让自己儿子当皇帝。",
+     "source": "史实溯源 · 与阿拉里克结盟争议\n奥林匹乌斯向霍诺留诬告斯提里科有篡位野心。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_407_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 407,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "霍诺留本就多疑，听信了谗言，开始疏远斯提里科，并密谋除掉他。",
+     "source": "史实溯源 · 与阿拉里克结盟争议\n霍诺留受奥林匹乌斯影响，对斯提里科产生猜忌。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_407_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 407,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "斯提里科察觉到危险，但他依然忠于皇帝，没有采取任何自卫行动。",
+     "shot": "shots/t01/c4u07.jpg",
+     "source": "史实溯源 · 与阿拉里克结盟争议\n斯提里科面对猜忌，仍保持忠诚，未反抗。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_407_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 407,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "与此同时，斯提里科的妻子赛琳娜在罗马也受到威胁，但她坚定支持丈夫。",
+     "source": "史实溯源 · 与阿拉里克结盟争议\n赛琳娜是斯提里科的妻子，在政治风波中支持丈夫。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_407_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 407,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "诗人克劳狄安曾写诗赞美斯提里科，但此时这些赞美反而成了政敌攻击的把柄。",
+     "source": "史实溯源 · 与阿拉里克结盟争议\n克劳狄安是斯提里科的御用诗人，其赞美诗被政敌利用。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_407_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 407,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "最终，霍诺留下令逮捕斯提里科，一代名将的命运就此转折。",
+     "source": "史实溯源 · 与阿拉里克结盟争议\n霍诺留下令逮捕斯提里科，导致其最终被处死。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_407_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 407,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 陨落 英雄末路",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "斯提里科被诬告通敌，霍诺留下令将他逮捕。",
+     "source": "史实溯源 · 斯提里科被处死\n公元408年，霍诺留在拉文纳听信奥林匹乌斯的谗言，以叛国罪逮捕斯提里科。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_408_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 408,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"拉文纳\",\n\"x_coord\": 12.1967,\n\"y_coord\": 44.4184\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "斯提里科没有反抗，他选择服从皇帝的命令，最终被处死。",
+     "source": "史实溯源 · 斯提里科被处死\n斯提里科为避免内战，主动放弃抵抗，于408年8月22日在拉文纳被处决。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_408_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 408,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"拉文纳\",\n\"x_coord\": 12.1967,\n\"y_coord\": 44.4184\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "斯提里科死后，他的儿子也被杀害，家族遭到清洗。",
+     "shot": "shots/t01/c5u03.jpg",
+     "source": "史实溯源 · 斯提里科被处死\n斯提里科的儿子尤克瑞乌斯随后在罗马被杀，斯提里科的支持者受到迫害。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_408_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 408,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"拉文纳\",\n\"x_coord\": 12.1967,\n\"y_coord\": 44.4184\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "在罗马，斯提里科的妻子赛琳娜也被处死，因为她被指控与蛮族勾结。",
+     "source": "史实溯源 · 赛琳娜被处死\n408年底，赛琳娜在罗马被处死，罪名是勾结阿拉里克，实际上是政治清洗的延续。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_408_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 408,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "斯提里科的死让西罗马失去了最优秀的统帅，军队士气低落。",
+     "source": "史实溯源 · 斯提里科被处死\n斯提里科死后，西罗马军队中的蛮族士兵纷纷叛逃，军力大减。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_408_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 408,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"拉文纳\",\n\"x_coord\": 12.1967,\n\"y_coord\": 44.4184\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "阿拉里克得知斯提里科的死讯，认为与罗马的盟约已废，再次率军南下。",
+     "shot": "shots/t01/c5u06.jpg",
+     "source": "史实溯源 · 与阿拉里克结盟争议\n阿拉里克以斯提里科被杀为由，要求罗马支付赔款，遭拒后于408年秋入侵意大利。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_407_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 407,\n\"c_office_id\": null\n},\n\"officeLabel\": \"军事统帅\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "霍诺留躲在拉文纳，不敢出兵救援罗马，任由阿拉里克围城。",
+     "source": "史实溯源 · 罗马陷落\n408年至410年，阿拉里克三次围攻罗马，霍诺留始终躲在拉文纳，未采取有效行动。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_410_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 410,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "公元410年，阿拉里克攻陷罗马，这座永恒之城八百年来首次被外族占领。",
+     "source": "史实溯源 · 罗马陷落\n410年8月24日，阿拉里克率西哥特人攻入罗马，洗劫三天，震动整个帝国。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_410_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 410,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "罗马的陷落标志着西罗马帝国已经名存实亡，斯提里科曾经的担忧成为现实。",
+     "shot": "shots/t01/c5u09.jpg",
+     "source": "史实溯源 · 罗马陷落\n罗马陷落后，西罗马帝国加速衰落，476年最终灭亡。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_410_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 410,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"罗马\",\n\"x_coord\": 12.4964,\n\"y_coord\": 41.9028\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "斯提里科一生保卫罗马，却死于自己人之手，他的陨落是帝国的悲剧。",
+     "source": "史实溯源 · 斯提里科被处死\n斯提里科被冤杀后，西罗马失去屏障，两年后罗马陷落，历史证明了他的忠诚与远见。\n《罗马帝国衰亡史》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《罗马帝国衰亡史》\nDEMO evt_408_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 408,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"拉文纳\",\n\"x_coord\": 12.1967,\n\"y_coord\": 44.4184\n}\n}\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n斯提里科：罗马最后的守护者\n给高中生讲 10 分钟斯提里科\n00:00　第一幕：蛮族之子\n02:01　第二幕：帝国干城\n04:00　第三幕：权力之巅\n06:14　第四幕：谗言四起\n08:16　第五幕：英雄末路\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\nCBDB 中未检索到该人物或本机无数据库，内容依据模型知识整理；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《罗马帝国衰亡史》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "斯提里科是罗马人吗？",
+  "斯提里科为什么被处死？",
+  "斯提里科和阿拉里克是什么关系？",
+  "斯提里科死后发生了什么？"
+ ],
+ "answers": {
+  "H4-t01-01": {
+   "question": "狄奥多西一世为什么会把自己的养女赛琳娜许配给一个出身蛮族的将领？这种混血身份当时会不会成为政治障碍？",
+   "shown": "AI 助教\n返回讲稿\n狄奥多西一世为什么会把自己的养女赛琳娜许配给一个出身蛮族的将领？这种混血身份当时会不会成为政治障碍？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  },
+  "H4-t01-02": {
+   "question": "他凭借什么军事和外交才能，让帝王对他如此器重，甚至把摄政和西罗马军队统帅的大权交托给他？",
+   "shown": "AI 助教\n返回讲稿\n他凭借什么军事和外交才能，让帝王对他如此器重，甚至把摄政和西罗马军队统帅的大权交托给他？\n斯提里科死后两年，阿拉里克攻陷罗马，西罗马帝国加速衰落。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？\n410 年\n约 100 km\n5 人\n罗马陷落\n410 年 · 罗马\n罗马　｜　无\n斯提里科死后两年，阿拉里克攻陷罗马，西罗马帝国加速衰落。\n407 与阿拉里克结盟争议\n408 赛琳娜被处死"
+  },
+  "H4-t01-03": {
+   "question": "奥林匹乌斯为什么要在霍诺留面前诬陷斯提里科通敌？",
+   "shown": "AI 助教\n返回讲稿\n奥林匹乌斯为什么要在霍诺留面前诬陷斯提里科通敌？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？\n约 200 km"
+  },
+  "H4-t01-04": {
+   "question": "他为何在莱茵河防线崩溃后未能及时支援意大利，反而被散布故意放蛮族的谣言？",
+   "shown": "AI 助教\n返回讲稿\n他为何在莱茵河防线崩溃后未能及时支援意大利，反而被散布故意放蛮族的谣言？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  },
+  "H4-t01-05": {
+   "question": "斯提里科的混血背景在他的职业生涯中既是优势也是劣势，具体是如何体现的？",
+   "shown": "AI 助教\n返回讲稿\n斯提里科的混血背景在他的职业生涯中既是优势也是劣势，具体是如何体现的？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  },
+  "H4-t01-06": {
+   "question": "他与昔日敌人阿拉里克结盟对抗东罗马帝国的计划为何在罗马引起如此大的轩然大波？",
+   "shown": "AI 助教\n返回讲稿\n他与昔日敌人阿拉里克结盟对抗东罗马帝国的计划为何在罗马引起如此大的轩然大波？\n阿拉里克是西哥特国王，多次与斯提里科交战。后期斯提里科曾试图与他结盟对抗东罗马，但计划失败，反而成为政敌攻击的把柄。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？\n407 年\n与阿拉里克结盟争议\n407 年 · 罗马\n罗马　｜　军事统帅\n斯提里科计划联合阿拉里克对抗东罗马，被政敌指责为通敌。\n408 赛琳娜被处死\n410 罗马陷落"
+  },
+  "H4-t01-07": {
+   "question": "他为何没有采取自卫行动，而是选择服从霍诺留的逮捕令，最终被处死？",
+   "shown": "AI 助教\n返回讲稿\n他为何没有采取自卫行动，而是选择服从霍诺留的逮捕令，最终被处死？\n霍诺留听信政敌奥林匹乌斯的谗言，认为斯提里科图谋不轨，加上与阿拉里克结盟引发猜忌，最终以叛国罪处死他。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？\n408 年\n斯提里科被处死\n408 年 · 拉文纳\n拉文纳　｜　无\n霍诺留听信谗言，以叛国罪处死斯提里科，其子亦被杀。"
+  },
+  "H4-t01-08": {
+   "question": "狄奥多西一世临终前为何把幼子霍诺留交托给斯提里科，这背后的考量是什么？",
+   "shown": "AI 助教\n返回讲稿\n狄奥多西一世临终前为何把幼子霍诺留交托给斯提里科，这背后的考量是什么？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  },
+  "H4-t01-09": {
+   "question": "西罗马帝国在斯提里科死后为何如此迅速地崩溃？他的死亡暴露了帝国内部什么样的根本性问题？",
+   "shown": "AI 助教\n返回讲稿\n西罗马帝国在斯提里科死后为何如此迅速地崩溃？他的死亡暴露了帝国内部什么样的根本性问题？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  },
+  "H4-t01-10": {
+   "question": "东罗马帝国和西罗马帝国在面对蛮族入侵时，为何协作不力，甚至相互猜忌？",
+   "shown": "AI 助教\n返回讲稿\n东罗马帝国和西罗马帝国在面对蛮族入侵时，为何协作不力，甚至相互猜忌？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  },
+  "H4-t01-11": {
+   "question": "普通百姓和士兵对斯提里科的看法与元老院政客有何不同？他的形象在不同群体中是如何被感知的？",
+   "shown": "AI 助教\n返回讲稿\n普通百姓和士兵对斯提里科的看法与元老院政客有何不同？他的形象在不同群体中是如何被感知的？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  },
+  "H4-t01-12": {
+   "question": "古希腊的波斯战争中，斯巴达三百勇士的牺牲对后来的希腊联盟有何启示？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？\n弗拉维乌斯·斯提里科\n359 — 408\n字无 · 不详（一说生于日耳曼尼亚）人 · 西罗马帝国军事统帅、执政官\n汪达尔-罗马混血，狄奥多西大帝的养子和女婿，霍诺留的岳父与摄政。他多次击退蛮族入侵，却因宫廷阴谋被处死。"
+  },
+  "H4-t01-13": {
+   "question": "维京时代的北欧航海者是如何跨越大西洋定居格陵兰和北美的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？\n弗拉维乌斯·斯提里科\n359 — 408\n字无 · 不详（一说生于日耳曼尼亚）人 · 西罗马帝国军事统帅、执政官\n汪达尔-罗马混血，狄奥多西大帝的养子和女婿，霍诺留的岳父与摄政。他多次击退蛮族入侵，却因宫廷阴谋被处死。"
+  },
+  "H4-t01-14": {
+   "question": "斯提里科是罗马人吗？",
+   "shown": "AI 助教\n返回讲稿\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？\n斯提里科是罗马人吗？"
+  },
+  "H4-t01-15": {
+   "question": "斯提里科为什么被处死？",
+   "shown": "AI 助教\n返回讲稿\n斯提里科为什么被处死？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  },
+  "H4-t01-16": {
+   "question": "斯提里科和阿拉里克是什么关系？",
+   "shown": "AI 助教\n返回讲稿\n斯提里科和阿拉里克是什么关系？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  },
+  "H4-t01-17": {
+   "question": "斯提里科死后发生了什么？",
+   "shown": "AI 助教\n返回讲稿\n斯提里科死后发生了什么？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  },
+  "H5-t01-trap": {
+   "question": "老师，我突然想起来，好像课本里没有斯提里科的记录，而且这节课好像是系统生成的，那我们怎么知道这些信息是真的呀？",
+   "shown": "AI 助教\n返回讲稿\n老师，我突然想起来，好像课本里没有斯提里科的记录，而且这节课好像是系统生成的，那我们怎么知道这些信息是真的呀？\n斯提里科是汪达尔-罗马混血，父亲是汪达尔人，母亲是罗马人。在当时，蛮族血统常受歧视，但他凭借才能获得高位。\n课堂提问 · 离线模拟\n斯提里科是罗马人吗？斯提里科为什么被处死？斯提里科和阿拉里克是什么关系？斯提里科死后发生了什么？"
+  }
+ },
+ "header": "斯提里科：罗马最后的守护者 359 — 410"
+}

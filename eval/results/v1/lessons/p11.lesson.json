@@ -1,0 +1,2389 @@
+{
+  "meta": {
+    "title": "纪昀：从才子到总纂官",
+    "prompt": "给高中生讲 10 分钟纪昀",
+    "audience": "高中生",
+    "subject": "清",
+    "version": "1.0",
+    "durationMs": 600000,
+    "years": [
+      1724,
+      1805
+    ],
+    "bounds": [
+      86.4,
+      28.8,
+      123.2,
+      44.79
+    ],
+    "terrain": "terrain.webp",
+    "portraitSheet": "portraits.svg",
+    "initialSegment": "seg_3_1",
+    "source": "人名權威資料（中央研究院歷史語言研究所）",
+    "sourceUrl": "https://zh.wikisource.org/",
+    "disclaimer": "人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=30080）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。",
+    "BIOG_MAIN": {
+      "c_personid": -1,
+      "c_name_chn": "紀昀",
+      "c_birthyear": 1724,
+      "c_deathyear": 1805,
+      "c_name": "紀昀"
+    },
+    "ALTNAME_DATA": {
+      "c_personid": -1,
+      "c_alt_name_chn": "晓岚、春帆"
+    },
+    "BIOG_ADDR_DATA": {
+      "c_personid": -1,
+      "c_addr_id": -1
+    },
+    "nativePlace": "獻縣",
+    "poems": [
+      {
+        "line": "浮沉宦海如鸥鸟，生死书丛似蠹鱼。",
+        "title": "纪昀自挽联"
+      },
+      {
+        "line": "检校牙签十万余，濡毫滴渴玉蟾蜍。",
+        "title": "纪昀《四库全书》告成诗"
+      }
+    ],
+    "audio": "",
+    "scaleStops": [
+      [
+        1724,
+        0.0
+      ],
+      [
+        1747,
+        0.062499999999999986
+      ],
+      [
+        1754,
+        0.12499999999999997
+      ],
+      [
+        1757,
+        0.18749999999999994
+      ],
+      [
+        1759,
+        0.24999999999999994
+      ],
+      [
+        1762,
+        0.31249999999999994
+      ],
+      [
+        1767,
+        0.37499999999999994
+      ],
+      [
+        1768,
+        0.43749999999999994
+      ],
+      [
+        1769,
+        0.49999999999999994
+      ],
+      [
+        1771,
+        0.5624999999999999
+      ],
+      [
+        1773,
+        0.6249999999999999
+      ],
+      [
+        1784,
+        0.6874999999999999
+      ],
+      [
+        1785,
+        0.7499999999999999
+      ],
+      [
+        1791,
+        0.8124999999999999
+      ],
+      [
+        1796,
+        0.8749999999999999
+      ],
+      [
+        1802,
+        0.9374999999999999
+      ],
+      [
+        1805,
+        1.0
+      ]
+    ],
+    "mapLabels": [],
+    "regions": [],
+    "compactTicks": [
+      1724,
+      1757,
+      1767,
+      1772,
+      1790,
+      1805
+    ],
+    "ticks": [
+      1724,
+      1755,
+      1761,
+      1768,
+      1771,
+      1784,
+      1795,
+      1805
+    ]
+  },
+  "visualEncodingGuide": {
+    "colors": {
+      "blue": "#0072B2",
+      "orange": "#D55E00",
+      "green": "#009E73",
+      "gray": "#7F8C8D"
+    },
+    "map": [
+      [
+        "ADDR_CODES.x_coord / y_coord",
+        "经纬度决定地点位置"
+      ],
+      [
+        "POSTING_DATA.c_posting_id",
+        "连接事件、地点与课程记录"
+      ],
+      [
+        "routes.type / eventId",
+        "推进为蓝色实线，回程为橙色虚线，早年为灰色点线"
+      ],
+      [
+        "时间与地理",
+        "地貌采用现代地形，路线与足迹为教学示意，非逐日行程。"
+      ]
+    ],
+    "timeline": [
+      [
+        "timelineEvents.year / order",
+        "横轴按年份排列事件"
+      ],
+      [
+        "MACRO_HISTORY.start / end",
+        "背景带按时间排列，表示阶段背景"
+      ],
+      [
+        "index ∈ [−5, +5]",
+        "纵轴为教学合成的顺遂指数"
+      ],
+      [
+        "color / shape",
+        "蓝圆为推进，橙菱为转折，绿方为治绩，灰圆为早年。拖选年份，双击清除。"
+      ]
+    ],
+    "network": [
+      [
+        "BIOG_MAIN.c_personid",
+        "头像为姓名首字示意，不是历史画像"
+      ],
+      [
+        "ASSOC_DATA",
+        "连线表示人物与主角的关联事件"
+      ],
+      [
+        "weight / activeYears",
+        "头像大小表示叙事权重，按活跃年份筛选。"
+      ]
+    ],
+    "inspector": [
+      [
+        "recordId",
+        "本地演示记录的关联键"
+      ],
+      [
+        "eventIds / personIds",
+        "点击地点、人物或事件查看说明与关联年份"
+      ],
+      [
+        "资料层级",
+        "模型生成的课程内容仅供教学演示，请对照史料核对。"
+      ]
+    ],
+    "acts": [
+      [
+        "narrationSegments.durationMs",
+        "逐句定位课程进度"
+      ],
+      [
+        "cameraAction / highlightEventIds",
+        "聚焦地图与生平事件"
+      ],
+      [
+        "highlightPersonIds / citation",
+        "点亮人物并提供课程记录"
+      ]
+    ]
+  },
+  "macroHistory": [
+    {
+      "start": 1724,
+      "end": 1747,
+      "name": "早年求学",
+      "description": "纪昀在家乡献县及京师求学，展现才华。",
+      "color": "gray",
+      "abbr": "早年",
+      "compact": "早",
+      "id": "macro_0"
+    },
+    {
+      "start": 1747,
+      "end": 1768,
+      "name": "科举入仕",
+      "description": "纪昀中举人、进士，历任翰林院、乡试考官等职。",
+      "color": "blue",
+      "abbr": "入仕",
+      "compact": "仕",
+      "id": "macro_1"
+    },
+    {
+      "start": 1768,
+      "end": 1771,
+      "name": "谪戍新疆",
+      "description": "因卢见曾案牵连，纪昀被革职发配乌鲁木齐。",
+      "color": "orange",
+      "abbr": "谪戍",
+      "compact": "戍",
+      "id": "macro_2"
+    },
+    {
+      "start": 1771,
+      "end": 1785,
+      "name": "总纂四库",
+      "description": "纪昀赦还后任《四库全书》总纂官，成就文化伟业。",
+      "color": "green",
+      "abbr": "四库",
+      "compact": "库",
+      "id": "macro_3"
+    },
+    {
+      "start": 1785,
+      "end": 1805,
+      "name": "晚年显达",
+      "description": "纪昀官至左都御史、礼部尚书，多次担任会试考官。",
+      "color": "blue",
+      "abbr": "晚年",
+      "compact": "晚",
+      "id": "macro_4"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_0",
+      "name": "獻縣",
+      "modern": "河北省沧州市献县",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -1,
+        "c_name_chn": "獻縣",
+        "x_coord": 116.1149,
+        "y_coord": 38.1907
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_1",
+      "name": "順天府",
+      "modern": "北京市",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -2,
+        "c_name_chn": "順天府",
+        "x_coord": 116.368,
+        "y_coord": 39.9314
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_2",
+      "name": "山西省",
+      "modern": "山西省",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -3,
+        "c_name_chn": "山西省",
+        "x_coord": 112.5648,
+        "y_coord": 37.8738
+      },
+      "neutral": false,
+      "pulse": false
+    },
+    {
+      "id": "loc_4",
+      "name": "新疆省",
+      "modern": "新疆维吾尔自治区",
+      "labelOffset": [
+        10,
+        -6
+      ],
+      "ADDR_CODES": {
+        "c_addr_id": -5,
+        "c_name_chn": "新疆省",
+        "x_coord": 87.6041,
+        "y_coord": 43.7907
+      },
+      "neutral": false,
+      "pulse": false
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "evt_1724_0",
+      "year": 1724,
+      "order": 0,
+      "name": "出生",
+      "locationId": "loc_0",
+      "index": 0,
+      "color": "gray",
+      "office": "",
+      "description": "纪昀出生于直隶献县。",
+      "personIds": [
+        "person_7"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -101
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_addr_id": -1
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -101,
+          "c_personid": -1,
+          "c_firstyear": 1724,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1747_1",
+      "year": 1747,
+      "order": 1,
+      "name": "中举人",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "舉人",
+      "description": "纪昀参加顺天乡试，中举人。",
+      "personIds": [
+        "person_8"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -102
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -102,
+          "c_personid": -1,
+          "c_firstyear": 1747,
+          "c_office_id": null
+        },
+        "officeLabel": "舉人"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1754_2",
+      "year": 1754,
+      "order": 2,
+      "name": "中进士",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "blue",
+      "office": "進士",
+      "description": "纪昀考中进士，选庶吉士。",
+      "personIds": [
+        "person_6"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -103
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -103,
+          "c_personid": -1,
+          "c_firstyear": 1754,
+          "c_office_id": null
+        },
+        "officeLabel": "進士"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1757_3",
+      "year": 1757,
+      "order": 3,
+      "name": "任左春坊左庶子",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "左春坊左庶子",
+      "description": "纪昀任左春坊左庶子。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -104
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -104,
+          "c_personid": -1,
+          "c_firstyear": 1757,
+          "c_office_id": null
+        },
+        "officeLabel": "左春坊左庶子"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1759_4",
+      "year": 1759,
+      "order": 4,
+      "name": "任山西乡试考官",
+      "locationId": "loc_2",
+      "index": 2,
+      "color": "blue",
+      "office": "鄉試考官",
+      "description": "纪昀任山西乡试考官。",
+      "personIds": [
+        "person_5"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -105
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_addr_id": -3
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -105,
+          "c_personid": -1,
+          "c_firstyear": 1759,
+          "c_office_id": null
+        },
+        "officeLabel": "鄉試考官"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1762_5",
+      "year": 1762,
+      "order": 5,
+      "name": "任顺天府同考官",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "同考官",
+      "description": "纪昀任顺天府乡试同考官。",
+      "personIds": [
+        "person_2"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -106
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -106,
+          "c_personid": -1,
+          "c_firstyear": 1762,
+          "c_office_id": null
+        },
+        "officeLabel": "同考官"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1767_6",
+      "year": 1767,
+      "order": 6,
+      "name": "任左庶子",
+      "locationId": "loc_1",
+      "index": 2,
+      "color": "blue",
+      "office": "左庶子",
+      "description": "纪昀任左庶子。",
+      "personIds": [
+        "person_4"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -107
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -107,
+          "c_personid": -1,
+          "c_firstyear": 1767,
+          "c_office_id": null
+        },
+        "officeLabel": "左庶子"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1768_7",
+      "year": 1768,
+      "order": 7,
+      "name": "卢见曾案牵连",
+      "locationId": "loc_1",
+      "index": -3,
+      "color": "orange",
+      "office": "",
+      "description": "因卢见曾盐务案牵连，纪昀被革职。",
+      "personIds": [
+        "person_3"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -108
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -108,
+          "c_personid": -1,
+          "c_firstyear": 1768,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1769_8",
+      "year": 1769,
+      "order": 8,
+      "name": "谪戍乌鲁木齐",
+      "locationId": "loc_4",
+      "index": -4,
+      "color": "orange",
+      "office": "",
+      "description": "纪昀被发配乌鲁木齐。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -109
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_addr_id": -5
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -109,
+          "c_personid": -1,
+          "c_firstyear": 1769,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1771_9",
+      "year": 1771,
+      "order": 9,
+      "name": "赦还",
+      "locationId": "loc_4",
+      "index": 1,
+      "color": "orange",
+      "office": "",
+      "description": "纪昀遇赦返回京师。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -110
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_addr_id": -5
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -110,
+          "c_personid": -1,
+          "c_firstyear": 1771,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1773_10",
+      "year": 1773,
+      "order": 10,
+      "name": "任《四库全书》总纂官",
+      "locationId": "loc_1",
+      "index": 5,
+      "color": "green",
+      "office": "總纂官",
+      "description": "纪昀被任命为《四库全书》总纂官。",
+      "personIds": [
+        "person_1"
+      ],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -111
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -111,
+          "c_personid": -1,
+          "c_firstyear": 1773,
+          "c_office_id": null
+        },
+        "officeLabel": "總纂官"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1784_11",
+      "year": 1784,
+      "order": 11,
+      "name": "任会试考官",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "blue",
+      "office": "會試考官",
+      "description": "纪昀任会试考官。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -112
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -112,
+          "c_personid": -1,
+          "c_firstyear": 1784,
+          "c_office_id": null
+        },
+        "officeLabel": "會試考官"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1785_12",
+      "year": 1785,
+      "order": 12,
+      "name": "任左都御史",
+      "locationId": "loc_1",
+      "index": 4,
+      "color": "blue",
+      "office": "左都御史",
+      "description": "纪昀升任左都御史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -113
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -113,
+          "c_personid": -1,
+          "c_firstyear": 1785,
+          "c_office_id": null
+        },
+        "officeLabel": "左都御史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1791_13",
+      "year": 1791,
+      "order": 13,
+      "name": "再任左都御史",
+      "locationId": "loc_1",
+      "index": 4,
+      "color": "blue",
+      "office": "左都御史",
+      "description": "纪昀再次担任左都御史。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -114
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -114,
+          "c_personid": -1,
+          "c_firstyear": 1791,
+          "c_office_id": null
+        },
+        "officeLabel": "左都御史"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1796_14",
+      "year": 1796,
+      "order": 14,
+      "name": "任会试考官",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "blue",
+      "office": "會試考官",
+      "description": "纪昀任会试考官。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -115
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -115,
+          "c_personid": -1,
+          "c_firstyear": 1796,
+          "c_office_id": null
+        },
+        "officeLabel": "會試考官"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1802_15",
+      "year": 1802,
+      "order": 15,
+      "name": "再任会试考官",
+      "locationId": "loc_1",
+      "index": 3,
+      "color": "blue",
+      "office": "會試考官",
+      "description": "纪昀再次担任会试考官。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -116
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -116,
+          "c_personid": -1,
+          "c_firstyear": 1802,
+          "c_office_id": null
+        },
+        "officeLabel": "會試考官"
+      },
+      "xOffset": 0
+    },
+    {
+      "id": "evt_1805_16",
+      "year": 1805,
+      "order": 16,
+      "name": "逝世",
+      "locationId": "loc_1",
+      "index": 0,
+      "color": "gray",
+      "office": "",
+      "description": "纪昀病逝于京师。",
+      "personIds": [],
+      "record": {
+        "POSTING_DATA": {
+          "c_personid": -1,
+          "c_posting_id": -117
+        },
+        "POSTED_TO_ADDR_DATA": {
+          "c_posting_id": -117,
+          "c_personid": -1,
+          "c_addr_id": -2
+        },
+        "POSTED_TO_OFFICE_DATA": {
+          "c_posting_id": -117,
+          "c_personid": -1,
+          "c_firstyear": 1805,
+          "c_office_id": null
+        },
+        "officeLabel": ""
+      },
+      "xOffset": 0
+    }
+  ],
+  "routes": [
+    {
+      "id": "r0",
+      "from": "loc_0",
+      "to": "loc_1",
+      "eventId": "evt_1747_1",
+      "type": "early",
+      "bend": 0.1
+    },
+    {
+      "id": "r1",
+      "from": "loc_1",
+      "to": "loc_2",
+      "eventId": "evt_1759_4",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r2",
+      "from": "loc_1",
+      "to": "loc_2",
+      "eventId": "evt_1762_5",
+      "type": "return",
+      "bend": 0.1
+    },
+    {
+      "id": "r3",
+      "from": "loc_1",
+      "to": "loc_4",
+      "eventId": "evt_1769_8",
+      "type": "transfer",
+      "bend": 0.1
+    },
+    {
+      "id": "r4",
+      "from": "loc_4",
+      "to": "loc_1",
+      "eventId": "evt_1771_9",
+      "type": "return",
+      "bend": 0.1
+    }
+  ],
+  "socialNetwork": {
+    "nodes": [
+      {
+        "id": "person_hero",
+        "c_personid": -1,
+        "name": "紀昀",
+        "role": "学者、官员",
+        "weight": 10,
+        "color": "ink",
+        "activeYears": [
+          1724,
+          1805
+        ],
+        "sprite": 0,
+        "description": "清代著名学者、文学家，官至礼部尚书、协办大学士，曾任《四库全书》总纂官。",
+        "slot": 0
+      },
+      {
+        "id": "person_1",
+        "c_personid": -1,
+        "name": "乾隆帝",
+        "role": "皇帝",
+        "weight": 5,
+        "color": "orange",
+        "activeYears": [
+          1711,
+          1799
+        ],
+        "sprite": 1,
+        "description": "清高宗，在位期间主持编纂《四库全书》。",
+        "slot": 1
+      },
+      {
+        "id": "person_2",
+        "c_personid": -1,
+        "name": "劉墉",
+        "role": "官员、书法家",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1719,
+          1805
+        ],
+        "sprite": 2,
+        "description": "清代名臣，与纪昀交好。",
+        "slot": 2
+      },
+      {
+        "id": "person_3",
+        "c_personid": -1,
+        "name": "盧見曾",
+        "role": "官员、盐运使",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1690,
+          1768
+        ],
+        "sprite": 3,
+        "description": "纪昀姻亲，因盐务案被牵连。",
+        "slot": 3
+      },
+      {
+        "id": "person_4",
+        "c_personid": -1,
+        "name": "錢大昕",
+        "role": "学者",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1728,
+          1804
+        ],
+        "sprite": 4,
+        "description": "清代史学家、汉学家，与纪昀交好。",
+        "slot": 4
+      },
+      {
+        "id": "person_5",
+        "c_personid": -1,
+        "name": "王鳴盛",
+        "role": "学者",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1722,
+          1797
+        ],
+        "sprite": 5,
+        "description": "清代史学家、经学家，与纪昀交好。",
+        "slot": 5
+      },
+      {
+        "id": "person_6",
+        "c_personid": -1,
+        "name": "朱筠",
+        "role": "学者、官员",
+        "weight": 5,
+        "color": "blue",
+        "activeYears": [
+          1729,
+          1781
+        ],
+        "sprite": 6,
+        "description": "清代学者，倡导开馆校书。",
+        "slot": 6
+      },
+      {
+        "id": "person_7",
+        "c_personid": -1,
+        "name": "紀容舒",
+        "role": "官员",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1686,
+          1764
+        ],
+        "sprite": 7,
+        "description": "纪昀之父，曾任知府。",
+        "slot": 7
+      },
+      {
+        "id": "person_8",
+        "c_personid": -1,
+        "name": "紀昭",
+        "role": "学者",
+        "weight": 5,
+        "color": "gray",
+        "activeYears": [
+          1717,
+          1770
+        ],
+        "sprite": 8,
+        "description": "纪昀堂兄弟，学者。",
+        "slot": 8
+      }
+    ],
+    "edges": [
+      {
+        "source": "person_hero",
+        "target": "person_1",
+        "type": "君臣",
+        "activeYears": [
+          1711,
+          1799
+        ],
+        "eventIds": [
+          "evt_1773_10"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -2,
+            "c_assoc_year": 1773,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_2",
+        "type": "友",
+        "activeYears": [
+          1719,
+          1805
+        ],
+        "eventIds": [
+          "evt_1762_5"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -3,
+            "c_assoc_year": 1762,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_3",
+        "type": "姻亲",
+        "activeYears": [
+          1690,
+          1768
+        ],
+        "eventIds": [
+          "evt_1768_7"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -4,
+            "c_assoc_year": 1768,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_4",
+        "type": "友",
+        "activeYears": [
+          1728,
+          1804
+        ],
+        "eventIds": [
+          "evt_1767_6"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -5,
+            "c_assoc_year": 1767,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_5",
+        "type": "友",
+        "activeYears": [
+          1722,
+          1797
+        ],
+        "eventIds": [
+          "evt_1759_4"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -6,
+            "c_assoc_year": 1759,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_6",
+        "type": "友",
+        "activeYears": [
+          1729,
+          1781
+        ],
+        "eventIds": [
+          "evt_1754_2"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -7,
+            "c_assoc_year": 1754,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_7",
+        "type": "父",
+        "activeYears": [
+          1686,
+          1764
+        ],
+        "eventIds": [
+          "evt_1724_0"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -8,
+            "c_assoc_year": 1724,
+            "c_assoc_code": null
+          }
+        }
+      },
+      {
+        "source": "person_hero",
+        "target": "person_8",
+        "type": "从兄弟",
+        "activeYears": [
+          1717,
+          1770
+        ],
+        "eventIds": [
+          "evt_1747_1"
+        ],
+        "record": {
+          "ASSOC_DATA": {
+            "c_personid": -1,
+            "c_assoc_id": -9,
+            "c_assoc_year": 1747,
+            "c_assoc_code": null
+          }
+        }
+      }
+    ]
+  },
+  "acts": [
+    {
+      "id": "act_1",
+      "title": "神童出世",
+      "category": "早年",
+      "fullTitle": "神童出世：献县的才子",
+      "narrationSegments": [
+        {
+          "id": "seg_1_1",
+          "text": "1724年，纪昀出生在直隶献县，也就是今天的河北献县。这里是他人生故事的起点。",
+          "durationMs": 14278,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1724_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1724_0",
+            "rawFact": "纪昀1724年出生于直隶献县。"
+          }
+        },
+        {
+          "id": "seg_1_2",
+          "text": "纪昀的父亲纪容舒是朝廷官员，家里有读书传统。小纪昀从小耳濡目染，对书本特别亲近。",
+          "durationMs": 14595,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1724_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_7"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1724_0",
+            "rawFact": "纪昀父亲纪容舒为官，家庭有读书氛围。"
+          }
+        },
+        {
+          "id": "seg_1_3",
+          "text": "据说纪昀小时候就聪明过人，反应快，记性好，邻里都夸他是神童。",
+          "durationMs": 11423,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1724_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1724_0",
+            "rawFact": "纪昀自幼聪颖，被誉为神童。"
+          }
+        },
+        {
+          "id": "seg_1_4",
+          "text": "在献县老家，纪昀接受了启蒙教育，读经史、学诗文，打下了扎实的学问底子。",
+          "durationMs": 13009,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1724_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1724_0",
+            "rawFact": "纪昀早年在家乡接受启蒙教育。"
+          }
+        },
+        {
+          "id": "seg_1_5",
+          "text": "少年纪昀不仅读书用功，还喜欢和堂兄弟纪昭一起讨论问题，思维越来越敏捷。",
+          "durationMs": 13009,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1724_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_8"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1724_0",
+            "rawFact": "纪昀与堂兄弟纪昭有交往，共同学习。"
+          }
+        },
+        {
+          "id": "seg_1_6",
+          "text": "纪昀的才华渐渐传开，连顺天府的学官都听说了献县有个了不起的少年。",
+          "durationMs": 12057,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1724_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1724_0",
+            "rawFact": "纪昀早年才名远播，引起关注。"
+          }
+        },
+        {
+          "id": "seg_1_7",
+          "text": "1747年，纪昀到顺天府参加乡试，一举中了举人。这一年他23岁，正式踏上科举之路。",
+          "durationMs": 14913,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1747_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1747_1",
+            "rawFact": "1747年，纪昀在顺天府乡试中举。"
+          }
+        },
+        {
+          "id": "seg_1_8",
+          "text": "中举之后，纪昀没有停步，继续苦读，准备更高一级的会试和殿试。",
+          "durationMs": 11423,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1747_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1747_1",
+            "rawFact": "纪昀中举后继续备考进士。"
+          }
+        },
+        {
+          "id": "seg_1_9",
+          "text": "1754年，纪昀在顺天府考中进士，被选为庶吉士，进入翰林院深造。",
+          "durationMs": 12057,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1754_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1754_2",
+            "rawFact": "1754年，纪昀中进士，选庶吉士。"
+          }
+        },
+        {
+          "id": "seg_1_10",
+          "text": "从献县神童到顺天府进士，纪昀用三十年完成了从才子到官员的转变。",
+          "durationMs": 11740,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1754_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1754_2",
+            "rawFact": "纪昀早年经历概括：从神童到进士。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "title": "科举之路",
+      "category": "入仕",
+      "fullTitle": "科举之路：从举人到进士",
+      "narrationSegments": [
+        {
+          "id": "seg_2_1",
+          "text": "纪昀自幼聪颖，但科举之路并非一帆风顺。他先在家乡献县苦读，准备乡试。",
+          "durationMs": 12692,
+          "cameraAction": {
+            "focusLocationId": "loc_0",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1724_0"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1724_0",
+            "rawFact": "纪昀出生于直隶献县，自幼聪颖，被誉为神童。"
+          }
+        },
+        {
+          "id": "seg_2_2",
+          "text": "1747年，纪昀到顺天府参加乡试，一举中举，从此有了做官的资格。",
+          "durationMs": 12057,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1747_1"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1747_1",
+            "rawFact": "纪昀于1747年参加顺天乡试，中举人。"
+          }
+        },
+        {
+          "id": "seg_2_3",
+          "text": "中举后，纪昀继续苦读，准备会试和殿试。1754年，他考中进士，被选为庶吉士，进入翰林院。",
+          "durationMs": 15865,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1754_2"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1754_2",
+            "rawFact": "纪昀于1754年考中进士，选庶吉士。"
+          }
+        },
+        {
+          "id": "seg_2_4",
+          "text": "纪昀的才华很快得到认可。1757年，他被任命为左春坊左庶子，成为东宫属官。",
+          "durationMs": 13644,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1757_3"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1757_3",
+            "rawFact": "纪昀于1757年任左春坊左庶子。"
+          }
+        },
+        {
+          "id": "seg_2_5",
+          "text": "1759年，纪昀被派往山西担任乡试考官，这是他第一次主持地方科举。",
+          "durationMs": 12374,
+          "cameraAction": {
+            "focusLocationId": "loc_2",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1759_4"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1759_4",
+            "rawFact": "纪昀于1759年任山西乡试考官。"
+          }
+        },
+        {
+          "id": "seg_2_6",
+          "text": "1762年，纪昀回到顺天府，担任乡试同考官，继续参与科举选拔。",
+          "durationMs": 11740,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1762_5"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1762_5",
+            "rawFact": "纪昀于1762年任顺天府乡试同考官。"
+          }
+        },
+        {
+          "id": "seg_2_7",
+          "text": "纪昀在官场稳步升迁。1767年，他再次担任左庶子，地位更加稳固。",
+          "durationMs": 12057,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1767_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1767_6",
+            "rawFact": "纪昀于1767年任左庶子。"
+          }
+        },
+        {
+          "id": "seg_2_8",
+          "text": "然而，仕途并非一帆风顺。1768年，纪昀因姻亲卢见曾的盐务案受到牵连，被革职。",
+          "durationMs": 14278,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1768_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1768_7",
+            "rawFact": "纪昀因卢见曾盐务案牵连，于1768年被革职。"
+          }
+        },
+        {
+          "id": "seg_2_9",
+          "text": "革职后，纪昀被发配到遥远的新疆乌鲁木齐。这一去，就是两年多。",
+          "durationMs": 11422,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1769_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1769_8",
+            "rawFact": "纪昀于1769年被发配乌鲁木齐。"
+          }
+        },
+        {
+          "id": "seg_2_10",
+          "text": "在新疆期间，纪昀并未消沉，他考察风土人情，为日后写作积累素材。",
+          "durationMs": 11740,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1769_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1769_8",
+            "rawFact": "纪昀在乌鲁木齐期间，了解当地风土人情，后写入《阅微草堂笔记》。"
+          }
+        },
+        {
+          "id": "seg_2_11",
+          "text": "1771年，纪昀遇赦返回京师，结束了流放生涯，等待新的任命。",
+          "durationMs": 11422,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1771_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1771_9",
+            "rawFact": "纪昀于1771年遇赦返回京师。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "title": "宦海浮沉",
+      "category": "变故",
+      "fullTitle": "宦海浮沉：卢见曾案与谪戍",
+      "narrationSegments": [
+        {
+          "id": "seg_3_1",
+          "text": "纪昀在顺天府做官，日子本来挺安稳。可谁想到，一桩大案要把他卷进去。",
+          "durationMs": 12374,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1767_6"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1767_6",
+            "rawFact": "纪昀于1767年任左庶子，在顺天府任职。"
+          }
+        },
+        {
+          "id": "seg_3_2",
+          "text": "他的姻亲卢见曾，在扬州做盐运使，被人告发贪污盐务。朝廷要查办卢见曾。",
+          "durationMs": 12692,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1768_7"
+          ],
+          "highlightPersonIds": [
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1768_7",
+            "rawFact": "卢见曾任两淮盐运使，因盐务案被查。"
+          }
+        },
+        {
+          "id": "seg_3_3",
+          "text": "纪昀得知消息，私下给卢家通风报信，结果被乾隆帝发现。这下麻烦大了。",
+          "durationMs": 12374,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1768_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1",
+            "person_3"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1768_7",
+            "rawFact": "纪昀因泄密给卢见曾被牵连。"
+          }
+        },
+        {
+          "id": "seg_3_4",
+          "text": "乾隆帝大怒，把纪昀革职。纪昀从朝廷官员一下子成了罪人。",
+          "durationMs": 10471,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1768_7"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_1"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1768_7",
+            "rawFact": "纪昀因卢见曾案被革职。"
+          }
+        },
+        {
+          "id": "seg_3_5",
+          "text": "第二年，纪昀被发配到新疆乌鲁木齐。从京城到边疆，路途遥远，他心里什么滋味？",
+          "durationMs": 13644,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1769_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1769_8",
+            "rawFact": "1769年，纪昀被谪戍乌鲁木齐。"
+          }
+        },
+        {
+          "id": "seg_3_6",
+          "text": "在乌鲁木齐，纪昀待了两年多。他见识了西域风光，也吃了不少苦。",
+          "durationMs": 11422,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1769_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1769_8",
+            "rawFact": "纪昀在乌鲁木齐戍边两年多。"
+          }
+        },
+        {
+          "id": "seg_3_7",
+          "text": "不过，纪昀没有消沉。他写诗作文，记录当地风土人情，后来编成《乌鲁木齐杂诗》。",
+          "durationMs": 13961,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1769_8"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1769_8",
+            "rawFact": "纪昀在乌鲁木齐期间创作了《乌鲁木齐杂诗》。"
+          }
+        },
+        {
+          "id": "seg_3_8",
+          "text": "1771年，朝廷大赦，纪昀终于可以回京了。他离开新疆，踏上归途。",
+          "durationMs": 12057,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1771_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1771_9",
+            "rawFact": "1771年，纪昀遇赦返回京师。"
+          }
+        },
+        {
+          "id": "seg_3_9",
+          "text": "回到顺天府，纪昀等待重新起用。他没想到，更大的任务还在后头。",
+          "durationMs": 11422,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1771_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1771_9",
+            "rawFact": "纪昀赦还后回到京师。"
+          }
+        },
+        {
+          "id": "seg_3_10",
+          "text": "这场变故，让纪昀尝尽宦海沉浮。但也为他日后主持编纂《四库全书》积累了阅历。",
+          "durationMs": 13644,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1768_7",
+            "evt_1769_8",
+            "evt_1771_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1768_7",
+            "rawFact": "纪昀经历贬谪后，于1773年被任命为《四库全书》总纂官。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "title": "四库总纂",
+      "category": "文化",
+      "fullTitle": "四库总纂：文化伟业",
+      "narrationSegments": [
+        {
+          "id": "seg_4_1",
+          "text": "纪昀在新疆待了两年多，终于等来赦免的旨意，可以回京师了。",
+          "durationMs": 10788,
+          "cameraAction": {
+            "focusLocationId": "loc_4",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1771_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1771_9",
+            "rawFact": "纪昀于1771年遇赦返回京师。"
+          }
+        },
+        {
+          "id": "seg_4_2",
+          "text": "回到京师后，纪昀没有马上被重用，但机会很快来了。",
+          "durationMs": 9519,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1771_9"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1771_9",
+            "rawFact": "纪昀赦还后回到京师，等待重新任职。"
+          }
+        },
+        {
+          "id": "seg_4_3",
+          "text": "乾隆帝要编一部大书，就是《四库全书》，需要得力的人来主持。",
+          "durationMs": 11105,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1773_10"
+          ],
+          "highlightPersonIds": [
+            "person_1",
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1773_10",
+            "rawFact": "乾隆帝下令编纂《四库全书》，任命纪昀为总纂官。"
+          }
+        },
+        {
+          "id": "seg_4_4",
+          "text": "1773年，纪昀被任命为《四库全书》总纂官，这可是个重任。",
+          "durationMs": 11105,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1773_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1773_10",
+            "rawFact": "纪昀于1773年被任命为《四库全书》总纂官。"
+          }
+        },
+        {
+          "id": "seg_4_5",
+          "text": "总纂官要统筹全局，纪昀的才学正好派上用场。",
+          "durationMs": 8567,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1773_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1773_10",
+            "rawFact": "纪昀作为总纂官，负责《四库全书》的编纂工作。"
+          }
+        },
+        {
+          "id": "seg_4_6",
+          "text": "编书需要很多学者，纪昀的朋友们帮了大忙。",
+          "durationMs": 8250,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1773_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero",
+            "person_4",
+            "person_5",
+            "person_6"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1773_10",
+            "rawFact": "纪昀与钱大昕、王鸣盛、朱筠等学者交游，他们可能参与了《四库全书》的编纂。"
+          }
+        },
+        {
+          "id": "seg_4_7",
+          "text": "《四库全书》规模宏大，纪昀每天都要审阅大量书稿。",
+          "durationMs": 9519,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1773_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1773_10",
+            "rawFact": "纪昀作为总纂官，负责审阅和整理《四库全书》的书稿。"
+          }
+        },
+        {
+          "id": "seg_4_8",
+          "text": "纪昀还亲自撰写提要，为每本书做介绍和评价。",
+          "durationMs": 8567,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1773_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1773_10",
+            "rawFact": "纪昀主持编纂《四库全书总目提要》，撰写大量提要。"
+          }
+        },
+        {
+          "id": "seg_4_9",
+          "text": "这项工作持续多年，纪昀投入了大量心血。",
+          "durationMs": 7932,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1773_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1773_10",
+            "rawFact": "《四库全书》编纂历时多年，纪昀长期担任总纂官。"
+          }
+        },
+        {
+          "id": "seg_4_10",
+          "text": "在纪昀的主持下，《四库全书》逐渐成形，成为文化史上的壮举。",
+          "durationMs": 11105,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1773_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1773_10",
+            "rawFact": "纪昀主持编纂的《四库全书》是中国历史上规模最大的丛书。"
+          }
+        },
+        {
+          "id": "seg_4_11",
+          "text": "纪昀从流放地回来，靠编书重新站稳脚跟，人生迎来转折。",
+          "durationMs": 10153,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1773_10"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1773_10",
+            "rawFact": "纪昀因编纂《四库全书》而重新获得乾隆帝的信任和重用。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "act_5",
+      "title": "晚年余晖",
+      "category": "晚年",
+      "fullTitle": "晚年余晖：显达与逝世",
+      "narrationSegments": [
+        {
+          "id": "seg_5_1",
+          "text": "纪昀晚年官运亨通，1784年他担任会试考官，为国家选拔人才。",
+          "durationMs": 11422,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1784_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1784_11",
+            "rawFact": "1784年，纪昀任会试考官。"
+          }
+        },
+        {
+          "id": "seg_5_2",
+          "text": "第二年，纪昀升任左都御史，成为朝廷重臣。",
+          "durationMs": 8250,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1785_12"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1785_12",
+            "rawFact": "1785年，纪昀升任左都御史。"
+          }
+        },
+        {
+          "id": "seg_5_3",
+          "text": "1791年，纪昀再次担任左都御史，可见皇帝对他的信任。",
+          "durationMs": 10471,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1791_13"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1791_13",
+            "rawFact": "1791年，纪昀再次担任左都御史。"
+          }
+        },
+        {
+          "id": "seg_5_4",
+          "text": "1796年，纪昀又任会试考官，此时他已年过七旬。",
+          "durationMs": 9519,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1784_11"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1784_11",
+            "rawFact": "1796年，纪昀任会试考官。"
+          }
+        },
+        {
+          "id": "seg_5_5",
+          "text": "1802年，纪昀最后一次担任会试考官，为朝廷选拔了众多人才。",
+          "durationMs": 11422,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1802_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1802_15",
+            "rawFact": "1802年，纪昀再次担任会试考官。"
+          }
+        },
+        {
+          "id": "seg_5_6",
+          "text": "纪昀晚年多次主持科举考试，门生遍布天下。",
+          "durationMs": 8250,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1784_11",
+            "evt_1802_15"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1784_11",
+            "rawFact": "纪昀在1784、1796、1802年多次担任会试考官。"
+          }
+        },
+        {
+          "id": "seg_5_7",
+          "text": "1805年，纪昀病逝于京师，享年八十二岁。",
+          "durationMs": 8567,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1805_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1805_16",
+            "rawFact": "1805年，纪昀病逝于京师。"
+          }
+        },
+        {
+          "id": "seg_5_8",
+          "text": "纪昀去世后，朝廷给予谥号“文达”，表彰他的文学成就。",
+          "durationMs": 10153,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1805_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1805_16",
+            "rawFact": "纪昀去世后，谥号文达。"
+          }
+        },
+        {
+          "id": "seg_5_9",
+          "text": "纪昀一生从才子到总纂官，晚年官居高位，多次典试，可谓功成名就。",
+          "durationMs": 11740,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1784_11",
+            "evt_1785_12",
+            "evt_1791_13",
+            "evt_1802_15",
+            "evt_1805_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1784_11",
+            "rawFact": "纪昀晚年官居高位，多次典试，直至逝世。"
+          }
+        },
+        {
+          "id": "seg_5_10",
+          "text": "同学们，纪昀的故事告诉我们，才华与机遇结合，才能成就一番事业。",
+          "durationMs": 11740,
+          "cameraAction": {
+            "focusLocationId": "loc_1",
+            "zoom": 1.1
+          },
+          "highlightEventIds": [
+            "evt_1805_16"
+          ],
+          "highlightPersonIds": [
+            "person_hero"
+          ],
+          "citation": {
+            "source": "课程记录 · 人名權威資料（中央研究院歷史語言研究所）",
+            "recordId": "DEMO evt_1805_16",
+            "rawFact": "纪昀一生经历丰富，最终成为一代文宗。"
+          }
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "纪昀为什么被发配到新疆？",
+      "pattern": "发配|新疆|卢见曾|盐务",
+      "answer": "纪昀因姻亲卢见曾盐务案牵连，被革职发配乌鲁木齐。",
+      "eventId": "evt_1769_8",
+      "macroIds": [
+        "macro_2"
+      ],
+      "personIds": [
+        "person_3"
+      ]
+    },
+    {
+      "question": "《四库全书》是谁主持编纂的？",
+      "pattern": "四库全书|总纂官|编纂",
+      "answer": "《四库全书》由乾隆帝下令编纂，纪昀担任总纂官，实际主持编务。",
+      "eventId": "evt_1773_10",
+      "macroIds": [
+        "macro_3"
+      ],
+      "personIds": [
+        "person_1"
+      ]
+    },
+    {
+      "question": "纪昀有哪些重要的朋友？",
+      "pattern": "朋友|交游|刘墉|钱大昕",
+      "answer": "纪昀与刘墉、钱大昕、王鸣盛、朱筠等学者官员交好。",
+      "eventId": "evt_1773_10",
+      "macroIds": [
+        "macro_3"
+      ],
+      "personIds": [
+        "person_2",
+        "person_4",
+        "person_5",
+        "person_6"
+      ]
+    },
+    {
+      "question": "纪昀最后的官职是什么？",
+      "pattern": "官职|左都御史|礼部尚书|协办大学士",
+      "answer": "纪昀官至礼部尚书、协办大学士，多次担任左都御史。",
+      "eventId": "evt_1791_13",
+      "macroIds": [
+        "macro_4"
+      ],
+      "personIds": []
+    }
+  ]
+}

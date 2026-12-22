@@ -1,0 +1,382 @@
+{
+ "task": "x09",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-22T00:58:32.109Z",
+ "title": "苏洵考中进士之后的仕途",
+ "chapters": [
+  {
+   "title": "01 入京 携子入京",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "1056年，苏洵带着苏轼、苏辙离开眉山，前往汴京参加科举。",
+     "shot": "shots/x09/c1u01.jpg",
+     "source": "史实溯源 · 携二子赴京应试\n嘉祐元年，苏洵携二子赴京应试。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1056_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 1056,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "到了开封，苏洵把自己的文章献给欧阳修，欧阳修大加赞赏。",
+     "source": "开封\n史实溯源 · 谒见欧阳修\n苏洵献文欧阳修，大受赏识。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1056_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1056,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "第二年，苏轼、苏辙同榜考中进士，苏洵的名声传遍京城。",
+     "source": "史实溯源 · 二子同榜进士及第\n嘉祐二年，苏轼、苏辙同科进士及第。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1057_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 1057,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "苏洵文名大盛，一时间成为京城热议的人物。",
+     "shot": "shots/x09/c1u04.jpg",
+     "source": "史实溯源 · 谒见欧阳修\n苏洵文名渐起，名动京师。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1056_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1056,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "然而，就在此时，苏洵的妻子程氏在眉山去世了。",
+     "source": "眉山\n史实溯源 · 妻程氏卒，返乡奔丧\n苏洵妻程氏卒，苏洵携二子返乡奔丧。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1057_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1057,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "苏洵只好带着两个儿子匆忙返回眉山奔丧。",
+     "source": "史实溯源 · 妻程氏卒，返乡奔丧\n苏洵携二子返回眉山奔丧。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1057_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1057,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "回到眉山后，苏洵为妻子守丧，暂时中断了仕途。",
+     "shot": "shots/x09/c1u07.jpg",
+     "source": "史实溯源 · 居家守丧\n苏洵在眉山为妻守丧。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "守丧期间，苏洵潜心著述，为日后重返京城做准备。",
+     "source": "史实溯源 · 居家守丧\n苏洵居家守丧，期间潜心著述。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "苏洵的这次入京，虽然因丧事中断，但已让他的文名远播。",
+     "source": "开封\n史实溯源 · 谒见欧阳修\n苏洵文名大盛，虽返乡守丧，但名声已传。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1056_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 1056,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "那么，苏洵守丧期满后，会如何规划下一步呢？",
+     "source": "眉山\n史实溯源 · 居家守丧\n苏洵守丧期满后，将携全家迁居京城。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 守丧 返乡守丧",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "正当苏洵文名大盛之时，噩耗传来：妻子程氏在眉山去世。他不得不中断在京活动，携二子返乡奔丧。",
+     "source": "史实溯源 · 妻程氏卒，返乡奔丧\n1057年，苏洵妻程氏卒，苏洵携二子自开封返眉山奔丧。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1057_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1057,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "从开封到眉山，千里迢迢，父子三人一路风尘。回到家中，面对空荡荡的庭院，苏洵悲痛难抑。",
+     "source": "眉山\n史实溯源 · 妻程氏卒，返乡奔丧\n苏洵父子自开封返眉山，路途遥远，历时数月。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1057_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 1057,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "安葬妻子后，苏洵依礼居家守丧。他闭门不出，潜心读书著述，整理旧作，反思人生。",
+     "shot": "shots/x09/c2u03.jpg",
+     "source": "史实溯源 · 居家守丧\n苏洵在眉山为妻守丧，期间潜心著述。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "守丧期间，苏洵回顾自己半生坎坷，对科举仕途有了新的思考。他写下多篇文章，抒发胸中块垒。",
+     "source": "史实溯源 · 居家守丧\n苏洵守丧期间著述颇丰，思想更趋成熟。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "苏轼、苏辙兄弟也随父守丧，他们在眉山继续读书，学问日益精进。苏洵亲自教导，父子相得。",
+     "source": "史实溯源 · 居家守丧\n苏轼、苏辙随父返乡守丧，期间继续学业。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "苏洵虽在乡间，但文名已传遍天下。不少士人慕名来访，与他切磋文章，交流时政。",
+     "shot": "shots/x09/c2u06.jpg",
+     "source": "史实溯源 · 居家守丧\n苏洵文名远播，守丧期间仍有士人来访。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "守丧的日子平静而漫长，苏洵时常想起在汴京的岁月，想起欧阳修等人的知遇之恩。",
+     "source": "史实溯源 · 居家守丧\n苏洵感念欧阳修赏识，守丧期间常忆及京师交游。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "三年之丧将满，苏洵开始筹划未来。他深知，要实现抱负，必须重返京城，寻求仕进机会。",
+     "source": "史实溯源 · 居家守丧\n守丧期满前，苏洵已萌生迁居京城之意。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "苏洵与儿子们商议，决定举家迁往汴京。他变卖家产，准备舟船，计划沿江而下，再转陆路北上。",
+     "shot": "shots/x09/c2u09.jpg",
+     "source": "史实溯源 · 居家守丧\n苏洵决定守丧期满后举家迁居汴京，并开始准备。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "眉山的山水依旧，但苏洵的心已飞向远方。守丧结束，他将踏上新的征程，去追寻未竟的理想。",
+     "source": "史实溯源 · 居家守丧\n苏洵守丧期满，即将离乡赴京。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1058_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 1058,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 迁居 迁居京城",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "守丧期满，苏洵决定举家迁往京城。他带着苏轼、苏辙，从眉山出发，走水路沿岷江、长江而下。",
+     "source": "史实溯源 · 举家迁居京城\n嘉祐四年（1059），苏洵携全家乘船沿岷江、长江而下，迁居汴京。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "船行至江陵，苏洵一家在此短暂停留。江陵是长江中游重镇，他们在此休整，再继续北上。",
+     "shot": "shots/x09/c3u02.jpg",
+     "source": "史实溯源 · 举家迁居京城\n苏洵《南行前集叙》记载，他们自眉山出发，沿江而下，途经江陵。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "离开江陵，苏洵一家继续乘船东下，经过襄阳。襄阳是南北交通要道，他们在此换乘，准备转入陆路。",
+     "source": "史实溯源 · 举家迁居京城\n苏洵《南行前集叙》记载，他们自眉山出发，沿江而下，途经襄阳。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "苏洵一家到达唐州，这里已是中原腹地。他们继续北上，离京城越来越近。",
+     "source": "史实溯源 · 举家迁居京城\n苏洵《南行前集叙》记载，他们自眉山出发，沿江而下，途经唐州。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "经过叶县，苏洵一家继续前行。叶县地处交通要冲，他们在此稍作停留，补充物资。",
+     "shot": "shots/x09/c3u05.jpg",
+     "source": "史实溯源 · 举家迁居京城\n苏洵《南行前集叙》记载，他们自眉山出发，沿江而下，途经叶县。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "苏洵一家抵达许州，这里离汴京不远了。他们加快行程，希望早日到达京城。",
+     "source": "史实溯源 · 举家迁居京城\n苏洵《南行前集叙》记载，他们自眉山出发，沿江而下，途经许州。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "终于到了郑州，苏洵一家在此歇脚。郑州是汴京的西大门，过了郑州，京城就在眼前。",
+     "source": "史实溯源 · 举家迁居京城\n苏洵《南行前集叙》记载，他们自眉山出发，沿江而下，途经郑州。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "苏洵一家经过雍丘，这里离汴京只有几十里。他们心情急切，想尽快安顿下来。",
+     "shot": "shots/x09/c3u08.jpg",
+     "source": "史实溯源 · 举家迁居京城\n苏洵《南行前集叙》记载，他们自眉山出发，沿江而下，途经雍丘。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "苏洵一家到达陈州，稍作停留后继续北上。陈州是汴京东南的重要城市，他们在此补充给养。",
+     "source": "史实溯源 · 举家迁居京城\n苏洵《南行前集叙》记载，他们自眉山出发，沿江而下，途经陈州。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "历经数月，苏洵一家终于抵达汴京。他们安顿下来，苏洵开始寻求仕进机会，希望得到朝廷重用。",
+     "source": "开封\n史实溯源 · 举家迁居京城\n嘉祐五年（1060），苏洵携全家抵达汴京，开始寻求仕进。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 初仕 初仕校书",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "守丧期满后，苏洵举家迁居京城，寻求仕进。",
+     "shot": "shots/x09/c4u01.jpg",
+     "source": "史实溯源 · 举家迁居京城\n苏洵于1059年携全家迁居汴京。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1059_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 1059,\n\"c_office_id\": null\n},\n\"officeLabel\": \"布衣\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"眉山\",\n\"x_coord\": 103.8315,\n\"y_coord\": 30.0505\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "在京城，苏洵得到韩琦、欧阳修等人的推荐，被任命为秘书省校书郎。",
+     "source": "史实溯源 · 被荐为秘书省校书郎\n1060年，经韩琦、欧阳修等推荐，苏洵被任命为秘书省校书郎。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1060_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1060,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "担任校书郎后，苏洵奉命参与编纂礼书《太常因革礼》。",
+     "source": "史实溯源 · 参与修撰《太常因革礼》\n1061年，苏洵奉命参与编纂《太常因革礼》。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1061_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1061,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "苏洵在秘书省的工作主要是校勘典籍，这让他有机会接触大量文献。",
+     "shot": "shots/x09/c4u04.jpg",
+     "source": "史实溯源 · 被荐为秘书省校书郎\n秘书省校书郎负责校勘典籍，苏洵因此得以博览群书。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1060_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1060,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "编纂礼书期间，苏洵与同僚姚闢等人合作，共同整理历代礼制。",
+     "source": "史实溯源 · 参与修撰《太常因革礼》\n苏洵与姚闢等同僚共同修撰《太常因革礼》。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1061_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1061,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "苏洵在修书过程中，对礼制沿革提出了许多见解，但并未全部被采纳。",
+     "source": "史实溯源 · 参与修撰《太常因革礼》\n苏洵在修撰礼书时提出个人见解，部分未被采纳。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1061_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1061,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "尽管官职不高，苏洵仍关心朝政，曾上书言事，但未被朝廷采纳。",
+     "shot": "shots/x09/c4u07.jpg",
+     "source": "史实溯源 · 上书言事，不被采纳\n1063年，苏洵上书论政，未被采纳。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1063_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1063,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "苏洵在修书之余，与欧阳修、张方平等人保持交往，讨论学问。",
+     "source": "史实溯源 · 参与修撰《太常因革礼》\n苏洵与欧阳修、张方平等有书信往来或交游。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1061_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 1061,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "经过数年努力，《太常因革礼》终于编成，苏洵因功迁为霸州文安县主簿。",
+     "source": "史实溯源 · 编成《太常因革礼》\n1065年，《太常因革礼》编成，苏洵迁为霸州文安县主簿。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1065_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1065,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "苏洵初仕校书郎，虽官职不显，但参与修撰礼书，也算有所作为。",
+     "source": "史实溯源 · 被荐为秘书省校书郎\n苏洵初仕为校书郎，并参与修撰《太常因革礼》。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1060_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 1060,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 波折 晚年波折",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "苏洵在京城做官，但心里还装着天下事。1063年，他上书言事，提出自己的政见。",
+     "source": "史实溯源 · 上书言事，不被采纳\n苏洵于1063年上书论政，未被朝廷采纳。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1063_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1063,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "可惜，他的建议没有被朝廷采纳。苏洵感到心灰意冷，对仕途有些失望。",
+     "source": "史实溯源 · 上书言事，不被采纳\n苏洵上书不被采纳，心灰意冷。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1063_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1063,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "虽然政见不被接受，但苏洵在礼书编纂上很用心。1065年，《太常因革礼》终于编成。",
+     "shot": "shots/x09/c5u03.jpg",
+     "source": "史实溯源 · 编成《太常因革礼》\n1065年，苏洵编成《太常因革礼》。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1065_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1065,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "因为编书有功，苏洵被迁为霸州文安县主簿。虽然官阶不高，但也是朝廷的认可。",
+     "source": "史实溯源 · 编成《太常因革礼》\n苏洵因编成《太常因革礼》迁为霸州文安县主簿。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1065_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 1065,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "然而，苏洵的身体已经不太好了。1066年，他在汴京病逝，享年五十八岁。",
+     "source": "史实溯源 · 病逝于任上\n1066年，苏洵在汴京病逝，享年五十八岁。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1066_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1066,\n\"c_office_id\": null\n},\n\"officeLabel\": \"霸州文安县主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "苏洵的去世，让他的儿子苏轼、苏辙悲痛不已。他们后来都成为著名的文学家。",
+     "shot": "shots/x09/c5u06.jpg",
+     "source": "史实溯源 · 病逝于任上\n苏洵去世后，苏轼、苏辙继续在文坛和政坛发挥作用。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1066_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1066,\n\"c_office_id\": null\n},\n\"officeLabel\": \"霸州文安县主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "回顾苏洵的晚年，虽有波折，但他留下的文章和礼书，对后世影响深远。",
+     "source": "史实溯源 · 上书言事，不被采纳\n苏洵晚年经历上书不被采纳、编书迁官、病逝等事件。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1063_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 1063,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "苏洵的一生，从眉山到开封，从布衣到官员，充满了奋斗与坚持。",
+     "source": "史实溯源 · 病逝于任上\n苏洵一生从眉山到开封，最终病逝于任上。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1066_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1066,\n\"c_office_id\": null\n},\n\"officeLabel\": \"霸州文安县主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "同学们，苏洵的仕途虽然不算显赫，但他的文学成就和教子有方，值得后人学习。",
+     "shot": "shots/x09/c5u09.jpg",
+     "source": "史实溯源 · 病逝于任上\n苏洵以文学和教子闻名，仕途并非其主要成就。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1066_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1066,\n\"c_office_id\": null\n},\n\"officeLabel\": \"霸州文安县主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "下一节课，我们将继续了解苏轼和苏辙的故事，看看他们如何继承父亲的遗志。",
+     "source": "史实溯源 · 病逝于任上\n苏轼、苏辙在苏洵去世后继续其文学和政治事业。\n宋史·苏洵传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 宋史·苏洵传\nDEMO evt_1066_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 1066,\n\"c_office_id\": null\n},\n\"officeLabel\": \"霸州文安县主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"开封\",\n\"x_coord\": 114.307,\n\"y_coord\": 34.795\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n苏洵考中进士之后的仕途\n给高中生讲 10 分钟苏洵考中进士之后的仕途\n00:00　携二子赴京应试\n01:30　妻丧返乡\n03:53　举家迁京\n06:10　任校书郎\n07:55　上书与病逝\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=3762）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n宋史·苏洵传 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "苏洵为什么没有考中进士？",
+  "苏洵是怎么得到官职的？",
+  "苏洵在仕途上有什么成就？",
+  "苏洵晚年为什么心情郁闷？"
+ ],
+ "header": "苏洵考中进士之后的仕途 1009 — 1066",
+ "answers": {
+  "H4-x09-01": {
+   "question": "为什么苏洵会在1056年离开眉山前往汴京？",
+   "shown": "AI 助教\n返回讲稿\n为什么苏洵会在1056年离开眉山前往汴京？\n苏洵早年不喜科举时文，多次应试不中。后放弃科举，转而潜心学术和文学创作，最终以文章名世。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？"
+  },
+  "H4-x09-02": {
+   "question": "欧阳修对苏洵的文章有何评价？",
+   "shown": "AI 助教\n返回讲稿\n欧阳修对苏洵的文章有何评价？\n苏洵早年不喜科举时文，多次应试不中。后放弃科举，转而潜心学术和文学创作，最终以文章名世。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？"
+  },
+  "H4-x09-03": {
+   "question": "苏轼和苏辙在守丧期间是如何随父读书学习的？",
+   "shown": "AI 助教\n返回讲稿\n苏轼和苏辙在守丧期间是如何随父读书学习的？\n苏洵长子，北宋著名文学家、书画家。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？\n苏轼\n1037 — 1101 · 交集\n长子、文学家\n苏洵长子，北宋著名文学家、书画家。\n1056 携二子赴京应试\n1057 二子同榜进士及第\n1057 妻程氏卒，返乡奔丧\n1066 病逝于任上"
+  },
+  "H4-x09-04": {
+   "question": "他在京城得到韩琦、欧阳修等人的推荐后，被任命为什么官职？",
+   "shown": "AI 助教\n返回讲稿\n他在京城得到韩琦、欧阳修等人的推荐后，被任命为什么官职？\n苏洵因文名受到欧阳修、韩琦等大臣赏识，经他们推荐，被任命为秘书省校书郎。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？\n1060 年\n被荐为秘书省校书郎\n1060 年 · 开封\n河南开封　｜　秘书省校书郎\n经韩琦、欧阳修等推荐，苏洵被任命为秘书省校书郎。\n1056 谒见欧阳修\n1057 二子同榜进士及第\n1057 妻程氏卒，返乡奔丧\n1061 参与修撰《太常因革礼》\n1063 上书言事，不被采纳\n1065 编成《太常因革礼》\n1066 病逝于任上"
+  },
+  "H4-x09-05": {
+   "question": "他的建议为何未被朝廷采纳？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？\n苏洵\n1009 — 1066\n字明允 · 眉山人 · 文学家、官员\n北宋文学家，唐宋八大家之一，苏轼、苏辙之父。二十七岁始发愤读书，后携二子入京，得欧阳修赏识，文名大盛。晚年被荐为秘书省校书郎，参与修礼书，卒于任上。"
+  },
+  "H4-x09-06": {
+   "question": "他在秘书省任校书郎期间，主要负责什么工作？",
+   "shown": "AI 助教\n返回讲稿\n他在秘书省任校书郎期间，主要负责什么工作？\n苏洵因文名受到欧阳修、韩琦等大臣赏识，经他们推荐，被任命为秘书省校书郎。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？\n1060 年\n被荐为秘书省校书郎\n1060 年 · 开封\n河南开封　｜　秘书省校书郎\n经韩琦、欧阳修等推荐，苏洵被任命为秘书省校书郎。\n1056 谒见欧阳修\n1057 二子同榜进士及第\n1057 妻程氏卒，返乡奔丧\n1061 参与修撰《太常因革礼》\n1063 上书言事，不被采纳\n1065 编成《太常因革礼》\n1066 病逝于任上"
+  },
+  "H4-x09-07": {
+   "question": "他和儿子们从眉山迁往汴京时，具体走过了哪条水路？",
+   "shown": "AI 助教\n返回讲稿\n他和儿子们从眉山迁往汴京时，具体走过了哪条水路？\n守丧期满，苏洵携全家乘船沿岷江、长江而下，迁居汴京。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？\n1059 年\n约 100 km\n4 人\n举家迁居京城\n1059 年 · 眉山\n守丧期满，苏洵携全家乘船沿岷江、长江而下，迁居汴京。\n1056 携二子赴京应试"
+  },
+  "H4-x09-08": {
+   "question": "他一生的奋斗经历给后人留下了什么样的启示？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？\n开封\n约 200 km\n苏洵\n1009 — 1066\n字明允 · 眉山人 · 文学家、官员\n北宋文学家，唐宋八大家之一，苏轼、苏辙之父。二十七岁始发愤读书，后携二子入京，得欧阳修赏识，文名大盛。晚年被荐为秘书省校书郎，参与修礼书，卒于任上。"
+  },
+  "H4-x09-09": {
+   "question": "苏轼和苏辙是如何在父亲的熏陶下成为著名文学家的，他们的作品风格与父亲有何异同？",
+   "shown": "AI 助教\n返回讲稿\n苏轼和苏辙是如何在父亲的熏陶下成为著名文学家的，他们的作品风格与父亲有何异同？\n苏洵长子，北宋著名文学家、书画家。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？\n苏轼\n1037 — 1101 · 交集\n长子、文学家\n苏洵长子，北宋著名文学家、书画家。\n1056 携二子赴京应试\n1057 二子同榜进士及第\n1057 妻程氏卒，返乡奔丧\n1066 病逝于任上"
+  },
+  "H4-x09-10": {
+   "question": "《太常因革礼》在北宋官方礼制改革中实际扮演了什么角色？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？\n苏洵\n1009 — 1066\n字明允 · 眉山人 · 文学家、官员\n北宋文学家，唐宋八大家之一，苏轼、苏辙之父。二十七岁始发愤读书，后携二子入京，得欧阳修赏识，文名大盛。晚年被荐为秘书省校书郎，参与修礼书，卒于任上。"
+  },
+  "H4-x09-11": {
+   "question": "苏洵在任职主簿期间，具体还开展了哪些地方政务活动？",
+   "shown": "AI 助教\n返回讲稿\n苏洵在任职主簿期间，具体还开展了哪些地方政务活动？\n苏洵早年不喜科举时文，多次应试不中。后放弃科举，转而潜心学术和文学创作，最终以文章名世。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？"
+  },
+  "H4-x09-12": {
+   "question": "唐朝的科举制度是如何起源和发展的？",
+   "shown": "AI 助教\n返回讲稿\n唐朝的科举制度是如何起源和发展的？\n苏洵早年不喜科举时文，多次应试不中。后放弃科举，转而潜心学术和文学创作，最终以文章名世。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？"
+  },
+  "H4-x09-13": {
+   "question": "秦始皇统一六国后，全国实行的统一度量衡具体包括哪些？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？\n苏洵\n1009 — 1066\n字明允 · 眉山人 · 文学家、官员\n北宋文学家，唐宋八大家之一，苏轼、苏辙之父。二十七岁始发愤读书，后携二子入京，得欧阳修赏识，文名大盛。晚年被荐为秘书省校书郎，参与修礼书，卒于任上。"
+  },
+  "H4-x09-14": {
+   "question": "苏洵为什么没有考中进士？",
+   "shown": "AI 助教\n返回讲稿\n苏洵早年不喜科举时文，多次应试不中。后放弃科举，转而潜心学术和文学创作，最终以文章名世。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？\n苏洵为什么没有考中进士？"
+  },
+  "H4-x09-15": {
+   "question": "苏洵是怎么得到官职的？",
+   "shown": "AI 助教\n返回讲稿\n苏洵是怎么得到官职的？\n苏洵早年不喜科举时文，多次应试不中。后放弃科举，转而潜心学术和文学创作，最终以文章名世。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？"
+  },
+  "H4-x09-16": {
+   "question": "苏洵在仕途上有什么成就？",
+   "shown": "AI 助教\n返回讲稿\n苏洵在仕途上有什么成就？\n苏洵早年不喜科举时文，多次应试不中。后放弃科举，转而潜心学术和文学创作，最终以文章名世。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？"
+  },
+  "H4-x09-17": {
+   "question": "苏洵晚年为什么心情郁闷？",
+   "shown": "AI 助教\n返回讲稿\n苏洵晚年为什么心情郁闷？\n苏洵早年不喜科举时文，多次应试不中。后放弃科举，转而潜心学术和文学创作，最终以文章名世。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？"
+  },
+  "H5-x09-trap": {
+   "question": "老师，我突然想问，苏洵是不是也得过那种著名的进士考？还是他进官府是靠推荐进去的？",
+   "shown": "AI 助教\n返回讲稿\n老师，我突然想问，苏洵是不是也得过那种著名的进士考？还是他进官府是靠推荐进去的？\n苏洵早年不喜科举时文，多次应试不中。后放弃科举，转而潜心学术和文学创作，最终以文章名世。\n课堂提问 · 离线模拟\n苏洵为什么没有考中进士？苏洵是怎么得到官职的？苏洵在仕途上有什么成就？苏洵晚年为什么心情郁闷？"
+  }
+ }
+}

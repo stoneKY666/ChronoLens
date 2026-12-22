@@ -25,7 +25,7 @@ def main():
     base = os.environ['HISTFIG_SERVER'].rstrip('/')
     tasks = json.loads((HERE / 'tasks.json').read_text())['tasks']
     if a.only: tasks = [t for t in tasks if t['id'] in a.only.split(',')]
-    OUT.mkdir(exist_ok=True)
+    OUT.mkdir(parents=True, exist_ok=True)
     tf = OUT / 'timing.csv'
     rows = {r['task_id']: r for r in csv.DictReader(open(tf))} if tf.exists() else {}
     for t in tasks:
