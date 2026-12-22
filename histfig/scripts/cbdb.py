@@ -5,6 +5,7 @@ generator falls back to model knowledge and records that in the lesson.
 """
 from __future__ import annotations
 
+from collections import defaultdict
 from functools import lru_cache
 import os
 import sqlite3
@@ -45,6 +46,51 @@ def _converter(conv):
     return OpenCC(conv)
 
 
+def opencc_available() -> bool:
+    try:
+        _converter("t2s")
+        return True
+    except Exception:
+        return False
+
+
+def simplified(name: str) -> str:
+    """Comparison key for names: simplified script. Identity when opencc is missing."""
+    try:
+        return _converter("t2s").convert(name)
+    except Exception:
+        return name
+
+
+def same_name(a: str, b: str) -> bool:
+    """苏轼 == 蘇軾, and 韩侂胄 == CBDB's mixed-script 韓侂胄 (opencc s2t gives 韓侂冑, so variants alone miss it)."""
+    return bool(a) and bool(b) and simplified(a) == simplified(b)
+
+
+@lru_cache(maxsize=2)
+def _name_index(path: str, mtime_ns: int) -> dict:
+    """simplified(c_name_chn) -> stored spellings. Built once per snapshot (about 2 s), so each lookup stays one dict read."""
+    con = _connect(Path(path))
+    try:
+        idx = defaultdict(set)
+        for (n,) in con.execute("SELECT DISTINCT c_name_chn FROM BIOG_MAIN WHERE c_name_chn IS NOT NULL AND c_name_chn<>''"):
+            idx[simplified(n)].add(n)
+        return {k: tuple(sorted(v)) for k, v in idx.items()}
+    finally:
+        con.close()
+
+
+def stored_names(con: sqlite3.Connection, name: str) -> list[str]:
+    """Every spelling of `name` stored in BIOG_MAIN, matched on the simplified key on both sides."""
+    try:
+        path = next(r[2] for r in con.execute("PRAGMA database_list") if r[1] == "main")
+        if not path:
+            return []
+        return list(_name_index(path, Path(path).stat().st_mtime_ns).get(simplified(name), ()))
+    except (sqlite3.Error, OSError, StopIteration):
+        return []
+
+
 def name_variants(name: str) -> list[str]:
     """Simplified/traditional variants so 苏轼 also finds CBDB's 蘇軾."""
     vals = [name]
@@ -77,7 +123,7 @@ def _counts(con, table, ids):
 
 
 def _candidates(con: sqlite3.Connection, name: str) -> list[dict]:
-    vs = name_variants(name)
+    vs = list(dict.fromkeys([*name_variants(name), *stored_names(con, name)]))
     ph = ",".join("?" * len(vs))
     likes = " OR ".join("c_name_chn LIKE ?" for _ in vs)
     rows = con.execute(
@@ -101,7 +147,7 @@ def _candidates(con: sqlite3.Connection, name: str) -> list[dict]:
             "birth": int(r["c_birthyear"] or 0),
             "death": int(r["c_deathyear"] or 0),
             "dynasty": DY.get(int(r["c_dy"] or 0), ""),
-            "exact": r["c_name_chn"] in vs,
+            "exact": same_name(r["c_name_chn"], name),
             "postings": postings.get(pid, 0),
             "assoc": assoc.get(pid, 0),
             "kin": kin.get(pid, 0),
@@ -368,7 +414,7 @@ def extract_person(text: str, db: str | Path | None = None) -> dict | None:
                         grams.append(g)
         # The official SQLite export has no name index. Avoid scanning the
         # entire biography table once for every substring of the request.
-        variants = {g: name_variants(g) for g in grams}
+        variants = {g: list(dict.fromkeys([*name_variants(g), *stored_names(con, g)])) for g in grams}
         names = list(dict.fromkeys(v for vs in variants.values() for v in vs))
         present = set()
         for offset in range(0, len(names), 900):

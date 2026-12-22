@@ -310,9 +310,9 @@ def generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, min
         raise checks.NeedsEvidence("暂不能生成可信课程：" + review["opening"])
     name, topic = review["hero"].strip(), review["topic"].strip()
     if info.get("matched") and (review.get("useRecord") is not True
-                                or info["person"]["name"] not in cbdb.name_variants(name)):
+                                or not cbdb.same_name(info["person"]["name"], name)):
         info = {"matched": False, "available": True, "ambiguous": info.get("ambiguous", False)}
-    if info.get("ambiguous") and not person_id and request.strip() in cbdb.name_variants(name):
+    if info.get("ambiguous") and not person_id and cbdb.same_name(request.strip(), name):
         raise checks.NeedsEvidence("存在同名人物，请补充朝代、身份或指定 CBDB 人物编号。")
     docs = library.select(request, name)
     info["passages"] = retrieval.search(docs, topic, 14)
@@ -339,7 +339,7 @@ def generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, min
     def validate_outline(obj):
         _check_outline(obj)
         deviations = checks.outline_errors(obj)
-        if obj["hero"]["name"] not in cbdb.name_variants(name):
+        if not cbdb.same_name(obj["hero"]["name"], name):
             raise ValueError(f"请保留主体姓名 {name}")
         if not obj["acts"]:
             raise checks.NeedsEvidence("未提供可讲授的幕次")
@@ -658,7 +658,14 @@ def check() -> dict:
         "kokoro_model": (bundle.KOKORO_ROOT / "assets" / "model" / "model.int8.onnx").is_file(),
         "kokoro_deps": kokoro_deps,
         "audio_fallback": "kokoro" if ((bundle.KOKORO_ROOT / "assets" / "model" / "model.int8.onnx").is_file() and kokoro_deps) else "browser-tts",
+        "opencc": cbdb.opencc_available(),
+        "warnings": [],
     }
+    if not report["opencc"]:
+        report["warnings"].append("未安装 opencc-python-reimplemented：人名只按原字匹配 CBDB（简体请求会漏配繁体记录，如 韩侂胄 / 韓侂胄），"
+                                  "检索也退回粗略的简繁折叠。部署前请 pip install opencc-python-reimplemented。")
+    for w in report["warnings"]:
+        print("[histfig] 警告：" + w, file=sys.stderr)
     return report
 
 

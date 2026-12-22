@@ -2,6 +2,7 @@
 import re
 from urllib.parse import urlsplit
 
+import cbdb
 import grounding
 import pacing
 from retrieval import normalize
@@ -28,10 +29,52 @@ def fields(row, keys, label):
             raise ValueError(f"{label}.{key} 缺少非空文本")
 
 
+class RefError(ValueError):
+    pass
+
+
+TAIL = re.compile(r"\s*[（(][^（）()]*[)）]\s*$")
+
+
+def ref_key(value):
+    """余杭 = 餘杭, 致仕（733，洛阳） = 致仕: simplified script, without a trailing bracketed note."""
+    return cbdb.simplified(TAIL.sub("", value).strip())
+
+
 def refs(values, allowed, label, lo=0, hi=None):
+    """Return `values` spelled exactly as in `allowed`. A value counts only if it is in `allowed`
+    up to script and a trailing note; anything else raises RefError (never accepted silently)."""
     if (not isinstance(values, list) or len(values) < lo or (hi is not None and len(values)>hi)
-            or any(not isinstance(v, str) or v not in allowed for v in values)):
-        raise ValueError(f"{label} 引用或数量无效 {values}，请逐字复制清单中的完整名称")
+            or any(not isinstance(v, str) for v in values)):
+        raise RefError(f"{label} 引用或数量无效 {values}，请逐字复制清单中的完整名称")
+    canon = {}
+    for a in allowed:
+        k = ref_key(a)
+        canon[k] = None if k in canon and canon[k] != a else a      # two allowed names on one key: no mapping
+    out, bad = [], []
+    for v in values:
+        c = v if v in allowed else canon.get(ref_key(v))
+        (out if c else bad).append(c or v)
+    if bad:
+        raise RefError(f"{label} 引用或数量无效 {bad}，请逐字复制清单中的完整名称")
+    return out
+
+
+class _Refs:
+    """Collect every reference error of one object, so the single bounded repair sees all of them at once."""
+    def __init__(self):
+        self.errors = []
+
+    def __call__(self, values, allowed, label, lo=0, hi=None):
+        try:
+            return refs(values, allowed, label, lo, hi)
+        except RefError as exc:
+            self.errors.append(str(exc))
+            return values
+
+    def raise_if_any(self, others=()):
+        if self.errors:
+            raise ValueError("；".join([*self.errors, *others]))
 
 
 def outline_errors(o):
@@ -66,28 +109,28 @@ def outline_errors(o):
         for key,bound in [("lon",180),("lat",90)]:
             if type(loc.get(key)) not in (float,int) or not -bound <= loc[key] <= bound:
                 raise ValueError(f"{loc['name']} {key} 坐标无效")
-    last = None
+    if any(type(e.get("year")) is not int for e in o["events"]):
+        raise ValueError("events.year 必须为整数")
+    o["events"].sort(key=lambda e: e["year"])        # order is presentation: stable sort, same-year order kept
+    ref = _Refs()
     for e in o["events"]:
-        year = e.get("year")
-        if type(year) is not int or (last is not None and year < last):
-            raise ValueError("events.year 必须为按升序排列的整数")
-        last = year
         if type(e.get("index")) is not int or abs(e["index"])>5 or e.get("color") not in ("blue","orange","gray","green"):
             raise ValueError(f"{e['name']} 事件指数或颜色无效")
-        refs([e["location"]],locations,e["name"])
-        refs(e.get("people"),people,e["name"])
+        e["location"] = ref([e["location"]],locations,e["name"])[0]
+        e["people"] = ref(e.get("people"),people,e["name"])
     for r in o["routes"]:
-        refs([r["from"],r["to"]],locations,"routes")
-        refs([r["event"]],events,"routes.event")
+        r["from"], r["to"] = ref([r["from"],r["to"]],locations,"routes")
+        r["event"] = ref([r["event"]],events,"routes.event")[0]
         if r["type"] not in ("advance","return","early","transfer"):
             errors.append("路线类型无效")
     for q in o["questions"]:
-        refs([q["event"]],events,"questions.event")
-        refs(q.get("people"),people,"questions.people")
-        refs(q.get("macros"),macros,"questions.macros")
+        q["event"] = ref([q["event"]],events,"questions.event")[0]
+        q["people"] = ref(q.get("people"),people,"questions.people")
+        q["macros"] = ref(q.get("macros"),macros,"questions.macros")
     for m in o["macros"]:
         if type(m.get("start")) is not int or type(m.get("end")) is not int or m["start"]>m["end"]:
             raise ValueError("阶段起止年无效")
+    ref.raise_if_any(errors)
     for key,missing in (("地点",locations-{e["location"] for e in o["events"]}),
                         ("人物",people-{o["hero"]["name"]}-{n for e in o["events"] for n in e["people"]})):
         if missing:
@@ -128,6 +171,7 @@ def act_errors(rows, outline, index, *, check_text=True):
     events,places,people = ({x["name"] for x in outline[k]} for k in ("events","locations","people"))
     people.add(outline["hero"]["name"])
     errors=[]
+    ref = _Refs()
     if not 10 <= len(rows) <= 11:
         errors.append(f"第{index+1}幕有{len(rows)}段，要求10～11段")
     for i,s in enumerate(rows,1):
@@ -136,9 +180,10 @@ def act_errors(rows, outline, index, *, check_text=True):
         size=len(s["text"].strip())
         if check_text and not pacing.fits(s["text"]):
             errors.append(f'{label}净{pacing.count(s["text"])}字，含标点{size}，要求30～42字，审核用词{pacing.jargon(s["text"])}')
-        refs([s["focus"]],places,label+".focus")
-        refs(s.get("events"),events,label+".events",1)
-        refs(s.get("people"),people,label+".people",0,4)
+        s["focus"] = ref([s["focus"]],places,label+".focus")[0]
+        s["events"] = ref(s.get("events"),events,label+".events",1)
+        s["people"] = ref(s.get("people"),people,label+".people",0,4)
+    ref.raise_if_any(errors)
     return errors
 
 
