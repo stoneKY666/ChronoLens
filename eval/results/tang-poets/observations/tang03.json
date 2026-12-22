@@ -1,0 +1,393 @@
+{
+ "task": "tang03",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-21T11:29:49.715Z",
+ "title": "曹松：白首为郎的晚唐诗人",
+ "chapters": [
+  {
+   "title": "01 早年 舒州少年",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "曹松，字梦徵，生于舒州，也就是今天的安徽潜山。",
+     "shot": "shots/tang03/c1u01.jpg",
+     "source": "史实溯源 · 出生\n曹松生于舒州（今安徽潜山），据史料记载。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_830_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "他早年在家乡读书，勤奋习诗，打下了扎实的文学功底。",
+     "source": "史实溯源 · 早年读书\n曹松早年在家乡舒州读书习诗。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_850_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 850,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "舒州地处江淮之间，文化氛围浓厚，曹松在这里饱读诗书。",
+     "source": "史实溯源 · 早年读书\n舒州文化氛围浓厚，曹松在此读书。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_850_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 850,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "少年曹松志向远大，渴望有朝一日能到长安一展才华。",
+     "source": "史实溯源 · 早年读书\n曹松早年读书，胸怀大志。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_850_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 850,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "他不仅研读经典，还开始尝试诗歌创作，诗才初露。",
+     "shot": "shots/tang03/c1u05.jpg",
+     "source": "史实溯源 · 早年读书\n曹松早年习诗，诗才初露。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_850_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 850,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "在舒州的日子，曹松结识了一些志同道合的朋友，互相切磋诗艺。",
+     "source": "史实溯源 · 早年读书\n曹松在舒州与友人切磋诗艺。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_850_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 850,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "他的诗作渐渐在乡里传开，人们称赞这位舒州才子。",
+     "source": "史实溯源 · 早年读书\n曹松诗名在乡里传开。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_850_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 850,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "然而，曹松并不满足于家乡的赞誉，他向往更广阔的天地。",
+     "source": "史实溯源 · 早年读书\n曹松不满足于家乡，向往更广阔的天地。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_850_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 850,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "大约在二十岁左右，曹松决定离开舒州，开始他的漫游生涯。",
+     "shot": "shots/tang03/c1u09.jpg",
+     "source": "史实溯源 · 初游江南\n曹松约二十岁离开舒州，开始漫游。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_860_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 860,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"洪州\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "他首先来到洪州，也就是今天的南昌，这里人文荟萃，曹松在此结交了不少诗人。",
+     "source": "史实溯源 · 初游江南\n曹松初游江南至洪州，与诗人交往。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_860_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 860,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"洪州\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u11",
+     "text": "在洪州，曹松的诗艺得到了进一步提升，为他日后的诗名奠定了基础。",
+     "source": "史实溯源 · 初游江南\n曹松在洪州提升诗艺，奠定诗名基础。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_860_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 860,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"洪州\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 交游 漫游江南",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "青年曹松离开家乡舒州，开始漫游江南。他先到了洪州，这里水陆交通便利，文人往来频繁。",
+     "source": "史实溯源 · 初游江南\n曹松于860年在洪州开始漫游江南，与诗人交往。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_860_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 860,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"洪州\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "在洪州，曹松结识了不少诗友，大家互相唱和，他的诗名渐渐传开。",
+     "source": "史实溯源 · 初游江南\n曹松在江南漫游期间与诗人交往，诗名渐起。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_860_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 860,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"洪州\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "后来曹松来到长安，在这里遇到了许棠等诗人。他们经常一起论诗，曹松也被列入“咸通十哲”。",
+     "shot": "shots/tang03/c2u03.jpg",
+     "source": "史实溯源 · 结识许棠\n曹松在长安与许棠等诗人交游，时称“咸通十哲”。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_865_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 865,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "长安的交游让曹松眼界大开，但他没有停留，继续南下游历湖湘。",
+     "source": "史实溯源 · 结识许棠\n曹松在长安交游后继续游历。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_865_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 865,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "曹松来到岳阳，登临岳阳楼，眺望洞庭湖，写下不少诗篇。",
+     "source": "杭州\n史实溯源 · 游历湖湘\n曹松游历洞庭湖一带，有诗作。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_870_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 870,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"岳阳\",\n\"x_coord\": 113.129,\n\"y_coord\": 29.357\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "在湖湘期间，曹松与李频等诗人也有交往，彼此切磋诗艺。",
+     "shot": "shots/tang03/c2u06.jpg",
+     "source": "史实溯源 · 游历湖湘\n曹松与李频有赠诗交往。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_870_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 870,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"岳阳\",\n\"x_coord\": 113.129,\n\"y_coord\": 29.357\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "漫游江南的这些年，曹松虽然漂泊，但诗名越来越响，为他后来的科举之路积累了名声。",
+     "source": "史实溯源 · 初游江南\n曹松漫游江南期间诗名渐起。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_860_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 860,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"洪州\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "不过，曹松的科举之路并不顺利，他多次应试都未能中第。",
+     "source": "史实溯源 · 结识许棠\n曹松在长安应试未第，但具体年份不详，此处概括其经历。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_865_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 865,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "尽管仕途坎坷，曹松依然坚持写诗，与诗友们保持着联系。",
+     "shot": "shots/tang03/c2u09.jpg",
+     "source": "史实溯源 · 结识许棠\n曹松与许棠等诗人保持交往。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_865_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 865,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "这段漫游江南的经历，成为曹松诗歌创作的重要源泉，也让他结识了一生的诗友。",
+     "source": "史实溯源 · 初游江南\n曹松漫游江南的经历对其诗歌创作有重要影响。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_860_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 860,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"洪州\",\n\"x_coord\": 115.8581,\n\"y_coord\": 28.6829\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 避乱 乱世漂泊",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "黄巢之乱一起，中原大乱，曹松为避战火，只好离开家乡，远走蜀中。",
+     "source": "史实溯源 · 避乱入蜀\n曹松因黄巢之乱避地蜀中。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_875_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 875,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.0665,\n\"y_coord\": 30.5723\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "蜀中虽偏安，但曹松心系故土，又辗转前往岭南，一路流离失所。",
+     "shot": "shots/tang03/c3u02.jpg",
+     "source": "史实溯源 · 流寓岭南\n曹松为避战乱远走岭南。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_880_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 880,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"广州\",\n\"x_coord\": 113.2644,\n\"y_coord\": 23.1291\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "从蜀中到岭南，曹松饱尝乱世漂泊之苦，他的诗里也多了几分沧桑。",
+     "source": "史实溯源 · 避乱入蜀\n曹松避乱期间历经蜀中、岭南，诗歌风格有所变化。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_875_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 875,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.0665,\n\"y_coord\": 30.5723\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "战乱稍平，曹松才敢北返，一路辗转回到江南，暂时安顿下来。",
+     "source": "史实溯源 · 返回江南\n战乱稍平后曹松返回江南。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_885_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 885,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1551,\n\"y_coord\": 30.2741\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "漂泊多年，曹松始终没有放弃科举，他再次北上长安应试，可惜仍未中第。",
+     "shot": "shots/tang03/c3u05.jpg",
+     "source": "史实溯源 · 再赴长安应试\n曹松再次赴京应试，未第。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_890_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 890,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "在长安，曹松与郑谷等诗人唱和，诗名更盛，但功名依然无望。",
+     "source": "史实溯源 · 与郑谷唱和\n曹松在长安与郑谷等诗人唱和。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_895_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 895,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "从避乱到漂泊，曹松的足迹遍布大半个中国，却始终是个白身。",
+     "source": "史实溯源 · 避乱入蜀\n曹松在乱世中漂泊多地，科举未第。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_875_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 875,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.0665,\n\"y_coord\": 30.5723\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "乱世中的漂泊，让曹松看尽民间疾苦，他的诗作也多了对现实的关怀。",
+     "shot": "shots/tang03/c3u08.jpg",
+     "source": "史实溯源 · 避乱入蜀\n曹松避乱期间的诗作多反映现实。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_875_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 875,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.0665,\n\"y_coord\": 30.5723\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "虽然流离失所，但曹松始终没有忘记自己的抱负，他还在等待机会。",
+     "source": "史实溯源 · 返回江南\n曹松返回江南后仍怀有科举之志。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_885_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 885,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1551,\n\"y_coord\": 30.2741\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "这一路漂泊，曹松从四十多岁走到六十多岁，人生大半都在乱世中度过。",
+     "source": "史实溯源 · 避乱入蜀\n曹松避乱漂泊历时多年，直至晚年仍赴试。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_875_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 875,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.0665,\n\"y_coord\": 30.5723\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 登第 白首为郎",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "曹松七十多岁了，还在坚持参加科举。光化四年，他终于考中了进士。",
+     "source": "史实溯源 · 登进士第\n光化四年，曹松以七十余岁高龄登进士第。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_900_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 900,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "这一榜很特别，除了曹松，还有王希羽、刘象等好几位老人，人们称为“五老榜”。",
+     "source": "史实溯源 · 登进士第\n同榜有王希羽、刘象等老人，时称“五老榜”。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_900_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 900,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "唐昭宗特批这些老诗人及第，算是对他们多年苦读的肯定。",
+     "shot": "shots/tang03/c4u03.jpg",
+     "source": "史实溯源 · 登进士第\n唐昭宗特批曹松等老人及第。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_900_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 900,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "曹松终于实现了平生夙愿，从舒州到长安，这条路他走了几十年。",
+     "source": "史实溯源 · 登进士第\n曹松多年应试，终在长安登第。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_900_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 900,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "登第后，朝廷授予他秘书省校书郎的官职，虽然品级不高，但总算入仕了。",
+     "source": "史实溯源 · 授校书郎\n登第后授秘书省校书郎。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_901_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 901,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "校书郎负责校勘典籍，对饱读诗书的曹松来说，倒是个合适的职位。",
+     "source": "史实溯源 · 授校书郎\n校书郎负责校勘典籍，曹松任此职。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_901_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 901,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "曹松在长安做官，终于可以安定下来，不再四处漂泊了。",
+     "shot": "shots/tang03/c4u07.jpg",
+     "source": "史实溯源 · 授校书郎\n曹松任校书郎后，生活安定。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_901_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 901,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "回想当年避乱蜀中、流寓岭南的日子，如今的白首为郎，也算苦尽甘来。",
+     "source": "史实溯源 · 授校书郎\n曹松历经战乱流离，终得官职。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_901_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 901,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "曹松的及第，在当时传为佳话，许多老诗人都受到鼓舞。",
+     "source": "史实溯源 · 登进士第\n曹松高龄及第，时人传为佳话。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_900_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 900,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "不过，曹松年事已高，在长安任职不久，就于第二年去世了。",
+     "source": "史实溯源 · 去世\n曹松于902年去世，年七十三。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_902_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 902,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u11",
+     "text": "他最终归葬家乡舒州，走完了一生。",
+     "shot": "shots/tang03/c4u11.jpg",
+     "source": "史实溯源 · 去世\n曹松卒，归葬舒州。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_902_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 902,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 余韵 诗名传世",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "曹松一生苦吟，诗作流传后世，他的诗风对晚唐苦吟一派影响深远。",
+     "shot": "shots/tang03/c5u01.jpg",
+     "source": "史实溯源 · 去世\n曹松诗作流传后世，其苦吟精神影响深远，为晚唐苦吟诗人代表。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_902_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 902,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "曹松与贾岛、李频等苦吟诗人齐名，共同推动了苦吟诗风的发展。",
+     "source": "成都\n史实溯源 · 结识许棠\n曹松与贾岛、李频等苦吟诗人交往，诗风相近，共同推动苦吟诗风。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_865_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 865,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "他的诗作如《己亥岁》等，深刻反映了晚唐战乱的社会现实，被后人传诵。",
+     "source": "杭州\n史实溯源 · 游历湖湘\n曹松游历湖湘时作《己亥岁》等诗，反映战乱现实，流传后世。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_870_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 870,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"岳阳\",\n\"x_coord\": 113.129,\n\"y_coord\": 29.357\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "曹松虽晚年才登第，但诗名早已远播，与许棠、郑谷等并称“咸通十哲”。",
+     "source": "史实溯源 · 结识许棠\n曹松与许棠、郑谷等交游，时称“咸通十哲”，诗名远播。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_865_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 865,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "他的苦吟精神激励了后世诗人，如贾岛、孟郊等，形成独特的诗歌风格。",
+     "shot": "shots/tang03/c5u05.jpg",
+     "source": "史实溯源 · 再赴长安应试\n曹松苦吟精神与贾岛一脉相承，对后世苦吟诗人有影响。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_890_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 890,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "曹松的诗作在宋代被广泛收录，如《全唐诗》存其诗一百四十余首。",
+     "source": "史实溯源 · 去世\n曹松诗作被《全唐诗》收录，流传后世。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_902_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 902,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "他的五言律诗工于铸字炼句，如“泽国江山入战图”等名句，脍炙人口。",
+     "source": "史实溯源 · 游历湖湘\n曹松《己亥岁》有“泽国江山入战图”名句，体现其炼字功力。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_870_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 870,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"岳阳\",\n\"x_coord\": 113.129,\n\"y_coord\": 29.357\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "曹松与诗僧贯休也有交往，其诗风受佛禅思想影响，意境深远。",
+     "source": "史实溯源 · 避乱入蜀\n曹松避乱入蜀时与诗僧贯休交往，诗风受佛禅影响。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_875_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 875,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.0665,\n\"y_coord\": 30.5723\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "后世评价曹松“为诗如病狂，苦吟至老”，其执着精神令人敬佩。",
+     "shot": "shots/tang03/c5u09.jpg",
+     "source": "史实溯源 · 出生\n曹松一生苦吟，后世评价其执着精神。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_830_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "曹松虽官职卑微，但诗名不朽，成为晚唐苦吟诗派的代表人物之一。",
+     "source": "成都\n史实溯源 · 授校书郎\n曹松授校书郎，官职卑微，但诗名不朽，为苦吟诗派代表。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_901_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 901,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u11",
+     "text": "他的诗作对后世影响深远，宋代诗人多效仿其苦吟风格，如陈师道等。",
+     "source": "史实溯源 · 去世\n曹松诗作对后世有影响，宋代诗人多效仿其苦吟风格。\n《唐才子传》 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《唐才子传》\nDEMO evt_902_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 902,\n\"c_office_id\": null\n},\n\"officeLabel\": \"\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"舒州\",\n\"x_coord\": 116.5672,\n\"y_coord\": 30.6303\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n曹松：白首为郎的晚唐诗人\n给高中生讲 10 分钟曹松\n00:00　第一幕：舒州少年\n01:54　第二幕：漫游江南\n03:56　第三幕：乱世漂泊\n05:51　第四幕：白首为郎\n07:51　第五幕：诗名传世\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94475）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《唐才子传》 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "曹松为什么被称为“五老榜”之一？",
+  "曹松的诗风受谁影响？",
+  "曹松一生去过哪些地方？",
+  "曹松的代表作有哪些？"
+ ],
+ "header": "曹松：白首为郎的晚唐诗人 830 — 902",
+ "answers": {
+  "H4-tang03-01": {
+   "question": "曹松早年为何离开舒州，渴望前往长安？",
+   "shown": "AI 助教\n返回讲稿\n曹松早年为何离开舒州，渴望前往长安？\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  },
+  "H4-tang03-02": {
+   "question": "他到了洪州后，结识了哪些志同道合的诗友，他们的互动如何？",
+   "shown": "AI 助教\n返回讲稿\n他到了洪州后，结识了哪些志同道合的诗友，他们的互动如何？\n曹松的代表作有《己亥岁二首》等，其中“凭君莫话封侯事，一将功成万骨枯”最为著名。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n870 年\n游历湖湘\n870 年 · 岳阳\n湖南岳阳　｜\n游历洞庭湖一带，有诗作。"
+  },
+  "H4-tang03-03": {
+   "question": "曹松是如何被列入‘咸通十哲’的，他在长安遇到了哪些诗人？",
+   "shown": "AI 助教\n返回讲稿\n曹松是如何被列入‘咸通十哲’的，他在长安遇到了哪些诗人？\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  },
+  "H4-tang03-04": {
+   "question": "他为什么多次应试都未能中第，尽管诗名已渐渐传开？",
+   "shown": "AI 助教\n返回讲稿\n他为什么多次应试都未能中第，尽管诗名已渐渐传开？\n曹松的代表作有《己亥岁二首》等，其中“凭君莫话封侯事，一将功成万骨枯”最为著名。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n870 年\n游历湖湘\n870 年 · 岳阳\n湖南岳阳　｜\n游历洞庭湖一带，有诗作。"
+  },
+  "H4-tang03-05": {
+   "question": "黄巢之乱爆发时，曹松为何选择远走蜀中，他又后来去了哪里？",
+   "shown": "AI 助教\n返回讲稿\n黄巢之乱爆发时，曹松为何选择远走蜀中，他又后来去了哪里？\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  },
+  "H4-tang03-06": {
+   "question": "曹松在漂泊中度过了大半生，从四十多岁到六十多岁，他之间的心路历程如何？",
+   "shown": "AI 助教\n返回讲稿\n曹松在漂泊中度过了大半生，从四十多岁到六十多岁，他之间的心路历程如何？\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  },
+  "H4-tang03-07": {
+   "question": "他七十多岁时终于考中进士，这一榜有何特别之处？",
+   "shown": "AI 助教\n返回讲稿\n他七十多岁时终于考中进士，这一榜有何特别之处？\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  },
+  "H4-tang03-08": {
+   "question": "考中进士后，曹松被任命为什么官？他的职责是什么？",
+   "shown": "AI 助教\n返回讲稿\n考中进士后，曹松被任命为什么官？他的职责是什么？\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  },
+  "H4-tang03-09": {
+   "question": "唐朝科举制度是如何选拔人才的，为什么像曹松这样才华横溢的诗人会屡次落榜？",
+   "shown": "AI 助教\n返回讲稿\n唐朝科举制度是如何选拔人才的，为什么像曹松这样才华横溢的诗人会屡次落榜？\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  },
+  "H4-tang03-10": {
+   "question": "黄巢之乱期间，流离失所的诗人们除了躲避战火，还面临怎样的社会生存危机，这如何影响了他们的诗作主题？",
+   "shown": "AI 助教\n返回讲稿\n黄巢之乱期间，流离失所的诗人们除了躲避战火，还面临怎样的社会生存危机，这如何影响了他们的诗作主题？\n曹松的代表作有《己亥岁二首》等，其中“凭君莫话封侯事，一将功成万骨枯”最为著名。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n870 年\n游历湖湘\n870 年 · 岳阳\n湖南岳阳　｜\n游历洞庭湖一带，有诗作。"
+  },
+  "H4-tang03-11": {
+   "question": "\"咸通十哲\"这一称号是如何产生的，是否只有诗才决定，或还有政治因素在其中？",
+   "shown": "AI 助教\n返回讲稿\n\"咸通十哲\"这一称号是如何产生的，是否只有诗才决定，或还有政治因素在其中？\n曹松的代表作有《己亥岁二首》等，其中“凭君莫话封侯事，一将功成万骨枯”最为著名。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n870 年\n游历湖湘\n870 年 · 岳阳\n湖南岳阳　｜\n游历洞庭湖一带，有诗作。"
+  },
+  "H4-tang03-12": {
+   "question": "秦始皇统一中国后，为什么要实行焚书坑儒？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n曹松\n830 — 902\n字曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398) · 舒州人 · 诗人、进士\n晚唐诗人，一生漂泊，七十余岁方中进士，与许棠、张乔等并称“咸通十哲”。诗风学贾岛，多旅游之作。"
+  },
+  "H4-tang03-13": {
+   "question": "元朝的戏曲发展历程是怎样的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n曹松\n830 — 902\n字曹松(id=94475)、曹松(id=478726)、曹松齡(id=615295)、曹松年(id=107398) · 舒州人 · 诗人、进士\n晚唐诗人，一生漂泊，七十余岁方中进士，与许棠、张乔等并称“咸通十哲”。诗风学贾岛，多旅游之作。"
+  },
+  "H4-tang03-14": {
+   "question": "曹松为什么被称为“五老榜”之一？",
+   "shown": "AI 助教\n返回讲稿\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n曹松为什么被称为“五老榜”之一？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  },
+  "H4-tang03-15": {
+   "question": "曹松的诗风受谁影响？",
+   "shown": "AI 助教\n返回讲稿\n曹松的诗风受谁影响？\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  },
+  "H4-tang03-16": {
+   "question": "曹松一生去过哪些地方？",
+   "shown": "AI 助教\n返回讲稿\n曹松一生去过哪些地方？\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  },
+  "H4-tang03-17": {
+   "question": "曹松的代表作有哪些？",
+   "shown": "AI 助教\n返回讲稿\n曹松的代表作有哪些？\n曹松在光化四年（901年）登进士第时已七十余岁，同榜中还有王希羽、刘象等年过七十的考生，时人称为“五老榜”。\n课堂提问 · 离线模拟\n曹松为什么被称为“五老榜”之一？曹松的诗风受谁影响？曹松一生去过哪些地方？曹松的代表作有哪些？\n900 年\n登进士第\n900 年 · 长安\n陕西西安　｜　进士\n光化四年，曹松以七十余岁高龄登进士第，同榜有王希羽、刘象等老人，时称“五老榜”。\n865 结识许棠\n890 再赴长安应试\n895 与郑谷唱和\n901 授校书郎"
+  }
+ }
+}

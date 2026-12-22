@@ -1,0 +1,383 @@
+{
+ "task": "tang02",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-21T11:28:05.910Z",
+ "title": "李德裕：会昌中兴的柱石与党争的悲歌",
+ "chapters": [
+  {
+   "title": "01 早年 名门才俊",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "李德裕出身名门，祖父李栖筠官至御史大夫，父亲李吉甫后来做到宰相。他从小在长安长大，受到良好教育。",
+     "shot": "shots/tang02/c1u01.jpg",
+     "source": "史实溯源 · 出生\n李德裕生于长安，父李吉甫时任太常博士，祖父李栖筠为名臣。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "少年李德裕才学出众，却不喜科举，认为靠门荫入仕更能施展抱负。这在当时士人中并不多见。",
+     "source": "史实溯源 · 出生\n李德裕以门荫入仕，不喜科举，史载其“耻与诸生从乡赋”。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "父亲李吉甫身居高位，李德裕却不愿借父势求官，反而主动外出，到太原幕府历练。",
+     "source": "史实溯源 · 入幕太原\n元和十二年（817），李德裕入太原节度使张弘靖幕府任掌书记。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_817_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 817,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使掌书记\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"太原\",\n\"x_coord\": 112.5648,\n\"y_coord\": 37.8737\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "在太原，李德裕担任掌书记，负责文书机要，积累了政务经验，也结识了府主张弘靖。",
+     "shot": "shots/tang02/c1u04.jpg",
+     "source": "史实溯源 · 入幕太原\n李德裕在张弘靖幕府任掌书记，处理文书，深受器重。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_817_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 817,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使掌书记\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"太原\",\n\"x_coord\": 112.5648,\n\"y_coord\": 37.8737\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "几年后，李德裕回京任监察御史，正式进入中央监察系统，开始崭露头角。",
+     "source": "成都府\n江陵府\n史实溯源 · 任监察御史\n元和十四年（819），李德裕回京任监察御史。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "不久，李德裕升任翰林学士，与元稹、李绅等才俊交好，共同倡导文学革新。",
+     "source": "史实溯源 · 任翰林学士\n元和十五年（820），李德裕任翰林学士，与元稹、李绅等交游，参与文学革新。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_820_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"翰林学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "在翰林院，李德裕不仅起草诏书，还常与元稹等人切磋诗文，声望日隆。",
+     "shot": "shots/tang02/c1u07.jpg",
+     "source": "史实溯源 · 任翰林学士\n李德裕在翰林学士任上，与元稹等交好，文学才能得到发挥。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_820_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"翰林学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "然而，朝廷党争渐起，李德裕因父亲与李宗闵等政见不合，受到排挤，被外放为丹阳刺史。",
+     "source": "史实溯源 · 出为丹阳刺史\n长庆二年（822），李德裕因党争被排挤出京，任丹阳（润州）刺史。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_822_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 822,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"丹阳\",\n\"x_coord\": 119.5699,\n\"y_coord\": 31.9958\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "在丹阳任上，李德裕勤于政事，但心中仍牵挂朝局，这段外放经历让他更深刻认识到党争的残酷。",
+     "source": "史实溯源 · 出为丹阳刺史\n李德裕在丹阳刺史任上，虽远离中枢，仍关注朝政，为日后重返朝廷积累声望。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_822_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 822,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"丹阳\",\n\"x_coord\": 119.5699,\n\"y_coord\": 31.9958\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "从名门才俊到外放刺史，李德裕的早年经历既有家世荫庇，也有个人奋斗，更埋下了党争的伏笔。",
+     "source": "史实溯源 · 出生\n李德裕早年以门荫入仕，历幕府、监察御史、翰林学士，后因党争外放，为其政治生涯奠定基础。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 入仕 翰林风采",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "李德裕虽出身宰相之家，却不愿走科举之路，而是以门荫入仕。",
+     "source": "史实溯源 · 出生\n李德裕以门荫入仕，不喜科举。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "817年，李德裕入太原节度使张弘靖幕府，任掌书记，开始接触实际政务。",
+     "source": "史实溯源 · 入幕太原\n李德裕入太原节度使张弘靖幕府，任掌书记。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_817_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 817,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使掌书记\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"太原\",\n\"x_coord\": 112.5648,\n\"y_coord\": 37.8737\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "在太原期间，李德裕积累了地方行政经验，也结识了不少同僚。",
+     "shot": "shots/tang02/c2u03.jpg",
+     "source": "史实溯源 · 入幕太原\n李德裕在太原幕府任职，积累政务经验。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_817_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 817,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使掌书记\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"太原\",\n\"x_coord\": 112.5648,\n\"y_coord\": 37.8737\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "819年，李德裕回京任监察御史，正式进入中央官僚体系。",
+     "source": "成都府\n江陵府\n史实溯源 · 任监察御史\n李德裕回京任监察御史。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "820年，李德裕升任翰林学士，与元稹、李绅等交好，共同倡导文学革新。",
+     "source": "史实溯源 · 任翰林学士\n李德裕任翰林学士，与元稹、李绅等交好。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_820_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"翰林学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "在翰林院，李德裕参与起草诏令，其文学才能得到进一步展现。",
+     "shot": "shots/tang02/c2u06.jpg",
+     "source": "史实溯源 · 任翰林学士\n李德裕在翰林院参与起草诏令，展现文学才能。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_820_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"翰林学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "李德裕与元稹等人交往密切，他们在文学上互相唱和，推动文风改革。",
+     "source": "史实溯源 · 任翰林学士\n李德裕与元稹等交好，参与文学革新。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_820_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"翰林学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "然而，随着牛李党争的兴起，李德裕的仕途开始出现波折。",
+     "source": "史实溯源 · 任翰林学士\n牛李党争兴起，李德裕卷入其中。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_820_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"翰林学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "822年，李德裕因党争被排挤出京，任丹阳刺史，开始了地方官生涯。",
+     "shot": "shots/tang02/c2u09.jpg",
+     "source": "史实溯源 · 出为丹阳刺史\n李德裕因党争被排挤出京，任丹阳刺史。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_822_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 822,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"丹阳\",\n\"x_coord\": 119.5699,\n\"y_coord\": 31.9958\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "在丹阳任上，李德裕勤于政事，但心中仍怀有回京施展抱负的愿望。",
+     "source": "史实溯源 · 出为丹阳刺史\n李德裕在丹阳刺史任上勤于政事。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_822_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 822,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"丹阳\",\n\"x_coord\": 119.5699,\n\"y_coord\": 31.9958\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 外放 党争浮沉",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "李德裕在翰林学士任上，因父亲李吉甫与牛党结怨，自己也卷入党争。",
+     "shot": "shots/tang02/c3u01.jpg",
+     "source": "史实溯源 · 任翰林学士\n李德裕任翰林学士时，因父李吉甫与牛僧孺、李宗闵等结怨，被卷入牛李党争。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_820_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"翰林学士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "822年，李德裕被排挤出京，出任丹阳刺史，开始多年外放生涯。",
+     "source": "史实溯源 · 出为丹阳刺史\n长庆二年（822），李德裕因党争被排挤出京，任丹阳（润州）刺史。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_822_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 822,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"丹阳\",\n\"x_coord\": 119.5699,\n\"y_coord\": 31.9958\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "在丹阳任上，李德裕勤于政事，但心中难免失落，他是否就此沉沦？",
+     "source": "史实溯源 · 出为丹阳刺史\n李德裕在丹阳刺史任上，虽处江湖之远，仍勤于政事，但党争阴影未散。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_822_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 822,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"丹阳\",\n\"x_coord\": 119.5699,\n\"y_coord\": 31.9958\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "829年，李德裕调任灵昌刺史，辗转各地，仕途起伏不定。",
+     "source": "史实溯源 · 改任灵昌刺史\n大和三年（829），李德裕调任灵昌（滑州）刺史。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_829_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 829,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"灵昌\",\n\"x_coord\": 114.4345,\n\"y_coord\": 35.3971\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "830年，李德裕被任命为成都尹、剑南西川节度使，镇守西南。",
+     "shot": "shots/tang02/c3u05.jpg",
+     "source": "史实溯源 · 任成都尹、剑南西川节度使\n大和四年（830），李德裕任成都尹、剑南西川节度使，整顿边防，政绩卓著。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_830_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"成都尹、剑南西川节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"成都府\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "在成都，李德裕整顿边防，抵御吐蕃，政绩显著，但党争并未停歇。",
+     "source": "史实溯源 · 任成都尹、剑南西川节度使\n李德裕镇蜀期间，整顿边防，抵御吐蕃，政绩卓著，但牛党仍在朝中排挤他。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_830_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"成都尹、剑南西川节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"成都府\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "834年，李德裕再次被外放为丹阳刺史，重回旧地，心境已大不同。",
+     "source": "史实溯源 · 再任丹阳刺史\n大和八年（834），李德裕因党争再次外放，任丹阳刺史。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_834_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 834,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"丹阳\",\n\"x_coord\": 119.5699,\n\"y_coord\": 31.9958\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "835年，甘露之变爆发，李德裕受牵连，被贬为袁州长史。",
+     "source": "史实溯源 · 贬袁州长史\n大和九年（835），甘露之变后，李德裕受牵连，贬袁州长史。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_835_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 835,\n\"c_office_id\": null\n},\n\"officeLabel\": \"袁州长史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"袁州\",\n\"x_coord\": 114.399,\n\"y_coord\": 27.7919\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "836年，李德裕量移滁州刺史，虽仍在外，但境遇稍有好转。",
+     "shot": "shots/tang02/c3u09.jpg",
+     "source": "史实溯源 · 迁滁州刺史\n开成元年（836），李德裕量移滁州刺史。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_836_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 836,\n\"c_office_id\": null\n},\n\"officeLabel\": \"州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"滁州\",\n\"x_coord\": 118.3042,\n\"y_coord\": 32.317\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "837年，李德裕出任扬州大都督府长史、淮南节度使，政绩显著，声望渐高。",
+     "source": "史实溯源 · 任扬州大都督府长史、淮南节度使\n开成二年（837），李德裕出镇淮南，任扬州大都督府长史、淮南节度使，政绩显著。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_837_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 837,\n\"c_office_id\": null\n},\n\"officeLabel\": \"扬州大都督府长史、淮南节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u11",
+     "text": "历经多次外放，李德裕在地方上积累了丰富经验，也磨砺了意志，等待时机。",
+     "source": "史实溯源 · 任扬州大都督府长史、淮南节度使\n李德裕在多次外放中积累了丰富的政治经验，为日后入相主持会昌之政奠定基础。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_837_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 837,\n\"c_office_id\": null\n},\n\"officeLabel\": \"扬州大都督府长史、淮南节度使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4372,\n\"y_coord\": 32.3913\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 为相 会昌中兴",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "840年，唐武宗李炎即位，李德裕终于入朝为相，开始主持朝政。",
+     "shot": "shots/tang02/c4u01.jpg",
+     "source": "史实溯源 · 入相\n开成五年（840年），唐武宗即位，李德裕入朝为相。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_840_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 840,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "李德裕首先整顿朝纲，加强中央集权，为会昌中兴奠定基础。",
+     "source": "史实溯源 · 入相\n李德裕为相后，整顿吏治，削弱宦官势力，加强宰相权力。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_840_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 840,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "843年，李德裕主持平定昭义镇叛乱，巩固了中央权威。",
+     "source": "史实溯源 · 平定昭义之乱\n会昌三年（843年），李德裕主持平定昭义镇刘稹叛乱。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_843_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 843,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "面对回鹘侵扰，李德裕采取积极防御策略，稳定了北方边疆。",
+     "shot": "shots/tang02/c4u04.jpg",
+     "source": "史实溯源 · 平定昭义之乱\n会昌年间，李德裕部署抵御回鹘，保卫北疆。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_843_12\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -113\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -113,\n\"c_personid\": -1,\n\"c_firstyear\": 843,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "845年，李德裕推动武宗灭佛，增加国家财政收入，减轻百姓负担。",
+     "source": "成都府\n江陵府\n史实溯源 · 主持灭佛\n会昌五年（845年），李德裕辅佐武宗实行灭佛政策。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_845_13\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -114\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -114,\n\"c_personid\": -1,\n\"c_firstyear\": 845,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "李德裕还改革科举，裁汰冗官，提高行政效率。",
+     "source": "史实溯源 · 入相\n李德裕为相期间，改革科举，裁减冗员。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_840_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 840,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "会昌年间，李德裕的施政使唐朝一度出现中兴局面，史称会昌中兴。",
+     "shot": "shots/tang02/c4u07.jpg",
+     "source": "史实溯源 · 入相\n李德裕辅佐武宗，政治清明，国力增强，史称会昌中兴。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_840_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 840,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "李德裕的政绩得到武宗高度信任，但也引起宦官和政敌的忌恨。",
+     "source": "史实溯源 · 入相\n李德裕深受武宗信任，但树敌众多。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_840_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 840,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "在相位上，李德裕继续打击牛党势力，党争并未停歇。",
+     "source": "史实溯源 · 入相\n李德裕为相期间，排斥牛僧孺、李宗闵等牛党成员。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_840_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 840,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "李德裕的会昌之政为唐朝延续了生机，但也埋下了日后被贬的伏笔。",
+     "source": "史实溯源 · 入相\n会昌中兴虽成效显著，但李德裕因专权和党争招致怨恨。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_840_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 840,\n\"c_office_id\": null\n},\n\"officeLabel\": \"宰相\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 南贬 南荒悲歌",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "会昌六年，武宗李炎去世，宣宗即位。李德裕失去靠山，很快被罢相，贬为江陵尹。",
+     "source": "史实溯源 · 罢相贬江陵\n唐武宗去世后，唐宣宗即位，李德裕被罢相，贬为江陵尹。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_846_14\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -115\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_addr_id\": -12\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -115,\n\"c_personid\": -1,\n\"c_firstyear\": 846,\n\"c_office_id\": null\n},\n\"officeLabel\": \"江陵尹\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -12,\n\"c_name_chn\": \"江陵府\",\n\"x_coord\": 112.1908,\n\"y_coord\": 30.3504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "从江陵出发，李德裕继续南行，次年再贬潮州司马。",
+     "source": "丹阳\n袁州\n滁州\n扬州\n史实溯源 · 出生\n李德裕被再贬为潮州司马。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "潮州还不是终点，848年，李德裕被贬到更远的崖州，任司户参军。",
+     "shot": "shots/tang02/c5u03.jpg",
+     "source": "史实溯源 · 出生\n李德裕被贬为崖州司户参军。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "崖州在海南岛，当时是荒僻之地。李德裕年老体衰，心情抑郁。",
+     "source": "史实溯源 · 出生\n崖州地处海南，唐代为贬谪重地。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "在崖州，李德裕生活困苦，但他仍关心朝政，写下《穷愁志》等文章。",
+     "source": "史实溯源 · 出生\n李德裕在崖州著有《穷愁志》。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "850年，李德裕在崖州贬所去世，终年六十三岁。",
+     "shot": "shots/tang02/c5u06.jpg",
+     "source": "史实溯源 · 出生\n李德裕于850年在崖州去世。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "李德裕死后，党争并未停止，但会昌中兴的成果逐渐被否定。",
+     "source": "史实溯源 · 出生\n李德裕去世后，其政策多被废止。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "回顾李德裕一生，从长安出生到崖州去世，他始终处在政治漩涡中心。",
+     "source": "史实溯源 · 出生\n李德裕生于长安，卒于崖州。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "他的南贬，不仅是个人悲剧，也是牛李党争的缩影。",
+     "shot": "shots/tang02/c5u09.jpg",
+     "source": "史实溯源 · 出生\n牛李党争中，李德裕与牛僧孺、李宗闵对立。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "同学们，李德裕的遭遇告诉我们，政治斗争往往残酷无情，即使有才能也可能被排挤。",
+     "source": "史实溯源 · 出生\n李德裕因党争被贬，最终死于贬所。\n旧唐书·李德裕传 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 旧唐书·李德裕传\nDEMO evt_787_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 787,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.907,\n\"y_coord\": 34.2464\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n李德裕：会昌中兴的柱石与党争的悲歌\n给高中生讲 10 分钟李德裕\n00:00　名门才俊：家世与早年\n02:22　翰林风采：初入仕途\n04:16　党争浮沉：外放与党争\n06:22　会昌中兴：为相与功业\n08:08　南荒悲歌：贬死崖州\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=15161）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n旧唐书·李德裕传 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "李德裕为什么被称为“会昌中兴”的功臣？",
+  "牛李党争是怎么回事？李德裕在其中扮演什么角色？",
+  "李德裕为什么最终被贬到崖州？",
+  "李德裕在文学上有什么成就？"
+ ],
+ "header": "李德裕：会昌中兴的柱石与党争的悲歌 787 — 850",
+ "answers": {
+  "H4-tang02-01": {
+   "question": "李德裕为何认为靠门荫比科举更能施展抱负？",
+   "shown": "AI 助教\n返回讲稿\n李德裕为何认为靠门荫比科举更能施展抱负？\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n李德裕\n787 — 850\n字文饶 · 长安人 · 宰相、政治家、文学家\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。"
+  },
+  "H4-tang02-02": {
+   "question": "李德裕在太原幕府跟随张弘靖学到了什么经验？",
+   "shown": "AI 助教\n返回讲稿\n李德裕在太原幕府跟随张弘靖学到了什么经验？\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n李德裕\n787 — 850\n字文饶 · 长安人 · 宰相、政治家、文学家\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。"
+  },
+  "H4-tang02-03": {
+   "question": "李德裕为何会因父亲的政见与李宗闵等人发生冲突而被排挤出京？",
+   "shown": "AI 助教\n返回讲稿\n李德裕为何会因父亲的政见与李宗闵等人发生冲突而被排挤出京？\n牛李党争是唐朝后期以牛僧孺、李宗闵为首的牛党和以李德裕为首的李党之间的政治斗争，持续近四十年。李德裕是李党领袖，与牛党在科举、藩镇等问题上政见对立，导致他多次被贬。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n822 年\n出为丹阳刺史\n822 年 · 丹阳\n江苏镇江　｜　州刺史\n因党争被排挤出京，任丹阳（润州）刺史。\n834 再任丹阳刺史"
+  },
+  "H4-tang02-04": {
+   "question": "李德裕入相后首先整顿了哪些朝纲？",
+   "shown": "AI 助教\n返回讲稿\n李德裕入相后首先整顿了哪些朝纲？\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n李德裕\n787 — 850\n字文饶 · 长安人 · 宰相、政治家、文学家\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。"
+  },
+  "H4-tang02-05": {
+   "question": "他在翰林院期间，是如何与元稹等人开展文学交流的？",
+   "shown": "AI 助教\n返回讲稿\n他在翰林院期间，是如何与元稹等人开展文学交流的？\n李德裕是晚唐著名文学家，擅长骈文和诗歌，著有《会昌一品集》等。他与元稹、李绅等交好，倡导文学革新，对晚唐文风有一定影响。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n820 年\n任翰林学士\n820 年 · 长安\n陕西西安　｜　翰林学士\n李德裕任翰林学士，与元稹、李绅等交好。\n787 出生"
+  },
+  "H4-tang02-06": {
+   "question": "他在外放期间，仕途经历了怎样的波折？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n李德裕\n787 — 850\n字文饶 · 长安人 · 宰相、政治家、文学家\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。"
+  },
+  "H4-tang02-07": {
+   "question": "他在主政期间推行了哪些改革来提高行政效率？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n李德裕\n787 — 850\n字文饶 · 长安人 · 宰相、政治家、文学家\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。"
+  },
+  "H4-tang02-08": {
+   "question": "他为何最终被贬到崖州并在那里去世？",
+   "shown": "AI 助教\n返回讲稿\n他为何最终被贬到崖州并在那里去世？\n唐宣宗即位后，李德裕因党争和政敌排挤被罢相，先后贬为江陵尹、潮州司马，最终贬为崖州司户参军，并在崖州去世。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？"
+  },
+  "H4-tang02-09": {
+   "question": "李德裕与其他唐朝名相相比，有什么独特的政治风格？",
+   "shown": "AI 助教\n返回讲稿\n李德裕与其他唐朝名相相比，有什么独特的政治风格？\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n李德裕\n787 — 850\n字文饶 · 长安人 · 宰相、政治家、文学家\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。"
+  },
+  "H4-tang02-10": {
+   "question": "当时的科举制度为何会有如此多的冗官，导致李德裕需要大规模裁汰？",
+   "shown": "AI 助教\n返回讲稿\n当时的科举制度为何会有如此多的冗官，导致李德裕需要大规模裁汰？\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n李德裕\n787 — 850\n字文饶 · 长安人 · 宰相、政治家、文学家\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。"
+  },
+  "H4-tang02-11": {
+   "question": "宣宗即位后，为什么会迅速罢免李德裕，尽管他曾主持会昌中兴？",
+   "shown": "AI 助教\n返回讲稿\n宣宗即位后，为什么会迅速罢免李德裕，尽管他曾主持会昌中兴？\n李德裕在唐武宗会昌年间担任宰相，主持平定昭义镇叛乱，削弱藩镇势力；抵御回鹘侵扰，维护边境安定；推动灭佛，增加国家财政收入，使唐朝一度出现中兴局面。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n840 年\n入相\n840 年 · 长安\n陕西西安　｜　宰相\n唐武宗即位，李德裕入朝为相，开始会昌之政。\n787 出生"
+  },
+  "H4-tang02-12": {
+   "question": "春秋时期齐国田常为什么能夺取国君的实权？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n李德裕\n787 — 850\n字文饶 · 长安人 · 宰相、政治家、文学家\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。"
+  },
+  "H4-tang02-13": {
+   "question": "元朝的纸币制度是如何起源并最终失败的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n李德裕\n787 — 850\n字文饶 · 长安人 · 宰相、政治家、文学家\n李德裕，字文饶，赵郡赞皇人，出身名门，宰相李吉甫之子。历仕宪宗至宣宗六朝，两度为相，是“会昌中兴”的主要推动者。他主张削弱藩镇、抵御回鹘、抑制宦官，并主持灭佛。因党争被贬崖州，卒于贬所。"
+  },
+  "H4-tang02-14": {
+   "question": "李德裕为什么被称为“会昌中兴”的功臣？",
+   "shown": "AI 助教\n返回讲稿\n李德裕在唐武宗会昌年间担任宰相，主持平定昭义镇叛乱，削弱藩镇势力；抵御回鹘侵扰，维护边境安定；推动灭佛，增加国家财政收入，使唐朝一度出现中兴局面。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n李德裕为什么被称为“会昌中兴”的功臣？\n840 年\n入相\n840 年 · 长安\n陕西西安　｜　宰相\n唐武宗即位，李德裕入朝为相，开始会昌之政。\n787 出生"
+  },
+  "H4-tang02-15": {
+   "question": "牛李党争是怎么回事？李德裕在其中扮演什么角色？",
+   "shown": "AI 助教\n返回讲稿\n牛李党争是怎么回事？李德裕在其中扮演什么角色？\n牛李党争是唐朝后期以牛僧孺、李宗闵为首的牛党和以李德裕为首的李党之间的政治斗争，持续近四十年。李德裕是李党领袖，与牛党在科举、藩镇等问题上政见对立，导致他多次被贬。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n822 年\n出为丹阳刺史\n822 年 · 丹阳\n江苏镇江　｜　州刺史\n因党争被排挤出京，任丹阳（润州）刺史。\n834 再任丹阳刺史"
+  },
+  "H4-tang02-16": {
+   "question": "李德裕为什么最终被贬到崖州？",
+   "shown": "AI 助教\n返回讲稿\n李德裕为什么最终被贬到崖州？\n唐宣宗即位后，李德裕因党争和政敌排挤被罢相，先后贬为江陵尹、潮州司马，最终贬为崖州司户参军，并在崖州去世。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？"
+  },
+  "H4-tang02-17": {
+   "question": "李德裕在文学上有什么成就？",
+   "shown": "AI 助教\n返回讲稿\n李德裕在文学上有什么成就？\n李德裕是晚唐著名文学家，擅长骈文和诗歌，著有《会昌一品集》等。他与元稹、李绅等交好，倡导文学革新，对晚唐文风有一定影响。\n课堂提问 · 离线模拟\n李德裕为什么被称为“会昌中兴”的功臣？牛李党争是怎么回事？李德裕在其中扮演什么角色？李德裕为什么最终被贬到崖州？李德裕在文学上有什么成就？\n820 年\n任翰林学士\n820 年 · 长安\n陕西西安　｜　翰林学士\n李德裕任翰林学士，与元稹、李绅等交好。\n787 出生"
+  }
+ }
+}

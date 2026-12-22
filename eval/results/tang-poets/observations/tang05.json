@@ -1,0 +1,378 @@
+{
+ "task": "tang05",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-21T11:51:10.276Z",
+ "title": "姚合：吏隐诗人的仕途与诗名",
+ "chapters": [
+  {
+   "title": "01 早年 名门之后，苦读求仕",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "姚合出身名门，是宰相姚崇的曾侄孙。这样的家世，对他意味着什么？",
+     "shot": "shots/tang05/c1u01.jpg",
+     "source": "史实溯源 · 出生\n姚合出生于湖州，为名相姚崇曾侄孙。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_781_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 781,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"湖州\",\n\"x_coord\": 120.0993,\n\"y_coord\": 30.865\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "他早年在家乡湖州读书，立志通过科举进入仕途。",
+     "source": "史实溯源 · 出生\n姚合早年在家乡湖州读书，立志科举。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_781_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 781,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"湖州\",\n\"x_coord\": 120.0993,\n\"y_coord\": 30.865\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "姚合苦读多年，终于在元和十一年考中进士，时年三十六岁。",
+     "source": "史实溯源 · 进士及第\n元和十一年，姚合考中进士，步入仕途。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_816_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 816,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "进士及第后，姚合被任命为武功县主簿，开始了他的仕途生涯。",
+     "shot": "shots/tang05/c1u04.jpg",
+     "source": "史实溯源 · 任武功主簿\n姚合任武功县主簿，期间创作大量田园诗，形成“武功体”。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "在武功任上，他创作了大量田园诗，形成了独特的“武功体”。",
+     "source": "史实溯源 · 任武功主簿\n姚合任武功县主簿，期间创作大量田园诗，形成“武功体”。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "姚合的诗风与贾岛相近，后世并称“姚贾”。",
+     "source": "史实溯源 · 任武功主簿\n姚合与贾岛并称，诗风相近。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "姚合在武功的田园诗，多写闲适生活，反映了他吏隐的思想。",
+     "shot": "shots/tang05/c1u07.jpg",
+     "source": "史实溯源 · 任武功主簿\n姚合在武功期间创作大量田园诗，体现吏隐思想。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "他的诗名逐渐传开，与白居易、张籍等诗人也有交往。",
+     "source": "史实溯源 · 任武功主簿\n姚合与白居易、张籍等有诗歌往来。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "姚合在武功的任职经历，为他后来的诗歌创作奠定了坚实基础。",
+     "source": "史实溯源 · 任武功主簿\n姚合在武功的任职经历对其诗歌创作有重要影响。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "下一幕，我们将看到姚合在武功主簿任上的具体生活和创作。",
+     "source": "史实溯源 · 任武功主簿\n姚合任武功主簿，期间创作大量田园诗。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 初仕 武功主簿，诗名初起",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "元和十一年，姚合在长安考中进士，终于步入仕途。",
+     "source": "史实溯源 · 进士及第\n元和十一年（816年），姚合进士及第。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_816_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 816,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "几年后，姚合被任命为武功县主簿，官职虽小，却让他有了亲近田园的机会。",
+     "source": "史实溯源 · 任武功主簿\n姚合任武功县主簿，期间创作大量田园诗。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "在武功，姚合写下了许多清新自然的田园诗，渐渐形成了自己的风格，人称“武功体”。",
+     "shot": "shots/tang05/c2u03.jpg",
+     "source": "史实溯源 · 任武功主簿\n姚合在武功主簿任上形成“武功体”诗风。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "他的诗名逐渐传开，与另一位苦吟诗人贾岛齐名，世称“姚贾”。",
+     "source": "史实溯源 · 任武功主簿\n姚合与贾岛并称“姚贾”，在晚唐诗坛有重要影响。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "姚合在武功的田园诗，多写县衙闲居、山水风物，语言平淡却意味深长。",
+     "source": "史实溯源 · 任武功主簿\n姚合武功体诗多写闲居生活与自然景色，风格平淡自然。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "这些诗作让他在士人中声名鹊起，不少后学模仿他的诗风。",
+     "shot": "shots/tang05/c2u06.jpg",
+     "source": "史实溯源 · 任武功主簿\n姚合武功体诗风在当时及后世都有一定影响。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "主簿任上，姚合还常与友人唱和，其中就有张籍、白居易等诗坛名家。",
+     "source": "史实溯源 · 任武功主簿\n姚合与张籍、白居易等有诗歌唱和。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "武功主簿的经历，成为姚合诗歌创作的重要转折，奠定了他“吏隐诗人”的底色。",
+     "source": "史实溯源 · 任武功主簿\n姚合在武功主簿任上形成吏隐心态，影响其诗歌创作。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "后来姚合离开武功，但“武功体”的名声已经传遍诗坛。",
+     "shot": "shots/tang05/c2u09.jpg",
+     "source": "史实溯源 · 任武功主簿\n姚合离开武功后，武功体诗名更盛。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "可以说，武功主簿的岁月虽短，却成就了姚合在文学史上的独特地位。",
+     "source": "史实溯源 · 任武功主簿\n姚合任武功主簿期间的诗作奠定其文学史地位。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 仕途 御史台与州郡历练",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "宝历二年，姚合被任命为监察御史，分司东都洛阳。这是他首次担任中央监察职务。",
+     "source": "史实溯源 · 任监察御史分司东都\n宝历二年，姚合任监察御史分司东都洛阳。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_826_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 826,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史分司东都\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"河南\",\n\"x_coord\": 112.3826,\n\"y_coord\": 34.6653\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "大和二年，姚合回到长安，升任殿中侍御史，并兼任右巡使，负责纠察百官。",
+     "shot": "shots/tang05/c3u02.jpg",
+     "source": "史实溯源 · 任殿中侍御史、右巡使\n大和二年，姚合在长安任殿中侍御史，并兼任右巡使。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_828_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 828,\n\"c_office_id\": null\n},\n\"officeLabel\": \"殿中侍御史、右巡使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "大和七年，姚合出任金州刺史。金州地处汉阴，他勤政爱民，留下良好政绩。",
+     "source": "史实溯源 · 任金州刺史\n大和七年，姚合出任金州刺史，有治绩。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_833_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 833,\n\"c_office_id\": null\n},\n\"officeLabel\": \"金州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"金州\",\n\"x_coord\": 109.0293,\n\"y_coord\": 32.6849\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "大和八年，姚合转任杭州刺史。他兴修水利，造福一方，政绩颇为显著。",
+     "source": "湖州\n杭州\n餘杭\n史实溯源 · 任杭州刺史\n大和八年，姚合转任杭州刺史，在任期间兴修水利，政绩颇著。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_834_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 834,\n\"c_office_id\": null\n},\n\"officeLabel\": \"杭州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1686,\n\"y_coord\": 30.2941\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "大和九年，姚合改任余杭刺史。余杭与杭州相邻，他继续施展治理才能。",
+     "shot": "shots/tang05/c3u05.jpg",
+     "source": "史实溯源 · 任余杭刺史\n大和九年，姚合改任余杭刺史。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_835_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 835,\n\"c_office_id\": null\n},\n\"officeLabel\": \"余杭刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"餘杭\",\n\"x_coord\": 119.9406,\n\"y_coord\": 30.2718\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "从监察御史到地方刺史，姚合在御史台和州郡之间历练，积累了丰富的行政经验。",
+     "source": "史实溯源 · 任监察御史分司东都\n姚合历任监察御史、殿中侍御史、金州刺史、杭州刺史、余杭刺史等职。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_826_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 826,\n\"c_office_id\": null\n},\n\"officeLabel\": \"监察御史分司东都\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"河南\",\n\"x_coord\": 112.3826,\n\"y_coord\": 34.6653\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "在地方任职期间，姚合与白居易、张籍等诗人交往密切，诗歌创作也进入新阶段。",
+     "source": "湖州\n杭州\n餘杭\n史实溯源 · 任杭州刺史\n姚合与白居易、张籍等有诗歌唱和。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_834_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 834,\n\"c_office_id\": null\n},\n\"officeLabel\": \"杭州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1686,\n\"y_coord\": 30.2941\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "姚合的政绩得到朝廷认可，为他日后入朝担任谏议大夫等要职奠定了基础。",
+     "shot": "shots/tang05/c3u08.jpg",
+     "source": "史实溯源 · 任金州刺史\n姚合在地方政绩卓著，后入朝任谏议大夫。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_833_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 833,\n\"c_office_id\": null\n},\n\"officeLabel\": \"金州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"金州\",\n\"x_coord\": 109.0293,\n\"y_coord\": 32.6849\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "在御史台任上，姚合秉公执法，不畏权贵，展现了监察官员的风骨。",
+     "source": "史实溯源 · 任殿中侍御史、右巡使\n姚合任殿中侍御史、右巡使，负责纠察百官。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_828_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 828,\n\"c_office_id\": null\n},\n\"officeLabel\": \"殿中侍御史、右巡使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "从金州到杭州，姚合每到一地都注重民生，兴利除弊，赢得百姓爱戴。",
+     "source": "湖州\n杭州\n餘杭\n史实溯源 · 任金州刺史\n姚合在金州、杭州等地均有治绩。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_833_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -9\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 833,\n\"c_office_id\": null\n},\n\"officeLabel\": \"金州刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -9,\n\"c_name_chn\": \"金州\",\n\"x_coord\": 109.0293,\n\"y_coord\": 32.6849\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 转折 谏官与观察使",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "开成元年，姚合从地方调回长安，担任谏议大夫。这个职位负责向皇帝进谏，他敢于直言吗？",
+     "shot": "shots/tang05/c4u01.jpg",
+     "source": "史实溯源 · 任谏议大夫\n开成元年（836），姚合入朝任谏议大夫。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_836_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 836,\n\"c_office_id\": null\n},\n\"officeLabel\": \"谏议大夫\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "谏议大夫虽为清要之职，但姚合在朝中并未久留。三年后，他再次外放，出任陕州刺史。",
+     "source": "史实溯源 · 任陕州刺史、观察使\n开成四年（839），姚合出任陕州刺史，兼陕虢观察使。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_839_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 839,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陕州刺史、观察使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"陝州\",\n\"x_coord\": 111.3627,\n\"y_coord\": 34.6561\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "陕州地处交通要道，政务繁重。姚合兼任观察使，管辖数州，权力不小，但责任也大。",
+     "source": "史实溯源 · 任陕州刺史、观察使\n姚合任陕州刺史兼陕虢观察使，负责监察州县。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_839_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 839,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陕州刺史、观察使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"陝州\",\n\"x_coord\": 111.3627,\n\"y_coord\": 34.6561\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "从谏官到地方大员，姚合的仕途起伏不定。他早年任武功主簿时，可曾想过会主政一方？",
+     "shot": "shots/tang05/c4u04.jpg",
+     "source": "史实溯源 · 任武功主簿\n姚合早年任武功主簿，后官至刺史、观察使。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "在陕州任上，姚合依然保持吏隐心态，政务之余吟诗不辍。他的诗名早已传遍天下。",
+     "source": "史实溯源 · 任陕州刺史、观察使\n姚合在陕州任上继续创作诗歌，诗名显著。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_839_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 839,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陕州刺史、观察使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"陝州\",\n\"x_coord\": 111.3627,\n\"y_coord\": 34.6561\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "姚合与贾岛齐名，世称“姚贾”。此时贾岛已去世，但姚合的诗风仍影响后进。",
+     "source": "史实溯源 · 任谏议大夫\n姚合与贾岛并称“姚贾”，贾岛卒于会昌三年（843）。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_836_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 836,\n\"c_office_id\": null\n},\n\"officeLabel\": \"谏议大夫\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "李频是姚合的女婿，也是他的诗学传人。姚合在陕州时，李频是否曾来探望？",
+     "shot": "shots/tang05/c4u07.jpg",
+     "source": "史实溯源 · 任陕州刺史、观察使\n李频为姚合女婿，曾从姚合学诗。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_839_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 839,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陕州刺史、观察使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"陝州\",\n\"x_coord\": 111.3627,\n\"y_coord\": 34.6561\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "白居易与姚合交好，两人常有诗作往来。姚合任陕州刺史时，白居易在洛阳，相距不远。",
+     "source": "史实溯源 · 任陕州刺史、观察使\n白居易与姚合有诗交，白居易晚年居洛阳。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_839_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 839,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陕州刺史、观察使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"陝州\",\n\"x_coord\": 111.3627,\n\"y_coord\": 34.6561\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "姚合在陕州的政绩如何？史书未详载，但他能兼任观察使，说明朝廷对他的信任。",
+     "source": "史实溯源 · 任陕州刺史、观察使\n姚合任陕州刺史兼观察使，表明朝廷重用。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_839_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 839,\n\"c_office_id\": null\n},\n\"officeLabel\": \"陕州刺史、观察使\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"陝州\",\n\"x_coord\": 111.3627,\n\"y_coord\": 34.6561\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "从谏议大夫到陕州观察使，姚合的仕途在起伏中前行。下一幕，他将迎来最后的升迁。",
+     "source": "史实溯源 · 任谏议大夫\n姚合历任谏议大夫、陕州刺史、观察使，后入为秘书监。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_836_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 836,\n\"c_office_id\": null\n},\n\"officeLabel\": \"谏议大夫\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年 秘书监荣衔与谢世",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "会昌四年，姚合被任命为秘书省少监，回到了长安。这个职位虽然品级不算最高，但掌管国家图书典籍，清贵而闲雅。",
+     "source": "史实溯源 · 任秘书省少监\n会昌四年，姚合任秘书省少监。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_844_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 844,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省少监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "秘书省少监是姚合晚年仕途的重要一站。他在这里整理典籍，与文人唱和，诗名更盛。",
+     "source": "史实溯源 · 任秘书省少监\n姚合在秘书省与贾岛、张籍等诗人交往密切。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_844_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 844,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省少监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "两年后，会昌六年，姚合升任秘书监，成为秘书省的最高长官。这是他一生仕途的顶峰。",
+     "shot": "shots/tang05/c5u03.jpg",
+     "source": "史实溯源 · 任秘书监、去世\n会昌六年，姚合升任秘书监。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_846_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 846,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "秘书监虽为清要之职，但姚合年事已高，身体渐衰。同年，他在长安任上去世，终年六十六岁。",
+     "source": "史实溯源 · 任秘书监、去世\n姚合卒于秘书监任上，享年六十六岁。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_846_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 846,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "姚合去世后，诗坛震动。他的诗风影响深远，尤其是与贾岛并称“姚贾”，成为晚唐苦吟诗派的代表。",
+     "source": "史实溯源 · 任秘书监、去世\n姚合与贾岛齐名，世称“姚贾”。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_846_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 846,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "回顾姚合一生，从湖州出生到长安谢世，他历经宦海浮沉，却始终保持着吏隐的心态，以诗名传世。",
+     "shot": "shots/tang05/c5u06.jpg",
+     "source": "史实溯源 · 任秘书监、去世\n姚合一生仕途起伏，最终在长安去世。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_846_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 846,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "他的诗歌，尤其是“武功体”，在宋代以后备受推崇，甚至影响了江湖诗派。",
+     "source": "史实溯源 · 任武功主簿\n姚合的“武功体”对后世诗歌有深远影响。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_819_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 819,\n\"c_office_id\": null\n},\n\"officeLabel\": \"武功主簿\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"武功\",\n\"x_coord\": 108.2001,\n\"y_coord\": 34.2603\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "姚合的交游广泛，与白居易、李德裕等名臣都有往来。他的诗名和政绩，使他成为唐代文人官僚的典型。",
+     "source": "史实溯源 · 任秘书监、去世\n姚合与白居易、李德裕等有交往。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_846_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 846,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "从秘书少监到秘书监，姚合在生命的最后阶段达到了仕途的顶点。他的去世，标志着一个时代的结束。",
+     "shot": "shots/tang05/c5u09.jpg",
+     "source": "史实溯源 · 任秘书省少监\n姚合晚年任秘书省少监、秘书监，卒于任上。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_844_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 844,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书省少监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "同学们，姚合的一生，是吏隐诗人的一生。他既在仕途上有所作为，又在诗歌中寻求心灵的宁静。",
+     "source": "史实溯源 · 任秘书监、去世\n姚合以吏隐诗人著称，仕途与诗名并重。\nCBDB、旧唐书、全唐诗 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · CBDB、旧唐书、全唐诗\nDEMO evt_846_11\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -112\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_addr_id\": -10\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -112,\n\"c_personid\": -1,\n\"c_firstyear\": 846,\n\"c_office_id\": null\n},\n\"officeLabel\": \"秘书监\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -10,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n姚合：吏隐诗人的仕途与诗名\n给高中生讲 10 分钟姚合\n00:00　第一幕：名门之后，苦读求仕\n01:36　第二幕：武功主簿，诗名初起\n03:25　第三幕：御史台与州郡历练\n05:23　第四幕：谏官与观察使\n07:34　第五幕：秘书监荣衔与谢世\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94160）；CBDB 中有多个同名人物，本课采用任官/交游记录较多的一位；候选：姚合(id=94160)、姚合(id=539528)；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\nCBDB、旧唐书、全唐诗 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "姚合为什么被称为“武功体”？",
+  "姚合和贾岛的诗风有什么异同？",
+  "姚合在杭州刺史任上有何政绩？",
+  "姚合与李德裕的关系如何？"
+ ],
+ "header": "姚合：吏隐诗人的仕途与诗名 781 — 846",
+ "answers": {
+  "H4-tang05-01": {
+   "question": "姚合出身名门，这种家世对他早年读书和立志科举有何影响？",
+   "shown": "AI 助教\n返回讲稿\n姚合出身名门，这种家世对他早年读书和立志科举有何影响？\n唐代诗人，宰相姚崇曾侄孙。元和十一年进士，历任武功主簿、监察御史、金州、杭州刺史、秘书监等职。诗风清峭，与贾岛并称“姚贾”，为晚唐苦吟诗派代表。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n姚合\n781 — 846\n字姚合(id=94160)、姚合(id=539528) · 湖州人 · 诗人、官员\n唐代诗人，宰相姚崇曾侄孙。元和十一年进士，历任武功主簿、监察御史、金州、杭州刺史、秘书监等职。诗风清峭，与贾岛并称“姚贾”，为晚唐苦吟诗派代表。"
+  },
+  "H4-tang05-02": {
+   "question": "他担任武功县主簿期间，是如何把‘田园诗’写成‘武功体’的？",
+   "shown": "AI 助教\n返回讲稿\n他担任武功县主簿期间，是如何把‘田园诗’写成‘武功体’的？\n姚合任武功主簿时，创作了大量描写县衙生活、田园风光的诗歌，风格清峭平淡，被后人称为“武功体”。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n819 年\n任武功主簿\n819 年 · 武功\n陕西武功　｜　武功主簿\n姚合任武功县主簿，期间创作大量田园诗，形成“武功体”。"
+  },
+  "H4-tang05-03": {
+   "question": "为什么后世会把姚合和贾岛并称为‘姚贾’？这种评价标准的依据是什么？",
+   "shown": "AI 助教\n返回讲稿\n为什么后世会把姚合和贾岛并称为‘姚贾’？这种评价标准的依据是什么？\n两人并称“姚贾”，都擅长五律，风格清奇僻苦，但姚合诗较贾岛平易，多写日常琐事，贾岛更重推敲苦吟。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n816 年\n进士及第\n816 年 · 长安\n陕西西安　｜　进士\n元和十一年，姚合考中进士，步入仕途。\n828 任殿中侍御史、右巡使\n836 任谏议大夫\n844 任秘书省少监\n846 任秘书监、去世"
+  },
+  "H4-tang05-04": {
+   "question": "姚合从谏议大夫外放陕州，他的官途经历经历了怎样的起伏？",
+   "shown": "AI 助教\n返回讲稿\n姚合从谏议大夫外放陕州，他的官途经历经历了怎样的起伏？\n唐代诗人，宰相姚崇曾侄孙。元和十一年进士，历任武功主簿、监察御史、金州、杭州刺史、秘书监等职。诗风清峭，与贾岛并称“姚贾”，为晚唐苦吟诗派代表。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n姚合\n781 — 846\n字姚合(id=94160)、姚合(id=539528) · 湖州人 · 诗人、官员\n唐代诗人，宰相姚崇曾侄孙。元和十一年进士，历任武功主簿、监察御史、金州、杭州刺史、秘书监等职。诗风清峭，与贾岛并称“姚贾”，为晚唐苦吟诗派代表。"
+  },
+  "H4-tang05-05": {
+   "question": "他当御史时，是如何做到‘不畏权贵、公正执法’的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n姚合\n781 — 846\n字姚合(id=94160)、姚合(id=539528) · 湖州人 · 诗人、官员\n唐代诗人，宰相姚崇曾侄孙。元和十一年进士，历任武功主簿、监察御史、金州、杭州刺史、秘书监等职。诗风清峭，与贾岛并称“姚贾”，为晚唐苦吟诗派代表。"
+  },
+  "H4-tang05-06": {
+   "question": "担任陕州观察使时，他又是如何在政务之余继续吟诗的？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n姚合\n781 — 846\n字姚合(id=94160)、姚合(id=539528) · 湖州人 · 诗人、官员\n唐代诗人，宰相姚崇曾侄孙。元和十一年进士，历任武功主簿、监察御史、金州、杭州刺史、秘书监等职。诗风清峭，与贾岛并称“姚贾”，为晚唐苦吟诗派代表。"
+  },
+  "H4-tang05-07": {
+   "question": "他的晚年职位‘秘书省少监’具体负责什么，为什么说它清贵而闲雅？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n姚合\n781 — 846\n字姚合(id=94160)、姚合(id=539528) · 湖州人 · 诗人、官员\n唐代诗人，宰相姚崇曾侄孙。元和十一年进士，历任武功主簿、监察御史、金州、杭州刺史、秘书监等职。诗风清峭，与贾岛并称“姚贾”，为晚唐苦吟诗派代表。"
+  },
+  "H4-tang05-08": {
+   "question": "姚合的一生中，哪一段经历对他的诗歌影响最大，且原因是什么？",
+   "shown": "AI 助教\n返回讲稿\n姚合的一生中，哪一段经历对他的诗歌影响最大，且原因是什么？\n唐代诗人，宰相姚崇曾侄孙。元和十一年进士，历任武功主簿、监察御史、金州、杭州刺史、秘书监等职。诗风清峭，与贾岛并称“姚贾”，为晚唐苦吟诗派代表。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n姚合\n781 — 846\n字姚合(id=94160)、姚合(id=539528) · 湖州人 · 诗人、官员\n唐代诗人，宰相姚崇曾侄孙。元和十一年进士，历任武功主簿、监察御史、金州、杭州刺史、秘书监等职。诗风清峭，与贾岛并称“姚贾”，为晚唐苦吟诗派代表。"
+  },
+  "H4-tang05-09": {
+   "question": "他的‘吏隐’思想具体是如何在诗中体现的，除了写闲适生活，是否还有潜在的政治隐喻或人生困境的反思？",
+   "shown": "AI 助教\n返回讲稿\n他的‘吏隐’思想具体是如何在诗中体现的，除了写闲适生活，是否还有潜在的政治隐喻或人生困境的反思？\n姚合与李德裕有诗歌唱和，政治立场接近李党，但并未深陷党争。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n839 年\n任陕州刺史、观察使\n839 年 · 陝州\n河南三门峡　｜　陕州刺史、观察使\n开成四年，姚合出任陕州刺史，兼陕虢观察使。"
+  },
+  "H4-tang05-10": {
+   "question": "姚合去世后，他的诗风在宋代是如何被重新评价和接收的，为什么会影响到江湖诗派？",
+   "shown": "AI 助教\n返回讲稿\n姚合去世后，他的诗风在宋代是如何被重新评价和接收的，为什么会影响到江湖诗派？\n姚合任武功主簿时，创作了大量描写县衙生活、田园风光的诗歌，风格清峭平淡，被后人称为“武功体”。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n819 年\n任武功主簿\n819 年 · 武功\n陕西武功　｜　武功主簿\n姚合任武功县主簿，期间创作大量田园诗，形成“武功体”。"
+  },
+  "H4-tang05-11": {
+   "question": "在那个时代，作为一个出身名门但并非显贵的官员，姚合是如何在政治斗争中生存和前行的，他的一生是否反映了唐代官僚阶层的某种普遍困境？",
+   "shown": "AI 助教\n返回讲稿\n在那个时代，作为一个出身名门但并非显贵的官员，姚合是如何在政治斗争中生存和前行的，他的一生是否反映了唐代官僚阶层的某种普遍困境？\n姚合与李德裕有诗歌唱和，政治立场接近李党，但并未深陷党争。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n839 年\n任陕州刺史、观察使\n839 年 · 陝州\n河南三门峡　｜　陕州刺史、观察使\n开成四年，姚合出任陕州刺史，兼陕虢观察使。"
+  },
+  "H4-tang05-12": {
+   "question": "刘彻（汉武帝）一生中最大的政治成就是什么，以及他是如何推行独尊儒术的？",
+   "shown": "AI 助教\n返回讲稿\n刘彻（汉武帝）一生中最大的政治成就是什么，以及他是如何推行独尊儒术的？\n姚合与李德裕有诗歌唱和，政治立场接近李党，但并未深陷党争。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n839 年\n任陕州刺史、观察使\n839 年 · 陝州\n河南三门峡　｜　陕州刺史、观察使\n开成四年，姚合出任陕州刺史，兼陕虢观察使。"
+  },
+  "H4-tang05-13": {
+   "question": "明朝永乐大典的编撰过程和意义是什么，体现了当时的什么文化水平？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n姚合\n781 — 846\n字姚合(id=94160)、姚合(id=539528) · 湖州人 · 诗人、官员\n唐代诗人，宰相姚崇曾侄孙。元和十一年进士，历任武功主簿、监察御史、金州、杭州刺史、秘书监等职。诗风清峭，与贾岛并称“姚贾”，为晚唐苦吟诗派代表。"
+  },
+  "H4-tang05-14": {
+   "question": "姚合为什么被称为“武功体”？",
+   "shown": "AI 助教\n返回讲稿\n姚合任武功主簿时，创作了大量描写县衙生活、田园风光的诗歌，风格清峭平淡，被后人称为“武功体”。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n姚合为什么被称为“武功体”？\n819 年\n任武功主簿\n819 年 · 武功\n陕西武功　｜　武功主簿\n姚合任武功县主簿，期间创作大量田园诗，形成“武功体”。"
+  },
+  "H4-tang05-15": {
+   "question": "姚合和贾岛的诗风有什么异同？",
+   "shown": "AI 助教\n返回讲稿\n姚合和贾岛的诗风有什么异同？\n姚合任武功主簿时，创作了大量描写县衙生活、田园风光的诗歌，风格清峭平淡，被后人称为“武功体”。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n819 年\n任武功主簿\n819 年 · 武功\n陕西武功　｜　武功主簿\n姚合任武功县主簿，期间创作大量田园诗，形成“武功体”。"
+  },
+  "H4-tang05-16": {
+   "question": "姚合在杭州刺史任上有何政绩？",
+   "shown": "AI 助教\n返回讲稿\n姚合在杭州刺史任上有何政绩？\n姚合在杭州刺史任上兴修水利，发展农业，减轻赋税，受到百姓爱戴。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n834 年\n任杭州刺史\n834 年 · 杭州\n浙江杭州　｜　杭州刺史\n大和八年，姚合转任杭州刺史，在任期间兴修水利，政绩颇著。"
+  },
+  "H4-tang05-17": {
+   "question": "姚合与李德裕的关系如何？",
+   "shown": "AI 助教\n返回讲稿\n姚合与李德裕的关系如何？\n姚合与李德裕有诗歌唱和，政治立场接近李党，但并未深陷党争。\n课堂提问 · 离线模拟\n姚合为什么被称为“武功体”？姚合和贾岛的诗风有什么异同？姚合在杭州刺史任上有何政绩？姚合与李德裕的关系如何？\n839 年\n任陕州刺史、观察使\n839 年 · 陝州\n河南三门峡　｜　陕州刺史、观察使\n开成四年，姚合出任陕州刺史，兼陕虢观察使。"
+  }
+ }
+}

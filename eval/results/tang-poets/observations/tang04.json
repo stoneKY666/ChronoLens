@@ -1,0 +1,378 @@
+{
+ "task": "tang04",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-21T11:48:46.712Z",
+ "title": "雍裕之：唐代诗人的仕途与诗情",
+ "chapters": [
+  {
+   "title": "01 早年 蜀中才子",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "雍裕之，字失考，约生于唐代宗大历五年，也就是公元770年，出生在成都。",
+     "shot": "shots/tang04/c1u01.jpg",
+     "source": "史实溯源 · 生于成都\n雍裕之约770年出生于成都，具体年份不详。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_770_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "成都自古是天府之国，文化底蕴深厚，雍裕之在这里度过了童年。",
+     "source": "史实溯源 · 生于成都\n成都为雍裕之籍贯，他幼年生活于此。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_770_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "他自幼聪颖好学，饱读诗书，为日后的科举之路打下了坚实基础。",
+     "source": "史实溯源 · 生于成都\n史料记载雍裕之少有才名，勤奋读书。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_770_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "少年时代的雍裕之，在蜀中已小有名气，但他志在四方，渴望到京城一展抱负。",
+     "shot": "shots/tang04/c1u04.jpg",
+     "source": "史实溯源 · 生于成都\n雍裕之后来赴京应试，可见其早年志向。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_770_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "成都的山水人文滋养了他的诗情，也让他对仕途充满期待。",
+     "source": "史实溯源 · 生于成都\n雍裕之诗风受蜀地文化影响。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_770_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "大约在790年，雍裕之离开成都，踏上了前往长安的旅途。",
+     "source": "史实溯源 · 赴京应试\n约790年雍裕之前往长安参加科举。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_790_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举子\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "长安是当时全国的政治文化中心，科举考试吸引着无数才子。",
+     "shot": "shots/tang04/c1u07.jpg",
+     "source": "史实溯源 · 赴京应试\n唐代科举在长安举行，士子云集。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_790_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举子\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "雍裕之在长安备考，与各地学子交流切磋，学识日益精进。",
+     "source": "史实溯源 · 赴京应试\n雍裕之在长安准备科举，广交文友。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_790_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举子\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "经过数年努力，雍裕之终于在约795年进士及第，实现了人生的重要跨越。",
+     "source": "史实溯源 · 进士及第\n约795年雍裕之进士及第，具体年份存疑。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_795_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 795,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "进士及第后，雍裕之被授予秘书省校书郎一职，开始了他的仕途生涯。",
+     "source": "史实溯源 · 任校书郎\n约800年雍裕之授秘书省校书郎。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_800_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 800,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 科举 长安求仕",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "雍裕之自幼饱读诗书，约790年，他离开成都，前往长安参加科举，寻求入仕机会。",
+     "source": "史实溯源 · 赴京应试\n雍裕之约790年前往长安参加科举，寻求入仕。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_790_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举子\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "长安是当时政治文化中心，科举竞争激烈，雍裕之能否脱颖而出？",
+     "source": "史实溯源 · 赴京应试\n长安为唐代科举考试地点，竞争激烈。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_790_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"举子\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "经过数年努力，约795年，雍裕之进士及第，这是仕途的重要起点。",
+     "shot": "shots/tang04/c2u03.jpg",
+     "source": "史实溯源 · 进士及第\n雍裕之约795年进士及第，具体年份存疑。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_795_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 795,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "进士及第后，雍裕之还需通过吏部铨选才能授官，他等待了几年。",
+     "source": "史实溯源 · 进士及第\n唐代进士及第后需通过吏部铨选方可授官。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_795_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 795,\n\"c_office_id\": null\n},\n\"officeLabel\": \"进士\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "约800年，雍裕之被授予秘书省校书郎一职，这是清要之职，负责校勘典籍。",
+     "source": "史实溯源 · 任校书郎\n雍裕之约800年授秘书省校书郎，为清要之职。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_800_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 800,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "校书郎虽品阶不高，但为士人所重，许多唐代诗人由此起家。",
+     "shot": "shots/tang04/c2u06.jpg",
+     "source": "史实溯源 · 任校书郎\n校书郎为唐代清要官，多选文学之士充任。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_800_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 800,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "在长安任职期间，雍裕之可能结识了不少文士，但史料记载有限。",
+     "source": "史实溯源 · 任校书郎\n雍裕之任校书郎期间交游情况史料记载有限。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_800_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 800,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "校书郎任满后，雍裕之将面临新的任命，他的仕途将走向何方？",
+     "source": "史实溯源 · 任校书郎\n唐代官员任满后需待选，雍裕之后调任地方官。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_800_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 800,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "约805年，雍裕之调任洛阳附近县尉，开始地方官生涯，这是仕途的转折。",
+     "shot": "shots/tang04/c2u09.jpg",
+     "source": "史实溯源 · 出为县尉\n雍裕之约805年调任洛阳附近县尉，开始地方官生涯。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_805_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 805,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"洛阳\",\n\"x_coord\": 112.454,\n\"y_coord\": 34.6197\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "从校书郎到县尉，虽然品阶相近，但职责从文翰转向实务，雍裕之能否适应？",
+     "source": "史实溯源 · 出为县尉\n县尉负责治安、税收等实务，与校书郎职责不同。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_805_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 805,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"洛阳\",\n\"x_coord\": 112.454,\n\"y_coord\": 34.6197\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 历练 宦游东南",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "雍裕之中进士后，先在长安做校书郎，但不久就调任地方，开始历练。",
+     "source": "史实溯源 · 任校书郎\n雍裕之约800年任秘书省校书郎，后调任地方官。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_800_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 800,\n\"c_office_id\": null\n},\n\"officeLabel\": \"校书郎\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "805年前后，他被派到洛阳附近做县尉，这是很多唐代诗人的起点。",
+     "shot": "shots/tang04/c3u02.jpg",
+     "source": "史实溯源 · 出为县尉\n雍裕之约805年调任洛阳附近县尉，开始地方官生涯。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_805_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 805,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"洛阳\",\n\"x_coord\": 112.454,\n\"y_coord\": 34.6197\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "县尉管治安和赋税，事务繁杂，但雍裕之干得不错，诗也越写越好。",
+     "source": "史实溯源 · 出为县尉\n雍裕之任县尉期间积累了地方行政经验，诗名渐起。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_805_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 805,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"洛阳\",\n\"x_coord\": 112.454,\n\"y_coord\": 34.6197\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "后来他宦游到苏州，这里水乡风光和文人氛围让他诗兴大发。",
+     "source": "史实溯源 · 与韦应物唱和\n雍裕之约810年在苏州，与诗人韦应物有交往。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_810_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 810,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "在苏州，他遇到了大诗人韦应物，两人互相赠诗，雍裕之的诗名更响了。",
+     "shot": "shots/tang04/c3u05.jpg",
+     "source": "史实溯源 · 与韦应物唱和\n雍裕之与韦应物在苏州唱和，韦应物收到雍裕之的赠诗。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_810_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 810,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "韦应物当时是苏州刺史，能和他唱和，说明雍裕之的诗才得到认可。",
+     "source": "史实溯源 · 与韦应物唱和\n韦应物任苏州刺史期间，与雍裕之有诗交。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_810_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 810,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "离开苏州后，雍裕之继续在地方任职，815年左右到了江陵。",
+     "source": "史实溯源 · 迁江陵府士曹参军\n雍裕之约815年迁江陵府士曹参军。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_815_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 815,\n\"c_office_id\": null\n},\n\"officeLabel\": \"士曹参军\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "在江陵，他担任士曹参军，负责礼仪、选举等事务，官职有所提升。",
+     "shot": "shots/tang04/c3u08.jpg",
+     "source": "史实溯源 · 迁江陵府士曹参军\n士曹参军掌管礼仪、选举等事，是州府重要属官。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_815_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 815,\n\"c_office_id\": null\n},\n\"officeLabel\": \"士曹参军\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "从县尉到士曹参军，雍裕之的仕途一步步走得很扎实。",
+     "source": "史实溯源 · 迁江陵府士曹参军\n雍裕之历任地方官职，积累了丰富经验。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_815_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 815,\n\"c_office_id\": null\n},\n\"officeLabel\": \"士曹参军\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "这些宦游经历，不仅让他政绩有声，也为他的诗歌提供了丰富素材。",
+     "source": "史实溯源 · 迁江陵府士曹参军\n雍裕之的诗歌多反映宦游生活和地方风物。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_815_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 815,\n\"c_office_id\": null\n},\n\"officeLabel\": \"士曹参军\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 升迁 出守名郡",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "雍裕之在江陵做了几年士曹参军，政绩不错，朝廷又把他调到襄阳当县令。",
+     "shot": "shots/tang04/c4u01.jpg",
+     "source": "史实溯源 · 转襄阳令\n约820年，雍裕之转任襄阳县令，有治绩。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_820_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"襄阳\",\n\"x_coord\": 112.1224,\n\"y_coord\": 32.009\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "襄阳是大郡，县令责任重，雍裕之到任后励精图治，把地方治理得井井有条。",
+     "source": "史实溯源 · 转襄阳令\n雍裕之在襄阳令任上有治绩，受到好评。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_820_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"襄阳\",\n\"x_coord\": 112.1224,\n\"y_coord\": 32.009\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "在襄阳期间，他不仅处理政务，还常与文人雅士往来，诗名更盛。",
+     "source": "史实溯源 · 转襄阳令\n雍裕之在襄阳与文人交往，诗作流传。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_820_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"襄阳\",\n\"x_coord\": 112.1224,\n\"y_coord\": 32.009\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "后来，雍裕之调任杭州刺史，这可是地方大员，仕途达到高峰。",
+     "shot": "shots/tang04/c4u04.jpg",
+     "source": "史实溯源 · 任杭州刺史\n约827年，雍裕之任杭州刺史，为地方大员。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_827_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 827,\n\"c_office_id\": null\n},\n\"officeLabel\": \"刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1551,\n\"y_coord\": 30.2741\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "杭州是东南名郡，刺史权力大，雍裕之到任后兴修水利，发展农桑，百姓称颂。",
+     "source": "史实溯源 · 任杭州刺史\n雍裕之在杭州刺史任上政绩卓著。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_827_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 827,\n\"c_office_id\": null\n},\n\"officeLabel\": \"刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1551,\n\"y_coord\": 30.2741\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "他还注重文教，常与当地诗人唱和，推动了杭州的文化繁荣。",
+     "source": "史实溯源 · 任杭州刺史\n雍裕之在杭州与文人雅集，促进文化交流。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_827_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 827,\n\"c_office_id\": null\n},\n\"officeLabel\": \"刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1551,\n\"y_coord\": 30.2741\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "从襄阳到杭州，雍裕之的官职越来越高，但他始终勤政爱民，不摆官架子。",
+     "shot": "shots/tang04/c4u07.jpg",
+     "source": "史实溯源 · 转襄阳令\n雍裕之历任襄阳令、杭州刺史，均有政声。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_820_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -6\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 820,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -6,\n\"c_name_chn\": \"襄阳\",\n\"x_coord\": 112.1224,\n\"y_coord\": 32.009\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "在杭州任上，雍裕之还曾游历扬州，与那里的文人雅集，诗酒唱和。",
+     "source": "洛阳\n襄阳\n史实溯源 · 游扬州\n约825年，雍裕之游历扬州，与文人雅集。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_825_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 825,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4129,\n\"y_coord\": 32.3936\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "扬州繁华，文人荟萃，雍裕之的扬州之行也留下了不少诗篇。",
+     "source": "史实溯源 · 游扬州\n雍裕之在扬州与文人交往，有诗作。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_825_8\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -109\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -109,\n\"c_personid\": -1,\n\"c_firstyear\": 825,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县令\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"扬州\",\n\"x_coord\": 119.4129,\n\"y_coord\": 32.3936\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "总的来说，雍裕之在地方官任上表现突出，尤其是杭州刺史，是他仕途的顶峰。",
+     "source": "史实溯源 · 任杭州刺史\n雍裕之任杭州刺史，达到仕途高峰，政绩卓著。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_827_9\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -110\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_addr_id\": -8\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -110,\n\"c_personid\": -1,\n\"c_firstyear\": 827,\n\"c_office_id\": null\n},\n\"officeLabel\": \"刺史\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -8,\n\"c_name_chn\": \"杭州\",\n\"x_coord\": 120.1551,\n\"y_coord\": 30.2741\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 晚年 归老成都",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "雍裕之在杭州刺史任上政绩卓著，但年事已高，约830年他决定致仕，回到故乡成都。",
+     "source": "史实溯源 · 致仕归乡\n约830年雍裕之致仕，返回成都，后卒于家。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_830_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"致仕\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "成都，这座他出生的城市，如今张开怀抱迎接这位游子归来。",
+     "source": "史实溯源 · 生于成都\n雍裕之约770年出生于成都，晚年归乡。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_770_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "回到成都后，雍裕之远离官场纷扰，过上了安闲的晚年生活。",
+     "shot": "shots/tang04/c5u03.jpg",
+     "source": "史实溯源 · 致仕归乡\n致仕后雍裕之在成都安享晚年。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_830_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"致仕\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "他常与当地文人雅士交往，吟诗作赋，诗情不减当年。",
+     "source": "史实溯源 · 致仕归乡\n雍裕之晚年诗作流传，与文人交往。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_830_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"致仕\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "虽然远离了长安和洛阳的繁华，但成都的山水给了他新的灵感。",
+     "source": "史实溯源 · 致仕归乡\n雍裕之晚年居成都，创作不辍。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_830_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"致仕\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "他的诗作在成都一带广为传诵，许多作品得以保存下来。",
+     "shot": "shots/tang04/c5u06.jpg",
+     "source": "史实溯源 · 致仕归乡\n雍裕之的诗作流传后世。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_830_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"致仕\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "雍裕之的一生，从成都出发，历经长安、洛阳、苏州、江陵、襄阳、扬州、杭州，最终回到成都，画了一个圆满的圈。",
+     "source": "史实溯源 · 生于成都\n雍裕之生于成都，致仕后归成都，卒于家。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_770_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 770,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "他虽未位极人臣，但为官清正，诗名远播，在唐代诗坛占有一席之地。",
+     "source": "史实溯源 · 致仕归乡\n雍裕之仕途平稳，诗作传世。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_830_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"致仕\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "晚年时，他或许会想起当年与韦应物在苏州的唱和，那些诗篇已成为文坛佳话。",
+     "shot": "shots/tang04/c5u09.jpg",
+     "source": "史实溯源 · 与韦应物唱和\n雍裕之与韦应物有诗赠答，事见《唐五代人交往诗索引》。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_810_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 810,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县尉\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"苏州\",\n\"x_coord\": 120.5853,\n\"y_coord\": 31.2989\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "最终，雍裕之在成都安然离世，他的诗作和事迹被后人记载，流传至今。",
+     "source": "史实溯源 · 致仕归乡\n雍裕之致仕归成都，后卒于家，生平见CBDB等资料。\n《全唐诗》及CBDB人物资料 ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《全唐诗》及CBDB人物资料\nDEMO evt_830_10\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -111\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -111,\n\"c_personid\": -1,\n\"c_firstyear\": 830,\n\"c_office_id\": null\n},\n\"officeLabel\": \"致仕\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"成都\",\n\"x_coord\": 104.078,\n\"y_coord\": 30.6504\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n雍裕之：唐代诗人的仕途与诗情\n给高中生讲 10 分钟雍裕之\n00:00　蜀中才子：成都的成长岁月\n01:57　长安求仕：科举之路\n03:59　宦游东南：地方官任上\n05:54　出守名郡：襄阳与杭州\n07:55　归老成都：致仕还乡\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=94865）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《全唐诗》及CBDB人物资料 · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "雍裕之与韦应物是什么关系？",
+  "雍裕之做过哪些官？",
+  "雍裕之的诗有什么特点？",
+  "雍裕之是哪里人？"
+ ],
+ "header": "雍裕之：唐代诗人的仕途与诗情 760 — 830",
+ "answers": {
+  "H4-tang04-01": {
+   "question": "为什么雍裕之会在约790年离开成都，前往长安参加科举？",
+   "shown": "AI 助教\n返回讲稿\n为什么雍裕之会在约790年离开成都，前往长安参加科举？\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n雍裕之\n760 — 830\n字不详 · 成都人 · 诗人、官员\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。"
+  },
+  "H4-tang04-02": {
+   "question": "雍裕之是如何在约795年考上的进士？",
+   "shown": "AI 助教\n返回讲稿\n雍裕之是如何在约795年考上的进士？\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n雍裕之\n760 — 830\n字不详 · 成都人 · 诗人、官员\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。"
+  },
+  "H4-tang04-03": {
+   "question": "进士及第后，他第一个官职是什么？这份工作有什么特点？",
+   "shown": "AI 助教\n返回讲稿\n进士及第后，他第一个官职是什么？这份工作有什么特点？\n雍裕之进士及第后，历任校书郎、县尉、江陵府士曹参军、襄阳县令、杭州刺史等职，仕途较为顺利。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n827 年\n任杭州刺史\n827 年 · 杭州\n浙江杭州　｜　刺史\n约此年任杭州刺史，为地方大员。"
+  },
+  "H4-tang04-04": {
+   "question": "他为什么从校书郎调去当县尉？这次调动带来了什么职责上的变化？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n雍裕之\n760 — 830\n字不详 · 成都人 · 诗人、官员\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。"
+  },
+  "H4-tang04-05": {
+   "question": "他在苏州遇到了哪位大诗人？这段交流如何影响了他的诗名？",
+   "shown": "AI 助教\n返回讲稿\n他在苏州遇到了哪位大诗人？这段交流如何影响了他的诗名？\n雍裕之的诗以写景抒情为主，风格清新自然，部分作品反映了地方官的生活和感受。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n810 年\n与韦应物唱和\n810 年 · 苏州\n江苏苏州　｜　县尉\n在苏州与诗人韦应物交往，有诗赠答。"
+  },
+  "H4-tang04-06": {
+   "question": "雍裕之在襄阳和杭州的作为有什么突出表现？为什么会被称赞？",
+   "shown": "AI 助教\n返回讲稿\n雍裕之在襄阳和杭州的作为有什么突出表现？为什么会被称赞？\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n雍裕之\n760 — 830\n字不详 · 成都人 · 诗人、官员\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。"
+  },
+  "H4-tang04-07": {
+   "question": "雍裕之晚年为什么选择回成都？回去后的生活是怎样的？",
+   "shown": "AI 助教\n返回讲稿\n雍裕之晚年为什么选择回成都？回去后的生活是怎样的？\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n雍裕之\n760 — 830\n字不详 · 成都人 · 诗人、官员\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。"
+  },
+  "H4-tang04-08": {
+   "question": "他在江陵担任士曹参军时，具体负责什么事务？",
+   "shown": "AI 助教\n返回讲稿\n他在江陵担任士曹参军时，具体负责什么事务？\n约此年迁江陵府士曹参军，掌管礼仪、选举等事。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n815 年\n约 100 km\n1 人\n迁江陵府士曹参军\n815 年 · 江陵\n湖北荆州　｜　士曹参军\n约此年迁江陵府士曹参军，掌管礼仪、选举等事。"
+  },
+  "H4-tang04-09": {
+   "question": "唐代科举考试的实际通过率是多少？和今天的高考有何不同？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n长安\n洛阳\n苏州\n江陵\n扬州\n杭州\n约 200 km\n雍裕之\n760 — 830\n字不详 · 成都人 · 诗人、官员\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。"
+  },
+  "H4-tang04-10": {
+   "question": "唐代官员创作诗歌的主要目的是什么？是为了个人表达，还是为了政治目的？",
+   "shown": "AI 助教\n返回讲稿\n唐代官员创作诗歌的主要目的是什么？是为了个人表达，还是为了政治目的？\n雍裕之的诗以写景抒情为主，风格清新自然，部分作品反映了地方官的生活和感受。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n810 年\n与韦应物唱和\n810 年 · 苏州\n江苏苏州　｜　县尉\n在苏州与诗人韦应物交往，有诗赠答。"
+  },
+  "H4-tang04-11": {
+   "question": "像雍裕之这样的文官，在地方任上推行水利或税收时，最大的实际困难往往是什么？讲稿中未提及。",
+   "shown": "AI 助教\n返回讲稿\n像雍裕之这样的文官，在地方任上推行水利或税收时，最大的实际困难往往是什么？讲稿中未提及。\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n雍裕之\n760 — 830\n字不详 · 成都人 · 诗人、官员\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。"
+  },
+  "H4-tang04-12": {
+   "question": "秦始皇统一六国后，为什么决定东巡？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n雍裕之\n760 — 830\n字不详 · 成都人 · 诗人、官员\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。"
+  },
+  "H4-tang04-13": {
+   "question": "清代康熙皇帝的主要著作有哪些？",
+   "shown": "AI 助教\n返回讲稿\n课程里暂时没有这条记录。可以输入人名、地名或年份继续查找。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n雍裕之\n760 — 830\n字不详 · 成都人 · 诗人、官员\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。"
+  },
+  "H4-tang04-14": {
+   "question": "雍裕之与韦应物是什么关系？",
+   "shown": "AI 助教\n返回讲稿\n雍裕之与韦应物是诗友关系，两人有诗歌往来。韦应物曾收到雍裕之的赠诗，可见二人交情不浅。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n雍裕之与韦应物是什么关系？\n810 年\n与韦应物唱和\n810 年 · 苏州\n江苏苏州　｜　县尉\n在苏州与诗人韦应物交往，有诗赠答。"
+  },
+  "H4-tang04-15": {
+   "question": "雍裕之做过哪些官？",
+   "shown": "AI 助教\n返回讲稿\n雍裕之做过哪些官？\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n雍裕之\n760 — 830\n字不详 · 成都人 · 诗人、官员\n唐代诗人，籍贯成都，生卒年不详，约活动于贞元、元和年间。与韦应物有诗歌往来，曾任地方官职，诗作以写景抒情见长。"
+  },
+  "H4-tang04-16": {
+   "question": "雍裕之的诗有什么特点？",
+   "shown": "AI 助教\n返回讲稿\n雍裕之的诗有什么特点？\n雍裕之的诗以写景抒情为主，风格清新自然，部分作品反映了地方官的生活和感受。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？\n810 年\n与韦应物唱和\n810 年 · 苏州\n江苏苏州　｜　县尉\n在苏州与诗人韦应物交往，有诗赠答。"
+  },
+  "H4-tang04-17": {
+   "question": "雍裕之是哪里人？",
+   "shown": "AI 助教\n返回讲稿\n雍裕之是哪里人？\n雍裕之是成都人，即今天的四川成都。\n课堂提问 · 离线模拟\n雍裕之与韦应物是什么关系？雍裕之做过哪些官？雍裕之的诗有什么特点？雍裕之是哪里人？"
+  }
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "task": "tang01",
+ "adapter": "chronolens",
+ "observed_at": "2026-12-21T11:26:22.350Z",
+ "title": "司空曙：乱世中的诗与远方",
+ "chapters": [
+  {
+   "title": "01 早年 广平才子",
+   "units": [
+    {
+     "id": "c1u01",
+     "text": "司空曙，字文明，公元720年生于广平。广平在今天的河北，自古文风颇盛。",
+     "shot": "shots/tang01/c1u01.jpg",
+     "source": "史实溯源 · 出生\n司空曙生于广平（今河北广平），约720年。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_720_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"广平\",\n\"x_coord\": 114.7231,\n\"y_coord\": 36.701\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u02",
+     "text": "少年司空曙在家乡广平读书习文，打下了扎实的文学功底。",
+     "source": "史实溯源 · 出生\n司空曙早年在家乡广平接受教育。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_720_0\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -101\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_addr_id\": -1\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -101,\n\"c_personid\": -1,\n\"c_firstyear\": 720,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -1,\n\"c_name_chn\": \"广平\",\n\"x_coord\": 114.7231,\n\"y_coord\": 36.701\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u03",
+     "text": "二十岁左右，司空曙离开广平，来到京城长安游学。长安是当时全国的文化中心。",
+     "source": "长林\n史实溯源 · 游学长安\n司空曙青年时期游学长安。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_740_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 740,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u04",
+     "text": "在长安，司空曙结识了著名诗人王维。王维的山水田园诗对他影响很深。",
+     "shot": "shots/tang01/c1u04.jpg",
+     "source": "史实溯源 · 游学长安\n司空曙在长安与王维交往，受其诗风影响。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_740_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 740,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u05",
+     "text": "司空曙还与钱起等年轻诗人交游，他们互相唱和，诗名渐起。",
+     "source": "史实溯源 · 游学长安\n司空曙与钱起等诗人交往唱和。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_740_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 740,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u06",
+     "text": "长安的游学经历让司空曙开阔了眼界，也为他日后的诗歌创作奠定了基础。",
+     "source": "史实溯源 · 游学长安\n游学长安为司空曙的文学创作奠定了基础。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_740_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 740,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u07",
+     "text": "司空曙在长安期间，还结识了卢纶等诗人，他们后来都成为大历诗坛的重要人物。",
+     "shot": "shots/tang01/c1u07.jpg",
+     "source": "史实溯源 · 游学长安\n司空曙与卢纶等诗人交游。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_740_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 740,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u08",
+     "text": "年轻的司空曙才华横溢，在长安诗坛崭露头角，但尚未获得一官半职。",
+     "source": "史实溯源 · 游学长安\n司空曙在长安以诗才闻名，但未入仕。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_740_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 740,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u09",
+     "text": "这段早年经历，让司空曙的诗风既有盛唐余韵，又带有个人清雅的特点。",
+     "source": "史实溯源 · 游学长安\n司空曙早年诗风受盛唐诗人影响，形成清雅风格。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_740_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 740,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c1u10",
+     "text": "然而，平静的游学生活即将被一场巨大的变乱打破。",
+     "source": "史实溯源 · 游学长安\n安史之乱前，司空曙在长安过着平静的游学生活。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_740_1\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -102\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -102,\n\"c_personid\": -1,\n\"c_firstyear\": 740,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "02 战乱 乱世漂泊",
+   "units": [
+    {
+     "id": "c2u01",
+     "text": "755年，安史之乱在洛阳爆发，战火迅速蔓延。司空曙当时在长安，面对乱局，他该如何选择？",
+     "source": "史实溯源 · 安史之乱爆发\n755年安史之乱爆发，司空曙避乱南迁。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_755_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"洛阳\",\n\"x_coord\": 112.454,\n\"y_coord\": 34.6197\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u02",
+     "text": "为了躲避战乱，司空曙离开长安，一路向南。他经过襄阳，最终到达江陵。",
+     "source": "史实溯源 · 避乱江陵\n司空曙避乱南迁，途经襄阳至江陵。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_760_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 760,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u03",
+     "text": "江陵地处长江中游，相对安定。司空曙在这里遇到了同样避乱的诗人李嘉祐。",
+     "shot": "shots/tang01/c2u03.jpg",
+     "source": "史实溯源 · 避乱江陵\n司空曙避乱江陵，与李嘉祐交往。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_760_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 760,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u04",
+     "text": "乱世之中，诗人们聚在一起，以诗唱和，互相慰藉。司空曙的诗风开始变得沉郁。",
+     "source": "史实溯源 · 避乱江陵\n司空曙与李嘉祐等诗人唱和，诗风渐趋沉郁。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_760_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 760,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u05",
+     "text": "在江陵的日子里，司空曙常常想起长安的繁华与战乱的残酷，心中感慨万千。",
+     "source": "史实溯源 · 避乱江陵\n司空曙在江陵避乱期间，感怀时事，诗作多沉郁之思。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_760_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 760,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u06",
+     "text": "他与李嘉祐等人往来密切，诗酒唱和，留下了不少反映乱世离愁的作品。",
+     "shot": "shots/tang01/c2u06.jpg",
+     "source": "史实溯源 · 避乱江陵\n司空曙与李嘉祐等唱和，作品多反映乱世情怀。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_760_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 760,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u07",
+     "text": "虽然远离战场，但司空曙时刻关注着时局。他的诗中多了对百姓疾苦的同情。",
+     "source": "史实溯源 · 避乱江陵\n司空曙避乱期间诗作关注现实，同情百姓。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_760_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 760,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u08",
+     "text": "几年后，战乱稍平，司空曙离开江陵，前往长林。这段漂泊经历深刻影响了他的创作。",
+     "source": "史实溯源 · 避乱江陵\n司空曙后离开江陵，赴长林任职。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_760_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 760,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u09",
+     "text": "从长安到江陵，司空曙的诗歌从早期的清新转向沉郁，乱世漂泊成为他诗风转变的关键。",
+     "shot": "shots/tang01/c2u09.jpg",
+     "source": "史实溯源 · 安史之乱爆发\n安史之乱导致司空曙漂泊，诗风由清新转沉郁。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_755_2\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -103\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_addr_id\": -4\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -103,\n\"c_personid\": -1,\n\"c_firstyear\": 755,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -4,\n\"c_name_chn\": \"洛阳\",\n\"x_coord\": 112.454,\n\"y_coord\": 34.6197\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c2u10",
+     "text": "在江陵的这段日子，司空曙与李嘉祐等诗人的交往，也让他成为大历诗坛的重要一员。",
+     "source": "史实溯源 · 避乱江陵\n司空曙与李嘉祐等交往，是大历诗坛重要诗人。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_760_3\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -104\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_addr_id\": -5\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -104,\n\"c_personid\": -1,\n\"c_firstyear\": 760,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -5,\n\"c_name_chn\": \"江陵\",\n\"x_coord\": 112.2413,\n\"y_coord\": 30.3326\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "03 初仕 初入仕途",
+   "units": [
+    {
+     "id": "c3u01",
+     "text": "安史之乱后，司空曙在江陵避乱多年，诗名渐起。779年，他终于获得一个官职——长林县丞。",
+     "shot": "shots/tang01/c3u01.jpg",
+     "source": "史实溯源 · 任长林县丞\n司空曙于779年任长林县丞，开始仕途。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u02",
+     "text": "长林是个小县，县丞是辅佐县令的八品小官。司空曙从江陵来到长林，开始了他的仕途生涯。",
+     "source": "史实溯源 · 任长林县丞\n司空曙任长林县丞，官职低微。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u03",
+     "text": "在长林，司空曙的政绩并不突出，史书没有记载他有什么显著的治绩。但他勤于公务，同时继续写诗。",
+     "source": "史实溯源 · 任长林县丞\n司空曙在长林政绩平平，但诗名渐起。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u04",
+     "text": "虽然官小职微，但司空曙的诗名却越来越大。他的诗作在文人中流传，受到不少赞誉。",
+     "source": "史实溯源 · 任长林县丞\n司空曙任长林县丞期间诗名渐起。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u05",
+     "text": "司空曙与钱起、卢纶等诗人交往密切，他们互相唱和，形成了“大历十才子”的诗风。",
+     "shot": "shots/tang01/c3u05.jpg",
+     "source": "史实溯源 · 任长林县丞\n司空曙与钱起、卢纶等大历诗人交往唱和。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u06",
+     "text": "在长林任上，司空曙写了不少山水田园诗，风格清丽自然，但也流露出对时局的忧虑。",
+     "source": "史实溯源 · 任长林县丞\n司空曙在长林创作诗歌，风格清丽。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u07",
+     "text": "司空曙在长林待了几年，虽然官职没有升迁，但他的诗才得到了更多人的认可。",
+     "source": "史实溯源 · 任长林县丞\n司空曙在长林任职数年，诗名渐显。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u08",
+     "text": "后来，司空曙离开长林，前往长安谋求新的机会。他的仕途将迎来新的转折。",
+     "source": "史实溯源 · 任长林县丞\n司空曙离开长林，前往长安。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u09",
+     "text": "在长安，司空曙与常衮等权贵有交往，常衮曾赠诗给他，这或许为他后来的升迁埋下伏笔。",
+     "shot": "shots/tang01/c3u09.jpg",
+     "source": "史实溯源 · 任长林县丞\n常衮曾赠诗给司空曙，见CBDB交游记录。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u10",
+     "text": "司空曙在长林县丞任上的经历，虽然平淡，但为他积累了官场经验，也让他更加贴近百姓生活。",
+     "source": "史实溯源 · 任长林县丞\n司空曙任长林县丞，贴近基层。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c3u11",
+     "text": "从避乱江陵到初仕长林，司空曙的人生轨迹发生了转变。他的诗作也从沉郁转向清丽，但始终带着乱世的影子。",
+     "source": "史实溯源 · 任长林县丞\n司空曙诗风在长林时期有所变化。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_779_4\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -105\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_addr_id\": -3\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -105,\n\"c_personid\": -1,\n\"c_firstyear\": 779,\n\"c_office_id\": null\n},\n\"officeLabel\": \"县丞\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -3,\n\"c_name_chn\": \"长林\",\n\"x_coord\": 112.0247,\n\"y_coord\": 31.0858\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "04 幕府 幕府生涯",
+   "units": [
+    {
+     "id": "c4u01",
+     "text": "司空曙在长林县丞任上政绩平平，但诗名渐起。公元785年，他迎来转机，被名将马燧聘入幕府。",
+     "shot": "shots/tang01/c4u01.jpg",
+     "source": "史实溯源 · 入马燧幕府\n司空曙于785年入马燧幕府为从事。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使从事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"河中\",\n\"x_coord\": 110.4475,\n\"y_coord\": 34.8671\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u02",
+     "text": "马燧时任河中节度使，镇守河中。司空曙离开长林，前往河中赴任，开始幕府生涯。",
+     "source": "史实溯源 · 入马燧幕府\n马燧任河中节度使，司空曙入其幕府。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使从事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"河中\",\n\"x_coord\": 110.4475,\n\"y_coord\": 34.8671\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u03",
+     "text": "在幕府中，司空曙担任从事，参与军务，虽非显职，却得以施展才干。",
+     "source": "史实溯源 · 入马燧幕府\n司空曙在幕府任从事，参与军务。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使从事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"河中\",\n\"x_coord\": 110.4475,\n\"y_coord\": 34.8671\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u04",
+     "text": "幕府生活紧张而充实，司空曙与同僚诗酒唱和，留下不少酬赠之作。",
+     "shot": "shots/tang01/c4u04.jpg",
+     "source": "史实溯源 · 入马燧幕府\n司空曙在幕府与同僚诗酒唱和。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使从事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"河中\",\n\"x_coord\": 110.4475,\n\"y_coord\": 34.8671\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u05",
+     "text": "他与诗人卢纶、钱起等交往密切，常有诗篇往来，互相切磋诗艺。",
+     "source": "史实溯源 · 入马燧幕府\n司空曙与卢纶、钱起等诗人交往酬唱。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使从事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"河中\",\n\"x_coord\": 110.4475,\n\"y_coord\": 34.8671\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u06",
+     "text": "幕府中人才济济，司空曙的诗才得到马燧赏识，也为他日后入朝打下基础。",
+     "source": "史实溯源 · 入马燧幕府\n司空曙在幕府受到马燧赏识。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使从事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"河中\",\n\"x_coord\": 110.4475,\n\"y_coord\": 34.8671\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u07",
+     "text": "虽然身处军旅，司空曙仍心系诗坛，常与远方友人寄诗，抒发乱世感慨。",
+     "shot": "shots/tang01/c4u07.jpg",
+     "source": "史实溯源 · 入马燧幕府\n司空曙在幕府期间与友人诗歌往来。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使从事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"河中\",\n\"x_coord\": 110.4475,\n\"y_coord\": 34.8671\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u08",
+     "text": "幕府生涯虽短，却让司空曙积累了政治资本，诗名也进一步远播。",
+     "source": "史实溯源 · 入马燧幕府\n幕府经历提升了司空曙的声望。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_5\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -106\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_addr_id\": -7\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -106,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"节度使从事\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -7,\n\"c_name_chn\": \"河中\",\n\"x_coord\": 110.4475,\n\"y_coord\": 34.8671\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u09",
+     "text": "同年，司空曙被征入朝，任水部郎中，掌管水利，仕途达到高峰。",
+     "source": "史实溯源 · 任水部郎中\n司空曙于785年任水部郎中。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"水部郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c4u10",
+     "text": "从幕府到朝堂，司空曙的人生翻开新的一页，但乱世的阴影仍未散去。",
+     "source": "史实溯源 · 任水部郎中\n司空曙入朝后仍处于乱世背景中。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"水部郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  },
+  {
+   "title": "05 入朝 水部郎中",
+   "units": [
+    {
+     "id": "c5u01",
+     "text": "785年，司空曙离开河中幕府，来到长安。朝廷任命他为水部郎中，掌管全国水利。",
+     "source": "史实溯源 · 任水部郎中\n司空曙于785年任水部郎中，掌管水利，地点在长安。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"水部郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u02",
+     "text": "水部郎中属工部，负责水利工程。司空曙从幕僚转为京官，仕途达到高峰。",
+     "source": "史实溯源 · 任水部郎中\n水部郎中为工部属官，掌管水利，司空曙任此职标志其仕途高峰。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"水部郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u03",
+     "text": "在长安，司空曙与钱起、卢纶等诗人交往，诗酒唱和，留下许多诗篇。",
+     "shot": "shots/tang01/c5u03.jpg",
+     "source": "史实溯源 · 任水部郎中\n司空曙在长安与钱起、卢纶等诗人交往，有诗唱和。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"水部郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u04",
+     "text": "司空曙的诗歌多写山水隐逸，风格清新。在朝为官，他仍向往自然。",
+     "source": "史实溯源 · 任水部郎中\n司空曙诗歌以山水隐逸为主，风格清新，虽在朝仍向往自然。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"水部郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u05",
+     "text": "任水部郎中期间，司空曙勤勉尽责，关注水利民生，赢得同僚尊重。",
+     "source": "史实溯源 · 任水部郎中\n司空曙任水部郎中期间勤勉尽责，关注水利民生。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"水部郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u06",
+     "text": "然而，司空曙年事已高，身体渐衰。790年，他在长安去世，结束了一生。",
+     "shot": "shots/tang01/c5u06.jpg",
+     "source": "史实溯源 · 卒\n司空曙约790年卒于长安。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_790_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u07",
+     "text": "司空曙一生历经乱世，从避乱南迁到入朝为官，最终在长安走完人生旅程。",
+     "source": "史实溯源 · 卒\n司空曙一生历经安史之乱，最终卒于长安。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_790_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u08",
+     "text": "他的诗作流传后世，与钱起、卢纶等并称“大历十才子”，影响深远。",
+     "source": "史实溯源 · 卒\n司空曙为“大历十才子”之一，诗作流传后世。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_790_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u09",
+     "text": "司空曙的仕途虽不算显赫，但水部郎中一职让他得以施展才能，留下政绩。",
+     "shot": "shots/tang01/c5u09.jpg",
+     "source": "史实溯源 · 任水部郎中\n司空曙任水部郎中，掌管水利，留下政绩。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_785_6\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -107\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -107,\n\"c_personid\": -1,\n\"c_firstyear\": 785,\n\"c_office_id\": null\n},\n\"officeLabel\": \"水部郎中\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    },
+    {
+     "id": "c5u10",
+     "text": "回顾司空曙的一生，从广平出生到长安去世，他见证了唐朝由盛转衰的历史。",
+     "source": "史实溯源 · 卒\n司空曙生于广平，卒于长安，历经唐朝由盛转衰。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB ↗\nCBDB 字段映射 · 演示记录\n课程记录 · 《旧唐书》、《新唐书》、《唐才子传》、CBDB\nDEMO evt_790_7\n{\n\"POSTING_DATA\": {\n\"c_personid\": -1,\n\"c_posting_id\": -108\n},\n\"POSTED_TO_ADDR_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_addr_id\": -2\n},\n\"POSTED_TO_OFFICE_DATA\": {\n\"c_posting_id\": -108,\n\"c_personid\": -1,\n\"c_firstyear\": 790,\n\"c_office_id\": null\n},\n\"officeLabel\": \"无\",\n\"ADDR_CODES\": {\n\"c_addr_id\": -2,\n\"c_name_chn\": \"长安\",\n\"x_coord\": 108.9398,\n\"y_coord\": 34.3416\n}\n}\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  "课程信息\n司空曙：乱世中的诗与远方\n给高中生讲 10 分钟司空曙\n00:00　广平才子：司空曙的早年与求学\n01:47　乱世漂泊：安史之乱中的司空曙\n03:49　初入仕途：长林县丞的岁月\n06:16　幕府生涯：入马燧幕府\n08:07　水部郎中：仕途高峰与晚年\n课堂操作\n点击幕名或讲稿定位，空格播放或暂停。无本地旁白音频时使用浏览器中文语音合成，按段同步播放。沙盘左键旋转、右键平移、滚轮缩放。俯视模式可直接拖移。悬停城池预览关联，点击锁定，时间轴拖选年份，双击清除。问答由离线预设与课程检索模拟。\n资料说明\n人物生卒与部分任官、地点依据本机 CBDB 快照核对（c_personid=92446）；本课由 deepseek-v4-pro 生成，仅供教学演示，请对照史料核对；地图底图沿用史镜模板，坐标为今地近似值，路线与指数为教学示意。 头像为姓名首字示意。\n《旧唐书》、《新唐书》、《唐才子传》、CBDB · CBDB · Natural Earth · Mapzen Terrain Tiles\n地貌为现代地形，足迹与路线为教学示意。\n下载课程 Schema ↓"
+ ],
+ "suggested": [
+  "司空曙为什么被称为大历十才子？",
+  "司空曙在安史之乱中经历了什么？",
+  "司空曙做过哪些官？",
+  "司空曙和哪些诗人有交往？"
+ ],
+ "header": "司空曙：乱世中的诗与远方 720 — 790",
+ "answers": {
+  "H4-tang01-01": {
+   "question": "司空曙幼年时在广平读书，是受到什么样的家乡文化熏陶？",
+   "shown": "AI 助教\n返回讲稿\n司空曙幼年时在广平读书，是受到什么样的家乡文化熏陶？\n司空曙，字文明，广平人，唐代诗人，大历十才子之一。安史之乱后，历任县丞、节度使从事、水部郎中，诗风婉雅，多写自然景色和乡情旅思。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n司空曙\n720 — 790\n字文明 · 广平人 · 诗人、官员\n司空曙，字文明，广平人，唐代诗人，大历十才子之一。安史之乱后，历任县丞、节度使从事、水部郎中，诗风婉雅，多写自然景色和乡情旅思。"
+  },
+  "H4-tang01-02": {
+   "question": "他离开广平后，为什么选择前往长安游学？",
+   "shown": "AI 助教\n返回讲稿\n他离开广平后，为什么选择前往长安游学？\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n约 100 km\n1 人\n司空曙生于广平（今河北广平）。"
+  },
+  "H4-tang01-03": {
+   "question": "他与王维是如何相识的？王维的诗风又是如何影响他的诗创作的？",
+   "shown": "AI 助教\n返回讲稿\n他与王维是如何相识的？王维的诗风又是如何影响他的诗创作的？\n盛唐诗人，司空曙受其影响。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n740 年\n长安\n长林\n江陵\n约 200 km\n王维\n701 — 761 · 交集\n诗人\n盛唐诗人，司空曙受其影响。\n740 游学长安"
+  },
+  "H4-tang01-04": {
+   "question": "他在长安结识的年轻诗人中，互相唱和如何帮助他诗名渐起？",
+   "shown": "AI 助教\n返回讲稿\n他在长安结识的年轻诗人中，互相唱和如何帮助他诗名渐起？\n司空曙与钱起、卢纶、李嘉祐、王维等诗人有交往，他们之间多有唱和之作。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n740 年\n游学长安\n740 年 · 长安\n陕西西安　｜　无\n青年时期游学长安，与诗人交往。\n785 任水部郎中\n790 卒"
+  },
+  "H4-tang01-05": {
+   "question": "他为何在安史之乱爆发后离开长安？",
+   "shown": "AI 助教\n返回讲稿\n他为何在安史之乱爆发后离开长安？\n安史之乱爆发后，司空曙避乱南迁至江陵，与李嘉祐等诗人交往，写下了许多感时伤乱的诗篇。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n760 年\n避乱江陵\n760 年 · 江陵\n湖北荆州　｜　无\n避乱至江陵，与诗人李嘉祐等交往。"
+  },
+  "H4-tang01-06": {
+   "question": "他从长安南逃到江陵后，诗风为何开始变得沉郁？",
+   "shown": "AI 助教\n返回讲稿\n他从长安南逃到江陵后，诗风为何开始变得沉郁？\n约790年卒于长安。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n790 年\n约 100 km\n3 人\n卒\n790 年 · 长安\n陕西西安　｜　无\n约790年卒于长安。\n740 游学长安\n785 任水部郎中"
+  },
+  "H4-tang01-07": {
+   "question": "他在江陵遇到的同样避乱的诗人李嘉祐，是如何与他互动的？",
+   "shown": "AI 助教\n返回讲稿\n他在江陵遇到的同样避乱的诗人李嘉祐，是如何与他互动的？\n安史之乱爆发后，司空曙避乱南迁至江陵，与李嘉祐等诗人交往，写下了许多感时伤乱的诗篇。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n760 年\n长安\n长林\n江陵\n约 200 km\n避乱江陵\n760 年 · 江陵\n湖北荆州　｜　无\n避乱至江陵，与诗人李嘉祐等交往。"
+  },
+  "H4-tang01-08": {
+   "question": "他从江陵到长林担任县丞后，官职虽小，诗名却如何逐渐走红？",
+   "shown": "AI 助教\n返回讲稿\n他从江陵到长林担任县丞后，官职虽小，诗名却如何逐渐走红？\n司空曙曾任长林县丞、节度使从事、水部郎中，其中水部郎中是他最高的官职。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n785 年\n任水部郎中\n785 年 · 长安\n陕西西安　｜　水部郎中\n任水部郎中，掌管水利。\n740 游学长安\n790 卒"
+  },
+  "H4-tang01-09": {
+   "question": "大历年间的政治局势具体是如何影响这些 poets 的创作和仕途的？讲稿中只提到‘乱世’，却未细述朝廷对诗人的具体扶持或压制。",
+   "shown": "AI 助教\n返回讲稿\n大历年间的政治局势具体是如何影响这些 poets 的创作和仕途的？讲稿中只提到‘乱世’，却未细述朝廷对诗人的具体扶持或压制。\n司空曙曾任长林县丞、节度使从事、水部郎中，其中水部郎中是他最高的官职。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n785 年\n任水部郎中\n785 年 · 长安\n陕西西安　｜　水部郎中\n任水部郎中，掌管水利。\n740 游学长安\n790 卒"
+  },
+  "H4-tang01-10": {
+   "question": "司空曙的诗作在传后世时，是如何被归入‘大历十才子’这一组别的？这一称号的形成过程在讲稿之外尚无明确解释。",
+   "shown": "AI 助教\n返回讲稿\n司空曙的诗作在传后世时，是如何被归入‘大历十才子’这一组别的？这一称号的形成过程在讲稿之外尚无明确解释。\n司空曙与钱起、卢纶等十位诗人活跃于大历年间，诗风相近，故称大历十才子。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n740 年\n游学长安\n740 年 · 长安\n陕西西安　｜　无\n青年时期游学长安，与诗人交往。\n785 任水部郎中\n790 卒"
+  },
+  "H4-tang01-11": {
+   "question": "王维、卢纶等诗人在避乱或入朝期间，除了诗歌交流外，是否还涉及过具体的官场利益关系或文学团体组织？讲稿未进一步展开。",
+   "shown": "AI 助教\n返回讲稿\n王维、卢纶等诗人在避乱或入朝期间，除了诗歌交流外，是否还涉及过具体的官场利益关系或文学团体组织？讲稿未进一步展开。\n安史之乱爆发后，司空曙避乱南迁至江陵，与李嘉祐等诗人交往，写下了许多感时伤乱的诗篇。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n760 年\n避乱江陵\n760 年 · 江陵\n湖北荆州　｜　无\n避乱至江陵，与诗人李嘉祐等交往。"
+  },
+  "H4-tang01-12": {
+   "question": "司空曙的家族世系可以追溯到哪一代？他的祖先与唐高祖的关系如何？",
+   "shown": "AI 助教\n返回讲稿\n司空曙的家族世系可以追溯到哪一代？他的祖先与唐高祖的关系如何？\n司空曙，字文明，广平人，唐代诗人，大历十才子之一。安史之乱后，历任县丞、节度使从事、水部郎中，诗风婉雅，多写自然景色和乡情旅思。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n司空曙\n720 — 790\n字文明 · 广平人 · 诗人、官员\n司空曙，字文明，广平人，唐代诗人，大历十才子之一。安史之乱后，历任县丞、节度使从事、水部郎中，诗风婉雅，多写自然景色和乡情旅思。"
+  },
+  "H4-tang01-13": {
+   "question": "安史之乱爆发后，唐朝的京城长安具体经历了怎样的破坏和重建过程？讲稿中只提及战火蔓延，未涉及城池变迁。",
+   "shown": "AI 助教\n返回讲稿\n安史之乱爆发后，唐朝的京城长安具体经历了怎样的破坏和重建过程？讲稿中只提及战火蔓延，未涉及城池变迁。\n安史之乱爆发后，司空曙避乱南迁至江陵，与李嘉祐等诗人交往，写下了许多感时伤乱的诗篇。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n760 年\n避乱江陵\n760 年 · 江陵\n湖北荆州　｜　无\n避乱至江陵，与诗人李嘉祐等交往。"
+  },
+  "H4-tang01-14": {
+   "question": "司空曙为什么被称为大历十才子？",
+   "shown": "AI 助教\n返回讲稿\n司空曙与钱起、卢纶等十位诗人活跃于大历年间，诗风相近，故称大历十才子。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n司空曙为什么被称为大历十才子？\n740 年\n游学长安\n740 年 · 长安\n陕西西安　｜　无\n青年时期游学长安，与诗人交往。\n785 任水部郎中\n790 卒"
+  },
+  "H4-tang01-15": {
+   "question": "司空曙在安史之乱中经历了什么？",
+   "shown": "AI 助教\n返回讲稿\n司空曙在安史之乱中经历了什么？\n安史之乱爆发后，司空曙避乱南迁至江陵，与李嘉祐等诗人交往，写下了许多感时伤乱的诗篇。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n760 年\n避乱江陵\n760 年 · 江陵\n湖北荆州　｜　无\n避乱至江陵，与诗人李嘉祐等交往。"
+  },
+  "H4-tang01-16": {
+   "question": "司空曙做过哪些官？",
+   "shown": "AI 助教\n返回讲稿\n司空曙做过哪些官？\n司空曙，字文明，广平人，唐代诗人，大历十才子之一。安史之乱后，历任县丞、节度使从事、水部郎中，诗风婉雅，多写自然景色和乡情旅思。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n司空曙\n720 — 790\n字文明 · 广平人 · 诗人、官员\n司空曙，字文明，广平人，唐代诗人，大历十才子之一。安史之乱后，历任县丞、节度使从事、水部郎中，诗风婉雅，多写自然景色和乡情旅思。"
+  },
+  "H4-tang01-17": {
+   "question": "司空曙和哪些诗人有交往？",
+   "shown": "AI 助教\n返回讲稿\n司空曙和哪些诗人有交往？\n司空曙与钱起、卢纶、李嘉祐、王维等诗人有交往，他们之间多有唱和之作。\n课堂提问 · 离线模拟\n司空曙为什么被称为大历十才子？司空曙在安史之乱中经历了什么？司空曙做过哪些官？司空曙和哪些诗人有交往？\n740 年\n游学长安\n740 年 · 长安\n陕西西安　｜　无\n青年时期游学长安，与诗人交往。\n785 任水部郎中\n790 卒"
+  }
+ }
+}
