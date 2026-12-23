@@ -1,11 +1,12 @@
 """Kokoro v1.1 Chinese male narration and timing for ChronoLens."""
 from pathlib import Path
-import json, hashlib
+import json, hashlib, threading
 import numpy as np
 
 import sherpa_onnx as so
 import lameenc
 RATE=24000
+_engine_lock=threading.Lock()
 PRON={'万俟卨':'莫其谢','兀术':'务竹','秦桧':'秦惠','郾城':'偃城','颍昌':'颖昌','虢州':'国州','牛皋':'牛高','完颜宗弼':'完颜宗毕','一一〇':'一一零','〇':'零','汴京':'汴京','鄂州':'鄂州','率军':'帅军','率领':'帅领','主将':'主将','奏章':'奏章'}
 def load_model(path):
  global engine
@@ -25,8 +26,9 @@ def render(task):
  bundled=Path(__file__).resolve().parents[1]/"assets"/"cache"/filename.name
  if bundled.is_file():return bundled
  if not filename.is_file():
-  if "engine" not in globals():load_model(Path(__file__).resolve().parents[1]/"assets"/"model")
-  a=engine.generate(text.replace('《','').replace('》',''),sid=sid,speed=speed)
+  with _engine_lock:
+   if "engine" not in globals():load_model(Path(__file__).resolve().parents[1]/"assets"/"model")
+   a=engine.generate(text.replace('《','').replace('》',''),sid=sid,speed=speed)
   if a.sample_rate!=RATE or len(a.samples)<=1200:raise ValueError(seg['id']+' 合成失败')
   np.save(filename,np.array(a.samples,dtype=np.float32))
  print(seg['id'],flush=True)

@@ -38,11 +38,12 @@ python3 system/server.py
 
 ```
 /opt/chronolens/
-  histfig/                    技能与脚本、课件模板（约 6 MB）
+  histfig/                    技能与脚本、课件模板（含 assets/sources.json 检索资料，约 7 MB）
   system/server.py            网页系统
   system/web/                 首页静态资源
   system/data/cbdb.sqlite3    裁剪后的 CBDB 快照（约 154 MB，gitignored）
   demo/ChronoLens.html        示例课件
+  chronolens-kokoro/          语音脚本；模型装在 assets/model（当前停用，见 §8）
 /root/.config/histfig/.env    模型密钥（chmod 600）
 ```
 
@@ -51,13 +52,20 @@ python3 system/server.py
 ### 2. 上传与更新
 
 ```sh
-# 本地打包（排除输出、缓存）
-tar czf /tmp/chronolens-deploy.tgz --exclude='__pycache__' \
+# 本地打包（排除输出、缓存；COPYFILE_DISABLE 避免产生 ._ 文件）
+COPYFILE_DISABLE=1 tar czf /tmp/chronolens-deploy.tgz --exclude='__pycache__' --exclude='.DS_Store' --exclude='._*' \
   histfig/SKILL.md histfig/scripts histfig/assets histfig/references \
-  system/server.py system/web demo/ChronoLens.html
+  system/server.py system/run.py system/web demo/ChronoLens.html \
+  chronolens-kokoro/scripts/voice.py chronolens-kokoro/scripts/requirements.txt \
+  chronolens-kokoro/references/checksums.json
+
+# 备份现有代码（不含 CBDB 与任务数据）
+ssh aliyun 'tar czf /root/chronolens-code-backup-$(date +%F).tgz -C /opt/chronolens histfig system/server.py system/web demo'
 
 scp /tmp/chronolens-deploy.tgz aliyun:/tmp/
-ssh aliyun 'tar xzf /tmp/chronolens-deploy.tgz -C /opt/chronolens && rm /tmp/chronolens-deploy.tgz && systemctl restart chronolens-web'
+ssh aliyun 'tar xzf /tmp/chronolens-deploy.tgz -C /opt/chronolens && rm /tmp/chronolens-deploy.tgz \
+  && find /opt/chronolens -name "._*" -delete && chown -R root:root /opt/chronolens/histfig /opt/chronolens/system /opt/chronolens/demo /opt/chronolens/chronolens-kokoro \
+  && systemctl restart chronolens-web'
 
 # 首次部署还需要上传裁剪后的 CBDB 与密钥
 scp system/data/cbdb.sqlite3 aliyun:/opt/chronolens/system/data/cbdb.sqlite3
@@ -169,6 +177,26 @@ ssh aliyun 'grep -aoE "https://[a-z0-9-]+-47-101-176-229\.serveousercontent\.com
 | HTTPS 证书过期或报错 | `journalctl -u chronolens-cert -n 20`；确认 80 端口对外可达（续期走 HTTP-01） |
 | Chrome 提示「不安全连接」 | 用 `https://47.101.176.229/`，或在提示页点「继续访问」 |
 | 历史课堂打不开 | 看 `system/webapp_data/jobs/<id>/job.json` 的 `status`；服务重启时运行中的任务会被标记为失败并提示重新生成 |
+
+### 8. Kokoro 本地配音（当前停用）
+
+服务器上装好了依赖与模型，但实测**太慢，不启用**：2 vCPU 每次合成一段约 6 秒的讲稿需要 22–33 秒，一堂 5 分钟课（约 50 段）预计要 20 分钟以上（生成本来只要 1–2 分钟），会长期占满两个核。模型已改名停用：
+
+```
+/opt/chronolens/chronolens-kokoro/assets/model.disabled/    # 一旦改回 model/ 就会启用
+```
+
+实测数据（2026-12-23，Intel Xeon Platinum 2.5 GHz × 2，1.87 GB 内存）：
+模型加载后常驻内存约 445 MB；9 段共用时 4 分 35 秒，每段 22–33 秒；合成期间 `/healthz` 仍约 20 ms，未 OOM（已加 2 GB swap）。
+
+已做的准备（重新启用时直接可用）：
+- `python3.11 -m pip install sherpa-onnx==2.0.4 numpy scipy lameenc==1.9.0`。若 `import sherpa_onnx` 报 `libonnxruntime.so: cannot open shared object file`，把 `/usr/local/lib/python3.11/site-packages/sherpa_onnx/lib/libonnxruntime.so` 复制到 `/usr/local/lib64/python3.11/site-packages/sherpa_onnx/lib/`。
+- 模型文件来自 hf-mirror（`csukuangfj/kokoro-int8-multi-lang-v1_1`），5 个文件的 sha256 与 `chronolens-kokoro/references/checksums.json` 一致。
+- 已建 `/swapfile`（2 GB，写入 `/etc/fstab`，`vm.swappiness=10`）。
+- `voice.py` 用 `threading.Lock` 串行化合成的模型加载与推理；`server.py` 会把 `HISTFIG_KOKORO_CACHE` 作为语音缓存目录传给 histfig。
+
+将来要启用的条件：服务器升级到 4 核以上，或只对短课使用。启用时先把 `model.disabled` 改回 `model`，并在 `chronolens-web.service` 里设 `HISTFIG_WEB_WORKERS=1` 与 `HISTFIG_KOKORO_CACHE=/opt/chronolens/system/webapp_data/kokoro-cache`，再跑一次
+`python3.11 histfig/scripts/histfig.py check` 确认 `kokoro_model`、`kokoro_deps` 为 `true`。
 
 ## 三、安全与隐私
 

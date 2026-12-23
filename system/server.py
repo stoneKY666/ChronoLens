@@ -225,6 +225,7 @@ def run_job(job_id: str) -> None:
             audience=job["audience"],
             minutes=job["minutes"],
             progress=progress,
+            cache=os.getenv("HISTFIG_KOKORO_CACHE") or None,
         )
         with LOCK:
             job["status"] = result.get("status", "done")
