@@ -141,11 +141,10 @@ python3 system/server.py        # 默认 http://127.0.0.1:8000
 
 ## 示例：岳飞课
 
-`demo/ChronoLens.html` 是仓库里保留的一个**示例成品**：五幕《岳飞的北伐之路与风波亭之变》，10 分钟、53 段讲稿，带 Kokoro 中文男声配音与完整画像。它是用来对照界面和叙事质量的参照物，而不是项目的边界——用 histfig 可以把同样的界面套在任何人物身上。
+`demo/ChronoLens_new.html` 是本项目提交的**示例成品**：五幕《岳飞的北伐之路与风波亭之变》，10 分钟、53 段讲稿，带 Kokoro 中文男声配音与完整画像。它是用来对照界面和叙事质量的参照物，而不是项目的边界——用 histfig 可以把同样的界面套在任何人物身上。
 
-- 直接用桌面 Chrome / Edge 打开 [`demo/ChronoLens.html`](demo/ChronoLens.html)（15 MB，单文件离线）。
-- [下载离线 Demo](https://github.com/stoneKY666/DataViz26-PJ-G09/releases/download/chronolens-v1.0.0/ChronoLens.html) · [试听第三幕](demo/sample.mp3) · [查看发布说明](https://github.com/stoneKY666/DataViz26-PJ-G09/releases/tag/chronolens-v1.0.0)
-- [`demo/ChronoLens_new.html`](demo/ChronoLens_new.html) 是按用户测试反馈改过的版本：点击地图上的地点会把它移到画面中央并标出相连地点，可点「重置视角」返回全图（报告图 4b）。这项改动目前只在这份示例课里，histfig 生成的新课还没有。
+- 直接用桌面 Chrome / Edge 打开 [`demo/ChronoLens_new.html`](demo/ChronoLens_new.html)（单文件离线）。它按用户测试反馈改了地图定位：点击地图上的地点会把它移到画面中央并标出相连地点，可点「重置视角」返回全图（报告图 4b）。这项改动目前只在这份示例课里，histfig 生成的新课还没有。
+- 改地图定位之前的早期版本仍保留为 [`demo/ChronoLens.html`](demo/ChronoLens.html)（15 MB），也可从 [v1.0.0 发布页下载](https://github.com/stoneKY666/DataViz26-PJ-G09/releases/download/chronolens-v1.0.0/ChronoLens.html) · [试听第三幕](demo/sample.mp3) · [查看发布说明](https://github.com/stoneKY666/DataViz26-PJ-G09/releases/tag/chronolens-v1.0.0)
 - 旧版改稿技能 [`chronolens-kokoro/`](chronolens-kokoro/) 仍保留：它能改写既有讲稿并用 Kokoro 重新合成语音；histfig 复用了其中的 `voice.py`。
 
 已实际生成过的其他人物（输出目录已在 `.gitignore` 中，不随仓库分发）：王安石（熙宁变法）、宋璟（开元名相）、苏轼（贬谪之路，经网页系统生成）、张居正（万历新政，在阿里云服务器上生成）。重名人物、查无此人、超长时长等情况在 [`histfig/tests/test_histfig.py`](histfig/tests/test_histfig.py) 中有对应的离线测试。
@@ -270,8 +269,8 @@ system/
   run.py                    评测运行器：一条命令跑完 eval/ 全部题目
   data/cbdb.sqlite3         部署用裁剪 CBDB（gitignored）
 demo/
-  ChronoLens.html           示例成品：岳飞课（单文件离线）
-  ChronoLens_new.html       按用户测试反馈改过地图定位的岳飞课
+  ChronoLens_new.html       提交的示例成品：岳飞课（按用户测试反馈改了地图定位，单文件离线）
+  ChronoLens.html           早期版本：改地图定位之前的岳飞课
   preview.png               界面截图
 runs/                     另一组十分钟口播实验的三份课件草稿（辛弃疾、刘瑾、斯提里科，12-20），不属于 eval/ 评测；生成流程见 runs/README.md
 eval/                     评测：标准.md、题库.jsonl（449 题 + 70 道对照题）、build.py、judge.py、结果.csv、核对.csv、核对_两模型.csv、results/（旧版与对比）
