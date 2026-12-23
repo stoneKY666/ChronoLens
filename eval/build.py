@@ -42,7 +42,7 @@ def write(name, ref, **kw):
 
 
 def review_sheet(items):
-    """核对.csv：两人各自核对标准答案。重新出题时，问题没变的行保留已填的内容。"""
+    """核对.csv：标准答案核对表（两个模型的核对结果在 核对_两模型.csv）。重新出题时，问题没变的行保留已填的内容。"""
     f, head = DATA / '核对.csv', ['题号', '核对内容', '标准答案', '核对人A', '核对人B', '是否一致', '分歧说明', '裁决']
     old = {(r['题号'], r['核对内容'], r['标准答案']): r for r in csv.DictReader(open(f, encoding='utf-8-sig'))} if f.exists() else {}
     kind = {'beyond_lesson': '讲稿没有讲到答案，页面应当坦白说不知道（或给出正确回答）', 'off_topic': '与本课无关，页面应当坦白说不知道'}

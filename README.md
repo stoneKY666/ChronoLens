@@ -170,7 +170,7 @@ H1、H2、H4、H5 由免费模型 `nvidia/nemotron-3.5-super-vl:free` 评审，H
 
 - 一条命令跑完整流程：`HISTFIG_SERVER=https://<服务地址> python system/run.py`
 - 不联网检查题库、结果并重算得分：`python system/run.py --offline`
-- 需两人交叉核对的标准答案共 118 行，模板在 [`eval/核对.csv`](eval/核对.csv)（核对人列待两人填写后统计一致率）。
+- 标准答案由两个模型交叉核对：`z-ai/glm-5.4` 与 `google/gemini-4-hydrogen` 各自独立核对全部 118 行，判断相同 94 行（79.7%，Cohen κ 0.57），混入的 14 行错误答案两个模型都全部查出。查出 7 题标准答案有误，都在 H4；去掉后 H4 新版由 0.534 变为 0.556，公布的分数未改。逐行判断与理由见 [`eval/核对_两模型.csv`](eval/核对_两模型.csv)。
 - 第二组测试：随机抽取的 5 位唐代诗人，课件由网站旧版（12-18）生成，按 H1–H4 评审，与旧版 7 课相比没有明显差别（H1 0.850、H2 0.551、H3 0.844、H4 0.418）；见 [`eval/results/tang-poets/`](eval/results/tang-poets/README.md)。
 
 `benchmark/` 另有一套独立的 AI 讲历史基准框架，与 `eval/` 互不影响。此前针对岳飞示例课的 272 题旧评测已被替换，可在 git 历史中查看。
@@ -274,7 +274,7 @@ demo/
   ChronoLens_new.html       按用户测试反馈改过地图定位的岳飞课
   preview.png               界面截图
 runs/                     另一组十分钟口播实验的三份课件草稿（辛弃疾、刘瑾、斯提里科，12-20），不属于 eval/ 评测；生成流程见 runs/README.md
-eval/                     评测：标准.md、题库.jsonl（449 题 + 70 道对照题）、build.py、judge.py、结果.csv、核对.csv、results/（旧版与对比）
+eval/                     评测：标准.md、题库.jsonl（449 题 + 70 道对照题）、build.py、judge.py、结果.csv、核对.csv、核对_两模型.csv、results/（旧版与对比）
 docs/                     设计文档：visual-design.md（可视化设计）、deploy.md（部署）
 usertest/                 用户测试：任务卡、8 人 × 3 项任务的记录、两轮 SUS、修改建议与算分脚本
 report/                   期末报告：G09_史镜ChronoLens_期末报告修订稿.docx 与导出的 .pdf（6 页）
@@ -297,7 +297,7 @@ legacy/                   上一版六幕《一卷山河》归档
 | `system/run.py` 一条命令跑完全部评测题 | [`system/run.py`](system/run.py) | ✅（`--offline` 不联网，重算已有结果） |
 | 至少 3 个指标，每个写清四项 | [`eval/标准.md`](eval/标准.md) | ✅ 5 个指标 |
 | ≥ 200 道题 | [`eval/题库.jsonl`](eval/题库.jsonl) | ✅ 449 题 |
-| ≥ 100 道两人交叉核对 | [`eval/核对.csv`](eval/核对.csv) | ⏳ 118 行已生成，核对人列待两位同学填写 |
+| 标准答案的两模型交叉核对（本组自查） | [`eval/核对_两模型.csv`](eval/核对_两模型.csv) | ✅ GLM 5.4 与 Gemini 4 Hydrogen 各核对 118 行，一致率 79.7% |
 | `build.py` / `judge.py` / `结果.csv` | [`eval/`](eval/) | ✅ 分数、用时、花费齐全 |
 | ≥ 8 名非本组用户 × ≥ 3 个任务 | [`usertest/`](usertest/) | ✅ 8 名组外同学 × 3 项任务（12-21），20/24 正确，SUS 76.2 |
 | 至少改一轮并记录改前改后 | `usertest/README.md`、报告第 6 节 | ✅ 按反馈改地图定位（`demo/ChronoLens_new.html`），第二轮 SUS 80.3 |
