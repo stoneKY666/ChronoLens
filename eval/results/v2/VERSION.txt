@@ -31,3 +31,10 @@ Spending (DeepSeek, Aster's key; cap ¥15.00 counted from ¥21.04, all attempts 
   The review-gate probe on x05-x12 was not run (no budget).
 V2 H3 coverage: p01, p03, p06, p09, p11 judged in full (h3-flash/); s06 (3 answers, dropped from the score, kept in
   judge_answers.jsonl) and t07 not judged because the budget ran out.
+
+Later runs on 2026-12-22 (added 12-23; the paragraphs above were written before them and stop at ~03:45 UTC):
+  t01 and x05-x12 were each generated once on the same local server, job ids 20261222-120428 to 20261222-120640
+  (see lessons/timing.csv): t01, x05, x07, x08 stopped at the review (needs_evidence); x06, x09 gave lessons marked
+  incomplete; x10, x11, x12 ended with a validation error. H3 for x06 and x09 is in h3-flash-b/ (0.26 yuan at the
+  config price). The DeepSeek spending for these runs was not recorded.
+  H3 for s06 and t07 was judged later as well: h3-flash/ covers all 7 lessons and is the score in ../../汇总.json.

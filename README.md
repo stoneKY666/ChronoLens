@@ -13,7 +13,7 @@
 
 ![史镜三栏工作台与三维沙盘](demo/preview.png)
 
-**▶ 演示视频**：[demo.mp4](demo.mp4)（2:59 · 1920×1080）· [分镜与解说词](docs/demo/解说词.md)
+**▶ 演示视频**：[demo.mp4](demo.mp4)（2:59 · 1920×1080）· [分镜与解说词](docs/demo/解说词.md)。视频 02:08 起的评测数字是 12-18 旧版评测（岳飞课 272 题、M1–M5），现行结果见下面的[评测](#评测)。
 
 ![演示片段 · 三维沙盘随讲稿推进](docs/demo/demo.gif)
 
@@ -133,7 +133,7 @@ python3 system/server.py        # 默认 http://127.0.0.1:8000
 - **人物关系网**：以主角为中心，按师友、亲属、同僚、政敌等关系连线；讲到谁，关系网就高亮到谁。
 - **同步讲稿**：逐段与画面同步，点击任意一段跳转；每段讲稿带「史料出处」标记，点开可见该段对应的事件记录与来源。
 - **史料检视**：点击人物、地点或事件，查看生卒、身份、简介与关联事件，每条记录都回指 CBDB 或模型给出的出处。
-- **中途问助教**：页面底部可随时提问，命中的课程内容会给出答案并跳转到对应段落；课外问题明确回答「课程里没有这条记录」。
+- **中途问助教**：页面底部可随时提问，命中的课程内容会给出答案并跳转到对应段落；课外问题应回答「课程里没有这条记录」。评测里与课程无关的 14 题都如实说明了，但用户测试中 8 人有 7 人问的课外问题仍得到了回答（报告第 6 节），这一点还没做好。
 - **播放控制**：空格播放/暂停，←/→ 逐段，数字键跳幕，1×/1.25× 调速，支持回放与拖动进度。
 - **语音**：本机安装了 Kokoro 模型时生成中文男声旁白并精确对齐时长；否则自动降级为浏览器内置中文语音合成，HTML 仍完全离线可用。
 
@@ -145,6 +145,7 @@ python3 system/server.py        # 默认 http://127.0.0.1:8000
 
 - 直接用桌面 Chrome / Edge 打开 [`demo/ChronoLens.html`](demo/ChronoLens.html)（15 MB，单文件离线）。
 - [下载离线 Demo](https://github.com/stoneKY666/DataViz26-PJ-G09/releases/download/chronolens-v1.0.0/ChronoLens.html) · [试听第三幕](demo/sample.mp3) · [查看发布说明](https://github.com/stoneKY666/DataViz26-PJ-G09/releases/tag/chronolens-v1.0.0)
+- [`demo/ChronoLens_new.html`](demo/ChronoLens_new.html) 是按用户测试反馈改过的版本：点击地图上的地点会把它移到画面中央并标出相连地点，可点「重置视角」返回全图（报告图 4b）。这项改动目前只在这份示例课里，histfig 生成的新课还没有。
 - 旧版改稿技能 [`chronolens-kokoro/`](chronolens-kokoro/) 仍保留：它能改写既有讲稿并用 Kokoro 重新合成语音；histfig 复用了其中的 `voice.py`。
 
 已实际生成过的其他人物（输出目录已在 `.gitignore` 中，不随仓库分发）：王安石（熙宁变法）、宋璟（开元名相）、苏轼（贬谪之路，经网页系统生成）、张居正（万历新政，在阿里云服务器上生成）。重名人物、查无此人、超长时长等情况在 [`histfig/tests/test_histfig.py`](histfig/tests/test_histfig.py) 中有对应的离线测试。
@@ -243,7 +244,7 @@ python3 system/run.py --offline
 | `HISTFIG_THINKING` | `disabled`（默认）/ `low` / `high` / `max` |
 | `HISTFIG_MAX_TOKENS` | 单次最大输出 token |
 
-- 一次 10 分钟课程约 6–8 次模型调用（1 次大纲 + 5 次分幕，含修复重试）。在服务器上实测生成一堂 5 分钟课用时约 50 秒。
+- 网站上的 12-18 版本：一次 10 分钟课程约 6–8 次模型调用（1 次大纲 + 5 次分幕，含修复重试），生成一堂 5 分钟课约 50 秒。合入 PR #4、#5 的新版多了生成前审查和终审，一堂 10 分钟课 13–16 次调用、约 2.5–3.5 分钟（`eval/标准.md`「用时与花费」）。
 
 ---
 
@@ -262,7 +263,7 @@ histfig/                  ★ 核心：给任意历史人物生成交互课件�
   assets/course/            课件模板（index.html / style.css / app.js / sandbox.js /
                             three.min.js / terrain.webp / compile.cjs / bundle.cjs / validate.cjs）
   references/usage.md       参数、配置、输出与边界说明
-  tests/test_histfig.py     14 个离线测试：解析、编译、CBDB、mock 端到端、浏览器渲染
+  tests/test_histfig.py     30 个离线测试：解析、编译、CBDB、mock 端到端、浏览器渲染
 system/
   server.py                 ★ 网页系统：输入文字 → 生成并预览交互课件
   web/                      首页（index.html / app.css / app.js / favicon.svg）
@@ -270,10 +271,12 @@ system/
   data/cbdb.sqlite3         部署用裁剪 CBDB（gitignored）
 demo/
   ChronoLens.html           示例成品：岳飞课（单文件离线）
+  ChronoLens_new.html       按用户测试反馈改过地图定位的岳飞课
   preview.png               界面截图
+runs/                     另一组十分钟口播实验的三份课件草稿（辛弃疾、刘瑾、斯提里科，12-20），不属于 eval/ 评测；生成流程见 runs/README.md
 eval/                     评测：标准.md、题库.jsonl（449 题 + 70 道对照题）、build.py、judge.py、结果.csv、核对.csv、results/（旧版与对比）
 docs/                     设计文档：visual-design.md（可视化设计）、deploy.md（部署）
-usertest/                 用户测试：任务卡、记录表、SUS 量表与算分脚本（模板）
+usertest/                 用户测试：任务卡、8 人 × 3 项任务的记录、两轮 SUS、修改建议与算分脚本
 report/                   期末报告：G09_史镜ChronoLens_期末报告修订稿.docx 与导出的 .pdf（6 页）
 chronolens-kokoro/        旧版改稿 + Kokoro 配音技能（histfig 复用其 voice.py）
 benchmark/                独立的 AI 讲历史评测框架
@@ -296,13 +299,13 @@ legacy/                   上一版六幕《一卷山河》归档
 | ≥ 200 道题 | [`eval/题库.jsonl`](eval/题库.jsonl) | ✅ 449 题 |
 | ≥ 100 道两人交叉核对 | [`eval/核对.csv`](eval/核对.csv) | ⏳ 118 行已生成，核对人列待两位同学填写 |
 | `build.py` / `judge.py` / `结果.csv` | [`eval/`](eval/) | ✅ 分数、用时、花费齐全 |
-| ≥ 8 名非本组用户 × ≥ 3 个任务 | [`usertest/`](usertest/) | ⏳ 任务卡、记录表、SUS 量表与算分脚本已备好，待招募被试实测 |
-| 至少改一轮并记录改前改后 | `usertest/README.md` | ⏳ 待实测后填写 |
+| ≥ 8 名非本组用户 × ≥ 3 个任务 | [`usertest/`](usertest/) | ✅ 8 名组外同学 × 3 项任务（12-21），20/24 正确，SUS 76.2 |
+| 至少改一轮并记录改前改后 | `usertest/README.md`、报告第 6 节 | ✅ 按反馈改地图定位（`demo/ChronoLens_new.html`），第二轮 SUS 80.3 |
 | 每个视图的「数据 → 视觉通道」与理由 | [`docs/visual-design.md`](docs/visual-design.md) | ✅ |
 | 至少 3 个视图联动、动画可暂停回放、色盲友好 | 课件模板 + `docs/visual-design.md` | ✅ |
 | `report.pdf`（≤ 6 页） | [`report/G09_史镜ChronoLens_期末报告修订稿.pdf`](report/G09_史镜ChronoLens_期末报告修订稿.pdf) | ✅ 6 页；提交前用 Word 重新导出 PDF |
-| `poster.pdf`（A0）、`demo.mp4`（3 分钟） | [`poster.pdf`](poster.pdf)（源文件 [`poster/`](poster/)）、[`demo.mp4`](demo.mp4)（分镜与解说词 [`docs/demo/`](docs/demo/)） | ✅ 海报 841×1189 mm；视频 2:58，含线上真实生成与岳飞课交互演示 |
-| `分工.csv` | [`分工.csv`](分工.csv) | ⏳ 模板已就位，待组员填写 |
+| `poster.pdf`（A0）、`demo.mp4`（3 分钟） | [`poster.pdf`](poster.pdf)（源文件 [`poster/`](poster/)）、[`demo.mp4`](demo.mp4)（分镜与解说词 [`docs/demo/`](docs/demo/)） | ✅ 海报 841×1189 mm；⚠️ 视频 2:59，02:08 起的评测数字仍是旧版（272 题），待重剪 |
+| `分工.csv` | [`分工.csv`](分工.csv) | ✅ 与报告第 8 节一致 |
 
 ---
 
@@ -311,7 +314,7 @@ legacy/                   上一版六幕《一卷山河》归档
 - 模型生成内容仅供教学演示，课件免责声明已注明；正式使用前请对照史料核对。评测也显示出处能支撑的讲稿内容很少（H2 新版 0.197），学生用自己的话提问也常答不上（H4 讲稿里有答案的问题 0.295）。
 - 示例岳飞课的 CBDB 字段是演示记录（负数编号），地形高度、进军方向、战局指数与关系权重均为教学简化；histfig 生成的新课使用真实 CBDB 数据，但地图底图沿用同一套模板地形，地点仅作示意。
 - 人物头像是姓名首字生成，不是历史画像。
-- 问答目前是离线预设 + 关键词匹配（M4 显示了它对同义问法和课外问题的局限），不调用在线模型。
+- 问答目前是离线预设 + 关键词匹配（评测 H4 显示了它对学生自己组织的问题的局限，用户测试里课外问题也常得到回答），不调用在线模型。
 - Kokoro 配音需要额外模型与依赖；未安装时使用浏览器中文 TTS，音色取决于浏览器。
 - 网页系统没有登录鉴权与限流以外的防护，面向教学演示与小范围使用；生成任务并发上限默认 6、工作线程 2。
 

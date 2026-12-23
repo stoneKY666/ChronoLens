@@ -2,7 +2,7 @@
  "被测页面": "chronolens",
  "models": {
   "questions": "nvidia/nemotron-3.5-lightning:free",
-  "text_judge": "z-ai/glm-5.3:free",
+  "text_judge": "nvidia/nemotron-3.5-super-vl:free",
   "image_judge": "deepseek:deepseek-flash"
  },
  "metrics": {

@@ -5,7 +5,7 @@
   "observe": {"shots_per_chapter": 3, "animation_ms": 2500, "quiet_ms": 600, "answer_timeout_ms": 60000},
   "models": {
     "questions": "nvidia/nemotron-3.5-lightning:free",
-    "text_judge": "z-ai/glm-5.3:free",
+    "text_judge": "nvidia/nemotron-3.5-super-vl:free",
     "image_judge": "deepseek:deepseek-flash"
   },
   "cny_per_mtok": {"deepseek:deepseek-flash": 1.82},
