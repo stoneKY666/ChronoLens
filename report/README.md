@@ -1,6 +1,7 @@
 # 期末报告
 
-- [`报告草稿.md`](报告草稿.md)：按课程模板《报告提纲.md》写成的 6 页以内报告草稿，系统设计、可视化设计、评测指标与结果、失败分析已填入真实内容。
-- 待补：第 6 节「用户测试与改进」与第 8 节「分工」。完成 `usertest/` 实测后，把 `python3 usertest/算分.py` 的输出填入，并补上分工表。
-- 导出 PDF：用 Typora / VS Code Markdown PDF 或 pandoc 转成 `report.pdf`，控制在 6 页以内，随后把 `report.pdf` 放到仓库根目录（与 `题目.txt` 同级）提交。
+- [`G09_史镜ChronoLens_期末报告修订稿.docx`](G09_史镜ChronoLens_期末报告修订稿.docx)：提交用的报告（6 页）。第 4、5、7 节是新旧两版对比评测（H1–H5，数据见 `eval/标准.md` 与 `eval/汇总.json`），第 6 节是用户测试（数据见 `usertest/`）。
+- [`G09_史镜ChronoLens_期末报告修订稿.pdf`](G09_史镜ChronoLens_期末报告修订稿.pdf)：由上面的 .docx 导出。提交前请用 Word 再导出一次，字体才与原稿一致。
+- `docx-build/build_docx.py`：生成过上一版 H1–H5 报告的脚本，图 3 的数据和绘图也在 `docx-build/figures/`。现行 .docx 已在 Word 里改过，不要再用脚本覆盖它。
+- [`报告草稿.md`](报告草稿.md)：12-20 的旧版草稿（M1–M5，272 题），只作存档。
 - 旧版《一卷山河》的报告与海报归档在 `legacy/report/`、`legacy/poster/`，不用于本次提交。

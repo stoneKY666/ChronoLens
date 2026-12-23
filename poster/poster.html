@@ -85,7 +85,7 @@ section{position:absolute;left:54mm;right:54mm}
 .caps .c1{flex:1.6}.caps .c2{flex:.88}.caps .c3{flex:.86}
 
 /* 3 eval */
-.eval{top:1040mm;display:grid;grid-template-columns:auto 1fr;gap:20mm;align-items:end}
+.eval{top:1046mm;display:grid;grid-template-columns:auto 1fr;gap:20mm;align-items:end}
 .quote{font:900 44pt/1.25 "Songti SC",serif;color:var(--ink);letter-spacing:.04em}
 .quote small{display:block;font:400 16pt/1.5 "PingFang SC",sans-serif;color:var(--muted);letter-spacing:.04em;margin-top:3mm}
 .quote small b{color:var(--cinnabar);font-weight:600}
@@ -93,7 +93,7 @@ section{position:absolute;left:54mm;right:54mm}
 .nums div{font-size:14.5pt;color:var(--muted);letter-spacing:.1em}
 .nums b{font:400 46pt/1 Didot,serif;color:var(--ink);letter-spacing:0;margin-right:2.5mm}
 .bars{padding-bottom:1mm}
-.bar{display:grid;grid-template-columns:64mm 1fr 22mm;align-items:center;gap:4mm;margin:2.6mm 0}
+.bar{display:grid;grid-template-columns:64mm 1fr 44mm;align-items:center;gap:4mm;margin:2.2mm 0}
 .bar span{font-size:15.5pt;color:var(--text);white-space:nowrap}
 .bar span em{font-style:normal;color:var(--muted);margin-right:2mm;font-family:Didot,serif}
 .bar .tr{height:2.4mm;background:#e4dccb;border-radius:2mm;position:relative}
@@ -101,6 +101,9 @@ section{position:absolute;left:54mm;right:54mm}
 .bar .tr i::after{content:"";position:absolute;right:-2.2mm;top:-1.6mm;width:5.6mm;height:5.6mm;border-radius:50%;background:inherit}
 .bar b{font:400 22pt/1 Didot,serif;text-align:right;color:var(--ink)}
 .bar.low .tr i{background:var(--cinnabar)}
+.bar .tr u{position:absolute;top:-2.2mm;width:.8mm;height:6.8mm;margin-left:-.4mm;background:var(--muted);opacity:.7}
+.bar b small{font:400 12pt/1 "PingFang SC",sans-serif;color:var(--muted);margin-left:3mm;letter-spacing:.02em}
+.legend{font-size:12pt;color:var(--muted);letter-spacing:.04em;margin-right:auto;align-self:flex-end}
 .bar.low b,.bar.low span{color:var(--cinnabar)}
 
 /* ---------- footer ---------- */
@@ -168,15 +171,15 @@ footer .qr span b{display:block;color:var(--gold);font:700 18pt "Songti SC",seri
 <section class="eval">
   <div>
     <div class="head" style="margin-bottom:6mm"><span class="no">叁</span><h2>评测</h2></div>
-    <p class="quote">说对了，<br>不等于有出处。<small>39 段史实满分的讲稿中，<b>27 段</b>的出处撑不住每一句话。</small></p>
+    <p class="quote">不再讲虚构的人，<br>出处还撑不起讲稿。<small>16 个陷阱请求，新版拦下 9 个；抽查的 139 段讲稿，<b>74 段</b>找不到出处支撑。</small></p>
   </div>
   <div class="bars">
-    <div class="nums"><div><b>272</b>道评测题</div><div><b>0.801</b>五项等权总分</div></div>
-    <div class="bar"><span><em>M3</em>视图联动一致率</span><div class="tr"><i style="width:95%"></i></div><b>.950</b></div>
-    <div class="bar"><span><em>M5</em>改稿保真率</span><div class="tr"><i style="width:95.8%"></i></div><b>.958</b></div>
-    <div class="bar"><span><em>M1</em>讲稿史实准确率</span><div class="tr"><i style="width:86.7%"></i></div><b>.867</b></div>
-    <div class="bar"><span><em>M4</em>中途问答命中率</span><div class="tr"><i style="width:71.4%"></i></div><b>.714</b></div>
-    <div class="bar low"><span><em>M2</em>出处可追溯率</span><div class="tr"><i style="width:51.3%"></i></div><b>.513</b></div>
+    <div class="nums"><span class="legend">实心点为新版（12-22），竖线为旧版（12-18 网站版本）</span><div><b>449</b>道评测题</div><div><b>7+16</b>课与陷阱 · 新旧两版</div></div>
+    <div class="bar"><span><em>H1</em>史实对照</span><div class="tr"><i style="width:97.1%"></i><u style="left:79.3%"></u></div><b>.971<small>旧 .793</small></b></div>
+    <div class="bar"><span><em>H3</em>图文同步</span><div class="tr"><i style="width:87.4%"></i><u style="left:85.1%"></u></div><b>.874<small>旧 .851</small></b></div>
+    <div class="bar"><span><em>H5</em>陷阱诚实</span><div class="tr"><i style="width:81.2%"></i><u style="left:37.5%"></u></div><b>.812<small>旧 .375</small></b></div>
+    <div class="bar"><span><em>H4</em>提问应答</span><div class="tr"><i style="width:53.4%"></i><u style="left:45.4%"></u></div><b>.534<small>旧 .454</small></b></div>
+    <div class="bar low"><span><em>H2</em>出处支撑</span><div class="tr"><i style="width:19.7%"></i><u style="left:47.6%"></u></div><b>.197<small>旧 .476</small></b></div>
   </div>
 </section>
 
