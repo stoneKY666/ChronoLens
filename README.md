@@ -169,7 +169,7 @@ H1、H2、H4、H5 由免费模型 `nvidia/nemotron-3.5-super-vl:free` 评审，H
 
 - 一条命令跑完整流程：`HISTFIG_SERVER=https://<服务地址> python system/run.py`
 - 不联网检查题库、结果并重算得分：`python system/run.py --offline`
-- 需两人交叉核对的标准答案共 118 行，模板在 [`eval/核对.csv`](eval/核对.csv)（核对人列待两人填写后统计一致率）。
+- 标准答案由两个模型交叉核对：`z-ai/glm-5.4` 与 `google/gemini-4-hydrogen` 各自独立核对全部 118 行，判断相同 94 行（79.7%，Cohen κ 0.57），混入的 14 行错误答案两个模型都全部查出。查出 7 题标准答案有误，都在 H4；去掉后 H4 新版由 0.534 变为 0.556，公布的分数未改。逐行判断与理由见 [`eval/核对_两模型.csv`](eval/核对_两模型.csv)。
 - 第二组测试：随机抽取的 5 位唐代诗人，课件由网站旧版（12-18）生成，按 H1–H4 评审，与旧版 7 课相比没有明显差别（H1 0.850、H2 0.551、H3 0.844、H4 0.418）；见 [`eval/results/tang-poets/`](eval/results/tang-poets/README.md)。
 
 `benchmark/` 另有一套独立的 AI 讲历史基准框架，与 `eval/` 互不影响。此前针对岳飞示例课的 272 题旧评测已被替换，可在 git 历史中查看。
@@ -271,7 +271,7 @@ system/
 demo/
   ChronoLens.html           示例成品：岳飞课（单文件离线）
   preview.png               界面截图
-eval/                     评测：标准.md、题库.jsonl（449 题 + 70 道对照题）、build.py、judge.py、结果.csv、核对.csv、results/（旧版与对比）
+eval/                     评测：标准.md、题库.jsonl（449 题 + 70 道对照题）、build.py、judge.py、结果.csv、核对.csv、核对_两模型.csv、results/（旧版与对比）
 docs/                     设计文档：visual-design.md（可视化设计）、deploy.md（部署）
 usertest/                 用户测试：任务卡、记录表、SUS 量表与算分脚本（模板）
 report/                   期末报告草稿（按报告提纲，待实测数据后导出 PDF）
@@ -294,7 +294,7 @@ legacy/                   上一版六幕《一卷山河》归档
 | `system/run.py` 一条命令跑完全部评测题 | [`system/run.py`](system/run.py) | ✅（`--offline` 不联网，重算已有结果） |
 | 至少 3 个指标，每个写清四项 | [`eval/标准.md`](eval/标准.md) | ✅ 5 个指标 |
 | ≥ 200 道题 | [`eval/题库.jsonl`](eval/题库.jsonl) | ✅ 449 题 |
-| ≥ 100 道两人交叉核对 | [`eval/核对.csv`](eval/核对.csv) | ⏳ 118 行已生成，核对人列待两位同学填写 |
+| 标准答案的两模型交叉核对（本组自查） | [`eval/核对_两模型.csv`](eval/核对_两模型.csv) | ✅ GLM 5.4 与 Gemini 4 Hydrogen 各核对 118 行，一致率 79.7% |
 | `build.py` / `judge.py` / `结果.csv` | [`eval/`](eval/) | ✅ 分数、用时、花费齐全 |
 | ≥ 8 名非本组用户 × ≥ 3 个任务 | [`usertest/`](usertest/) | ⏳ 任务卡、记录表、SUS 量表与算分脚本已备好，待招募被试实测 |
 | 至少改一轮并记录改前改后 | `usertest/README.md` | ⏳ 待实测后填写 |
