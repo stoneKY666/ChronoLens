@@ -274,7 +274,7 @@ demo/
 eval/                     评测：标准.md、题库.jsonl（449 题 + 70 道对照题）、build.py、judge.py、结果.csv、核对.csv、results/（旧版与对比）
 docs/                     设计文档：visual-design.md（可视化设计）、deploy.md（部署）
 usertest/                 用户测试：任务卡、记录表、SUS 量表与算分脚本（模板）
-report/                   期末报告草稿（按报告提纲，待实测数据后导出 PDF）
+report/                   期末报告：G09_史镜ChronoLens_期末报告修订稿.docx 与导出的 .pdf（6 页）
 chronolens-kokoro/        旧版改稿 + Kokoro 配音技能（histfig 复用其 voice.py）
 benchmark/                独立的 AI 讲历史评测框架
 legacy/                   上一版六幕《一卷山河》归档
@@ -300,7 +300,7 @@ legacy/                   上一版六幕《一卷山河》归档
 | 至少改一轮并记录改前改后 | `usertest/README.md` | ⏳ 待实测后填写 |
 | 每个视图的「数据 → 视觉通道」与理由 | [`docs/visual-design.md`](docs/visual-design.md) | ✅ |
 | 至少 3 个视图联动、动画可暂停回放、色盲友好 | 课件模板 + `docs/visual-design.md` | ✅ |
-| `report.pdf`（≤ 6 页） | [`report/`](report/) | ⏳ 草稿已按报告提纲写好，用户测试后补数据并导出 PDF |
+| `report.pdf`（≤ 6 页） | [`report/G09_史镜ChronoLens_期末报告修订稿.pdf`](report/G09_史镜ChronoLens_期末报告修订稿.pdf) | ✅ 6 页；提交前用 Word 重新导出 PDF |
 | `poster.pdf`（A0）、`demo.mp4`（3 分钟） | [`poster.pdf`](poster.pdf)（源文件 [`poster/`](poster/)）、[`demo.mp4`](demo.mp4)（分镜与解说词 [`docs/demo/`](docs/demo/)） | ✅ 海报 841×1189 mm；视频 2:58，含线上真实生成与岳飞课交互演示 |
 | `分工.csv` | [`分工.csv`](分工.csv) | ⏳ 模板已就位，待组员填写 |
 
