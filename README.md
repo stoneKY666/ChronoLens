@@ -281,6 +281,8 @@ chronolens-kokoro/        旧版改稿 + Kokoro 配音技能（histfig 复用其
 benchmark/                独立的 AI 讲历史评测框架
 legacy/                   上一版六幕《一卷山河》归档
 题目.txt、分工.csv         期末作业提交材料
+report.pdf                期末报告提交副本（与 report/ 下的 PDF 相同）
+G09_答辩ppt.pdf           期末答辩 PPT（12 页）
 ```
 
 ---
@@ -302,9 +304,10 @@ legacy/                   上一版六幕《一卷山河》归档
 | 至少改一轮并记录改前改后 | `usertest/README.md`、报告第 6 节 | ✅ 按反馈改地图定位（`demo/ChronoLens_new.html`），第二轮 SUS 80.3 |
 | 每个视图的「数据 → 视觉通道」与理由 | [`docs/visual-design.md`](docs/visual-design.md) | ✅ |
 | 至少 3 个视图联动、动画可暂停回放、色盲友好 | 课件模板 + `docs/visual-design.md` | ✅ |
-| `report.pdf`（≤ 6 页） | [`report/G09_史镜ChronoLens_期末报告修订稿.pdf`](report/G09_史镜ChronoLens_期末报告修订稿.pdf) | ✅ 6 页；提交前用 Word 重新导出 PDF |
+| `report.pdf`（≤ 6 页） | [`report.pdf`](report.pdf)（源文件 [`report/G09_史镜ChronoLens_期末报告修订稿.docx`](report/G09_史镜ChronoLens_期末报告修订稿.docx)） | ✅ 6 页；提交前用 Word 重新导出 PDF 后同步更新根目录副本 |
 | `poster.pdf`（A0）、`demo.mp4`（3 分钟） | [`poster.pdf`](poster.pdf)（源文件 [`poster/`](poster/)）、[`demo.mp4`](demo.mp4)（分镜与解说词 [`docs/demo/`](docs/demo/)） | ✅ 海报 841×1189 mm；⚠️ 视频 2:59，02:08 起的评测数字仍是旧版（272 题），待重剪 |
 | `分工.csv` | [`分工.csv`](分工.csv) | ✅ 与报告第 8 节一致 |
+| 答辩 PPT | [`G09_答辩ppt.pdf`](G09_答辩ppt.pdf) | ✅ 12 页，已同步 |
 
 ---
 
