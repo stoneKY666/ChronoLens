@@ -68,6 +68,8 @@
     </div>
   </section>
 
+  <section class="precheck" id="precheck" hidden aria-live="polite"></section>
+
   <section class="status-panel" id="status" hidden aria-live="polite">
     <div class="status-head">
       <div>
@@ -109,6 +111,32 @@
       </div>
       <button class="btn ghost small" id="refreshGallery" type="button">刷新</button>
     </div>
+    <div class="gallery-tools" id="galleryTools">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <label class="sr-only" for="gallerySearch">搜索课程库</label>
+        <input id="gallerySearch" type="search" placeholder="搜索标题、人物、主题、标签、幕名或简介…" autocomplete="off">
+        <button class="search-clear" id="galleryClearSearch" type="button" hidden aria-label="清空搜索">×</button>
+      </div>
+      <div class="filter-group" role="group" aria-label="按来源状态筛选">
+        <span class="filter-label">来源</span>
+        <div class="filter-pills" id="sourceFilters">
+          <button type="button" class="pill active" data-source="all" aria-pressed="true">全部</button>
+          <button type="button" class="pill" data-source="cbdb" aria-pressed="false">CBDB 锚定</button>
+          <button type="button" class="pill" data-source="model" aria-pressed="false">模型知识</button>
+        </div>
+      </div>
+      <div class="filter-group" role="group" aria-label="按时长筛选">
+        <span class="filter-label">时长</span>
+        <div class="filter-pills" id="durationFilters">
+          <button type="button" class="pill active" data-duration="all" aria-pressed="true">全部</button>
+          <button type="button" class="pill" data-duration="5" aria-pressed="false">5 分钟</button>
+          <button type="button" class="pill" data-duration="10" aria-pressed="false">10 分钟</button>
+          <button type="button" class="pill" data-duration="15" aria-pressed="false">15 分钟</button>
+        </div>
+      </div>
+    </div>
+    <p class="gallery-count" id="galleryCount" aria-live="polite"></p>
     <div class="cards" id="cards"></div>
   </section>
 

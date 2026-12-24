@@ -30,6 +30,7 @@ sys.dont_write_bytecode = True
 
 import cbdb  # noqa: E402
 import histfig  # noqa: E402
+import precheck  # noqa: E402
 
 WEB_DIR = Path(__file__).resolve().parent / "web"
 DATA_DIR = Path(os.environ.get("HISTFIG_WEB_DATA", str(Path(__file__).resolve().parent / "webapp_data"))).expanduser()
@@ -127,6 +128,7 @@ def new_job(parsed: dict) -> dict:
         "prompt": parsed["prompt"],
         "topic": parsed["topic"],
         "person": parsed["person"],
+        "person_id": parsed.get("person_id"),
         "audience": parsed["audience"],
         "minutes": parsed["minutes"],
         "status": "queued",
@@ -225,12 +227,24 @@ def run_job(job_id: str) -> None:
             audience=job["audience"],
             minutes=job["minutes"],
             progress=progress,
+            person_id=job.get("person_id"),
             cache=os.getenv("HISTFIG_KOKORO_CACHE") or None,
         )
+        summary, act_titles = "", []
+        try:
+            sb = json.loads((out_dir / "storyboard.json").read_text(encoding="utf-8"))
+            outline = sb.get("outline") if isinstance(sb.get("outline"), dict) else {}
+            summary = str(outline.get("summary") or "")
+            act_titles = [str(a.get("title")) for a in (outline.get("acts") or [])
+                          if isinstance(a, dict) and a.get("title")]
+        except Exception:
+            pass
         with LOCK:
             job["status"] = result.get("status", "done")
             job["finished_at"] = now_iso()
             job["title"] = result.get("title")
+            job["summary"] = summary
+            job["act_titles"] = act_titles
             job["html"] = f"/lessons/{job_id}/ChronoLens.html"
             job["stats"] = {k: result.get(k) for k in ("acts", "segments", "duration_ms", "grounding", "coverage", "quality", "model", "usage", "seconds", "bytes", "audio")}
             job["message"] = {"incomplete":"结构未达标，仅供预览", "needs_review":"证据待复核，仅供预览"}.get(job["status"], "课件已生成")
@@ -252,7 +266,8 @@ def run_job(job_id: str) -> None:
 
 def public_job(job: dict) -> dict:
     return {k: job.get(k) for k in ("id", "prompt", "topic", "person", "audience", "minutes", "status", "stage",
-                                    "message", "progress", "created_at", "title", "html", "stats", "error")}
+                                    "message", "progress", "created_at", "title", "summary", "act_titles",
+                                    "html", "stats", "error")}
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -353,9 +368,30 @@ class Handler(BaseHTTPRequestHandler):
                 parsed["audience"] = str(body["audience"]).strip()[:20] or parsed["audience"]
         except Exception:
             pass
+        person_id = body.get("person_id")
+        if person_id not in (None, ""):
+            try:
+                person_id = int(person_id)
+            except (TypeError, ValueError):
+                return self._json(400, {"status": "rejected", "code": "INVALID_PERSON_ID",
+                                        "error": "人物编号无效，请重新选择候选人物"})
+        else:
+            person_id = None
+        gate = precheck.check(text, person_id=person_id)
+        if not gate.get("ok"):
+            payload = {"status": gate.get("status", "rejected"), "code": gate.get("code", "CBDB_NOT_FOUND"),
+                       "error": gate.get("message", ""), "message": gate.get("message", ""),
+                       "name": gate.get("name", ""), "candidates": gate.get("candidates", [])}
+            return self._json(409 if payload["status"] == "ambiguous" else 422, payload)
+        if gate.get("status") == "matched":
+            parsed["person"] = gate.get("name") or parsed["person"]
+            parsed["person_id"] = gate.get("person_id")
+        else:
+            parsed["person_id"] = person_id
         cfg = histfig.deepseek.config()
         parsed["generation_config"] = [cfg["model"], cfg["thinking"], histfig.retrieval.Library().fingerprint(),
-                                       cbdb.snapshot_version(), os.getenv("HISTFIG_REPAIR_MODEL","")]
+                                       cbdb.snapshot_version(), os.getenv("HISTFIG_REPAIR_MODEL",""),
+                                       parsed.get("person_id")]
         with LOCK:
             # Same request already finished: reuse it instead of spending another model call.
             for job in JOBS.values():

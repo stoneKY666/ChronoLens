@@ -32,6 +32,7 @@ import grounding  # noqa: E402
 import lesson_checks as checks  # noqa: E402
 import retrieval  # noqa: E402
 import pacing  # noqa: E402
+import precheck  # noqa: E402
 
 SYSTEM = "你是严谨的高中历史老师，也是史镜 ChronoLens 交互课的课程设计者。只输出一个 JSON 对象，不要输出解释或 Markdown 代码围栏。"
 PROMPT_VERSION = "histfig-6-tts"
@@ -300,6 +301,12 @@ def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, mi
                 pass
 
     emit("parse", f"解析请求：{topic}")
+    # Pre-generation subject gate: reject unknown/ambiguous subjects before any model call.
+    if not no_cbdb:
+        emit("cbdb", f"前置核验人物主体：{name}")
+        gate = precheck.ensure(request or name, db=db, person_id=person_id)
+        if gate.get("status") == "matched" and gate.get("via") == "narrowed" and not person_id:
+            person_id = gate.get("person_id")
     cfg = deepseek.config()
     if not cfg["api_key"]:
         raise RuntimeError("未配置 API 密钥：请设置 DEEPSEEK_API_KEY 环境变量，或写入 ~/.config/histfig/.env")
@@ -757,6 +764,13 @@ def main(argv=None) -> int:
                           speed=a.speed, cache=a.cache)
     except (ValueError, RuntimeError, FileExistsError, OSError) as exc:
         print(f"histfig: {exc}", file=sys.stderr)
+        status = getattr(exc, "status", None)
+        if status in ("rejected", "ambiguous"):
+            res = getattr(exc, "result", None) or {}
+            print(json.dumps({"status": status, "code": getattr(exc, "code", res.get("code", "")),
+                              "message": str(exc), "candidates": res.get("candidates", [])},
+                             ensure_ascii=False), file=sys.stderr)
+            return 4 if status == "ambiguous" else 3
         return 1
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 2 if result.get("status")=="incomplete" else 0
