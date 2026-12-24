@@ -55,7 +55,7 @@ python3 system/server.py
 # 本地打包（排除输出、缓存；COPYFILE_DISABLE 避免产生 ._ 文件）
 COPYFILE_DISABLE=1 tar czf /tmp/chronolens-deploy.tgz --exclude='__pycache__' --exclude='.DS_Store' --exclude='._*' \
   histfig/SKILL.md histfig/scripts histfig/assets histfig/references \
-  system/server.py system/run.py system/web demo/ChronoLens.html \
+  system/server.py system/run.py system/web demo/ChronoLens.html demo/ChronoLens_new.html \
   chronolens-kokoro/scripts/voice.py chronolens-kokoro/scripts/requirements.txt \
   chronolens-kokoro/references/checksums.json
 

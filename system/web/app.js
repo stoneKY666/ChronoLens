@@ -99,15 +99,10 @@
     resultTitle.textContent = job.title || job.topic || job.prompt || '交互课件';
     const s = job.stats || {};
     const parts = [];
-    if (job.status !== 'done') parts.push(job.message, ...(s.quality?.warnings || []), ...(s.quality?.issues || []).slice(0,3));
     if (s.acts) parts.push(`${s.acts} 幕`);
     if (s.segments) parts.push(`${s.segments} 段`);
     if (s.duration_ms) parts.push(fmtDuration(s.duration_ms));
-    if (s.coverage) {
-      if (s.coverage.rag) parts.push('检索资料 ' + s.coverage.rag + ' 段');
-      parts.push('引用 CBDB ' + s.coverage.cbdb + ' 段', '模型摘要 ' + s.coverage.model + ' 段');
-      if (s.coverage.removed) parts.push('已过滤 ' + s.coverage.removed + ' 段');
-    } else if (s.grounding) parts.push(s.grounding === 'cbdb' ? '参考 CBDB' : '模型知识');
+    if (s.grounding) parts.push(s.grounding === 'cbdb' ? 'CBDB 锚定' : '模型知识');
     if (s.seconds) parts.push(`${Math.round(s.seconds)} 秒生成`);
     if (s.model) parts.push(s.model);
     resultMeta.innerHTML = parts.map((p) => `<span>${esc(p)}</span>`).join('');
@@ -122,9 +117,9 @@
   function showDemo() {
     resultTitle.textContent = '岳飞的北伐之路与风波亭之变';
     resultMeta.innerHTML = ['5 幕', '53 段', '10:00', '原版示例', 'ChronoLens'].map((p) => `<span>${esc(p)}</span>`).join('');
-    frame.src = '/demo/ChronoLens.html';
-    openFull.href = '/demo/ChronoLens.html';
-    downloadHtml.href = '/demo/ChronoLens.html';
+    frame.src = '/demo/ChronoLens_new.html';
+    openFull.href = '/demo/ChronoLens_new.html';
+    downloadHtml.href = '/demo/ChronoLens_new.html';
     resultEl.hidden = false;
     requestAnimationFrame(() => resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' }));
     try { history.replaceState(null, '', '#demo'); } catch (e) {}
