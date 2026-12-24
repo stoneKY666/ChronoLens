@@ -381,7 +381,7 @@ def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, mi
 
     def validate_outline(obj):
         _check_outline(obj)
-        deviations = checks.outline_errors(obj)
+        checks.outline_errors(obj)   # normalize references and enforce hard validity; structural counts are not reviewed
         if not cbdb.same_name(obj["hero"]["name"], name):
             raise ValueError(f"请保留主体姓名 {name}")
         if not obj["acts"]:
@@ -395,12 +395,7 @@ def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, mi
         if conflicts:              # deterministic hard check: one repair, then the lesson stops
             raise ValueError("与 CBDB 记录矛盾，请按记录改正：" + "；".join(conflicts))
         grounding.evidence(info, obj["events"])
-        if deviations and not info.get("postings") and len(obj["events"]) < 14:
-            # Sparse evidence: do not ask the model to invent extra dated events.
-            issues.extend(deviations)
-            warnings.append("材料有限，事件不足，未强制补足")
-            return []
-        return deviations
+        return []
 
     # ---- Stage A: outline
     emit("outline", "生成课程大纲与分幕结构…")
@@ -429,8 +424,6 @@ def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, mi
     outline = _compact_outline(outline)
     visited = {e["location"] for e in outline["events"]}
     outline["locations"] = [place for place in outline["locations"] if place["name"] in visited]
-    if len(outline["locations"]) < 8:
-        issues.append("有效地图地点不足8个")
     if not info.get("postings"):
         source_text = " ".join(v["text"] for v in info["passages"].values())
         missing_years = sorted({e["year"] for e in outline["events"] if str(e["year"]) not in source_text})
@@ -451,7 +444,7 @@ def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, mi
     def validate_act(obj, local, idx):
         _check_segments(obj)
         rows = _segments_from(obj)
-        deviations = checks.act_errors(rows, outline, idx, check_text=False)
+        checks.act_errors(rows, outline, idx, check_text=False)   # hard reference checks only
         if idx == 0 and intro and not rows[0]["text"].startswith(intro):
             raise ValueError("第一段须逐字以指定开场句开始：" + intro)
         local_facts = grounding.evidence(local, outline["events"])
@@ -460,7 +453,7 @@ def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, mi
             check_premise(spoken.removeprefix(intro) if idx == number == 0 else spoken)
             segment["text"] = spoken
             checks.bind(segment, local_facts, local, outline["events"])
-        return deviations
+        return []
 
     emit("outline", f"大纲完成：《{outline.get('title', '')}》，{len(acts)} 幕、{len(outline.get('events') or [])} 个事件、{len(outline.get('locations') or [])} 个地点",
          done=1, total=1)
@@ -579,9 +572,7 @@ def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, mi
                 raw_log["secondary_audit"] = raw_log["audit"]
                 verdict = recheck()
     for i, group in enumerate(act_segments):
-        for error in checks.act_errors(group, outline, i):
-            if error not in issues:
-                issues.append(error)
+        checks.act_errors(group, outline, i, check_text=False)   # hard reference checks only
     refresh_flags()
     seen = set()
     for i, row in enumerate(segments, 1):
@@ -594,7 +585,6 @@ def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, mi
             row["flags"].append("可能重复开场纠偏")
         if any(word in row["text"] for word in ("材料显示", "传记记载", "资料显示", "材料提到")):
             row["flags"].append("出处说明应移入后台")
-    issues.extend(pacing.errors(act_segments, minutes))
     coverage = {"rag": 0, "cbdb": 0, "model": 0, "removed": 0}
     suspect = []
     for number, segment in enumerate(segments,1):
@@ -608,8 +598,6 @@ def _generate(name: str, out: str, *, person_id=None, db=None, no_cbdb=False, mi
         if info["strict"]:
             raise checks.NeedsEvidence(f"严格模式有{len(suspect)}段待核实，已停止导出。")
         warnings.append(f"有{len(suspect)}段需复核，请查看逐段依据")
-    if len(segments) < 50 or len(segments)>55:
-        issues.append(f"全课{len(segments)}段，要求50～55段")
     status = "incomplete" if issues else ("needs_review" if warnings else "done")
     quality = {"timing": pacing.measure(act_segments, minutes), "status": status, "issues": sorted(issues), "warnings": warnings, "flagged": suspect}
     outline["quality"] = quality

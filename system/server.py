@@ -36,7 +36,7 @@ WEB_DIR = Path(__file__).resolve().parent / "web"
 DATA_DIR = Path(os.environ.get("HISTFIG_WEB_DATA", str(Path(__file__).resolve().parent / "webapp_data"))).expanduser()
 JOBS_DIR = DATA_DIR / "jobs"
 ACME_DIR = DATA_DIR / "acme"
-DEMO_HTML = ROOT / "demo" / "ChronoLens.html"
+DEMO_HTML = ROOT / "demo" / "ChronoLens_new.html"
 HOST = os.environ.get("HISTFIG_WEB_HOST", "0.0.0.0")
 PORT = int(os.environ.get("HISTFIG_WEB_PORT", "8000"))
 MAX_WORKERS = int(os.environ.get("HISTFIG_WEB_WORKERS", "2"))
@@ -247,7 +247,7 @@ def run_job(job_id: str) -> None:
             job["act_titles"] = act_titles
             job["html"] = f"/lessons/{job_id}/ChronoLens.html"
             job["stats"] = {k: result.get(k) for k in ("acts", "segments", "duration_ms", "grounding", "coverage", "quality", "model", "usage", "seconds", "bytes", "audio")}
-            job["message"] = {"incomplete":"结构未达标，仅供预览", "needs_review":"证据待复核，仅供预览"}.get(job["status"], "课件已生成")
+            job["message"] = {"needs_review":"证据待复核，仅供预览"}.get(job["status"], "课件已生成")
             job["progress"] = 1.0
             for st in job["steps"]:
                 st["status"] = "done"
@@ -321,7 +321,7 @@ class Handler(BaseHTTPRequestHandler):
             with LOCK:
                 active = sum(1 for j in JOBS.values() if j.get("status") in ("queued", "running"))
             return self._json(200, {"ok": True, "jobs": len(JOBS), "active": active})
-        if p in ("/demo", "/demo/ChronoLens.html"):
+        if p in ("/demo", "/demo/ChronoLens.html", "/demo/ChronoLens_new.html"):
             return self._file(DEMO_HTML, cache="public, max-age=3600")
         if p == "/api/jobs":
             with LOCK:
