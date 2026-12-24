@@ -10,6 +10,7 @@ from functools import lru_cache
 import os
 import sqlite3
 from pathlib import Path
+import re
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DB = REPO_ROOT / "legacy" / "system" / "data" / "cbdb.sqlite3"
@@ -62,9 +63,33 @@ def simplified(name: str) -> str:
         return name
 
 
+_PAREN = re.compile(r"^\s*([^（(]+?)\s*[（(]([^（）()]+)[)）]\s*$")
+_RELATION = re.compile(r"(女|妻|母|父|子|兄|弟|姊|妹|姐|孫|孙|祖|曾|氏|妾|媳|婿|姑|舅|叔|伯|侄|姪|外|從|从|族|養|养|義|义|妃|皇后|公主|才人|美人|繼室|继室|宮人|宫人|夫人|王子)")
+
+
+def name_keys(name: str) -> set[str]:
+    """Comparison keys for a name: simplified script plus a non-relational parenthetical alias.
+
+    CBDB stores some people as "武曌(武則天)" or "李世民(唐太宗)"; the alias in brackets should match,
+    while "王氏(王安石女)" describes a relative and must not make 王氏 equal to 王安石.
+    """
+    s = simplified(str(name or "").strip())
+    if not s:
+        return set()
+    keys = {s}
+    m = _PAREN.match(s)
+    if m:
+        base, inner = m.group(1).strip(), m.group(2).strip()
+        if base:
+            keys.add(base)
+        if len(inner) >= 2 and inner not in ("字", "號", "号") and not _RELATION.search(inner):
+            keys.add(inner)
+    return keys
+
+
 def same_name(a: str, b: str) -> bool:
-    """苏轼 == 蘇軾, and 韩侂胄 == CBDB's mixed-script 韓侂胄 (opencc s2t gives 韓侂冑, so variants alone miss it)."""
-    return bool(a) and bool(b) and simplified(a) == simplified(b)
+    """苏轼 == 蘇軾, 韩侂胄 == CBDB's mixed-script 韓侂胄, 武则天 == 武曌(武則天)."""
+    return bool(a) and bool(b) and not name_keys(a).isdisjoint(name_keys(b))
 
 
 @lru_cache(maxsize=2)
@@ -74,10 +99,46 @@ def _name_index(path: str, mtime_ns: int) -> dict:
     try:
         idx = defaultdict(set)
         for (n,) in con.execute("SELECT DISTINCT c_name_chn FROM BIOG_MAIN WHERE c_name_chn IS NOT NULL AND c_name_chn<>''"):
-            idx[simplified(n)].add(n)
+            for key in name_keys(n):
+                idx[key].add(n)
         return {k: tuple(sorted(v)) for k, v in idx.items()}
     finally:
         con.close()
+
+
+@lru_cache(maxsize=2)
+def _alt_index(path: str, mtime_ns: int) -> dict:
+    """simplified(c_alt_name_chn) -> person ids (courtesy names, studio names, aliases)."""
+    con = _connect(Path(path))
+    try:
+        idx = defaultdict(set)
+        for pid, alt in con.execute(
+                "SELECT c_personid, c_alt_name_chn FROM ALTNAME_DATA "
+                "WHERE c_alt_name_chn IS NOT NULL AND c_alt_name_chn<>''"):
+            key = simplified(alt)
+            if key:
+                idx[key].add(int(pid))
+        return {k: tuple(sorted(v)) for k, v in idx.items()}
+    except sqlite3.Error:
+        return {}
+    finally:
+        con.close()
+
+
+def _alt_ids(con: sqlite3.Connection, name: str) -> set[int]:
+    try:
+        path = next(r[2] for r in con.execute("PRAGMA database_list") if r[1] == "main")
+        if not path:
+            return set()
+        idx = _alt_index(path, Path(path).stat().st_mtime_ns)
+        ids = set()
+        for key in name_keys(name):
+            ids.update(idx.get(key, ()))
+        for v in name_variants(name):
+            ids.update(idx.get(simplified(v), ()))
+        return ids
+    except (sqlite3.Error, OSError, StopIteration):
+        return set()
 
 
 def stored_names(con: sqlite3.Connection, name: str) -> list[str]:
@@ -134,25 +195,90 @@ def _candidates(con: sqlite3.Connection, name: str) -> list[dict]:
            LIMIT 40""",
         (*vs, *vs, *[f"%{v}%" for v in vs], *vs),
     ).fetchall()
-    ids = [r["c_personid"] for r in rows]
+    rows = list(rows)
+    alias_ids = _alt_ids(con, name)
+    seen = {int(r["c_personid"]) for r in rows}
+    extra = [pid for pid in alias_ids if pid not in seen]
+    if extra:
+        eph = ",".join("?" * len(extra))
+        rows.extend(con.execute(
+            f"""SELECT c_personid, c_name_chn, c_birthyear, c_deathyear, c_dy, c_index_addr_id
+                FROM BIOG_MAIN WHERE c_personid IN ({eph})""", extra).fetchall())
+    ids = [int(r["c_personid"]) for r in rows]
     postings = _counts(con, "POSTED_TO_OFFICE_DATA", ids)
     assoc = _counts(con, "ASSOC_DATA", ids)
     kin = _counts(con, "KIN_DATA", ids)
     out = []
     for r in rows:
         pid = int(r["c_personid"])
+        direct = same_name(r["c_name_chn"], name)
+        alias = pid in alias_ids and not direct
         out.append({
             "id": pid,
             "name": r["c_name_chn"],
             "birth": int(r["c_birthyear"] or 0),
             "death": int(r["c_deathyear"] or 0),
             "dynasty": DY.get(int(r["c_dy"] or 0), ""),
-            "exact": same_name(r["c_name_chn"], name),
+            "exact": direct or alias,
+            "match": "name" if direct else "alias" if alias else "fuzzy",
             "postings": postings.get(pid, 0),
             "assoc": assoc.get(pid, 0),
             "kin": kin.get(pid, 0),
         })
-    out.sort(key=lambda c: (not c["exact"], -(c["postings"] + min(c["assoc"], 200) + c["kin"]), c["birth"]))
+    out.sort(key=lambda c: (not c["exact"], c["match"] != "name",
+                            -(c["postings"] + min(c["assoc"], 200) + c["kin"]), c["birth"]))
+    return out
+
+
+def _enrich(con: sqlite3.Connection, cands: list[dict]) -> list[dict]:
+    """Add distinguishing fields (native place, identity, offices) for candidate selection."""
+    if not cands:
+        return []
+    ids = [c["id"] for c in cands]
+    ph = ",".join("?" * len(ids))
+    natives: dict[int, list[str]] = defaultdict(list)
+    entries: dict[int, list[str]] = defaultdict(list)
+    offices: dict[int, list[str]] = defaultdict(list)
+    try:
+        for r in con.execute(
+                f"""SELECT d.c_personid, a.c_name_chn FROM BIOG_ADDR_DATA d
+                    JOIN ADDR_CODES a ON a.c_addr_id=d.c_addr_id
+                    WHERE d.c_personid IN ({ph}) AND d.c_addr_type=1
+                    ORDER BY d.c_personid, a.c_name_chn""", ids):
+            n = r["c_name_chn"]
+            if n and n not in natives[int(r["c_personid"])]:
+                natives[int(r["c_personid"])].append(n)
+    except sqlite3.Error:
+        pass
+    try:
+        for r in con.execute(
+                f"""SELECT e.c_personid, c.c_entry_desc_chn FROM ENTRY_DATA e
+                    LEFT JOIN ENTRY_CODES c ON c.c_entry_code=e.c_entry_code
+                    WHERE e.c_personid IN ({ph}) AND c.c_entry_desc_chn IS NOT NULL
+                      AND c.c_entry_desc_chn NOT IN ('未詳','[未詳]')
+                    ORDER BY e.c_personid, COALESCE(NULLIF(e.c_year,0),9999)""", ids):
+            d = r["c_entry_desc_chn"]
+            if d and d not in entries[int(r["c_personid"])]:
+                entries[int(r["c_personid"])].append(d)
+    except sqlite3.Error:
+        pass
+    try:
+        for r in con.execute(
+                f"""SELECT p.c_personid, o.c_office_chn FROM POSTED_TO_OFFICE_DATA p
+                    LEFT JOIN OFFICE_CODES o ON o.c_office_id=p.c_office_id
+                    WHERE p.c_personid IN ({ph}) AND o.c_office_chn IS NOT NULL
+                    ORDER BY p.c_personid, COALESCE(NULLIF(p.c_firstyear,0),9999) DESC""", ids):
+            o = r["c_office_chn"]
+            if o and o not in offices[int(r["c_personid"])]:
+                offices[int(r["c_personid"])].append(o)
+    except sqlite3.Error:
+        pass
+    out = []
+    for c in cands:
+        pid = c["id"]
+        identity = (entries.get(pid) or offices.get(pid) or [""])[0]
+        out.append({**c, "native": natives.get(pid, [])[:3], "identity": identity,
+                    "offices": offices.get(pid, [])[:3]})
     return out
 
 
@@ -365,27 +491,37 @@ def lookup(name: str, db: str | Path | None = None, person_id: int | None = None
         return {"available": False, "reason": f"无法打开 CBDB：{exc}", "matched": False, "ambiguous": False, "candidates": []}
     try:
         if person_id:
-            row = con.execute("SELECT c_name_chn FROM BIOG_MAIN WHERE c_personid=?", (person_id,)).fetchone()
+            row = con.execute(
+                """SELECT c_personid, c_name_chn, c_birthyear, c_deathyear, c_dy
+                   FROM BIOG_MAIN WHERE c_personid=?""", (person_id,)).fetchone()
             if not row:
                 return {"available": True, "matched": False, "ambiguous": False, "candidates": [], "reason": f"CBDB 中没有 c_personid={person_id}"}
             name = row["c_name_chn"]
-            cands = [{"id": int(person_id), "name": name, "birth": 0, "death": 0, "dynasty": "", "exact": True,
-                      "postings": 0, "assoc": 0, "kin": 0}]
+            cands = [{"id": int(person_id), "name": name, "birth": int(row["c_birthyear"] or 0),
+                      "death": int(row["c_deathyear"] or 0), "dynasty": DY.get(int(row["c_dy"] or 0), ""),
+                      "exact": True, "match": "id", "postings": 0, "assoc": 0, "kin": 0}]
+            exact = cands
         else:
             cands = _candidates(con, name)
-            if not cands:
-                return {"available": True, "matched": False, "ambiguous": False, "candidates": [], "reason": f"CBDB 中未找到「{name}」"}
-        chosen = cands[0]
+            exact = [c for c in cands if c["exact"]]
+            if not exact:
+                return {"available": True, "matched": False, "ambiguous": False,
+                        "candidates": [{"id": c["id"], "name": c["name"], "birth": c["birth"], "death": c["death"],
+                                        "dynasty": c["dynasty"], "exact": False} for c in cands[:5]],
+                        "reason": f"CBDB 中未找到精确匹配「{name}」"}
+        chosen = exact[0]
         facts = _facts(con, chosen["id"])
-        exact = [c for c in cands if c["exact"]]
-        ambiguous = len(exact) > 1 or (not exact and len(cands) > 1)
+        ambiguous = len(exact) > 1
+        enriched = _enrich(con, exact[:5])
         info = {
             "available": True,
             "db": str(path),
             "matched": True,
             "ambiguous": ambiguous,
-            "candidates": [{"id": c["id"], "name": c["name"], "birth": c["birth"], "death": c["death"], "dynasty": c["dynasty"]}
-                           for c in cands[:5]],
+            "candidates": [{"id": c["id"], "name": c["name"], "birth": c["birth"], "death": c["death"],
+                            "dynasty": c["dynasty"], "exact": c.get("exact", True),
+                            "native": c.get("native", []), "identity": c.get("identity", "")}
+                           for c in enriched],
             **facts,
         }
         info["compact"] = compact(info)
@@ -396,9 +532,114 @@ def lookup(name: str, db: str | Path | None = None, person_id: int | None = None
         con.close()
 
 
+_DYNASTY_WORDS = re.compile(r"(北宋|南宋|唐代|唐朝|宋代|宋朝|明代|明朝|清代|清朝|元代|元朝|隋代|隋朝|汉代|汉朝|秦代|秦朝|晋代|晋朝|五代|南北朝)")
+_DYNASTY_MAP = {"北宋": "宋", "南宋": "宋"}
+
+
+def _narrow(cands: list[dict], request: str) -> list[dict]:
+    """Narrow same-name candidates only when the request itself gives an unambiguous clue."""
+    if not request or len(cands) <= 1:
+        return cands
+    res = list(cands)
+    words = _DYNASTY_WORDS.findall(request)
+    if words:
+        want = {_DYNASTY_MAP.get(w, w[0]) for w in words}
+        filt = [c for c in res if c.get("dynasty") in want]
+        if filt:
+            res = filt
+    years = [int(y) for y in re.findall(r"(?<!\d)(\d{3,4})(?!\d)", request)]
+    if years and any(c.get("birth") or c.get("death") for c in res):
+        for y in years:
+            filt = [c for c in res if (c.get("birth") or c.get("death"))
+                    and (not c.get("birth") or y >= c["birth"]) and (not c.get("death") or y <= c["death"])]
+            if filt and len(filt) < len(res):
+                res = filt
+    flat = simplified(request)
+    for c in res:
+        if not c.get("native"):
+            continue
+        names = [simplified(n) for n in c["native"] if len(n) >= 2]
+        c["_native_hit"] = any(n in flat for n in names)
+    if any(c.get("_native_hit") for c in res):
+        filt = [c for c in res if c.get("_native_hit")]
+        if filt:
+            res = filt
+    return res
+
+
+def resolve(name: str, db: str | Path | None = None, person_id: int | None = None, request: str | None = None) -> dict:
+    """Strict subject resolution for the pre-generation gate.
+
+    Returns status matched / ambiguous / not_found / unavailable. Only exact names,
+    simplified/traditional variants, courtesy names and stored parenthetical aliases count;
+    a fuzzy substring hit is never accepted as a match.
+    """
+    path = find_db(db)
+    if not path:
+        return {"available": False, "status": "unavailable", "matched": False, "ambiguous": False,
+                "candidates": [], "reason": "CBDB 数据库不存在"}
+    try:
+        con = _connect(path)
+    except sqlite3.Error as exc:
+        return {"available": False, "status": "unavailable", "matched": False, "ambiguous": False,
+                "candidates": [], "reason": f"无法打开 CBDB：{exc}"}
+    try:
+        if person_id:
+            row = con.execute(
+                """SELECT c_personid, c_name_chn, c_birthyear, c_deathyear, c_dy
+                   FROM BIOG_MAIN WHERE c_personid=?""", (int(person_id),)).fetchone()
+            if not row:
+                return {"available": True, "status": "not_found", "matched": False, "ambiguous": False,
+                        "candidates": [], "reason": f"CBDB 中没有 c_personid={person_id}"}
+            pid = int(row["c_personid"])
+            base = {"id": pid, "name": row["c_name_chn"], "birth": int(row["c_birthyear"] or 0),
+                    "death": int(row["c_deathyear"] or 0), "dynasty": DY.get(int(row["c_dy"] or 0), ""),
+                    "exact": True, "match": "id",
+                    "postings": _counts(con, "POSTED_TO_OFFICE_DATA", [pid]).get(pid, 0),
+                    "assoc": _counts(con, "ASSOC_DATA", [pid]).get(pid, 0),
+                    "kin": _counts(con, "KIN_DATA", [pid]).get(pid, 0)}
+            detail = _enrich(con, [base])[0]
+            return {"available": True, "status": "matched", "matched": True, "ambiguous": False,
+                    "name": name, "person_id": pid, "person": detail, "candidates": [detail],
+                    "via": "person_id", "reason": ""}
+        name = (name or "").strip()
+        if not name:
+            return {"available": True, "status": "not_found", "matched": False, "ambiguous": False,
+                    "candidates": [], "reason": "未提供人物姓名"}
+        cands = _candidates(con, name)
+        exact = [c for c in cands if c["exact"]]
+        if not exact:
+            return {"available": True, "status": "not_found", "matched": False, "ambiguous": False,
+                    "name": name, "candidates": [],
+                    "fuzzy": [{"id": c["id"], "name": c["name"], "dynasty": c["dynasty"],
+                               "birth": c["birth"], "death": c["death"]} for c in cands[:3]],
+                    "reason": f"CBDB 中未找到「{name}」"}
+        details = _enrich(con, exact)
+        if len(details) == 1:
+            d = details[0]
+            return {"available": True, "status": "matched", "matched": True, "ambiguous": False,
+                    "name": name, "person_id": d["id"], "person": d, "candidates": [d],
+                    "via": "unique", "reason": ""}
+        narrowed = _narrow(details, request or "")
+        for c in narrowed:
+            c.pop("_native_hit", None)
+        if len(narrowed) == 1:
+            d = narrowed[0]
+            return {"available": True, "status": "matched", "matched": True, "ambiguous": False,
+                    "name": name, "person_id": d["id"], "person": d, "candidates": [d],
+                    "via": "narrowed", "reason": ""}
+        return {"available": True, "status": "ambiguous", "matched": False, "ambiguous": True,
+                "name": name, "candidates": narrowed[:12], "total": len(exact),
+                "reason": f"CBDB 中有 {len(exact)} 位同名人物「{name}」"}
+    except sqlite3.Error as exc:
+        return {"available": False, "status": "unavailable", "matched": False, "ambiguous": False,
+                "candidates": [], "reason": f"CBDB 查询失败：{exc}"}
+    finally:
+        con.close()
+
+
 def extract_person(text: str, db: str | Path | None = None) -> dict | None:
     """Find the most likely CBDB person named inside a free-form request."""
-    import re
     path = find_db(db)
     if not path or not text:
         return None
@@ -422,9 +663,17 @@ def extract_person(text: str, db: str | Path | None = None) -> dict | None:
             ph = ",".join("?" * len(batch))
             present.update(r[0] for r in con.execute(
                 f"SELECT DISTINCT c_name_chn FROM BIOG_MAIN WHERE c_name_chn IN ({ph})", batch))
+        try:
+            alt_path = next(r[2] for r in con.execute("PRAGMA database_list") if r[1] == "main")
+            alt = _alt_index(alt_path, Path(alt_path).stat().st_mtime_ns) if alt_path else {}
+        except (sqlite3.Error, OSError, StopIteration):
+            alt = {}
         best = None
         for g in grams:
-            if present.isdisjoint(variants[g]):
+            has_direct = not present.isdisjoint(variants[g])
+            # 2-char courtesy names are common words (e.g. 硯秋); only trust aliases of 3+ chars here.
+            has_alias = len(g) >= 3 and any(k in alt for k in (simplified(g), *(simplified(v) for v in name_variants(g))))
+            if not has_direct and not has_alias:
                 continue
             rows = _candidates(con, g)
             exact = [r for r in rows if r["exact"]]

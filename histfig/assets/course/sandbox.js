@@ -1,6 +1,6 @@
 "use strict";
 // All scene objects live in this renderer. The lesson is read-only.
-function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
+function createSandTable({host,lesson,textureURL,colors,pick,preview,tip,onFocusLost,onBlank}){
  const T=THREE, V=T.Vector3, rad=Math.PI/180, el=id=>document.getElementById(id);
  const {meta,locations,timelineEvents:events,routes}=lesson;
  const [west,south,east,north]=meta.bounds, W=16.4,D=9.95;
@@ -109,11 +109,13 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
   const group=new T.Group();group.matrixAutoUpdate=false;g.add(group);
   const disk=ring(g,0,.163,'#fffbee',.042),rim=ring(g,.126,.174,colors.blue,.049);
   const wave=ring(g,.222,.249,colors.blue,.052);
+  const focusRing=ring(g,.262,.306,'#244c44',.06,0),relatedRing=ring(g,.205,.238,'#a98245',.058,0);
+  focusRing.visible=false;relatedRing.visible=false;
   const stem=mesh(new T.CylinderGeometry(.049,.075,1,10),basic(colors.blue),group);stem.position.y=.5;
   const aura=mesh(new T.CylinderGeometry(.123,.165,1,16,1,true),basic(colors.blue,{transparent:true,opacity:.24,depthWrite:false}),group);aura.position.y=.5;
   const crown=new T.Group();g.add(crown);
-  const orb=mesh(new T.SphereGeometry(.143,18,12),basic('#fffdf7'),crown);
-  const jewel=mesh(new T.SphereGeometry(.101,16,12),basic(colors.blue),crown);
+  const orb=mesh(new T.SphereGeometry(.143,18,12),basic('#fffdf7',{transparent:true}),crown);
+  const jewel=mesh(new T.SphereGeometry(.101,16,12),basic(colors.blue,{transparent:true}),crown);
   const flare=sprite(colors.blue,.78,crown);
   const proxy=mesh(new T.CylinderGeometry(.16,.16,1,10),basic(0,{visible:false}),group);
   proxy.position.y=.5;
@@ -121,7 +123,7 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
   const link=document.createElement('i');link.className='cityLeader';labels.append(link);
   const label=document.createElement('button');label.className='cityTag';label.dataset.place=l.id;label.textContent=l.name;
   label.setAttribute('aria-label',l.name);labels.append(label);
-  return {l,g,group,stem,aura,crown,jewel,flare,rim,wave,label,link,history,height:1,on:false,active:true}
+  return {l,g,group,stem,aura,crown,jewel,flare,rim,wave,focusRing,relatedRing,label,link,history,height:1,on:false,active:true}
  });
  const landmarks=meta.mapLabels.map(([t,x,y,r,c])=>{
   const tag=document.createElement('span');tag.textContent=t;tag.className=meta.regions.includes(t)?'realm':'stream';
@@ -159,7 +161,7 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
  });
 
  let width=0,height=0,flat=false,fly=null,lastHover=null,focus=null,dirty=true,down=null,animating=false;
- let state=null,frameRequest=0,previous=0,viewDirty=true,progressTime=0;
+ let state=null,frameRequest=0,previous=0,viewDirty=true,progressTime=0,placeFocus=null;
  const northArrow=host.parentNode.querySelector('.compass'),scale=el('scale');
  const ease=t=>t*t*(3-2*t), defaultTilt=40*rad,defaultYaw=-.065;
  const origin=new V(-.12,0,.46);
@@ -198,6 +200,51 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
   const factor=p?clamp((action.zoom||1)*(flat?1.28:1.54),1.25,2.55):1;
   go(dest,flat?.00001:defaultTilt,flat?0:defaultYaw,distance(flat)/factor)
  }
+ function fitPose(id,relatedIds){
+  const p=points.get(id);if(!p)return null;
+  const spherical=new T.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
+  const phi=clamp(spherical.phi,0.00001,73*rad);
+  const theta=flat?0:spherical.theta;
+  const size=distance(flat);
+  const pts=(relatedIds||[]).map(rid=>points.get(rid)).filter(Boolean);
+  let r;
+  if(!pts.length){
+   // Isolated place: a clear local view, still clamped inside the overview bounds.
+   r=size/2.35;
+  }else{
+   const tan=Math.tan(camera.fov*.5*rad),aspect=camera.aspect||1;
+   const narrow=width<600,safeX=narrow?.60:.68,safeY=narrow?.54:.58;
+   const right=new T.Vector3(Math.cos(theta),0,-Math.sin(theta));
+   const forward=new T.Vector3().setFromSphericalCoords(1,phi,theta).negate();
+   const up=new T.Vector3().crossVectors(right,forward).normalize();
+   let need=0;
+   for(const q of [p,...pts]){
+    const v=q.clone().sub(p);
+    const z=v.dot(forward),x=Math.abs(v.dot(right)),y=Math.abs(v.dot(up));
+    need=Math.max(need,x/(safeX*tan*aspect)-z,y/(safeY*tan)-z)
+   }
+   r=Math.max(need*1.14,size*.30)
+  }
+  r=clamp(r,controls.minDistance*1.02,controls.maxDistance*.98);
+  return {target:p.clone(),phi,theta,r}
+ }
+ function focusPlace(id,relatedIds=[]){
+  hover(null);
+  const pose=fitPose(id,relatedIds);if(!pose)return null;
+  placeFocus={id,related:[...relatedIds]};
+  styleBeacons();invalidate(true);
+  go(pose.target,pose.phi,pose.theta,pose.r,920);
+  return {id,related:[...relatedIds],distance:pose.r}
+ }
+ function clearFocus(){
+  if(!placeFocus)return;
+  placeFocus=null;styleBeacons();invalidate(true)
+ }
+ function releaseFocus(){
+  if(!placeFocus)return;
+  placeFocus=null;styleBeacons();invalidate(true);
+  if(onFocusLost)onFocusLost()
+ }
  function toggleMode(toFlat){
   if(flat===toFlat)return;hover(null);
   const ratio=controls.getDistance()/distance(flat);flat=toFlat;
@@ -214,11 +261,15 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
   const s=new T.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
   go(controls.target,s.phi,s.theta,s.radius/factor,320)
  }
+ let interacting=false;
  controls.addEventListener('start',()=>{
+  interacting=true;
   if(fly&&flat)setPose(controls.target,.00001,0,fly.r);
   fly=null;hover(null)
  });
+ controls.addEventListener('end',()=>{interacting=false});
  controls.addEventListener('change',()=>{
+  if(interacting&&placeFocus)releaseFocus();
   const offset=controls.target.clone();controls.target.clamp(new V(-W*.52,0,-D*.52),new V(W*.52,0,D*.52));
   camera.position.add(controls.target).sub(offset);invalidate(true)
  });
@@ -226,12 +277,16 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
   resize();
   const newSegment=state?.segment!==next.segment||state?.mode!==next.mode||!state?.playing&&next.playing;
   state=next;animating=next.playing;focus=next.eventIds[0];
+  placeFocus=next.focus?{id:next.focus.id,related:[...(next.focus.related||[])]}:null;
+  const focusId=placeFocus&&placeFocus.id;
   for(const p of paths){
    p.group.visible=next.visibleRoutes.has(p.r.id);p.arrow.visible=p.group.visible;
    p.selected=next.eventIds.includes(p.r.eventId);
+   const connected=!!focusId&&(p.r.from===focusId||p.r.to===focusId);
+   p.dimmed=!!focusId&&!connected;
    if(!p.group.visible||!p.selected||next.mode!=='lesson'){p.start=-1;p.progress=1}
    else if(newSegment&&next.playing){p.start=progressTime;p.progress=0}
-   p.line.material.opacity=p.early?.62:next.mode==='lesson'&&!p.selected?.65:1;
+   p.line.material.opacity=p.dimmed?.12:p.early?.62:next.mode==='lesson'&&!p.selected?.65:1;
   }
   for(const b of beacons){
    b.on=b.history.some(e=>next.eventIds.includes(e.id));
@@ -244,15 +299,32 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
   styleBeacons();invalidate(true)
  }
  function styleBeacons(){
+  const focusedId=placeFocus&&placeFocus.id;
+  const relatedSet=placeFocus?new Set(placeFocus.related||[]):null;
   for(const b of beacons){
    const over=lastHover===b.l.id,lit=b.on||over,enabled=b.active||over;
+   const isFocus=!!focusedId&&b.l.id===focusedId;
+   const isRelated=!!relatedSet&&relatedSet.has(b.l.id)&&!isFocus;
+   const dim=!!focusedId&&!isFocus&&!isRelated;
    const col=enabled?b.color:'#96978e';
-   for(const o of [b.rim,b.stem,b.aura,b.jewel,b.wave,b.flare])o.material.color.set(col);
-   b.flare.material.opacity=lit?.85:.55;b.flare.scale.setScalar(lit?1.07:.75);
-   b.wave.visible=enabled&&(lit||b.l.pulse);b.aura.material.opacity=lit?.42:.18;
-   b.label.classList.toggle('marked',lit);b.label.style.setProperty('--city',col);b.label.style.opacity=enabled?1:.52;
-   b.crown.scale.setScalar(lit?1.23:1);b.g.scale.x=b.g.scale.z=1;
+   const shown=dim?'#a9a79b':col;
+   for(const o of [b.rim,b.stem,b.aura,b.jewel,b.wave,b.flare])o.material.color.set(shown);
+   b.flare.material.opacity=dim?.16:isFocus?1:isRelated?.8:lit?.85:.55;
+   b.flare.scale.setScalar(isFocus?1.35:isRelated?1.12:lit?1.07:.75);
+   b.wave.visible=enabled&&!dim&&(lit||b.l.pulse||isFocus);
+   b.aura.material.opacity=dim?.05:isFocus?.6:isRelated?.4:lit?.42:.18;
+   b.label.classList.toggle('marked',lit&&!dim);
+   b.label.classList.toggle('focus',isFocus);
+   b.label.classList.toggle('related',isRelated);
+   b.label.style.setProperty('--city',isFocus?'#244c44':isRelated?'#a98245':col);
+   b.label.style.opacity=dim?.3:enabled?1:.52;
+   b.crown.scale.setScalar(isFocus?1.55:isRelated?1.24:lit?1.23:1);
+   b.g.scale.x=b.g.scale.z=dim?.78:1;
    b.stem.visible=b.aura.visible=enabled;
+   b.focusRing.visible=isFocus;b.focusRing.material.opacity=isFocus?.9:0;
+   b.relatedRing.visible=isRelated;b.relatedRing.material.opacity=isRelated?.85:0;
+   b.rim.material.opacity=dim?.35:1;
+   b.jewel.material.opacity=dim?.35:1;
   }
  }
  function screen(p){
@@ -344,7 +416,7 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
     b.group.matrixWorldNeedsUpdate=true;b.crown.position.set(sx,h,sz);
     b.jewel.position.copy(camera.position).sub(controls.target).normalize().multiplyScalar(.072);
    }
-   for(const p of paths){p.group.scale.y=.026+.974*k;p.castShadow.visible=k>.5;
+   for(const p of paths){p.group.scale.y=.026+.974*k;p.castShadow.visible=k>.5&&!p.dimmed;
     const a=p.curve.getPointAt(.62),d=p.curve.getTangentAt(.62);
     a.y*=p.group.scale.y;d.y*=p.group.scale.y;
     const look=camera.position.clone().sub(a).normalize();
@@ -359,8 +431,8 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
   for(const p of paths)if(p.group.visible){
    if(p.start>=0)p.progress=clamp((progressTime-p.start)/1850,0,1);
    p.tube.setDrawRange(0,Math.floor(p.tube.index.count*p.progress/3)*3);
-   p.arrow.visible=p.len>.7&&p.progress>.64;
-   p.spark.visible=animating&&!p.early&&(p.selected||!paths.some(p=>p.selected));
+   p.arrow.visible=p.len>.7&&p.progress>.64&&!p.dimmed;
+   p.spark.visible=animating&&!p.early&&!p.dimmed&&(p.selected||!paths.some(p=>p.selected));
    if(p.spark.visible){
     const t=p.progress<1?p.progress:((progressTime-(p.start<0?0:p.start+1850))/2200)%1;
     p.spark.position.copy(p.curve.getPointAt(clamp(t,0,1)))
@@ -398,10 +470,12 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
   hover(e.target.closest('[data-place]')?.dataset.place||(e.target===canvas?cast(e):null),e)
  });
  host.addEventListener('pointerleave',()=>hover(null));
- host.addEventListener('pointerdown',e=>{down={label:e.target.closest('[data-place]')?.dataset.place,x:e.clientX,y:e.clientY,button:e.button,moved:false};hover(null)});
+ host.addEventListener('pointerdown',e=>{down={label:e.target.closest('[data-place]')?.dataset.place,x:e.clientX,y:e.clientY,button:e.button,moved:false,hadFocus:!!placeFocus};hover(null)});
  host.addEventListener('pointerup',e=>{
   if(down&&!down.moved&&down.button===0&&Math.hypot(e.clientX-down.x,e.clientY-down.y)<5){
-   const id=down.label||cast(e);if(id)pick(id)
+   const id=down.label||cast(e);
+   if(id)pick(id);
+   else if((e.target===canvas||e.target===host)&&onBlank)onBlank(!!down.hadFocus)
   }
   down=null
  });
@@ -409,6 +483,11 @@ function createSandTable({host,lesson,textureURL,colors,pick,preview,tip}){
  host.addEventListener('click',e=>{if(e.detail>0)e.stopPropagation()});
  document.addEventListener('visibilitychange',()=>invalidate(true));
  host.dataset.mode='3d';resize();art.src=textureURL;
- return {update,flyTo,magnify,toggleMode,resize,play(value,speed){animating=value;if(state){state.playing=value;state.rate=speed}invalidate()}}
+ return {update,flyTo,magnify,toggleMode,resize,focusPlace,clearFocus,
+  project(id){const p=points.get(id);if(!p)return null;const q=screen(p);return {x:q.x,y:q.y,z:q.z,width,height}},
+  debug(){return {focus:placeFocus?{id:placeFocus.id,related:placeFocus.related}:null,distance:controls.getDistance(),
+   minDistance:controls.minDistance,maxDistance:controls.maxDistance,target:controls.target.toArray(),
+   flying:!!fly,flat}},
+  play(value,speed){animating=value;if(state){state.playing=value;state.rate=speed}invalidate()}}
 }
 
